@@ -2021,6 +2021,31 @@
           "wanted-charpente-memoire-paysages-2026",
           "james-blunt-another-year-pub-distance-groupe-2026"
         ]
+      },
+      {
+        "id": "2026-11-29-12h",
+        "slot": "2026-11-29-12h",
+        "status": "public_verified",
+        "projects": [
+          "another-day-wounded-healer-ecran-spectateurs-2026",
+          "steven-cohen-people-will-people-you-costume-armure-2026",
+          "tancredi-ho-visto-un-uomo-monuments-echelle-2026"
+        ],
+        "count": 3,
+        "publication_commit": "be3430cc2b760603219cf799dd30b4367472a17b",
+        "trigger": "scheduled_editorial",
+        "feed_count": 173,
+        "verified_at": "2026-11-29T15:04:53.715Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46276290813",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46276291206",
+        "artifact_id": 15316630360,
+        "artifact_sha256": "0531d59d9a78ed60326b26f0e91a9eb0a6470461322f84bd90b623bef0c1b483",
+        "proof_head": "be3430cc2b760603219cf799dd30b4367472a17b",
+        "verified_new_projects": [
+          "another-day-wounded-healer-ecran-spectateurs-2026",
+          "steven-cohen-people-will-people-you-costume-armure-2026",
+          "tancredi-ho-visto-un-uomo-monuments-echelle-2026"
+        ]
       }
     ]
   },
@@ -4860,35 +4885,51 @@
     },
     "2026-11-29-12h": {
       "id": "2026-11-29-12h",
-      "status": "incomplete",
-      "stage": "collection_refresh_required",
-      "checked_at": "2026-11-29T11:28:54.292Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "complete",
+      "stage": "public_verified",
+      "checked_at": "2026-11-29T15:06:15.837Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "collection": {
-        "wave_id": "github-46250603681",
-        "coverage_checked_at": "2026-11-29T10:05:55.076119+00:00",
-        "inspection_updated_at": "2026-11-29T10:06:12.586169+00:00",
-        "brief_prepared_at": "2026-11-29T10:06:25.378445+00:00",
-        "sources_opened": 157,
-        "rss_collected_at": "2026-11-29T10:05:55.341091+00:00",
-        "rss_parsed": 42,
-        "source_run": 46250603681,
-        "rss_run": 46250605408,
-        "fresh": false,
+        "wave_id": "github-46275674697",
+        "coverage_checked_at": "2026-11-29T14:57:46.985776+00:00",
+        "inspection_updated_at": "2026-11-29T14:58:04.802237+00:00",
+        "brief_prepared_at": "2026-11-29T14:58:20.345589+00:00",
+        "sources_opened": 155,
+        "rss_collected_at": "2026-11-29T14:57:49.096198+00:00",
+        "rss_parsed": 40,
+        "source_run": 46275674697,
+        "rss_run": 46275676577,
+        "fresh": true,
         "coherent": true
       },
       "publication": {
         "id": "2026-11-29-12h",
         "slot": "2026-11-29-12h",
-        "status": "not_published",
-        "projects": [],
-        "count": 0,
-        "publication_commit": null,
-        "trigger": "followup_observation"
+        "status": "public_verified",
+        "projects": [
+          "another-day-wounded-healer-ecran-spectateurs-2026",
+          "steven-cohen-people-will-people-you-costume-armure-2026",
+          "tancredi-ho-visto-un-uomo-monuments-echelle-2026"
+        ],
+        "count": 3,
+        "publication_commit": "be3430cc2b760603219cf799dd30b4367472a17b",
+        "trigger": "scheduled_editorial",
+        "feed_count": 173,
+        "verified_at": "2026-11-29T15:04:53.715Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46276290813",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46276291206",
+        "artifact_id": 15316630360,
+        "artifact_sha256": "0531d59d9a78ed60326b26f0e91a9eb0a6470461322f84bd90b623bef0c1b483",
+        "proof_head": "be3430cc2b760603219cf799dd30b4367472a17b",
+        "verified_new_projects": [
+          "another-day-wounded-healer-ecran-spectateurs-2026",
+          "steven-cohen-people-will-people-you-costume-armure-2026",
+          "tancredi-ho-visto-un-uomo-monuments-echelle-2026"
+        ]
       },
-      "notes": "Contrôle déclenché le 29 novembre à 12 h 27 Paris : créneau échu de midi. Dépôt exact et id 1449156184 confirmés par le connecteur. Aucun enregistrement ni publication propre au créneau de midi avant ce contrôle. Les trois fichiers éditoriaux sont strictement inchangés depuis la publication vérifiée de 6 h 9808b7f ; le dernier déploiement Pages 46255060299 sur 35901ee ne porte qu’une mise à jour du registre et ne constitue pas une nouvelle publication. Couverture, inspection, brief et RSS cohérents mais vieux de plus d’une heure ; collecteurs précédents réussis, aucun collecteur actif dans les sept derniers runs. Cette alerte ne publie pas, ne relance pas de collecte et ne réattribue pas les trois fiches de 6 h. Reprendre le créneau de midi au prochain passage éditorial, rafraîchir seulement les groupes périmés après contrôle des exécutions actives, poursuivre les pistes consignées et valider le rendu exact après publication. Aucune action utilisateur requise.",
+      "notes": "Contrôle déclenché le 29 novembre à 12 h 27 Paris : créneau échu de midi. Dépôt exact et id 1449156184 confirmés par le connecteur. Aucun enregistrement ni publication propre au créneau de midi avant ce contrôle. Les trois fichiers éditoriaux sont strictement inchangés depuis la publication vérifiée de 6 h 9808b7f ; le dernier déploiement Pages 46255060299 sur 35901ee ne porte qu’une mise à jour du registre et ne constitue pas une nouvelle publication. Couverture, inspection, brief et RSS cohérents mais vieux de plus d’une heure ; collecteurs précédents réussis, aucun collecteur actif dans les sept derniers runs. Cette alerte ne publie pas, ne relance pas de collecte et ne réattribue pas les trois fiches de 6 h. Reprendre le créneau de midi au prochain passage éditorial, rafraîchir seulement les groupes périmés après contrôle des exécutions actives, poursuivre les pistes consignées et valider le rendu exact après publication. Aucune action utilisateur requise. Reprise éditoriale au déclenchement du 29 à 15 h 56 Paris : midi est le créneau échu, pas 16 h. Collecteurs rafraîchis une fois chacun après vérification des exécutions actives, tous deux réussis, rapports relus. Trois nouvelles fiches écrites dans un commit atomique ; contrôle public en cours, pas encore compté conforme. Validation terminée : Pages et Chromium réussis pour le SHA éditorial exact, artefact téléchargé et empreinte SHA-256 comparée. verification.json lu, head et liste exacte de trois nouveaux identifiants contrôlés ; trois captures examinées. Vague de midi rattrapée à 16 h Paris, sans la qualifier de ponctuelle ni la compter comme vague de 16 h. Une seule inscription régulière pour ce créneau.",
       "last_followup": {
         "checked_at": "2026-11-29T11:28:54.292Z",
         "trigger_at": "2026-11-29T11:27:49.088Z",
@@ -4925,15 +4966,21 @@
           "project": "Another Day — Wounded Healer",
           "url": "https://www.youtube.com/watch?v=H006dKtMQ5o",
           "decision": "En réserve : cinq planches vues, axe téléviseur et groupe dehors ; parcours, couverture et seconde lecture à terminer avant sélection.",
-          "status": "pending_editorial_evidence",
-          "not_selected": true
+          "status": "published_public_verified",
+          "not_selected": false,
+          "project_id": "another-day-wounded-healer-ecran-spectateurs-2026",
+          "publication_commit": "be3430cc2b760603219cf799dd30b4367472a17b",
+          "verified_at": "2026-11-29T15:04:53.715Z"
         },
         {
           "project": "Steven Cohen — atelier",
           "url": "https://www.revue-as.fr/2026/11/27/las-en-coulisses-dans-latelier-de-steven-cohen/",
           "decision": "Article lu et vidéo repérée ; planches téléchargées non examinées, propos vidéo non transcrits : approfondir avant analyse.",
-          "status": "pending_editorial_evidence",
-          "not_selected": true
+          "status": "published_public_verified",
+          "not_selected": false,
+          "project_id": "steven-cohen-people-will-people-you-costume-armure-2026",
+          "publication_commit": "be3430cc2b760603219cf799dd30b4367472a17b",
+          "verified_at": "2026-11-29T15:04:53.715Z"
         },
         {
           "project": "Best Artist / Raul et MINJU",
@@ -4941,7 +4988,73 @@
           "status": "pending_editorial_evidence",
           "not_selected": true
         }
-      ]
+      ],
+      "research_audit": {
+        "checked_at": "2026-11-29T15:05:07.132Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 155,
+        "rss_sources_parsed": 40,
+        "coverage_limit": "Collecte automatisée des sources, pas 182 lectures manuelles. Dépouillement des candidats RSS et recherches externes, vidéos et photos examinées de façon ciblée.",
+        "accepted": [
+          {
+            "id": "another-day-wounded-healer-ecran-spectateurs-2026",
+            "score": 18,
+            "url": "https://www.youtube.com/watch?v=H006dKtMQ5o"
+          },
+          {
+            "id": "steven-cohen-people-will-people-you-costume-armure-2026",
+            "score": 18,
+            "url": "https://www.mc93.com/saison/people-will-people-you"
+          },
+          {
+            "id": "tancredi-ho-visto-un-uomo-monuments-echelle-2026",
+            "score": 17,
+            "url": "https://www.youtube.com/watch?v=LU_oXYbtr2Q"
+          }
+        ],
+        "visual_review": "Another Day : seize planches détaillées, couverture et description officielle relues ; Tancredi : neuf planches et couverture, crédits officiels et propos de conception. Cohen : trois photographies MC93 et première planche de visite d’atelier, pas de visionnage intégral ou d’écoute de l’entretien revendiqué.",
+        "source_access_limit": "MC93 et Videoclip Italia ouverts directement par HTTPS ; Promonews et PM Studio lus en HTML lorsque web.open échoue. ARTCENA : contenu primaire fourni par le résultat de recherche, mais ouverture web échouée et HTTPS direct bloqué par contrôle navigateur ; recoupement secondaire de la création 2025, déjà confirmée par la MC93. Ne pas compter cette page comme consultation directe réussie.",
+        "freshness": "Another Day sorti le 27 novembre. Tancredi sorti le 19, notes de conception publiées le 27 : date originale conservée, fraîcheur 1/3, sélection dans la fenêtre de trente jours ; aucune fausse sortie au 27. Cohen : création 2025, reprise à la MC93 du 24 novembre au 5 décembre 2026 et visite d’atelier du 27.",
+        "examined_alternatives": [
+          {
+            "project": "ANOSORA — 冬影リグレット",
+            "url": "https://www.youtube.com/watch?v=WuvzBArxD7w",
+            "decision": "Date primaire du 27 et crédits kinoora vérifiés, cinq planches détaillées examinées. Portiques blancs et portraits nocturnes identifiés, mais le lien intention/effet/enseignement reste trop interchangeable pour notre veto ; à approfondir, pas publié."
+          },
+          {
+            "project": "Archive — Keep Your Eyes Down",
+            "url": "https://www.youtube.com/watch?v=S4nMmTZG638",
+            "decision": "Article Promonews du 27 ouvert, identité ArchiveVEVO et date primaire du 17 vérifiées ; pas une sortie de la dernière fenêtre de 72 h. Analyse visuelle non faite à ce passage, pas de score inventé."
+          },
+          {
+            "project": "Skepta — Secrets of Patriarchy",
+            "url": "https://www.youtube.com/watch?v=RhSuan_P6z4",
+            "decision": "Article Promonews du 27 ouvert, identité primaire et date vidéo du 17 vérifiées ; ne pas confondre les dates. Parcours visuel non réalisé à ce passage."
+          },
+          {
+            "project": "Macy’s — Wicked, Chicago, The Lost Boys",
+            "decision": "Déclinaisons du medley déjà publié et vérifié le 28 à 20 h ; pas trois nouveaux projets à republier."
+          },
+          {
+            "project": "Bivouac — Perceptions à La Mercè",
+            "decision": "Actualité éditoriale du 28 sur représentations de septembre : ancien contrôle conservé, pas de réétiquetage comme nouveau spectacle."
+          },
+          {
+            "project": "Matériel AV et archives audio",
+            "decision": "Candidats RSS Samsung, Absen, Extron, IPMX, firmware et interview audio Pierre Henry écartés du lot de projets DA ; aucun décor de spectacle démontré par ces seuls titres."
+          }
+        ],
+        "old_recovery": "Pistes Another Day et Cohen reprises du registre de midi. Les autres créneaux historiques incomplets restent hors décompte ; aucune fiche de 6 h ou d’une vague précédente réaffectée."
+      },
+      "public_visual_review": {
+        "reviewed_at": "2026-11-29T15:06:15.837Z",
+        "screenshots": [
+          "fiche-1.png",
+          "fiche-2.png",
+          "fiche-3.png"
+        ],
+        "result": "Trois captures publiques ouvertes et examinées. Images authentiques chargées, couvertures sobres : quatre spectateurs habillés, tête et mains de Cohen, Tancredi en costume dans le monument. Décryptages ouverts, paragraphes et surlignages visibles, ordre clip/spectacle/clip. Limite de capture connue : en-tête fixe sur une bande médiane du cliché pleine carte ; ne pas l’interpréter comme du contenu absent. Le libellé Intérêt DA reste une question générique du gabarit existant, sans changement de l’interface."
+      }
     }
   },
   "next_wave_preparation": {
@@ -4954,5 +5067,5 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-11-29T11:28:54.292Z"
+  "updated_at": "2026-11-29T15:06:15.837Z"
 }
