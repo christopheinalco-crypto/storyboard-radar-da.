@@ -1996,6 +1996,31 @@
           "macys-broadway-medley-portail-mondes-2026",
           "big-ocean-make-a-wish-espions-langue-signes-2026"
         ]
+      },
+      {
+        "id": "2026-11-29-06h",
+        "slot": "2026-11-29-06h",
+        "status": "public_verified",
+        "projects": [
+          "nayeon-boy-sac-changement-echelle-2026",
+          "wanted-charpente-memoire-paysages-2026",
+          "james-blunt-another-year-pub-distance-groupe-2026"
+        ],
+        "count": 3,
+        "publication_commit": "9808b7f839575dc5a9901662666ef7ec54f075d1",
+        "trigger": "scheduled_editorial",
+        "feed_count": 170,
+        "verified_at": "2026-11-29T10:18:38.235Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46251589883",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46251590715",
+        "artifact_id": 15306113566,
+        "artifact_sha256": "3acb278fd94523ca324778c011c3a368beaec0d521fe1701fe5bdca651b2e4db",
+        "proof_head": "9808b7f839575dc5a9901662666ef7ec54f075d1",
+        "verified_new_projects": [
+          "nayeon-boy-sac-changement-echelle-2026",
+          "wanted-charpente-memoire-paysages-2026",
+          "james-blunt-another-year-pub-distance-groupe-2026"
+        ]
       }
     ]
   },
@@ -4664,35 +4689,51 @@
     },
     "2026-11-29-06h": {
       "id": "2026-11-29-06h",
-      "status": "incomplete",
-      "stage": "editorial_pass_missing",
-      "checked_at": "2026-11-29T10:00:35.623Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "complete",
+      "stage": "public_verified",
+      "checked_at": "2026-11-29T10:20:13.701Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "collection": {
-        "wave_id": "github-46193344699",
-        "coverage_checked_at": "2026-11-28T21:47:16.540706+00:00",
-        "inspection_updated_at": "2026-11-28T21:47:33.479193+00:00",
-        "brief_prepared_at": "2026-11-28T21:47:43.132125+00:00",
+        "wave_id": "github-46250603681",
+        "coverage_checked_at": "2026-11-29T10:05:55.076119+00:00",
+        "inspection_updated_at": "2026-11-29T10:06:12.586169+00:00",
+        "brief_prepared_at": "2026-11-29T10:06:25.378445+00:00",
         "sources_opened": 157,
-        "rss_collected_at": "2026-11-28T21:52:49.584431+00:00",
-        "rss_parsed": 40,
-        "source_run": 46193344699,
-        "rss_run": 46193809074,
-        "fresh": false,
+        "rss_collected_at": "2026-11-29T10:05:55.341091+00:00",
+        "rss_parsed": 42,
+        "source_run": 46250603681,
+        "rss_run": 46250605408,
+        "fresh": true,
         "coherent": true
       },
       "publication": {
         "id": "2026-11-29-06h",
         "slot": "2026-11-29-06h",
-        "status": "not_published",
-        "projects": [],
-        "count": 0,
-        "publication_commit": null,
-        "trigger": "followup_observation"
+        "status": "public_verified",
+        "projects": [
+          "nayeon-boy-sac-changement-echelle-2026",
+          "wanted-charpente-memoire-paysages-2026",
+          "james-blunt-another-year-pub-distance-groupe-2026"
+        ],
+        "count": 3,
+        "publication_commit": "9808b7f839575dc5a9901662666ef7ec54f075d1",
+        "trigger": "scheduled_editorial",
+        "feed_count": 170,
+        "verified_at": "2026-11-29T10:18:38.235Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46251589883",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46251590715",
+        "artifact_id": 15306113566,
+        "artifact_sha256": "3acb278fd94523ca324778c011c3a368beaec0d521fe1701fe5bdca651b2e4db",
+        "proof_head": "9808b7f839575dc5a9901662666ef7ec54f075d1",
+        "verified_new_projects": [
+          "nayeon-boy-sac-changement-echelle-2026",
+          "wanted-charpente-memoire-paysages-2026",
+          "james-blunt-another-year-pub-distance-groupe-2026"
+        ]
       },
-      "notes": "Alerte retardée déclenchée le 29 novembre à 10 h 59 Paris : le créneau échu reste celui de 6 h, et non midi. Dépôt exact et id 1449156184 confirmés par le connecteur. Aucun enregistrement de vague du 29 à 6 h avant le contrôle et aucun changement des trois fichiers éditoriaux depuis la publication du 28 à 20 h. Les dernières collectes sources et RSS sont réussies mais datent du 28 au soir ; couverture, inspection, brief et RSS périmés, rapports source cohérents, 157 sources ouvertes et 40 RSS exploitables. Pages et garde-fou réussis sur 066317745223363c8b017098e3ca705985f9c225 portent seulement des mises à jour de collecte ; aucune nouvelle fiche et aucune preuve de publication pour le créneau du 29 à 6 h. État récupérable à reprendre au prochain passage éditorial après vérification des collecteurs actifs et rafraîchissement des deux groupes périmés. Cette alerte ne publie pas, ne valide pas une vague vide et ne réattribue pas les trois fiches de la veille. Aucune action utilisateur requise.",
+      "notes": "Alerte retardée déclenchée le 29 novembre à 10 h 59 Paris : le créneau échu reste celui de 6 h, et non midi. Dépôt exact et id 1449156184 confirmés par le connecteur. Aucun enregistrement de vague du 29 à 6 h avant le contrôle et aucun changement des trois fichiers éditoriaux depuis la publication du 28 à 20 h. Les dernières collectes sources et RSS sont réussies mais datent du 28 au soir ; couverture, inspection, brief et RSS périmés, rapports source cohérents, 157 sources ouvertes et 40 RSS exploitables. Pages et garde-fou réussis sur 066317745223363c8b017098e3ca705985f9c225 portent seulement des mises à jour de collecte ; aucune nouvelle fiche et aucune preuve de publication pour le créneau du 29 à 6 h. État récupérable à reprendre au prochain passage éditorial après vérification des collecteurs actifs et rafraîchissement des deux groupes périmés. Cette alerte ne publie pas, ne valide pas une vague vide et ne réattribue pas les trois fiches de la veille. Aucune action utilisateur requise. Reprise éditoriale le 29 à 11 h Paris après rafraîchissement réussi des deux collecteurs. Trois nouvelles fiches écrites ensemble ; contrôle Pages/Chromium en attente, vague non comptée comme conforme à ce stade. Aucun déplacement de fiches des vagues antérieures. Validation terminée après déploiement : Pages et rendu Chromium réussis sur le commit exact, artefact téléchargé, empreinte SHA-256 comparée et vérification.json lu. Identités exactes des trois nouvelles fiches et trois captures contrôlées. Vague de 6 h récupérée tardivement, sans la présenter comme exécutée à l’heure ; elle ne compte pas pour midi. Passage régulier ajouté une seule fois.",
       "last_followup": {
         "checked_at": "2026-11-29T10:00:35.628Z",
         "trigger_at": "2026-11-29T09:59:17.789Z",
@@ -4723,6 +4764,76 @@
         "proof_exact": false,
         "required_user_action": false,
         "next_action": "Reprendre 2026-11-29-06h au prochain passage éditorial ; vérifier les exécutions actives et rafraîchir uniquement les deux groupes périmés avant sélection, puis contrôle public exact si publication."
+      },
+      "research_audit": {
+        "checked_at": "2026-11-29T10:18:12.600Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 157,
+        "rss_sources_parsed": 42,
+        "coverage_limit": "Collecte automatisée, pas 182 lectures éditoriales intégrales. Inspection manuelle ciblée et recherche externe complémentaires.",
+        "accepted": [
+          {
+            "id": "nayeon-boy-sac-changement-echelle-2026",
+            "score": 17,
+            "url": "https://www.youtube.com/watch?v=QrxDetnioXA"
+          },
+          {
+            "id": "wanted-charpente-memoire-paysages-2026",
+            "score": 18,
+            "url": "https://www.broadwayworld.com/article/Broadway-By-Design-How-WANTED-Brings-the-Wild-West-to-Broadway-20261128"
+          },
+          {
+            "id": "james-blunt-another-year-pub-distance-groupe-2026",
+            "score": 17,
+            "url": "https://www.youtube.com/watch?v=ZVvlCy99AQg"
+          }
+        ],
+        "examined_alternatives": [
+          {
+            "project": "Another Day — Wounded Healer",
+            "url": "https://www.youtube.com/watch?v=H006dKtMQ5o",
+            "decision": "En réserve : cinq planches vues, axe téléviseur et groupe dehors ; parcours, couverture et seconde lecture à terminer avant sélection."
+          },
+          {
+            "project": "Steven Cohen — atelier",
+            "url": "https://www.revue-as.fr/2026/11/27/las-en-coulisses-dans-latelier-de-steven-cohen/",
+            "decision": "Article lu et vidéo repérée ; planches téléchargées non examinées, propos vidéo non transcrits : approfondir avant analyse."
+          },
+          {
+            "project": "SNL du 28 novembre",
+            "decision": "Rediffusion du 7 novembre, aucun nouveau show retenu."
+          },
+          {
+            "project": "Best Artist / Raul et MINJU",
+            "decision": "Pas de captation primaire examinée, publication différée."
+          },
+          {
+            "project": "Nelly Furtado — Shadow Sessions",
+            "decision": "Nouvelle actualité musicale, pas de nouveau dispositif visuel vérifié ; ne pas recycler les reworks de septembre."
+          },
+          {
+            "project": "KIIRAS / Malou",
+            "decision": "Vidéo hors fenêtre de 72 heures, pas de réactivation artificielle."
+          }
+        ],
+        "novelty_checks": "BOY distinct du clip Baby Angel déjà archivé. WANTED : entretien nouveau du 28, spectacle ouvert le 8, images Broadway 2026 distinguées de Paper Mill 2024.",
+        "visual_review": "Covers originales examinées. NAYEON treize planches, James Blunt quatorze, WANTED cinq images dont maquette identifiée. Révision de l’analyse Blunt : homme de la banquette distinct du chanteur au piano ; cadre vitré décrit sans affirmer miroir ou VFX.",
+        "social_search": {
+          "queries": [
+            "site:instagram.com \"Another Year\" \"James Blunt\" \"2026\"",
+            "site:linkedin.com/posts \"Wanted\" \"Bulbarella\" \"2026\""
+          ],
+          "result": "Requêtes exécutées ; aucun post pertinent vérifié retenu, résultats LinkedIn hors sujet. Pas de consultation exhaustive des réseaux revendiquée ; archive sociale inchangée."
+        }
+      },
+      "public_visual_review": {
+        "reviewed_at": "2026-11-29T10:20:13.701Z",
+        "screenshots": [
+          "fiche-1.png",
+          "fiche-2.png",
+          "fiche-3.png"
+        ],
+        "result": "Trois captures publiques ouvertes et examinées : images authentiques chargées, cartes et décryptages ouverts, paragraphes et surlignages visibles, ordre clip/spectacle/clip. Limite connue de capture pleine carte : en-tête fixe superposé à une bande médiane, pas une preuve de texte absent. Recadrage de couverture NAYEON partiel, photographie source intacte. Libellé Intérêt DA reste la question générique du gabarit existant ; aucun changement de l’interface pendant cette vague."
       }
     }
   },
@@ -4735,5 +4846,6 @@
     "notes": "Préparation commencée avant midi, publication après midi seulement ; aucune vague supplémentaire comptée pour 6 h.",
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
-  }
+  },
+  "updated_at": "2026-11-29T10:20:13.701Z"
 }
