@@ -2046,6 +2046,31 @@
           "steven-cohen-people-will-people-you-costume-armure-2026",
           "tancredi-ho-visto-un-uomo-monuments-echelle-2026"
         ]
+      },
+      {
+        "id": "2026-11-29-16h",
+        "slot": "2026-11-29-16h",
+        "status": "public_verified",
+        "projects": [
+          "james-marriott-kiss-vampire-salon-2026",
+          "seven-guitars-cour-positions-voisinage-2026",
+          "archive-keep-your-eyes-down-ville-injonctions-2026"
+        ],
+        "count": 3,
+        "publication_commit": "82bca8990e92b1b924f5406b54862e91581967b7",
+        "trigger": "scheduled_editorial",
+        "feed_count": 176,
+        "verified_at": "2026-11-29T19:04:21.157Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46298728788",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46298729424",
+        "artifact_id": 15325245868,
+        "artifact_sha256": "8546b913cc75656b2e9462a1469bcf07f76fa0d56fbb5d619fc28341c8a6ee27",
+        "proof_head": "82bca8990e92b1b924f5406b54862e91581967b7",
+        "verified_new_projects": [
+          "james-marriott-kiss-vampire-salon-2026",
+          "seven-guitars-cour-positions-voisinage-2026",
+          "archive-keep-your-eyes-down-ville-injonctions-2026"
+        ]
       }
     ]
   },
@@ -5058,35 +5083,51 @@
     },
     "2026-11-29-16h": {
       "id": "2026-11-29-16h",
-      "status": "incomplete",
-      "stage": "editorial_pass_missing",
-      "checked_at": "2026-11-29T15:32:02.740Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "complete",
+      "stage": "public_verified",
+      "checked_at": "2026-11-29T19:07:02.120Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "collection": {
-        "wave_id": "github-46275674697",
-        "coverage_checked_at": "2026-11-29T14:57:46.985776+00:00",
-        "inspection_updated_at": "2026-11-29T14:58:04.802237+00:00",
-        "brief_prepared_at": "2026-11-29T14:58:20.345589+00:00",
+        "wave_id": "github-46298150062",
+        "coverage_checked_at": "2026-11-29T18:57:51.941860+00:00",
+        "inspection_updated_at": "2026-11-29T18:58:08.193780+00:00",
+        "brief_prepared_at": "2026-11-29T18:58:18.075832+00:00",
         "sources_opened": 155,
-        "rss_collected_at": "2026-11-29T14:57:49.096198+00:00",
-        "rss_parsed": 40,
-        "source_run": 46275674697,
-        "rss_run": 46275676577,
+        "rss_collected_at": "2026-11-29T18:57:58.891168+00:00",
+        "rss_parsed": 42,
+        "source_run": 46298150062,
+        "rss_run": 46298152146,
         "fresh": true,
         "coherent": true
       },
       "publication": {
         "id": "2026-11-29-16h",
         "slot": "2026-11-29-16h",
-        "status": "not_published",
-        "projects": [],
-        "count": 0,
-        "publication_commit": null,
-        "trigger": "followup_observation"
+        "status": "public_verified",
+        "projects": [
+          "james-marriott-kiss-vampire-salon-2026",
+          "seven-guitars-cour-positions-voisinage-2026",
+          "archive-keep-your-eyes-down-ville-injonctions-2026"
+        ],
+        "count": 3,
+        "publication_commit": "82bca8990e92b1b924f5406b54862e91581967b7",
+        "trigger": "scheduled_editorial",
+        "feed_count": 176,
+        "verified_at": "2026-11-29T19:04:21.157Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46298728788",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46298729424",
+        "artifact_id": 15325245868,
+        "artifact_sha256": "8546b913cc75656b2e9462a1469bcf07f76fa0d56fbb5d619fc28341c8a6ee27",
+        "proof_head": "82bca8990e92b1b924f5406b54862e91581967b7",
+        "verified_new_projects": [
+          "james-marriott-kiss-vampire-salon-2026",
+          "seven-guitars-cour-positions-voisinage-2026",
+          "archive-keep-your-eyes-down-ville-injonctions-2026"
+        ]
       },
-      "notes": "Suivi du 29 novembre à 16 h 30 Paris, créneau échu de 16 h. Identité exacte du dépôt et id 1449156184 confirmés par le connecteur. Aucun registre ni identité publiée pour 16 h avant ce contrôle. Les trois fichiers éditoriaux sont inchangés depuis be3430c, rattrapage de midi : il ne peut pas être réattribué à 16 h. Pages et Chromium de midi réussis ; ZIP existant réouvert après vérification SHA-256, verification.json relu, head et trois identifiants exacts confirmés. Le déploiement 46276502341 sur 0d1f043 ne porte qu’une consignation du registre et n’ajoute aucune fiche. Collectes sources et RSS réussies, rapports frais et cohérents, 155 sources ouvertes automatiquement et 40 RSS exploitables. Aucun collecteur actif dans les sept derniers runs. Cette alerte ne publie aucune fiche, ne relance pas les collecteurs frais et conserve 16 h à reprendre au prochain passage éditorial. Aucun blocage exigeant une action utilisateur.",
+      "notes": "Suivi du 29 novembre à 16 h 30 Paris, créneau échu de 16 h. Identité exacte du dépôt et id 1449156184 confirmés par le connecteur. Aucun registre ni identité publiée pour 16 h avant ce contrôle. Les trois fichiers éditoriaux sont inchangés depuis be3430c, rattrapage de midi : il ne peut pas être réattribué à 16 h. Pages et Chromium de midi réussis ; ZIP existant réouvert après vérification SHA-256, verification.json relu, head et trois identifiants exacts confirmés. Le déploiement 46276502341 sur 0d1f043 ne porte qu’une consignation du registre et n’ajoute aucune fiche. Collectes sources et RSS réussies, rapports frais et cohérents, 155 sources ouvertes automatiquement et 40 RSS exploitables. Aucun collecteur actif dans les sept derniers runs. Cette alerte ne publie aucune fiche, ne relance pas les collecteurs frais et conserve 16 h à reprendre au prochain passage éditorial. Aucun blocage exigeant une action utilisateur. Reprise éditoriale au déclenchement du 29 à 19 h 56 Paris : traitement de 16 h encore incomplet, sans le confondre avec 20 h. Collecteurs contrôlés inactifs puis rafraîchis une fois chacun, réussis, rapports frais relus. Pistes Archive et spectacles reprises et recherche externe complétée, dont nouveau clip Kiss du 27. Trois fiches écrites ensemble ; contrôle public encore en attente, aucune validation ajoutée à ce stade. Pages et rendu Chromium réussis sur le commit éditorial exact, artefact téléchargé, empreinte SHA-256 comparée, verification.json lu et égalité exacte des trois nouveaux projets contrôlée. Trois captures publiques examinées. Vague de 16 h récupérée tardivement, sans compter pour 20 h ; une seule inscription régulière. Déclenchements anticipés observés : ajout d’une consigne de préparation et d’attente de l’heure prévue dans l’automatisation, sans déplacer les quatre horaires ni changer le chat cible. Présence de la consigne relue dans la configuration ; fonctionnement d’un prochain déclenchement encore à observer.",
       "last_followup": {
         "checked_at": "2026-11-29T15:32:02.740Z",
         "trigger_at": "2026-11-29T15:30:51.768Z",
@@ -5146,8 +5187,11 @@
         {
           "project": "Archive — Keep Your Eyes Down",
           "url": "https://www.youtube.com/watch?v=S4nMmTZG638",
-          "status": "pending_visual_evidence",
-          "pending": "Clip daté du 17, article du 27 : dates distinguées, inspection visuelle encore nécessaire ; ne pas présenter comme nouvelle sortie du 27."
+          "status": "published_public_verified",
+          "pending": "Clip daté du 17, article du 27 : dates distinguées, inspection visuelle encore nécessaire ; ne pas présenter comme nouvelle sortie du 27.",
+          "project_id": "archive-keep-your-eyes-down-ville-injonctions-2026",
+          "publication_commit": "82bca8990e92b1b924f5406b54862e91581967b7",
+          "verified_at": "2026-11-29T19:04:21.157Z"
         },
         {
           "project": "Skepta — Secrets of Patriarchy",
@@ -5155,7 +5199,72 @@
           "status": "pending_visual_evidence",
           "pending": "Clip daté du 17, article du 27 : dates distinguées, inspection visuelle et angle DA encore nécessaires."
         }
-      ]
+      ],
+      "research_audit": {
+        "checked_at": "2026-11-29T19:04:51.322Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 155,
+        "rss_sources_parsed": 42,
+        "coverage_limit": "Dépouillement automatisé et tri des candidats RSS, lectures éditoriales ciblées et recherches externes. Ne pas affirmer 182 lectures manuelles.",
+        "accepted": [
+          {
+            "id": "james-marriott-kiss-vampire-salon-2026",
+            "score": 18,
+            "url": "https://www.youtube.com/watch?v=irxm57cBFO8"
+          },
+          {
+            "id": "seven-guitars-cour-positions-voisinage-2026",
+            "score": 17,
+            "url": "https://www.lct.org/shows/seven-guitars/"
+          },
+          {
+            "id": "archive-keep-your-eyes-down-ville-injonctions-2026",
+            "score": 17,
+            "url": "https://www.youtube.com/watch?v=S4nMmTZG638"
+          }
+        ],
+        "visual_review": "Douze planches et couverture de Kiss examinées ; dix-sept planches et couverture Archive ; dix photos de Seven Guitars sur la page primaire LCT, crédit recoupé dans le communiqué officiel. Propos et dates contrôlés, repères minutés corrigés avant publication.",
+        "freshness": "Kiss du 27 novembre. Seven Guitars ouvert le 23, présentation d’un entretien le 28. Archive clip du 17 et notes de conception du 27, date originale conservée et fraîcheur 1/3. Aucun ancien clip requalifié comme sortie de cette semaine.",
+        "examined_alternatives": [
+          {
+            "project": "Skepta — Secrets of Patriarchy",
+            "url": "https://www.youtube.com/watch?v=RhSuan_P6z4",
+            "decision": "Description primaire et article lus, cinq planches examinées (0,3,6,9,11). Pression des routines possible, mais angle de rythme et répétition demanderait un visionnage temporel ; approfondir avant publication. Date du 17 conservée."
+          },
+          {
+            "project": "Triomphe, la nuit",
+            "url": "https://www.lightzoomlumiere.fr/evenement/triomphe-la-nuit-larc-de-triomphe-en-mode-nocturne/",
+            "decision": "Article ouvert : exposition commencée le 28 octobre, pas un nouveau spectacle de projection en novembre. Ne pas inventer un show de mapping depuis le titre ; non sélectionné."
+          },
+          {
+            "project": "Now You See Me Live",
+            "url": "https://www.broadwayworld.com/article/Interview-Darcy-Oake-Defies-the-Impossible-in-NOW-YOU-SEE-ME-LIVE-20261127",
+            "decision": "Entretien ouvert puis recherche historique : projet déjà présent, exclu du lot de nouvelles identités."
+          },
+          {
+            "project": "Best Artist — Raul et MINJU",
+            "decision": "Nouvelles recherches publiques confirment la programmation, mais pas de captation primaire inspectée ; une annonce et une photo de coulisses ne démontrent pas le dispositif scénique."
+          },
+          {
+            "project": "ANOSORA",
+            "decision": "Veto de profondeur de la relecture précédente conservé : ne pas publier les portiques et portraits sans apport DA mieux démontré."
+          },
+          {
+            "project": "Macy’s et matériel",
+            "decision": "Medley déjà publié ; réactions et extraits de titres du même événement non republiés comme nouveaux projets. Candidats matériels PLSN séparés d’une sélection de créations."
+          }
+        ],
+        "source_access_limit": "Page primaire LCT lue avec HTTPS terminal après échec web.open. Articles Promonews et PM Studio lus en HTML lorsque le navigateur de recherche ne les extrait pas. Aucun visionnage avec son prétendu à partir des planches."
+      },
+      "public_visual_review": {
+        "reviewed_at": "2026-11-29T19:07:02.120Z",
+        "screenshots": [
+          "fiche-1.png",
+          "fiche-2.png",
+          "fiche-3.png"
+        ],
+        "result": "Trois captures publiques ouvertes et examinées : images authentiques chargées, décryptages ouverts, paragraphes et surlignages lisibles, ordre clip/spectacle/clip. Couverture Seven Guitars montre personnages et cour ; Archive utilise un objet du clip original. Limite connue de capture pleine carte : en-tête fixe sur une bande médiane ; le recadrage large de Kiss coupe partiellement le haut des visages, photographie source intacte. Gabarit Intérêt DA toujours générique, pas de modification de l’interface pendant cette vague."
+      }
     }
   },
   "next_wave_preparation": {
@@ -5168,5 +5277,16 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-11-29T15:32:02.740Z"
+  "updated_at": "2026-11-29T19:07:02.120Z",
+  "automation_timing_guard": {
+    "updated_at": "2026-11-29T19:07:02.120Z",
+    "automation_id": "radar-da-veille-ditoriale",
+    "change": "prompt_only",
+    "reason": "Déclenchements reçus quelques minutes avant midi, 16 h et 20 h ; le traitement du seul créneau précédent décalait les vagues.",
+    "instruction": "Si déclenchement dans les cinq minutes précédant un horaire, préparer recherche et collecte puis attendre l’heure prévue avant de traiter le créneau imminent. Ne pas terminer sur la seule validation du créneau précédent.",
+    "schedule_preserved": "6 h, 12 h, 16 h et 20 h Europe/Paris",
+    "target_thread_preserved": true,
+    "configuration_readback_verified": true,
+    "future_run_verified": false
+  }
 }
