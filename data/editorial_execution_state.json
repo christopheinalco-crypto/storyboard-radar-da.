@@ -5055,6 +5055,107 @@
         ],
         "result": "Trois captures publiques ouvertes et examinées. Images authentiques chargées, couvertures sobres : quatre spectateurs habillés, tête et mains de Cohen, Tancredi en costume dans le monument. Décryptages ouverts, paragraphes et surlignages visibles, ordre clip/spectacle/clip. Limite de capture connue : en-tête fixe sur une bande médiane du cliché pleine carte ; ne pas l’interpréter comme du contenu absent. Le libellé Intérêt DA reste une question générique du gabarit existant, sans changement de l’interface."
       }
+    },
+    "2026-11-29-16h": {
+      "id": "2026-11-29-16h",
+      "status": "incomplete",
+      "stage": "editorial_pass_missing",
+      "checked_at": "2026-11-29T15:32:02.740Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "collection": {
+        "wave_id": "github-46275674697",
+        "coverage_checked_at": "2026-11-29T14:57:46.985776+00:00",
+        "inspection_updated_at": "2026-11-29T14:58:04.802237+00:00",
+        "brief_prepared_at": "2026-11-29T14:58:20.345589+00:00",
+        "sources_opened": 155,
+        "rss_collected_at": "2026-11-29T14:57:49.096198+00:00",
+        "rss_parsed": 40,
+        "source_run": 46275674697,
+        "rss_run": 46275676577,
+        "fresh": true,
+        "coherent": true
+      },
+      "publication": {
+        "id": "2026-11-29-16h",
+        "slot": "2026-11-29-16h",
+        "status": "not_published",
+        "projects": [],
+        "count": 0,
+        "publication_commit": null,
+        "trigger": "followup_observation"
+      },
+      "notes": "Suivi du 29 novembre à 16 h 30 Paris, créneau échu de 16 h. Identité exacte du dépôt et id 1449156184 confirmés par le connecteur. Aucun registre ni identité publiée pour 16 h avant ce contrôle. Les trois fichiers éditoriaux sont inchangés depuis be3430c, rattrapage de midi : il ne peut pas être réattribué à 16 h. Pages et Chromium de midi réussis ; ZIP existant réouvert après vérification SHA-256, verification.json relu, head et trois identifiants exacts confirmés. Le déploiement 46276502341 sur 0d1f043 ne porte qu’une consignation du registre et n’ajoute aucune fiche. Collectes sources et RSS réussies, rapports frais et cohérents, 155 sources ouvertes automatiquement et 40 RSS exploitables. Aucun collecteur actif dans les sept derniers runs. Cette alerte ne publie aucune fiche, ne relance pas les collecteurs frais et conserve 16 h à reprendre au prochain passage éditorial. Aucun blocage exigeant une action utilisateur.",
+      "last_followup": {
+        "checked_at": "2026-11-29T15:32:02.740Z",
+        "trigger_at": "2026-11-29T15:30:51.768Z",
+        "slot": "2026-11-29-16h",
+        "collection_fresh": true,
+        "collection_coherent": true,
+        "source_run_success": true,
+        "rss_run_success": true,
+        "sources_opened": 155,
+        "rss_parsed": 40,
+        "collection_report_ages_minutes": {
+          "coverage": 34,
+          "inspection": 34,
+          "brief": 34,
+          "rss": 34
+        },
+        "publication_announced": false,
+        "editorial_unchanged_since_last_publication": true,
+        "latest_editorial_commit": "be3430cc2b760603219cf799dd30b4367472a17b",
+        "latest_pages": {
+          "run_id": 46276502341,
+          "head": "0d1f04352e8970b20df07030d43585a39e364928",
+          "success": true,
+          "counts_as_new_publication": false
+        },
+        "proof_exact": false,
+        "previous_slot_proof": {
+          "slot": "2026-11-29-12h",
+          "head": "be3430cc2b760603219cf799dd30b4367472a17b",
+          "run_id": 46276291206,
+          "artifact_id": 15316630360,
+          "artifact_sha256": "0531d59d9a78ed60326b26f0e91a9eb0a6470461322f84bd90b623bef0c1b483",
+          "verification_json_read": true,
+          "verified_new_projects": [
+            "another-day-wounded-healer-ecran-spectateurs-2026",
+            "steven-cohen-people-will-people-you-costume-armure-2026",
+            "tancredi-ho-visto-un-uomo-monuments-echelle-2026"
+          ],
+          "exact": true,
+          "counts_for_current_slot": false
+        },
+        "required_user_action": false,
+        "next_action": "Reprendre 2026-11-29-16h au prochain passage éditorial ; sélectionner de nouveaux projets et approfondir les pistes non publiées, puis rafraîchir les seuls rapports devenus périmés avant publication et contrôle public exact."
+      },
+      "candidate_handoff": [
+        {
+          "project": "Best Artist / Raul et MINJU",
+          "status": "pending_editorial_evidence",
+          "pending": "Pas de captation primaire examinée au passage précédent ; vérifier un dispositif DA propre au show avant sélection."
+        },
+        {
+          "project": "ANOSORA — 冬影リグレット",
+          "url": "https://www.youtube.com/watch?v=WuvzBArxD7w",
+          "status": "requires_deeper_da_angle",
+          "pending": "Cinq planches et date du 27 vérifiées ; angle portiques blancs et portraits trop générique au passage précédent, ne pas publier sans approfondissement."
+        },
+        {
+          "project": "Archive — Keep Your Eyes Down",
+          "url": "https://www.youtube.com/watch?v=S4nMmTZG638",
+          "status": "pending_visual_evidence",
+          "pending": "Clip daté du 17, article du 27 : dates distinguées, inspection visuelle encore nécessaire ; ne pas présenter comme nouvelle sortie du 27."
+        },
+        {
+          "project": "Skepta — Secrets of Patriarchy",
+          "url": "https://www.youtube.com/watch?v=RhSuan_P6z4",
+          "status": "pending_visual_evidence",
+          "pending": "Clip daté du 17, article du 27 : dates distinguées, inspection visuelle et angle DA encore nécessaires."
+        }
+      ]
     }
   },
   "next_wave_preparation": {
@@ -5067,5 +5168,5 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-11-29T15:06:15.837Z"
+  "updated_at": "2026-11-29T15:32:02.740Z"
 }
