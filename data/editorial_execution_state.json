@@ -4661,6 +4661,69 @@
         "required_user_action": false,
         "notes": "Créneau échu de 20 h contrôlé à 20 h 27 Paris. Dépôt exact et id confirmés par le connecteur. Rapports sources, inspections, brief et RSS frais et cohérents ; quatre exécutions sources/RSS/Pages/Chromium relues réussies. Commit 27734d383a877215212a0bffd249573ff32bfe98 : exactement trois fichiers éditoriaux et trois nouvelles identités correspondant au registre, inchangés depuis. Métadonnées GitHub de l’artefact relues ; ZIP local de même empreinte ouvert à nouveau, verification.json extrait et comparé : head exact et verified_new_projects exact. Le commit de registre f962e19 n’est pas une nouvelle publication. Cette alerte ne publie aucune fiche, ne relance pas de sélection et n’ajoute aucun décompte."
       }
+    },
+    "2026-11-29-06h": {
+      "id": "2026-11-29-06h",
+      "status": "incomplete",
+      "stage": "editorial_pass_missing",
+      "checked_at": "2026-11-29T10:00:35.623Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "collection": {
+        "wave_id": "github-46193344699",
+        "coverage_checked_at": "2026-11-28T21:47:16.540706+00:00",
+        "inspection_updated_at": "2026-11-28T21:47:33.479193+00:00",
+        "brief_prepared_at": "2026-11-28T21:47:43.132125+00:00",
+        "sources_opened": 157,
+        "rss_collected_at": "2026-11-28T21:52:49.584431+00:00",
+        "rss_parsed": 40,
+        "source_run": 46193344699,
+        "rss_run": 46193809074,
+        "fresh": false,
+        "coherent": true
+      },
+      "publication": {
+        "id": "2026-11-29-06h",
+        "slot": "2026-11-29-06h",
+        "status": "not_published",
+        "projects": [],
+        "count": 0,
+        "publication_commit": null,
+        "trigger": "followup_observation"
+      },
+      "notes": "Alerte retardée déclenchée le 29 novembre à 10 h 59 Paris : le créneau échu reste celui de 6 h, et non midi. Dépôt exact et id 1449156184 confirmés par le connecteur. Aucun enregistrement de vague du 29 à 6 h avant le contrôle et aucun changement des trois fichiers éditoriaux depuis la publication du 28 à 20 h. Les dernières collectes sources et RSS sont réussies mais datent du 28 au soir ; couverture, inspection, brief et RSS périmés, rapports source cohérents, 157 sources ouvertes et 40 RSS exploitables. Pages et garde-fou réussis sur 066317745223363c8b017098e3ca705985f9c225 portent seulement des mises à jour de collecte ; aucune nouvelle fiche et aucune preuve de publication pour le créneau du 29 à 6 h. État récupérable à reprendre au prochain passage éditorial après vérification des collecteurs actifs et rafraîchissement des deux groupes périmés. Cette alerte ne publie pas, ne valide pas une vague vide et ne réattribue pas les trois fiches de la veille. Aucune action utilisateur requise.",
+      "last_followup": {
+        "checked_at": "2026-11-29T10:00:35.628Z",
+        "trigger_at": "2026-11-29T09:59:17.789Z",
+        "slot": "2026-11-29-06h",
+        "collection_fresh": false,
+        "source_stale": true,
+        "rss_stale": true,
+        "collection_coherent": true,
+        "source_run_success": true,
+        "rss_run_success": true,
+        "sources_opened": 157,
+        "rss_parsed": 40,
+        "collection_report_ages_minutes": {
+          "coverage": 733,
+          "inspection": 733,
+          "brief": 733,
+          "rss": 728
+        },
+        "publication_announced": false,
+        "editorial_unchanged_since_last_publication": true,
+        "latest_editorial_commit": "27734d383a877215212a0bffd249573ff32bfe98",
+        "latest_pages": {
+          "run_id": 46193872947,
+          "head": "066317745223363c8b017098e3ca705985f9c225",
+          "success": true,
+          "counts_as_new_publication": false
+        },
+        "proof_exact": false,
+        "required_user_action": false,
+        "next_action": "Reprendre 2026-11-29-06h au prochain passage éditorial ; vérifier les exécutions actives et rafraîchir uniquement les deux groupes périmés avant sélection, puis contrôle public exact si publication."
+      }
     }
   },
   "next_wave_preparation": {
