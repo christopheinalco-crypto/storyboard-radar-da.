@@ -5265,6 +5265,101 @@
         ],
         "result": "Trois captures publiques ouvertes et examinées : images authentiques chargées, décryptages ouverts, paragraphes et surlignages lisibles, ordre clip/spectacle/clip. Couverture Seven Guitars montre personnages et cour ; Archive utilise un objet du clip original. Limite connue de capture pleine carte : en-tête fixe sur une bande médiane ; le recadrage large de Kiss coupe partiellement le haut des visages, photographie source intacte. Gabarit Intérêt DA toujours générique, pas de modification de l’interface pendant cette vague."
       }
+    },
+    "2026-11-29-20h": {
+      "id": "2026-11-29-20h",
+      "status": "incomplete",
+      "stage": "editorial_pass_missing",
+      "checked_at": "2026-11-29T19:33:15.595Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "collection": {
+        "wave_id": "github-46298150062",
+        "coverage_checked_at": "2026-11-29T18:57:51.941860+00:00",
+        "inspection_updated_at": "2026-11-29T18:58:08.193780+00:00",
+        "brief_prepared_at": "2026-11-29T18:58:18.075832+00:00",
+        "sources_opened": 155,
+        "rss_collected_at": "2026-11-29T18:57:58.891168+00:00",
+        "rss_parsed": 42,
+        "source_run": 46298150062,
+        "rss_run": 46298152146,
+        "fresh": true,
+        "coherent": true
+      },
+      "publication": {
+        "id": "2026-11-29-20h",
+        "slot": "2026-11-29-20h",
+        "status": "not_published",
+        "projects": [],
+        "count": 0,
+        "publication_commit": null,
+        "trigger": "followup_observation"
+      },
+      "notes": "Suivi déclenché le 29 novembre à 20 h 31 Paris : créneau échu de 20 h. Dépôt exact et id 1449156184 confirmés via le connecteur. Aucun enregistrement ni identité publiée pour 20 h avant ce contrôle. Les trois fichiers éditoriaux sont inchangés depuis 82bca89, rattrapage de 16 h, qui ne peut pas être réattribué à 20 h. Pages 46298728788 et Chromium 46298729424 réussis sur le commit éditorial ; ZIP de l’artefact réouvert après contrôle SHA-256, verification.json relu, head et trois identifiants exacts confirmés pour 16 h seulement. Le dernier déploiement Pages 46299064371 sur e63835f ne contient qu’une consignation et les consignes, sans nouvelle fiche. Collectes sources et RSS réussies, couverture, inspection, brief et RSS frais et cohérents, 155 sources ouvertes automatiquement et 42 RSS exploitables. Aucun collecteur actif dans les sept derniers runs. Cette alerte ne publie pas et ne relance pas les collecteurs frais. Le créneau de 20 h reste à reprendre au prochain passage éditorial. La consigne ajoutée sur les déclenchements anticipés reste à éprouver lors d’un futur passage ; ce contrôle ne valide pas ce comportement. Aucun blocage nécessitant l’utilisateur.",
+      "last_followup": {
+        "checked_at": "2026-11-29T19:33:15.595Z",
+        "trigger_at": "2026-11-29T19:31:55.370Z",
+        "slot": "2026-11-29-20h",
+        "collection_fresh": true,
+        "collection_coherent": true,
+        "source_run_success": true,
+        "rss_run_success": true,
+        "sources_opened": 155,
+        "rss_parsed": 42,
+        "collection_report_ages_minutes": {
+          "coverage": 35,
+          "inspection": 35,
+          "brief": 35,
+          "rss": 35
+        },
+        "publication_announced": false,
+        "editorial_unchanged_since_last_publication": true,
+        "latest_editorial_commit": "82bca8990e92b1b924f5406b54862e91581967b7",
+        "latest_pages": {
+          "run_id": 46299064371,
+          "head": "e63835f58777dccd46419186e01b3c38c9aeb34e",
+          "success": true,
+          "counts_as_new_publication": false
+        },
+        "proof_exact": false,
+        "previous_slot_proof": {
+          "slot": "2026-11-29-16h",
+          "head": "82bca8990e92b1b924f5406b54862e91581967b7",
+          "run_id": 46298729424,
+          "artifact_id": 15325245868,
+          "artifact_sha256": "8546b913cc75656b2e9462a1469bcf07f76fa0d56fbb5d619fc28341c8a6ee27",
+          "verification_json_read": true,
+          "verified_new_projects": [
+            "james-marriott-kiss-vampire-salon-2026",
+            "seven-guitars-cour-positions-voisinage-2026",
+            "archive-keep-your-eyes-down-ville-injonctions-2026"
+          ],
+          "exact": true,
+          "counts_for_current_slot": false
+        },
+        "required_user_action": false,
+        "next_action": "Reprendre 2026-11-29-20h au prochain passage éditorial avec de nouvelles identités ; approfondir les pistes non publiées, rafraîchir les seuls rapports devenus périmés, publier puis vérifier le rendu exact."
+      },
+      "candidate_handoff": [
+        {
+          "project": "Skepta — Secrets of Patriarchy",
+          "url": "https://www.youtube.com/watch?v=RhSuan_P6z4",
+          "status": "pending_deeper_visual_evidence",
+          "pending": "Date du 17, article du 27 et crédits contrôlés, cinq planches examinées. Approfondir l’effet de répétition par un visionnage temporel avant d’affirmer rythme ou boucle."
+        },
+        {
+          "project": "Best Artist — Raul et MINJU",
+          "status": "pending_editorial_evidence",
+          "pending": "Programmation confirmée, mais pas de captation primaire inspectée. Ne pas déduire une scénographie depuis une annonce ou photo de coulisses."
+        },
+        {
+          "project": "ANOSORA — 冬影リグレット",
+          "url": "https://www.youtube.com/watch?v=WuvzBArxD7w",
+          "status": "requires_deeper_da_angle",
+          "pending": "Veto de profondeur conservé : angle portiques et portraits trop générique sans nouvel approfondissement."
+        }
+      ]
     }
   },
   "next_wave_preparation": {
@@ -5277,7 +5372,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-11-29T19:07:02.120Z",
+  "updated_at": "2026-11-29T19:33:15.595Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
