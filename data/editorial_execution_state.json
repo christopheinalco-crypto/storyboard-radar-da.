@@ -4857,6 +4857,91 @@
         ],
         "result": "Trois captures publiques ouvertes et examinées : images authentiques chargées, cartes et décryptages ouverts, paragraphes et surlignages visibles, ordre clip/spectacle/clip. Limite connue de capture pleine carte : en-tête fixe superposé à une bande médiane, pas une preuve de texte absent. Recadrage de couverture NAYEON partiel, photographie source intacte. Libellé Intérêt DA reste la question générique du gabarit existant ; aucun changement de l’interface pendant cette vague."
       }
+    },
+    "2026-11-29-12h": {
+      "id": "2026-11-29-12h",
+      "status": "incomplete",
+      "stage": "collection_refresh_required",
+      "checked_at": "2026-11-29T11:28:54.292Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "collection": {
+        "wave_id": "github-46250603681",
+        "coverage_checked_at": "2026-11-29T10:05:55.076119+00:00",
+        "inspection_updated_at": "2026-11-29T10:06:12.586169+00:00",
+        "brief_prepared_at": "2026-11-29T10:06:25.378445+00:00",
+        "sources_opened": 157,
+        "rss_collected_at": "2026-11-29T10:05:55.341091+00:00",
+        "rss_parsed": 42,
+        "source_run": 46250603681,
+        "rss_run": 46250605408,
+        "fresh": false,
+        "coherent": true
+      },
+      "publication": {
+        "id": "2026-11-29-12h",
+        "slot": "2026-11-29-12h",
+        "status": "not_published",
+        "projects": [],
+        "count": 0,
+        "publication_commit": null,
+        "trigger": "followup_observation"
+      },
+      "notes": "Contrôle déclenché le 29 novembre à 12 h 27 Paris : créneau échu de midi. Dépôt exact et id 1449156184 confirmés par le connecteur. Aucun enregistrement ni publication propre au créneau de midi avant ce contrôle. Les trois fichiers éditoriaux sont strictement inchangés depuis la publication vérifiée de 6 h 9808b7f ; le dernier déploiement Pages 46255060299 sur 35901ee ne porte qu’une mise à jour du registre et ne constitue pas une nouvelle publication. Couverture, inspection, brief et RSS cohérents mais vieux de plus d’une heure ; collecteurs précédents réussis, aucun collecteur actif dans les sept derniers runs. Cette alerte ne publie pas, ne relance pas de collecte et ne réattribue pas les trois fiches de 6 h. Reprendre le créneau de midi au prochain passage éditorial, rafraîchir seulement les groupes périmés après contrôle des exécutions actives, poursuivre les pistes consignées et valider le rendu exact après publication. Aucune action utilisateur requise.",
+      "last_followup": {
+        "checked_at": "2026-11-29T11:28:54.292Z",
+        "trigger_at": "2026-11-29T11:27:49.088Z",
+        "slot": "2026-11-29-12h",
+        "collection_fresh": false,
+        "source_stale": true,
+        "rss_stale": true,
+        "collection_coherent": true,
+        "source_run_success": true,
+        "rss_run_success": true,
+        "sources_opened": 157,
+        "rss_parsed": 42,
+        "collection_report_ages_minutes": {
+          "coverage": 83,
+          "inspection": 83,
+          "brief": 82,
+          "rss": 83
+        },
+        "publication_announced": false,
+        "editorial_unchanged_since_last_publication": true,
+        "latest_editorial_commit": "9808b7f839575dc5a9901662666ef7ec54f075d1",
+        "latest_pages": {
+          "run_id": 46255060299,
+          "head": "35901ee02744d5a5cf9d96b77118af67c553bc75",
+          "success": true,
+          "counts_as_new_publication": false
+        },
+        "proof_exact": false,
+        "required_user_action": false,
+        "next_action": "Reprendre 2026-11-29-12h au prochain passage éditorial ; rafraîchir les collectes périmées puis sélection, relecture et rendu public exact. Cette alerte ne publie pas."
+      },
+      "candidate_handoff": [
+        {
+          "project": "Another Day — Wounded Healer",
+          "url": "https://www.youtube.com/watch?v=H006dKtMQ5o",
+          "decision": "En réserve : cinq planches vues, axe téléviseur et groupe dehors ; parcours, couverture et seconde lecture à terminer avant sélection.",
+          "status": "pending_editorial_evidence",
+          "not_selected": true
+        },
+        {
+          "project": "Steven Cohen — atelier",
+          "url": "https://www.revue-as.fr/2026/11/27/las-en-coulisses-dans-latelier-de-steven-cohen/",
+          "decision": "Article lu et vidéo repérée ; planches téléchargées non examinées, propos vidéo non transcrits : approfondir avant analyse.",
+          "status": "pending_editorial_evidence",
+          "not_selected": true
+        },
+        {
+          "project": "Best Artist / Raul et MINJU",
+          "decision": "Pas de captation primaire examinée, publication différée.",
+          "status": "pending_editorial_evidence",
+          "not_selected": true
+        }
+      ]
     }
   },
   "next_wave_preparation": {
@@ -4869,5 +4954,5 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-11-29T11:00:17.696Z"
+  "updated_at": "2026-11-29T11:28:54.292Z"
 }
