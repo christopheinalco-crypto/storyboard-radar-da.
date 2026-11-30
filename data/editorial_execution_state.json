@@ -5662,6 +5662,168 @@
         "required_user_action": false,
         "next_action": "Contrôle du créneau de 6 h terminé. Prochaine sélection à midi par la veille éditoriale ; aucune republication ni relance de collecteur par cette alerte."
       }
+    },
+    "2026-11-30-12h": {
+      "id": "2026-11-30-12h",
+      "status": "incomplete",
+      "stage": "collection_refresh_authorization_required",
+      "checked_at": "2026-11-30T11:06:17.459Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "repository_verification": {
+        "method": "github_get_repo",
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "permissions_admin": true
+      },
+      "collection": {
+        "fresh": false,
+        "coherent": true,
+        "coverage_checked_at": "2026-11-30T04:58:07.527938+00:00",
+        "inspection_updated_at": "2026-11-30T04:58:25.880719+00:00",
+        "brief_prepared_at": "2026-11-30T04:58:38.627501+00:00",
+        "rss_collected_at": "2026-11-30T04:58:02.145752+00:00",
+        "source_wave_id": "github-46356505706",
+        "freshness_command": "node scripts/check-collection-freshness.cjs",
+        "freshness_result": "Quatre rapports du 30 à 04:58 UTC périmés : plus d’une heure. Aucun rapport de midi disponible.",
+        "source_last_run": 46356505706,
+        "rss_last_run": 46356507826,
+        "public_run_listing_checked_at": "2026-11-30T11:06:17.459Z",
+        "active_runs": 0,
+        "dispatch_attempted": false,
+        "dispatch_command_rejected_before_execution": true,
+        "scheduled_collectors_observation": "Lecture HTTPS publique : les derniers runs des deux collecteurs sont les succès manuels du 30 à 04:57 UTC ; aucun nouveau run actif, aucune fausse relance déclarée."
+      },
+      "access_review": {
+        "checked_at": "2026-11-30T11:06:17.459Z",
+        "terminal_action": "Réutiliser en mémoire l’authentification Git locale pour deux workflow_dispatch sur main, sans sortie ni sauvegarde de jeton.",
+        "review_result": "rejected",
+        "reason": "The command explicitly extracts a GitHub bearer credential via git credential fill and reuses it for workflow-dispatch API mutations; this is credential probing from a local credential store and is not specifically authorized.",
+        "browser_fallback": "Inventaire CUA : aucun navigateur contrôlable par onglet ; Firefox natif présent. La sélection d’une fenêtre existante Robert Wilson pour ouvrir GitHub a été refusée par la revue car l’état initial ne concernait pas GitHub. Aucun clic ni saisie effectué.",
+        "credential_access_executed": false,
+        "workflows_dispatched": 0,
+        "required_user_action": "Autorisation explicite de réutiliser l’authentification Git locale uniquement pour les relances GitHub et les contrôles associés, sans afficher ni enregistrer le jeton.",
+        "no_retry_without_authorization": true
+      },
+      "research_audit": {
+        "checked_at": "2026-11-30T11:06:17.459Z",
+        "scope": "Prospection ciblée du web et reprise des pistes ouvertes pendant le blocage ; pas de nouveau passage automatisé revendiqué sur les 182 sources.",
+        "sources_actually_opened": [
+          {
+            "url": "https://www.tpimagazine.com/",
+            "result": "Page ouverte : dernières nouvelles du 26, matériel et annonces ; pas de nouveau projet scénique validé."
+          },
+          {
+            "url": "https://www.promonews.tv/",
+            "result": "Page ouverte : Archive, Evani et Tancredi déjà publiés ; Skepta encore à approfondir. Pas de republication."
+          },
+          {
+            "url": "https://plsn.com/",
+            "result": "403 Forbidden."
+          },
+          {
+            "url": "https://www.ntv.co.jp/best-artist/",
+            "result": "Page officielle et HTML relus : titre Best Artist 2026 et enveloppe, aucune captation de performance inspectable dans cette page."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=maTt6VJ6n1E",
+            "result": "Page primaire et oEmbed officiels Emiway Bantai lus, date et crédits extraits ; huit planches de neuf images au plus, intervalle deux secondes, ainsi que la couverture officielle effectivement examinées."
+          },
+          {
+            "url": "https://hiphopdrops.com/meyhem-lauren-i-wanna/",
+            "result": "Ouverture web inaccessible, lecture HTTPS directe 403 ; ne pas compter comme article lu."
+          },
+          {
+            "url": "https://stupiddope.com/2026/11/emiway-bantai-drops-gang-gang-official-video-produced-by-memax-ahead-of-the-trap-aiba-album/",
+            "result": "Résultat de recherche repéré ; ouverture web refusée. Aucun crédit n’est attribué sur ce seul extrait : crédits vérifiés dans la description primaire Emiway."
+          }
+        ],
+        "screened": {
+          "duplicate_projects": [
+            "YOASOBI — KILLA",
+            "Archive — Keep Your Eyes Down",
+            "Evani — Fata Lui Tata",
+            "Tancredi — Ho Visto Un Uomo"
+          ],
+          "future_project": {
+            "title": "Official Hige Dandism / Pokémon — Evergreen",
+            "planned_premiere": "2026-11-30 23:00 JST",
+            "reason": "Annonce de première ultérieure au contrôle de midi Paris ; ne pas décrire comme film déjà vu."
+          },
+          "historical_handoffs": [
+            {
+              "project": "Skepta — Secrets of Patriarchy",
+              "decision": "Réserve de preuves temporelles conservée ; les mêmes images ne démontrent pas un rythme de montage."
+            },
+            {
+              "project": "Best Artist — Raul et MINJU",
+              "decision": "Programme et messages de coulisses trouvés, pas de captation primaire ouverte. Ni commentaires de fans ni photos de coulisses ne prouvent la scénographie."
+            },
+            {
+              "project": "ANOSORA — 冬影リグレット",
+              "decision": "Veto de profondeur non résolu ; pas de nouveau score ni de publication."
+            }
+          ],
+          "other_discovery": {
+            "project": "Meyhem Lauren — I WANNA",
+            "decision": "Résultats de recherche des 28–29 mentionnent une vidéo du 27 et Giancarlo Loffredo ; date primaire, film et intérêt DA non vérifiés. Reste une piste, sans analyse attribuée."
+          }
+        }
+      },
+      "candidate_handoff": [
+        {
+          "project": "Emiway Bantai — GANG GANG",
+          "url": "https://www.youtube.com/watch?v=maTt6VJ6n1E",
+          "video": "maTt6VJ6n1E",
+          "primary_author": "Emiway Bantai",
+          "primary_published_at": "2026-11-28T14:31:19Z",
+          "duration_seconds": 133,
+          "status": "visuals_checked_editorial_angle_pending",
+          "deduplication": "Absent du flux par artiste/titre/URL ; registre et analyses à revérifier avant publication.",
+          "credits": {
+            "direction_dop_edit": "Thrector",
+            "creative_direction": "Swaalina",
+            "production": "Bantai Studio",
+            "choreography": "Pratik / Rage Reunited India",
+            "location_courtesy": "Torque and Tailor"
+          },
+          "visual": {
+            "image": "https://i.ytimg.com/vi/maTt6VJ6n1E/hqdefault.jpg",
+            "source_url": "https://www.youtube.com/watch?v=maTt6VJ6n1E",
+            "credit": "Emiway Bantai / Bantai Studio — vignette YouTube officielle",
+            "kind": "project",
+            "download_success": true,
+            "actually_viewed": true,
+            "description": "Groupe vêtu devant une cabine claire, costumes noirs et titre GANG GANG. Aucune image générée.",
+            "sheets_viewed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "interval_seconds": 2,
+            "temporal_viewing_or_audio_claimed": false,
+            "reuse_license_not_invented": true
+          },
+          "observations": [
+            {
+              "locator": "Vers 0:40, planche 2",
+              "observation": "Cadre frontal élargi aux portes de la cabine claire : groupe rangé autour du véhicule et d’une figure surélevée ; Emiway au premier plan."
+            },
+            {
+              "locator": "Vers 1:32, planche 5",
+              "observation": "Dans la cabine vidée, un interprète occupe seul le sol ; flexible enroulé visible au mur."
+            }
+          ],
+          "pending": "Définir une décision de DA suffisamment spécifique au-delà du contraste groupe/solo et des vestes sombres. Ne pas inventer de mouvement, de synchronisation musicale, de licence ni de fonction précise du lieu à partir des images fixes. Pas de note ni de sélection automatique pour remplir la vague."
+        }
+      ],
+      "notes": "Le créneau de midi est échu et n’a aucun commit éditorial. Les quatre rapports ont échoué au contrôle de fraîcheur ; la relance prévue a été refusée par le contrôle automatique avant exécution. Les vérifications publiques GitHub en lecture seule ont confirmé l’absence de collecte active. Recherche indépendante conservée sans modifier le flux, les analyses ni le registre des projets. La vague du matin et ses trois fiches ne comptent pas pour midi ; les rattrapages restent séparés."
     }
   },
   "next_wave_preparation": {
@@ -5674,7 +5836,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-11-30T05:28:51.935Z",
+  "updated_at": "2026-11-30T11:06:17.459Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
