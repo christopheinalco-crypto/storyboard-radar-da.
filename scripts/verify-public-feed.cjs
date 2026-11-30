@@ -27,6 +27,15 @@ if (!cardsToVerify.some(item => item.image)) {
 }
 const publicSite = 'https://christopheinalco-crypto.github.io/storyboard-radar-da./';
 
+function assertEditorialInterest(reading, text, url) {
+  const normalize = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/\^\^/g, '').replace(/\s+/g, ' ').trim();
+  const published = normalize([reading.intro, ...(reading.points || []).map(point => point[1]), reading.takeaway].join(' '));
+  const actual = normalize(text);
+  assert(actual.length >= 20 && published.includes(actual),
+    'Intérêt DA absent ou sans correspondance dans le décryptage relu : ' + url);
+  return actual;
+}
+
 async function main() {
   const browser = await chromium.launch();
   try {
@@ -50,6 +59,7 @@ async function main() {
     assert.equal(await cards.count(), feed.length, 'Le Carnet masque une fiche du flux');
     assert.equal(await first.locator('a.source-action').evaluate(link => link.href), rendered[0]);
     mkdirSync('public-feed-evidence', { recursive: true });
+    const verifiedEditorialInterest = [];
     for (const [index, item] of cardsToVerify.entries()) {
       const card = cards.nth(feed.indexOf(item));
       const image = card.locator('.visual img');
@@ -73,6 +83,11 @@ async function main() {
         assert.equal(await image.count(), 0, 'Carte titre seul : image inattendue');
         assert(await card.locator('a.source-action').isVisible(), 'Carte titre seul : lien source invisible');
       }
+      const reading = analyses[item.url];
+      if (reading?.publication_review?.da_check) {
+        const interest = await card.locator('.card-insight p').innerText();
+        verifiedEditorialInterest.push({ project_id: item.project_id, text: assertEditorialInterest(reading, interest, item.url) });
+      }
       const study = card.locator('.inline-study');
       if (!(await study.isVisible()))
         await card.getByRole('button', { name: /Décryptage DA/ }).click();
@@ -92,6 +107,7 @@ async function main() {
       base: base || null,
       feed_count: rendered.length,
       verified_new_projects: newCards.map(({ project_id, url }) => ({ project_id, url })),
+      verified_editorial_interest: verifiedEditorialInterest,
       verified_cards: cardsToVerify.map(({ project_id, url }) => ({ project_id, url })),
     }, null, 2) + '\n');
     console.log(`${rendered.length} fiches dans le flux public, ${cardsToVerify.length} cartes contrôlées (image, vidéo ou titre seul).`);
