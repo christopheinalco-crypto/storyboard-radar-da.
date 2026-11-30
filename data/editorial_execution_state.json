@@ -5667,7 +5667,7 @@
       "id": "2026-11-30-12h",
       "status": "incomplete",
       "stage": "collection_refresh_authorization_required",
-      "checked_at": "2026-11-30T11:06:17.459Z",
+      "checked_at": "2026-11-30T11:33:10.813Z",
       "published_count": 0,
       "public_render_verified": false,
       "resume_required": true,
@@ -5823,7 +5823,64 @@
           "pending": "Définir une décision de DA suffisamment spécifique au-delà du contraste groupe/solo et des vestes sombres. Ne pas inventer de mouvement, de synchronisation musicale, de licence ni de fonction précise du lieu à partir des images fixes. Pas de note ni de sélection automatique pour remplir la vague."
         }
       ],
-      "notes": "Le créneau de midi est échu et n’a aucun commit éditorial. Les quatre rapports ont échoué au contrôle de fraîcheur ; la relance prévue a été refusée par le contrôle automatique avant exécution. Les vérifications publiques GitHub en lecture seule ont confirmé l’absence de collecte active. Recherche indépendante conservée sans modifier le flux, les analyses ni le registre des projets. La vague du matin et ses trois fiches ne comptent pas pour midi ; les rattrapages restent séparés."
+      "notes": "Le créneau de midi est échu et n’a aucun commit éditorial. Les quatre rapports ont échoué au contrôle de fraîcheur ; la relance prévue a été refusée par le contrôle automatique avant exécution. Les vérifications publiques GitHub en lecture seule ont confirmé l’absence de collecte active. Recherche indépendante conservée sans modifier le flux, les analyses ni le registre des projets. La vague du matin et ses trois fiches ne comptent pas pour midi ; les rattrapages restent séparés.",
+      "last_followup": {
+        "checked_at": "2026-11-30T11:33:10.813Z",
+        "trigger_at": "2026-11-30T11:31:43.582Z",
+        "slot": "2026-11-30-12h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "repository_verified": {
+          "method": "github_get_repo",
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184
+        },
+        "collection_fresh": false,
+        "collection_coherent": true,
+        "source_last_run": {
+          "id": 46356505706,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-11-30T04:57:55Z"
+        },
+        "rss_last_run": {
+          "id": 46356507826,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-11-30T04:57:56Z"
+        },
+        "active_collection_runs": 0,
+        "collection_report_ages_minutes": {
+          "coverage": 395,
+          "inspection": 395,
+          "brief": 395,
+          "rss": 395
+        },
+        "publication_announced": false,
+        "editorial_unchanged_since_last_publication": true,
+        "latest_editorial_commit": "0e1d56e6711a102b010a09a1afde3076a33d986b",
+        "latest_editorial_slot": "2026-11-30-06h",
+        "latest_pages": {
+          "run_id": 46406170893,
+          "head": "c3e18b624fd973d1da928eed72fee1cb52126d4e",
+          "success": true,
+          "counts_as_new_publication": false,
+          "reason": "Commit du registre uniquement, aucun nouveau fichier éditorial."
+        },
+        "latest_generic_render": {
+          "run_id": 46388702917,
+          "head": "b98f99debfacfa94748a20d872bf4c11bda9fe27",
+          "success": true,
+          "counts_as_new_publication": false
+        },
+        "proof_exact": false,
+        "prior_publication_counts_for_this_slot": false,
+        "workflow_dispatches_by_this_alert": 0,
+        "credential_access_attempts_by_this_alert": 0,
+        "authorization_request_already_sent": true,
+        "authorization_answer_received": false,
+        "user_notification_repeated": false,
+        "next_action": "Conserver le créneau de midi à reprendre ; après autorisation ou disponibilité de rapports frais, relancer uniquement les étapes manquantes lors de la veille éditoriale. Cette alerte ne publie pas et ne réessaie pas l’accès aux identifiants refusé."
+      }
     }
   },
   "next_wave_preparation": {
@@ -5836,7 +5893,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-11-30T11:06:17.459Z",
+  "updated_at": "2026-11-30T11:33:10.813Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
