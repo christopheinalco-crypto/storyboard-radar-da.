@@ -332,3 +332,7 @@ Si une veille se déclenche dans les cinq minutes avant 6 h, 12 h, 16 h ou 20 h 
 ## Intérêt DA des cartes — 30 novembre 2026
 
 L’intérêt DA affiché doit reprendre un extrait propre à l’analyse éditoriale du projet, en priorité sa phrase surlignée. Aucune déduction de rythme, de scénographie ou de relation au public depuis la seule catégorie. Le contrôle Chromium doit comparer le texte de la carte à l’analyse et échouer s’il n’en provient pas. Préserver la vérification des images, décryptages et nouvelles identités exactes.
+
+## Repli de collecte sans identifiants — 30 novembre 2026
+
+Si le connecteur ne permet pas workflow_dispatch et que l'extraction d'un identifiant Git local est refusée, ne pas la réessayer ni attendre un accord pour le travail indépendant. Les mêmes collecteurs publics peuvent tourner localement : python scripts/run-local-collection.py. Ce script rafraîchit seulement les groupes périmés et termine par le contrôle strict de fraîcheur ; --sources ou --rss force un groupe précis. Il n'accède à aucun identifiant et ne publie rien. Sous Windows, un Python officiel portable peut être installé dans le dossier temporaire de la tâche. Enregistrer honnêtement l'exécution locale, ses résultats et ses limites, puis committer les rapports séparément des trois JSON éditoriaux. Le repli couverture/inspection/brief a effectivement ouvert 160 sources sur 182 le 30 novembre ; il ne constitue pas 160 lectures éditoriales. Préserver le refus d'accès aux identifiants : ce repli ne l'annule pas.
