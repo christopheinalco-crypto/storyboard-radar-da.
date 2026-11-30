@@ -6079,6 +6079,85 @@
         "artifact_digest_verified": true,
         "result": "Trois cartes effectivement visibles, images authentiques chargées et sobres, décryptages ouverts, idées surlignées et intérêts DA repris exactement des analyses.",
         "capture_limit": "Le bandeau fixe recouvre une bande des captures longues ; ce n’est pas une absence de texte dans le DOM. Limitation de capture conservée, pas de lecture intégrale des trois textes revendiquée depuis ces seules captures."
+      },
+      "last_followup": {
+        "checked_at": "2026-11-30T17:09:00.203Z",
+        "trigger_at": "2026-11-30T17:07:28.472Z",
+        "nominal_check_paris": "2026-11-30 16:30 Europe/Paris",
+        "slot": "2026-11-30-16h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "repository_verified": {
+          "method": "github_get_repo",
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184
+        },
+        "collection_execution": "local",
+        "collection_fresh": true,
+        "collection_coherent": true,
+        "source_wave_id": "local-2026-11-30-16h-1796057487",
+        "sources_attempted": 182,
+        "sources_opened": 160,
+        "rss_parsed": 41,
+        "collection_report_ages_minutes": {
+          "coverage": 18,
+          "inspection": 17,
+          "brief": 17,
+          "rss": 13
+        },
+        "publication_announced": true,
+        "publication_commit": "a4e5056f8dea5c13a3372721593693e891a9386e",
+        "commit_files": [
+          "data/analyses.json",
+          "data/feed.json",
+          "data/published-projects.json"
+        ],
+        "exact_added_projects": [
+          "pokemon-evergreen-objets-gestes-imaginaire-2026",
+          "nowness-marina-80-secondes-costume-action-2026",
+          "ayla-smor-poupee-corps-paysage-2026"
+        ],
+        "editorial_files_unchanged_since_publication": true,
+        "pages": {
+          "run_id": 46468483122,
+          "head": "a4e5056f8dea5c13a3372721593693e891a9386e",
+          "success": true
+        },
+        "public_proof": {
+          "run_id": 46468483312,
+          "success": true,
+          "artifact_id": 15401133596,
+          "artifact_sha256": "9b0302753bf620dd46b9c422e01038655fb1c89b349bbd8c0cf28d5d0aaee643",
+          "sha256_compared_with_current_GitHub_metadata": true,
+          "verification_json_read_from_verified_archive": true,
+          "head": "a4e5056f8dea5c13a3372721593693e891a9386e",
+          "verified_new_projects": [
+            "pokemon-evergreen-objets-gestes-imaginaire-2026",
+            "nowness-marina-80-secondes-costume-action-2026",
+            "ayla-smor-poupee-corps-paysage-2026"
+          ],
+          "verified_editorial_interest": [
+            {
+              "project_id": "pokemon-evergreen-objets-gestes-imaginaire-2026",
+              "text": "L’univers de la marque prend de la place dans la vie des personnages parce qu’il passe par leurs gestes et leurs objets."
+            },
+            {
+              "project_id": "nowness-marina-80-secondes-costume-action-2026",
+              "text": "Le costume rend une relation visible : dans un cas, le corps est relié au lieu ; dans l’autre, le visage s’efface pour laisser lire les mains."
+            },
+            {
+              "project_id": "ayla-smor-poupee-corps-paysage-2026",
+              "text": "Le passage à la poupée reste sensible parce que les signes du corps survivent au changement de monde."
+            }
+          ],
+          "exact": true
+        },
+        "proof_exact": true,
+        "regular_wave_count_unchanged": true,
+        "publications_by_this_alert": 0,
+        "workflow_dispatches_by_this_alert": 0,
+        "credential_access_by_this_alert": false,
+        "required_user_action": false,
+        "next_action": "Vague de 16 h vérifiée. Prochaine veille à 20 h Paris ; le créneau incomplet de midi reste séparé. Cette alerte ne publie ni ne relance de collecte."
       }
     }
   },
@@ -6092,7 +6171,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-11-30T17:04:47.947Z",
+  "updated_at": "2026-11-30T17:09:00.203Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
