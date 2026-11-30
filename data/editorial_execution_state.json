@@ -5582,6 +5582,85 @@
         "images": "Couvertures du projet effectivement visibles ; Jungle vêtu ; aucune image générée.",
         "analyses": "Décryptages développés et passages surlignés visibles ; intérêt DA des trois cartes extrait de leur analyse.",
         "capture_limit": "Bandeau fixe recouvrant une bande de la capture longue, texte présent vérifié dans le DOM."
+      },
+      "last_followup": {
+        "checked_at": "2026-11-30T05:28:51.935Z",
+        "trigger_at": "2026-11-30T05:27:07.397Z",
+        "nominal_check_paris": "2026-11-30 06:30 Europe/Paris",
+        "slot": "2026-11-30-06h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "repository_verified": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "method": "github_get_repo"
+        },
+        "collection_fresh": true,
+        "collection_coherent": true,
+        "source_run_success": true,
+        "rss_run_success": true,
+        "sources_opened": 157,
+        "rss_parsed": 42,
+        "collection_report_ages_minutes": {
+          "coverage": 31,
+          "inspection": 30,
+          "brief": 30,
+          "rss": 31
+        },
+        "publication_announced": true,
+        "publication_commit": "0e1d56e6711a102b010a09a1afde3076a33d986b",
+        "commit_files": [
+          "data/analyses.json",
+          "data/feed.json",
+          "data/published-projects.json"
+        ],
+        "exact_added_projects": [
+          "still-blank-if-we-were-kids-regard-jeux-2026",
+          "panic-mama-piano-mer-rencontre-2026",
+          "jungle-heavy-on-my-soul-pluie-sol-reflets-2026"
+        ],
+        "editorial_files_unchanged_since_publication": true,
+        "original_Pages": {
+          "run_id": 46357338089,
+          "success": true
+        },
+        "corrected_Pages": {
+          "run_id": 46358116190,
+          "success": true
+        },
+        "public_proof": {
+          "run_id": 46358116846,
+          "success": true,
+          "artifact_id": 15349276208,
+          "artifact_sha256": "32b88f264134877c8687320b82f3c59a7b5fd977b6b9a810ce345e7ee0b4a697",
+          "sha256_compared_with_GitHub_metadata": true,
+          "verification_json_read_from_verified_archive": true,
+          "head": "0e1d56e6711a102b010a09a1afde3076a33d986b",
+          "workflow_head": "06b0d72a77476cbb72db352fa628b160eb8eb8b7",
+          "verified_new_projects": [
+            "still-blank-if-we-were-kids-regard-jeux-2026",
+            "panic-mama-piano-mer-rencontre-2026",
+            "jungle-heavy-on-my-soul-pluie-sol-reflets-2026"
+          ],
+          "verified_editorial_interest": [
+            {
+              "project_id": "still-blank-if-we-were-kids-regard-jeux-2026",
+              "text": "L’enfance se lit ici dans la proximité des objets et dans la possibilité de transformer ce qui est sous la main."
+            },
+            {
+              "project_id": "panic-mama-piano-mer-rencontre-2026",
+              "text": "Un objet lié à la chanson devient le point de rencontre des interprètes."
+            },
+            {
+              "project_id": "jungle-heavy-on-my-soul-pluie-sol-reflets-2026",
+              "text": "La surface sous les pieds devient une matière de la danse dès qu’elle participe à sa lisibilité."
+            }
+          ],
+          "exact": true
+        },
+        "proof_exact": true,
+        "new_publications_by_this_alert": 0,
+        "required_user_action": false,
+        "next_action": "Contrôle du créneau de 6 h terminé. Prochaine sélection à midi par la veille éditoriale ; aucune republication ni relance de collecteur par cette alerte."
       }
     }
   },
@@ -5595,7 +5674,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-11-30T05:18:55.361Z",
+  "updated_at": "2026-11-30T05:28:51.935Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
