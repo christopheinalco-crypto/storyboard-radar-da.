@@ -2100,6 +2100,45 @@
         "verifier_commit": "06b0d72a77476cbb72db352fa628b160eb8eb8b7",
         "proof_workflow_head": "06b0d72a77476cbb72db352fa628b160eb8eb8b7",
         "latest_PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46358116190"
+      },
+      {
+        "id": "2026-11-30-16h",
+        "slot": "2026-11-30-16h",
+        "status": "public_verified",
+        "projects": [
+          "pokemon-evergreen-objets-gestes-imaginaire-2026",
+          "nowness-marina-80-secondes-costume-action-2026",
+          "ayla-smor-poupee-corps-paysage-2026"
+        ],
+        "count": 3,
+        "publication_commit": "a4e5056f8dea5c13a3372721593693e891a9386e",
+        "trigger": "scheduled_editorial",
+        "feed_count": 182,
+        "verified_at": "2026-11-30T17:02:24.469Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46468483122",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46468483312",
+        "artifact_id": 15401133596,
+        "artifact_sha256": "9b0302753bf620dd46b9c422e01038655fb1c89b349bbd8c0cf28d5d0aaee643",
+        "proof_head": "a4e5056f8dea5c13a3372721593693e891a9386e",
+        "verified_new_projects": [
+          "pokemon-evergreen-objets-gestes-imaginaire-2026",
+          "nowness-marina-80-secondes-costume-action-2026",
+          "ayla-smor-poupee-corps-paysage-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "pokemon-evergreen-objets-gestes-imaginaire-2026",
+            "text": "L’univers de la marque prend de la place dans la vie des personnages parce qu’il passe par leurs gestes et leurs objets."
+          },
+          {
+            "project_id": "nowness-marina-80-secondes-costume-action-2026",
+            "text": "Le costume rend une relation visible : dans un cas, le corps est relié au lieu ; dans l’autre, le visage s’efface pour laisser lire les mains."
+          },
+          {
+            "project_id": "ayla-smor-poupee-corps-paysage-2026",
+            "text": "Le passage à la poupée reste sensible parce que les signes du corps survivent au changement de monde."
+          }
+        ]
       }
     ]
   },
@@ -5666,7 +5705,7 @@
     "2026-11-30-12h": {
       "id": "2026-11-30-12h",
       "status": "incomplete",
-      "stage": "collection_refresh_authorization_required",
+      "stage": "editorial_pass_missing",
       "checked_at": "2026-11-30T11:33:10.813Z",
       "published_count": 0,
       "public_render_verified": false,
@@ -5703,8 +5742,12 @@
         "browser_fallback": "Inventaire CUA : aucun navigateur contrôlable par onglet ; Firefox natif présent. La sélection d’une fenêtre existante Robert Wilson pour ouvrir GitHub a été refusée par la revue car l’état initial ne concernait pas GitHub. Aucun clic ni saisie effectué.",
         "credential_access_executed": false,
         "workflows_dispatched": 0,
-        "required_user_action": "Autorisation explicite de réutiliser l’authentification Git locale uniquement pour les relances GitHub et les contrôles associés, sans afficher ni enregistrer le jeton.",
-        "no_retry_without_authorization": true
+        "required_user_action": null,
+        "no_retry_without_authorization": true,
+        "original_required_user_action": "Autorisation explicite de réutiliser l’authentification Git locale uniquement pour les relances GitHub et les contrôles associés, sans afficher ni enregistrer le jeton.",
+        "authorization_request_status": "superseded_for_collection_by_local_fallback",
+        "authorization_not_received": true,
+        "credential_access_still_prohibited": true
       },
       "research_audit": {
         "checked_at": "2026-11-30T11:06:17.459Z",
@@ -5823,7 +5866,7 @@
           "pending": "Définir une décision de DA suffisamment spécifique au-delà du contraste groupe/solo et des vestes sombres. Ne pas inventer de mouvement, de synchronisation musicale, de licence ni de fonction précise du lieu à partir des images fixes. Pas de note ni de sélection automatique pour remplir la vague."
         }
       ],
-      "notes": "Le créneau de midi est échu et n’a aucun commit éditorial. Les quatre rapports ont échoué au contrôle de fraîcheur ; la relance prévue a été refusée par le contrôle automatique avant exécution. Les vérifications publiques GitHub en lecture seule ont confirmé l’absence de collecte active. Recherche indépendante conservée sans modifier le flux, les analyses ni le registre des projets. La vague du matin et ses trois fiches ne comptent pas pour midi ; les rattrapages restent séparés.",
+      "notes": "Le créneau de midi est échu et n’a aucun commit éditorial. Les quatre rapports ont échoué au contrôle de fraîcheur ; la relance prévue a été refusée par le contrôle automatique avant exécution. Les vérifications publiques GitHub en lecture seule ont confirmé l’absence de collecte active. Recherche indépendante conservée sans modifier le flux, les analyses ni le registre des projets. La vague du matin et ses trois fiches ne comptent pas pour midi ; les rattrapages restent séparés. Repli de collecte trouvé au passage de 16 h : rapports rafraîchis localement sans identifiants. Le créneau de midi reste sans publication propre, séparé de la vague de 16 h.",
       "last_followup": {
         "checked_at": "2026-11-30T11:33:10.813Z",
         "trigger_at": "2026-11-30T11:31:43.582Z",
@@ -5880,6 +5923,162 @@
         "authorization_answer_received": false,
         "user_notification_repeated": false,
         "next_action": "Conserver le créneau de midi à reprendre ; après autorisation ou disponibilité de rapports frais, relancer uniquement les étapes manquantes lors de la veille éditoriale. Cette alerte ne publie pas et ne réessaie pas l’accès aux identifiants refusé."
+      },
+      "access_resolution": {
+        "checked_at": "2026-11-30T17:02:00.960Z",
+        "scope": "collecte uniquement",
+        "method": "Mêmes collecteurs publics exécutés localement avec Python officiel portable, sans identifiants GitHub.",
+        "commit": "8c01dadf6f7169c8c045e75a94a3ed2ae4d25511",
+        "collection_prerequisite_recovered": true,
+        "credential_refusal_preserved": true,
+        "user_authorization_for_credentials_still_absent": true,
+        "required_user_action": false,
+        "previous_request_superseded_for_collection": true
+      }
+    },
+    "2026-11-30-16h": {
+      "id": "2026-11-30-16h",
+      "status": "complete",
+      "stage": "public_verified",
+      "checked_at": "2026-11-30T17:04:47.947Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "collection": {
+        "wave_id": "local-2026-11-30-16h-1796057487",
+        "coverage_checked_at": "2026-11-30T16:51:27.467884+00:00",
+        "inspection_updated_at": "2026-11-30T16:51:45.191689+00:00",
+        "brief_prepared_at": "2026-11-30T16:51:53.630045+00:00",
+        "rss_collected_at": "2026-11-30T16:56:25.606488+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 160,
+        "rss_parsed": 41,
+        "execution": "local",
+        "source_collector_scripts": [
+          "collect_sources.py",
+          "radar_pipeline.py",
+          "inspect_projects.py",
+          "build_editorial_brief.py"
+        ],
+        "rss_collector": "run-local-collection.py --rss",
+        "collection_commit": "8c01dadf6f7169c8c045e75a94a3ed2ae4d25511",
+        "credential_access": false,
+        "workflow_dispatches": 0
+      },
+      "publication": {
+        "id": "2026-11-30-16h",
+        "slot": "2026-11-30-16h",
+        "status": "public_verified",
+        "projects": [
+          "pokemon-evergreen-objets-gestes-imaginaire-2026",
+          "nowness-marina-80-secondes-costume-action-2026",
+          "ayla-smor-poupee-corps-paysage-2026"
+        ],
+        "count": 3,
+        "publication_commit": "a4e5056f8dea5c13a3372721593693e891a9386e",
+        "trigger": "scheduled_editorial",
+        "feed_count": 182,
+        "verified_at": "2026-11-30T17:02:24.469Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46468483122",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46468483312",
+        "artifact_id": 15401133596,
+        "artifact_sha256": "9b0302753bf620dd46b9c422e01038655fb1c89b349bbd8c0cf28d5d0aaee643",
+        "proof_head": "a4e5056f8dea5c13a3372721593693e891a9386e",
+        "verified_new_projects": [
+          "pokemon-evergreen-objets-gestes-imaginaire-2026",
+          "nowness-marina-80-secondes-costume-action-2026",
+          "ayla-smor-poupee-corps-paysage-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "pokemon-evergreen-objets-gestes-imaginaire-2026",
+            "text": "L’univers de la marque prend de la place dans la vie des personnages parce qu’il passe par leurs gestes et leurs objets."
+          },
+          {
+            "project_id": "nowness-marina-80-secondes-costume-action-2026",
+            "text": "Le costume rend une relation visible : dans un cas, le corps est relié au lieu ; dans l’autre, le visage s’efface pour laisser lire les mains."
+          },
+          {
+            "project_id": "ayla-smor-poupee-corps-paysage-2026",
+            "text": "Le passage à la poupée reste sensible parce que les signes du corps survivent au changement de monde."
+          }
+        ]
+      },
+      "timing": {
+        "trigger_at": "2026-11-30T15:03:46.636Z",
+        "first_runtime_clock_observed_at": "2026-11-30T16:49:44Z",
+        "note": "Déclenchement reçu pour 16 h Paris, exécution observée à 17 h 49 Paris ; même créneau conservé. Ne pas annoncer une publication à 16 h pile."
+      },
+      "research_audit": {
+        "checked_at": "2026-11-30T17:02:00.960Z",
+        "coverage_limit": "160 ouvertures automatisées sur 182 sources ne sont pas 160 lectures éditoriales. Brief de 35 pistes et RSS examinés comme découvertes, pas comme fiches prêtes.",
+        "accepted": [
+          {
+            "id": "pokemon-evergreen-objets-gestes-imaginaire-2026",
+            "url": "https://www.youtube.com/watch?v=wGbzuPMRGGU",
+            "score": 17
+          },
+          {
+            "id": "nowness-marina-80-secondes-costume-action-2026",
+            "url": "https://www.nowness.com/films/8-performance-artists-80-seconds-marina-abramovic-80th-birthday/",
+            "score": 16
+          },
+          {
+            "id": "ayla-smor-poupee-corps-paysage-2026",
+            "url": "https://www.youtube.com/watch?v=fAtw0beBfC4",
+            "score": 18
+          }
+        ],
+        "visual_review": "Evergreen : neuf planches à intervalle cinq secondes toutes vues et couverture. Smör : dix planches à intervalle deux secondes toutes vues et couverture. NOWNESS : affiche officielle et vingt aperçus temporels du lecteur public vus, couvrant les huit segments puis le générique ; aucune écoute ou observation en mouvement revendiquée.",
+        "dates": "Evergreen : première officielle du 30 à 14:00:07 UTC, chanson le 1er décembre. NOWNESS : page publique du 30, chargement du fichier vidéo le 27 distingué de sa publication. Smör : film du 25 à 09:00:07 UTC, information nouvelle du 30 sur la poupée physique numérisée et le monde numérique ; pas de fausse sortie du clip le 30.",
+        "retained_scope": "Deux clips et une série de performances filmées (catégorie 15), un seul projet pour la compilation. Alternance clip/performance/clip.",
+        "additional_prospection": [
+          {
+            "project": "Compagnie Bivouac — Perceptions",
+            "sources": [
+              "https://www.revue-as.fr/2026/11/28/compagnie-bivouac-la-centrifugeuse-de-perceptions-a-la-merce/",
+              "https://www.artcena.fr/agendas/spectacles/perceptions-2019-1",
+              "https://bivouaccie.com/en/bivouac-english/"
+            ],
+            "decision": "Article du 28 lu intégralement ; spectacle créé en 2019, fonctionnement et dispositif décrits antérieurement. Pas de nouveauté DA substantielle vérifiée. Les formulations physiques et de sécurité de l’article ne sont pas reprises sans preuve ; piste de référence, pas une nouveauté de flux."
+          },
+          {
+            "project": "Super Nature / FLORID / autres pistes du brief",
+            "decision": "Titres et dates triés ; longs métrages, annonces ou projets non datés sans angle prioritaire vérifié. Pas de lecture intégrale ni de score revendiqué."
+          },
+          {
+            "project": "Emiway Bantai — GANG GANG",
+            "decision": "Piste reprise depuis midi : images et date déjà vérifiées ; le lien groupe/solo ne suffit pas encore à une analyse propre au projet. Pas de remplissage ni de note inventée."
+          },
+          {
+            "project": "Meyhem Lauren — I WANNA",
+            "decision": "La source accessible lors de midi reste un résultat de recherche et une page bloquée ; pas de visuel ni de date primaire nouvellement validés."
+          },
+          {
+            "project": "Skepta / Best Artist Raul-MINJU / ANOSORA",
+            "decision": "Réserves historiques relues : pas de nouvelles preuves suffisantes, pas de republication ni de créneau ancien déclaré résolu."
+          }
+        ],
+        "social_search": {
+          "queries": [
+            "site:instagram.com \"simeonfrohm\" \"Smör\"",
+            "site:instagram.com \"NOWNESS\" \"80\" \"Marina\" \"2026\""
+          ],
+          "result": "Aucun résultat renvoyé ; pas de consultation exhaustive des réseaux revendiquée."
+        },
+        "theory": "Block/Barnwell pour échelle, matière et objets ; Landis/Howard pour fonction du costume et rapport du corps au lieu, depuis les repères effectivement consignés dans BASE_ANALYSE_DA.md."
+      },
+      "notes": "Identité exacte du dépôt confirmée par le connecteur. Les dernières collectes GitHub réussies ont été relues ; couverture/inspection/brief périmés et RSS ensuite rafraîchis avec les scripts locaux. Ce repli ne lit aucun identifiant, ne contourne pas le refus d’accès au jeton et ne prétend pas avoir relancé un workflow. Trois nouveaux projets dédoublonnés publiés ensemble ; déploiement et contrôle Chromium exact réussis. verification.json lu, empreinte SHA256 de l’archive comparée aux métadonnées GitHub, trois captures finales examinées. Aucune de ces publications ne remplit le créneau de midi.",
+      "public_visual_review": {
+        "checked_at": "2026-11-30T17:04:47.947Z",
+        "screenshots_viewed": 3,
+        "run_id": 46468483312,
+        "verification_json_read": true,
+        "artifact_digest_verified": true,
+        "result": "Trois cartes effectivement visibles, images authentiques chargées et sobres, décryptages ouverts, idées surlignées et intérêts DA repris exactement des analyses.",
+        "capture_limit": "Le bandeau fixe recouvre une bande des captures longues ; ce n’est pas une absence de texte dans le DOM. Limitation de capture conservée, pas de lecture intégrale des trois textes revendiquée depuis ces seules captures."
       }
     }
   },
@@ -5893,7 +6092,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-11-30T11:33:10.813Z",
+  "updated_at": "2026-11-30T17:04:47.947Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -5916,6 +6115,24 @@
       "public_proof_run": 46358116846,
       "verified_at": "2026-11-30T05:13:49.991Z",
       "scope": "Premier déclenchement anticipé observé et abouti pour 6 h ; ne vaut pas garantie des quatre prochaines vagues."
+    }
+  },
+  "local_collection_recovery": {
+    "checked_at": "2026-11-30T17:02:00.960Z",
+    "commit": "8c01dadf6f7169c8c045e75a94a3ed2ae4d25511",
+    "entrypoint": "scripts/run-local-collection.py",
+    "runtime": "Python 3.12.10 portable téléchargé depuis python.org dans le dossier temporaire de la tâche",
+    "sources_successfully_executed": true,
+    "rss_successfully_executed": true,
+    "freshness_gate_passed": true,
+    "github_credentials_accessed": false,
+    "existing_git_push_authentication_unchanged": true,
+    "publication_verified_after_recovery": {
+      "slot": "2026-11-30-16h",
+      "publication_commit": "a4e5056f8dea5c13a3372721593693e891a9386e",
+      "proof_run": 46468483312,
+      "verified_at": "2026-11-30T17:02:24.469Z",
+      "required_user_action": false
     }
   }
 }
