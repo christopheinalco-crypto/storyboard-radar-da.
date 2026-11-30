@@ -336,3 +336,7 @@ L’intérêt DA affiché doit reprendre un extrait propre à l’analyse édito
 ## Repli de collecte sans identifiants — 30 novembre 2026
 
 Si le connecteur ne permet pas workflow_dispatch et que l'extraction d'un identifiant Git local est refusée, ne pas la réessayer ni attendre un accord pour le travail indépendant. Les mêmes collecteurs publics peuvent tourner localement : python scripts/run-local-collection.py. Ce script rafraîchit seulement les groupes périmés et termine par le contrôle strict de fraîcheur ; --sources ou --rss force un groupe précis. Il n'accède à aucun identifiant et ne publie rien. Sous Windows, un Python officiel portable peut être installé dans le dossier temporaire de la tâche. Enregistrer honnêtement l'exécution locale, ses résultats et ses limites, puis committer les rapports séparément des trois JSON éditoriaux. Le repli couverture/inspection/brief a effectivement ouvert 160 sources sur 182 le 30 novembre ; il ne constitue pas 160 lectures éditoriales. Préserver le refus d'accès aux identifiants : ce repli ne l'annule pas.
+
+## Validation d’une reprise modifiée
+
+Après une modification du mécanisme de reprise, suivre une nouvelle série de trois vagues conformes et au moins neuf projets uniques avec preuve publique exacte. Le repli local installé le 30 novembre est suivi dans local_collection_recovery.validation du registre : les vagues de 16 h et 20 h sont vérifiées (six identités). La suivante doit fournir la troisième preuve ; ne pas confondre cette série avec la validation initiale historique ni avec un créneau manquant.
