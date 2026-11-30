@@ -6344,6 +6344,85 @@
         "artifact_digest_verified": true,
         "result": "Trois cartes effectivement visibles, images originales chargées, décryptages ouverts, un passage surligné chacun et trois intérêts DA conformes à leurs analyses. La photographie de Carabosse montre bien les flammes et les visiteurs, sans portrait personnel de l’auteur ni illustration de substitution.",
         "capture_limit": "Le bandeau fixe recouvre une bande des captures longues ; limitation de capture conservée, aucun texte absent du DOM signalé."
+      },
+      "last_followup": {
+        "checked_at": "2026-11-30T19:36:38.613Z",
+        "trigger_at": "2026-11-30T19:35:01.421Z",
+        "nominal_check_paris": "2026-11-30 20:30 Europe/Paris",
+        "slot": "2026-11-30-20h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "repository_verified": {
+          "method": "github_get_repo",
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184
+        },
+        "collection_execution": "local",
+        "collection_fresh": true,
+        "collection_coherent": true,
+        "source_wave_id": "local-20261130T190121Z",
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "rss_parsed": 42,
+        "collection_report_ages_minutes": {
+          "coverage": 35,
+          "inspection": 35,
+          "brief": 35,
+          "rss": 35
+        },
+        "publication_announced": true,
+        "publication_commit": "eddfa4105f98f802477291f8a47260597db6cb00",
+        "commit_files": [
+          "data/analyses.json",
+          "data/feed.json",
+          "data/published-projects.json"
+        ],
+        "exact_added_projects": [
+          "plave-riize-lowkey-sol-costumes-rencontre-2026",
+          "carabosse-strasbourg-feu-promenade-2026",
+          "txt-sweet-dreams-photos-cadeau-2026"
+        ],
+        "editorial_files_unchanged_since_publication": true,
+        "pages": {
+          "run_id": 46492588632,
+          "head": "eddfa4105f98f802477291f8a47260597db6cb00",
+          "success": true
+        },
+        "public_proof": {
+          "run_id": 46492590088,
+          "success": true,
+          "artifact_id": 15411794019,
+          "artifact_sha256": "43fc57498ca6f24a65cb5c9fb7ddcde0706b3a87986f8aab824d3d4da47a0397",
+          "sha256_compared_with_current_GitHub_metadata": true,
+          "verification_json_read_from_verified_archive": true,
+          "head": "eddfa4105f98f802477291f8a47260597db6cb00",
+          "verified_new_projects": [
+            "plave-riize-lowkey-sol-costumes-rencontre-2026",
+            "carabosse-strasbourg-feu-promenade-2026",
+            "txt-sweet-dreams-photos-cadeau-2026"
+          ],
+          "verified_editorial_interest": [
+            {
+              "project_id": "plave-riize-lowkey-sol-costumes-rencontre-2026",
+              "text": "Le monde partagé se construit dans les points de contact : même sol, vêtements de travail apparentés et gestes adressés à l’autre."
+            },
+            {
+              "project_id": "carabosse-strasbourg-feu-promenade-2026",
+              "text": "La petite flamme devient un outil de composition du paysage lorsqu’elle se répète le long du trajet et dans son reflet."
+            },
+            {
+              "project_id": "txt-sweet-dreams-photos-cadeau-2026",
+              "text": "Les photos font entrer la fabrication du cadeau dans le décor de la fête."
+            }
+          ],
+          "exact": true
+        },
+        "proof_exact": true,
+        "regular_wave_count_unchanged": true,
+        "publications_by_this_alert": 0,
+        "workflow_dispatches_by_this_alert": 0,
+        "credential_access_by_this_alert": false,
+        "required_user_action": false,
+        "next_action": "Vague de 20 h vérifiée. Prochaine veille le 1er décembre à 6 h Paris ; le créneau incomplet de midi reste séparé. La série de reprise reste à deux vagues : ce contrôle ne constitue pas une troisième publication. Cette alerte ne publie ni ne relance de collecte."
       }
     }
   },
@@ -6357,7 +6436,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-11-30T19:15:11.766Z",
+  "updated_at": "2026-11-30T19:36:38.613Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
