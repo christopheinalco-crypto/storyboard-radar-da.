@@ -327,4 +327,8 @@ Le dépôt est **`christopheinalco-crypto/storyboard-radar-da.`** (le point fina
 
 ## Déclenchements anticipés — 29 novembre 2026
 
-Si une veille se déclenche dans les cinq minutes avant 6 h, 12 h, 16 h ou 20 h Europe/Paris, préparer la collecte et la recherche, attendre l’heure prévue puis traiter ce créneau dès qu’il est échu. Ne pas clore ce passage au seul motif que la vague précédente est terminée. Garder les rattrapages historiques séparés : leurs publications ne remplacent pas celles de l’heure prévue. Le garde-fou a été ajouté au prompt de la veille ; son prochain déclenchement doit encore être observé avant de qualifier ce comportement de vérifié.
+Si une veille se déclenche dans les cinq minutes avant 6 h, 12 h, 16 h ou 20 h Europe/Paris, préparer la collecte et la recherche, attendre l’heure prévue puis traiter ce créneau dès qu’il est échu. Ne pas clore ce passage au seul motif que la vague précédente est terminée. Garder les rattrapages historiques séparés : leurs publications ne remplacent pas celles de l’heure prévue. Le premier déclenchement anticipé a été observé le 30 novembre à 5 h 57 Paris : collecte avant 6 h, trois publications à 6 h 05 et preuve publique exacte relue à 6 h 13 (run 46358116846). Cela valide ce passage ; contrôler les suivants sans présumer leur réussite.
+
+## Intérêt DA des cartes — 30 novembre 2026
+
+L’intérêt DA affiché doit reprendre un extrait propre à l’analyse éditoriale du projet, en priorité sa phrase surlignée. Aucune déduction de rythme, de scénographie ou de relation au public depuis la seule catégorie. Le contrôle Chromium doit comparer le texte de la carte à l’analyse et échouer s’il n’en provient pas. Préserver la vérification des images, décryptages et nouvelles identités exactes.
