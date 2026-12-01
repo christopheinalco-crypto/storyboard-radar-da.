@@ -2295,6 +2295,45 @@
             "text": "Le corps rend le message concret quand l’image projetée modifie ce que l’on voit de lui."
           }
         ]
+      },
+      {
+        "id": "2026-12-01-20h",
+        "slot": "2026-12-01-20h",
+        "status": "public_verified",
+        "projects": [
+          "sugababes-love-language-fauteuils-solo-trio-2026",
+          "dead-1904-irishrep-table-public-convives-2026",
+          "seungmin-for-ever-costume-identite-ages-2026"
+        ],
+        "count": 3,
+        "publication_commit": "b63ce97f765c8514dcdd5a06d6ef59aaa08c848e",
+        "trigger": "scheduled_editorial_delayed",
+        "feed_count": 197,
+        "verified_at": "2026-12-01T20:00:42.257Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46732590535",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46732592669",
+        "artifact_id": 15534082302,
+        "artifact_sha256": "bf9a67f6071dbc7dae7986ee466f339972156badba57a7a6d89ac38fb8c6537e",
+        "proof_head": "b63ce97f765c8514dcdd5a06d6ef59aaa08c848e",
+        "verified_new_projects": [
+          "sugababes-love-language-fauteuils-solo-trio-2026",
+          "dead-1904-irishrep-table-public-convives-2026",
+          "seungmin-for-ever-costume-identite-ages-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "sugababes-love-language-fauteuils-solo-trio-2026",
+            "text": "Un cadre stable rend perceptible la différence entre être seule, se multiplier et former un groupe."
+          },
+          {
+            "project_id": "dead-1904-irishrep-table-public-convives-2026",
+            "text": "Le mobilier devient scénographique lorsqu’il donne au public un rôle et une relation avec les interprètes."
+          },
+          {
+            "project_id": "seungmin-for-ever-costume-identite-ages-2026",
+            "text": "Un costume et un cadrage répétés peuvent faire reconnaître une identité à travers plusieurs âges."
+          }
+        ]
       }
     ]
   },
@@ -7462,12 +7501,12 @@
     },
     "2026-12-01-20h": {
       "id": "2026-12-01-20h",
-      "status": "incomplete",
-      "stage": "awaiting_editorial_recovery",
-      "checked_at": "2026-12-01T19:44:15.246Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "complete",
+      "stage": "public_verified",
+      "checked_at": "2026-12-01T20:02:31.479Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "last_followup": {
         "checked_at": "2026-12-01T19:44:15.246Z",
         "trigger_at": "2026-12-01T19:42:30.907Z",
@@ -7525,7 +7564,242 @@
         "required_user_action": false,
         "next_action": "Reprendre le créneau du 1er décembre à 20 h au prochain passage éditorial : rafraîchir la collecte et le RSS, puis rechercher et vérifier les nouveaux sujets et leur rendu. Cette alerte ne lance ni collecte ni publication. Ne pas compter les fiches de 16 h une seconde fois."
       },
-      "notes": "À 20 h 42 Paris, aucun registre ni commit éditorial du créneau de 20 h trouvé ; rapports de 16 h périmés et aucun traitement GitHub actif. État récupérable à reprendre par la veille éditoriale. Ce constat ne signifie pas une décision éditoriale de publier zéro sujet et ne clôture pas la vague."
+      "collection": {
+        "wave_id": "local-20261201T194452Z",
+        "coverage_checked_at": "2026-12-01T19:44:52.575331+00:00",
+        "inspection_updated_at": "2026-12-01T19:45:08.553047+00:00",
+        "brief_prepared_at": "2026-12-01T19:45:17.658045+00:00",
+        "rss_collected_at": "2026-12-01T19:45:17.779397+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "inspections_attempted": 160,
+        "inspections_opened": 159,
+        "rss_parsed": 42,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "86791081926dac7f4b9ece97aa8c3e93246a8cb5",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "active_runs_checked_by_prior_followup": true,
+        "reason": "Quatre rapports périmés et aucune exécution active confirmée lors du contrôle de 20 h 43 ; repli public local validé exécuté au passage éditorial de 20 h 44. Pas de nouvelle tentative d’extraction d’identifiants."
+      },
+      "publication": {
+        "id": "2026-12-01-20h",
+        "slot": "2026-12-01-20h",
+        "status": "public_verified",
+        "projects": [
+          "sugababes-love-language-fauteuils-solo-trio-2026",
+          "dead-1904-irishrep-table-public-convives-2026",
+          "seungmin-for-ever-costume-identite-ages-2026"
+        ],
+        "count": 3,
+        "publication_commit": "b63ce97f765c8514dcdd5a06d6ef59aaa08c848e",
+        "trigger": "scheduled_editorial_delayed",
+        "feed_count": 197,
+        "verified_at": "2026-12-01T20:00:42.257Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46732590535",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46732592669",
+        "artifact_id": 15534082302,
+        "artifact_sha256": "bf9a67f6071dbc7dae7986ee466f339972156badba57a7a6d89ac38fb8c6537e",
+        "proof_head": "b63ce97f765c8514dcdd5a06d6ef59aaa08c848e",
+        "verified_new_projects": [
+          "sugababes-love-language-fauteuils-solo-trio-2026",
+          "dead-1904-irishrep-table-public-convives-2026",
+          "seungmin-for-ever-costume-identite-ages-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "sugababes-love-language-fauteuils-solo-trio-2026",
+            "text": "Un cadre stable rend perceptible la différence entre être seule, se multiplier et former un groupe."
+          },
+          {
+            "project_id": "dead-1904-irishrep-table-public-convives-2026",
+            "text": "Le mobilier devient scénographique lorsqu’il donne au public un rôle et une relation avec les interprètes."
+          },
+          {
+            "project_id": "seungmin-for-ever-costume-identite-ages-2026",
+            "text": "Un costume et un cadrage répétés peuvent faire reconnaître une identité à travers plusieurs âges."
+          }
+        ]
+      },
+      "timing": {
+        "trigger_at": "2026-12-01T19:44:30.927Z",
+        "slot_paris": "2026-12-01 20:00 Europe/Paris",
+        "delayed_trigger": true,
+        "publication_prepared_at": "2026-12-01T19:59:28.070Z",
+        "publication_before_slot": false,
+        "note": "Passage éditorial déclenché à 20 h 44 Paris, après l’alerte de suivi. Ce créneau est repris sans décaler ses publications sur le lendemain ; retard consigné, aucune ponctualité parfaite revendiquée."
+      },
+      "research_audit": {
+        "checked_at": "2026-12-01T20:00:33.515Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 159,
+        "rss_parsed": 42,
+        "brief_candidates": 34,
+        "rss_candidates": 53,
+        "coverage_limit": "Ouvertures automatisées du catalogue et inspections de pages, pas lectures intégrales de toutes les sources. Brief de 34 pistes et RSS de 53 candidats triés ; sources des trois projets retenus lues séparément.",
+        "accepted": [
+          {
+            "id": "sugababes-love-language-fauteuils-solo-trio-2026",
+            "url": "https://www.youtube.com/watch?v=IS3d9m_1WdI",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          },
+          {
+            "id": "dead-1904-irishrep-table-public-convives-2026",
+            "url": "https://irishrep.org/whats-on/the-dead-1904",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "seungmin-for-ever-costume-identite-ages-2026",
+            "url": "https://www.youtube.com/watch?v=iaFyJacajwY",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          }
+        ],
+        "visual_review": "Sugababes : treize planches L3 au pas de deux secondes toutes vues, vignette officielle puis couverture Promonews montrant le trio dans le cinéma, ouverte et vérifiée. Seungmin : quinze planches L3 toutes vues et vignette officielle, identité de Kim Mu-yeol confirmée par JYP. The Dead, 1904 : onze photos de production toutes vues, crédit Carol Rosegg ; toast autour de la table retenu. Aucun schéma ni visuel de substitution généré ; couvertures sobres. Pas d’écoute, de montage continu ou de réaction collective inventés.",
+        "dates": "Sugababes : film du 27 novembre 17:02:58 UTC, nouveau propos direct de réalisation le 1er décembre 16:17:50 UTC sur la contrainte de tournage et le parti pris ; pas nouveau clip présenté. The Dead : reprise à partir du 21 novembre, première galerie de production le 1er décembre, concept depuis 2016 explicitement distingué. Seungmin : film du 1er décembre 09:00:01 UTC et page primaire JYP du même jour.",
+        "deduplication": "URL, identifiants vidéo et identités du flux, analyses et registre historique contrôlés par le générateur et les validateurs ; trois nouvelles identités, précédentes vagues conservées.",
+        "theory": "Block/Howard : grille stable et présences différentes pour Sugababes. Howard : mobilier et rôle proposé au spectateur pour The Dead. Landis/Block : continuité d’identité par costume et cadre pour Seungmin. Repères de la base existante, pas nouvelle lecture intégrale des livres prétendue.",
+        "opened_project_sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=IS3d9m_1WdI",
+            "opened_at": "2026-12-01T20:00:33.515Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.youtube.com/@sugababesmusic",
+            "opened_at": "2026-12-01T20:00:33.515Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.promonews.tv/videos/2026/12/01/sugababes-love-language-douglas-reddan/97175",
+            "locator": "Article du 1er décembre 16:17:50 UTC ouvert et lu : propos directs de Douglas Reddan sur quelques heures de tournage, un dispositif limité, les performances solo/collectives et le choix d’un cinéma classique. Révélation DA retenue, pas simple reprise d’une date de clip.",
+            "opened_at": "2026-12-01T20:00:33.515Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://irishrep.org/whats-on/the-dead-1904",
+            "opened_at": "2026-12-01T20:00:33.515Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-THE-DEAD-1904-at-Irish-Repertory-Theatre-20261201",
+            "opened_at": "2026-12-01T20:00:33.515Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=iaFyJacajwY",
+            "opened_at": "2026-12-01T20:00:33.515Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.youtube.com/@StrayKids",
+            "opened_at": "2026-12-01T20:00:33.515Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://straykids.jype.com/discography/q1pa6ou9",
+            "locator": "Page primaire JYP du 1er décembre ouverte et lue : Seungmin a participé à la conception de la structure passé-présent-futur ; Kim Mu-yeol interprète le Seungmin du futur. Récit de mémoire documenté ; statistiques promotionnelles sans rapport écartées.",
+            "opened_at": "2026-12-01T20:00:33.515Z",
+            "status": "opened_200"
+          }
+        ],
+        "other_candidates": [
+          {
+            "project": "Esports World Cup — bright! / Stage Precision",
+            "url": "https://stageprecision.com/blogs/showcase/esports-world-cup-2026",
+            "decision": "Nouvel article AV Magazine du 1er décembre et source primaire intégralement lus. Le même récit de fabrication est déjà publié par Stage Precision le 27 novembre : pas de révélation DA nouvelle dans les dernières 72 h. Écarté sans confondre réédition de presse et nouveauté."
+          },
+          {
+            "project": "Christian Spuck — The Nutcracker",
+            "url": "https://dancemagazine.com/christian-spuck-nutcracker/",
+            "decision": "Nouvel article du 1er décembre repéré, lecture directe refusée HTTP 403 et lecteur web indisponible. Données calendaires seules insuffisantes pour une analyse DA ; conservé en piste, sans fabrication ni nouveauté visuelle inventées."
+          },
+          {
+            "project": "Inter Alia, A Kidman Carol, Wanted, Wicked, Mary Poppins",
+            "decision": "Nouveaux articles ou extraits du 1er décembre triés ; productions déjà présentes dans le flux. Non republiées sous une nouvelle URL."
+          },
+          {
+            "project": "Mirrorball — nouveaux clips indépendants",
+            "url": "https://www.youtube.com/channel/UCnhZuoNcL89qNax7YlWvavQ/videos",
+            "decision": "Page primaire ouverte et derniers identifiants extraits, dont Skittles Pond vgMmdjO4A2k et igloobay Love Climate nu001hX3kUU. Repérage supplémentaire, films non encore analysés ; aucune vérification visuelle complète revendiquée, aucune publication de quota."
+          },
+          {
+            "project": "Baby DONT Cry — Replay Japanese version",
+            "decision": "Parution repérée ; première version visuelle de novembre et version linguistique non confondues avec une nouvelle DA. Non sélectionnée sans preuve d’un apport propre."
+          },
+          {
+            "project": "Autres résultats",
+            "decision": "Matériel, lancements logiciels, nominations, disparition d’un acteur, billetterie, statistiques et portefeuilles non datés écartés. Les 104 millions de pixels d’un hall ne suffisent pas à constituer un projet de spectacle."
+          }
+        ],
+        "historical_recovery": {
+          "reviewed_at": "2026-12-01T20:00:33.515Z",
+          "incomplete_slots_before": [
+            "2026-11-18-06h",
+            "2026-11-18-12h",
+            "2026-11-18-20h",
+            "2026-11-19-12h",
+            "2026-11-19-16h",
+            "2026-11-21-12h",
+            "2026-11-22-12h",
+            "2026-11-23-12h",
+            "2026-11-24-20h",
+            "2026-11-25-20h",
+            "2026-11-26-20h",
+            "2026-11-29-20h",
+            "2026-11-30-12h",
+            "2026-12-01-20h"
+          ],
+          "focused_slots": [
+            "2026-11-30-12h",
+            "2026-11-29-20h"
+          ],
+          "result": "Registres des créneaux relus. Emiway et Raul/MINJU restent sans nouvelle preuve DA primaire suffisante dans les pistes consignées ; leurs annonces du 28 novembre ne deviennent pas fraîches le 1er décembre au soir. Aucun créneau historique rempli par réattribution des trois projets de 20 h. Reprises anciennes séparées et hors décompte."
+        },
+        "prepush_validation": {
+          "radar": "passed",
+          "publication": "passed",
+          "freshness": "passed",
+          "commit_scope": "Trois JSON éditoriaux seuls dans b63ce97 ; six rapports dans 8679108."
+        }
+      },
+      "notes": "Collecte locale fraîche, trois nouvelles fiches alternées et déploiement Pages réussi. verification.json du commit exact lu, archive comparée au SHA256 GitHub, trois captures inspectées. Vague de 20 h comptée une seule fois après contrôle à 21 h 00 Paris ; déclenchement de 20 h 44 et retard conservés. L’alerte précédente sans publication est remplacée par ce résultat, sans compter de fiche ancienne.",
+      "public_visual_review": {
+        "checked_at": "2026-12-01T20:02:31.479Z",
+        "screenshots_viewed": 3,
+        "run_id": 46732592669,
+        "verification_json_read": true,
+        "artifact_digest_verified": true,
+        "result": "Trois nouvelles cartes et images authentiques vues ; décryptages ouverts et phrases surlignées présentes. Intérêts DA comparés aux analyses par Chromium. Couvertures du cinéma, de la table et du portrait de Seungmin chargées.",
+        "capture_limit": "Bandeau fixe présent sur une bande des captures longues ; texte intégral contrôlé dans le DOM. La couverture Sugababes reçoit le recadrage central de la carte : les fauteuils sont visibles mais les têtes en haut de l’image sont partiellement coupées. Image source entière contrôlée séparément."
+      }
     }
   },
   "next_wave_preparation": {
@@ -7538,7 +7812,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-01T19:44:15.246Z",
+  "updated_at": "2026-12-01T20:02:31.479Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -7718,46 +7992,46 @@
       ],
       "verified_unique_count": 9,
       "proofs_rechecked_at": "2026-12-01T08:44:25.883Z",
-      "next_expected_slot": "2026-12-01-20h",
+      "next_expected_slot": "2026-12-02-06h",
       "scope": "Reprise du parcours collecte → publication → affichage public après ajout du repli sans identifiants. Cette validation ne vaut pas preuve de ponctualité parfaite des quatre créneaux ni résolution de chaque rattrapage historique.",
       "note": "Trois vagues conformes et neuf nouvelles identités uniques depuis le 30 novembre. Les trois verification.json exacts relus et archives comparées aux métadonnées GitHub. Veille régulière maintenue après cette validation."
     },
     "last_regular_wave": {
-      "id": "2026-12-01-16h",
-      "slot": "2026-12-01-16h",
+      "id": "2026-12-01-20h",
+      "slot": "2026-12-01-20h",
       "status": "public_verified",
       "projects": [
-        "withus-christmas-recipe-salon-gestes-communs-2026",
-        "jungle-book-national-marionnettes-contact-echelle-2026",
-        "kabbel-you-dont-matter-ombre-corps-projection-2026"
+        "sugababes-love-language-fauteuils-solo-trio-2026",
+        "dead-1904-irishrep-table-public-convives-2026",
+        "seungmin-for-ever-costume-identite-ages-2026"
       ],
       "count": 3,
-      "publication_commit": "ce2444fd51322bb4097f30457bbd5c7412569044",
-      "trigger": "scheduled_editorial",
-      "feed_count": 194,
-      "verified_at": "2026-12-01T15:12:53.226Z",
-      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46676170838",
-      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46676176601",
-      "artifact_id": 15502208789,
-      "artifact_sha256": "81f5ef072a58ab86ac2951b49517ed3528eff339d3b86c8551ff6dc5ae9185fb",
-      "proof_head": "ce2444fd51322bb4097f30457bbd5c7412569044",
+      "publication_commit": "b63ce97f765c8514dcdd5a06d6ef59aaa08c848e",
+      "trigger": "scheduled_editorial_delayed",
+      "feed_count": 197,
+      "verified_at": "2026-12-01T20:00:42.257Z",
+      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46732590535",
+      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46732592669",
+      "artifact_id": 15534082302,
+      "artifact_sha256": "bf9a67f6071dbc7dae7986ee466f339972156badba57a7a6d89ac38fb8c6537e",
+      "proof_head": "b63ce97f765c8514dcdd5a06d6ef59aaa08c848e",
       "verified_new_projects": [
-        "withus-christmas-recipe-salon-gestes-communs-2026",
-        "jungle-book-national-marionnettes-contact-echelle-2026",
-        "kabbel-you-dont-matter-ombre-corps-projection-2026"
+        "sugababes-love-language-fauteuils-solo-trio-2026",
+        "dead-1904-irishrep-table-public-convives-2026",
+        "seungmin-for-ever-costume-identite-ages-2026"
       ],
       "verified_editorial_interest": [
         {
-          "project_id": "withus-christmas-recipe-salon-gestes-communs-2026",
-          "text": "Les accessoires donnent une action commune aux interprètes et font du décor un lieu habité."
+          "project_id": "sugababes-love-language-fauteuils-solo-trio-2026",
+          "text": "Un cadre stable rend perceptible la différence entre être seule, se multiplier et former un groupe."
         },
         {
-          "project_id": "jungle-book-national-marionnettes-contact-echelle-2026",
-          "text": "L’échelle devient dramatique quand le grand volume conserve un point de contact lisible avec l’acteur."
+          "project_id": "dead-1904-irishrep-table-public-convives-2026",
+          "text": "Le mobilier devient scénographique lorsqu’il donne au public un rôle et une relation avec les interprètes."
         },
         {
-          "project_id": "kabbel-you-dont-matter-ombre-corps-projection-2026",
-          "text": "Le corps rend le message concret quand l’image projetée modifie ce que l’on voit de lui."
+          "project_id": "seungmin-for-ever-costume-identite-ages-2026",
+          "text": "Un costume et un cadrage répétés peuvent faire reconnaître une identité à travers plusieurs âges."
         }
       ]
     }
@@ -7778,19 +8052,19 @@
       "notes": "Neuf nouveaux projets visibles sur trois créneaux, mais midi n’est pas publié. Le passage de 16 h a été exécuté avec retard ; aucun engagement de ponctualité parfaite ni quatre sur quatre annoncé."
     },
     "2026-12-01": {
-      "checked_at": "2026-12-01T19:44:15.246Z",
+      "checked_at": "2026-12-01T20:02:31.479Z",
       "verified_slots": [
         "2026-12-01-06h",
         "2026-12-01-12h",
-        "2026-12-01-16h"
-      ],
-      "verified_new_projects": 9,
-      "upcoming_slots": [],
-      "all_four_daily_slots_complete": false,
-      "notes": "Trois créneaux vérifiés (6 h avec retard, 12 h, 16 h), neuf nouvelles fiches. Le créneau de 20 h est échu et à reprendre ; aucune publication ni preuve de 16 h ne lui est attribuée.",
-      "incomplete_slots": [
+        "2026-12-01-16h",
         "2026-12-01-20h"
-      ]
+      ],
+      "verified_new_projects": 12,
+      "incomplete_slots": [],
+      "upcoming_slots": [],
+      "all_four_daily_slots_complete": true,
+      "all_four_daily_slots_on_time": false,
+      "notes": "Quatre créneaux traités et douze nouvelles identités uniques vérifiées. 6 h livré à 9 h 42 après déclenchement à 9 h 31 ; 20 h livré à 21 h 00 après déclenchement à 20 h 44. Cette complétude éditoriale ne garantit pas la ponctualité du scheduler. Rattrapages historiques séparés."
     }
   }
 }
