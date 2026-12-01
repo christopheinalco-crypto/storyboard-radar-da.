@@ -6974,6 +6974,96 @@
         "artifact_digest_verified": true,
         "result": "Trois cartes et images authentiques vues, décryptages ouverts et surlignages présents. Intérêts DA effectivement issus de chaque analyse, comparés par Chromium.",
         "capture_limit": "Bandeau fixe présent sur une bande des captures longues ; limite de capture déjà connue, texte intégral contrôlé dans le DOM."
+      },
+      "last_followup": {
+        "checked_at": "2026-12-01T11:33:35.479Z",
+        "trigger_at": "2026-12-01T11:32:08.853Z",
+        "nominal_check_paris": "2026-12-01 12:30 Europe/Paris",
+        "slot": "2026-12-01-12h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "repository_verified": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "method": "github_get_repo"
+        },
+        "collection": {
+          "execution": "local",
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "local-20261201T110023Z",
+          "sources_attempted": 182,
+          "sources_opened": 160,
+          "inspections_opened": 160,
+          "rss_parsed": 42,
+          "ages_minutes": {
+            "coverage": 33.2,
+            "inspection": 32.9,
+            "brief": 32.8,
+            "rss": 32.7
+          },
+          "collectors_restarted_by_this_alert": 0
+        },
+        "publication_announced": true,
+        "publication_commit": "9f2a0aba878b48bea7499de5733b2a0acc48692d",
+        "commit_files": [
+          "data/analyses.json",
+          "data/feed.json",
+          "data/published-projects.json"
+        ],
+        "exact_added_projects": [
+          "akmu-guest-santas-corps-architecture-2026",
+          "kidman-carol-cinema-terrain-apparitions-2026",
+          "exo-kase-waking-city-profondeur-duo-2026"
+        ],
+        "editorial_files_unchanged_since_publication": true,
+        "pages": {
+          "run_id": 46633148546,
+          "head": "9f2a0aba878b48bea7499de5733b2a0acc48692d",
+          "success": true
+        },
+        "latest_state_only_pages": {
+          "run_id": 46633793131,
+          "head": "8453c9da93a2c867a57eceedc3bb3d4ac40a7d54",
+          "success": true
+        },
+        "public_proof": {
+          "run_id": 46633148901,
+          "success": true,
+          "artifact_id": 15480806412,
+          "sha256": "9f14c41b210d24f42e3b3c222cdc49c33652ef66d147b2571b2282f9c461ac1b",
+          "current_github_metadata_digest_compared": true,
+          "verification_json_read_from_archive": true,
+          "head": "9f2a0aba878b48bea7499de5733b2a0acc48692d",
+          "verified_new_projects": [
+            "akmu-guest-santas-corps-architecture-2026",
+            "kidman-carol-cinema-terrain-apparitions-2026",
+            "exo-kase-waking-city-profondeur-duo-2026"
+          ],
+          "verified_editorial_interest": [
+            {
+              "project_id": "akmu-guest-santas-corps-architecture-2026",
+              "text": "Un costume répété peut composer un lieu, puis changer sa lecture lorsque les corps se réorganisent."
+            },
+            {
+              "project_id": "kidman-carol-cinema-terrain-apparitions-2026",
+              "text": "Un lieu fait pour regarder peut devenir une machine à faire apparaître."
+            },
+            {
+              "project_id": "exo-kase-waking-city-profondeur-duo-2026",
+              "text": "La profondeur transforme la foule en relations de places, au lieu de laisser tous les corps se concurrencer."
+            }
+          ],
+          "exact": true
+        },
+        "proof_exact": true,
+        "regular_wave_count_before": 31,
+        "regular_wave_count_after": 31,
+        "regular_wave_count_unchanged": true,
+        "publications_by_this_alert": 0,
+        "workflow_dispatches_by_this_alert": 0,
+        "credential_access_by_this_alert": false,
+        "required_user_action": false,
+        "next_action": "Aucune republication ; prochaine vague éditoriale prévue à 16 h. Validation de reprise déjà annoncée inchangée, rattrapages historiques séparés."
       }
     }
   },
@@ -6987,7 +7077,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-01T11:10:02.221Z",
+  "updated_at": "2026-12-01T11:33:35.479Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
