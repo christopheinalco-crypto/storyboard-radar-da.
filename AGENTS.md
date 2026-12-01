@@ -340,3 +340,7 @@ Si le connecteur ne permet pas workflow_dispatch et que l'extraction d'un identi
 ## Validation d’une reprise modifiée
 
 Après une modification du mécanisme de reprise, suivre une nouvelle série de trois vagues conformes et au moins neuf projets uniques avec preuve publique exacte. Le repli local installé le 30 novembre est suivi dans local_collection_recovery.validation du registre : les vagues de 16 h et 20 h sont vérifiées (six identités). La suivante doit fournir la troisième preuve ; ne pas confondre cette série avec la validation initiale historique ni avec un créneau manquant.
+
+## Preuve de validation de la reprise — 1er décembre 2026
+
+La série commencée après le repli local du 30 novembre a atteint trois vagues et neuf nouvelles identités : 30 novembre 16 h et 20 h, puis 1er décembre 6 h. Le dernier commit éditorial est 3714d3918fe95fb8dad19a0d921b97b400c2fd2a ; contrôle exact 46609157413, artefact 15466199041. Les trois verification.json ont été relus et les trois archives comparées aux empreintes GitHub. La cadence régulière continue. Le créneau du 1er décembre 6 h a été déclenché à 9 h 31 Paris et livré en retard ; cette validation du parcours ne garantit pas la ponctualité des quatre horaires. Le midi du 30 novembre reste incomplet et hors décompte.
