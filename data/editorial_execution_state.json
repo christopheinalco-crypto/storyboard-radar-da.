@@ -7459,6 +7459,73 @@
         "required_user_action": false,
         "next_action": "Aucune republication ; prochaine vague éditoriale prévue à 20 h. Validation de reprise déjà annoncée inchangée, rattrapages historiques séparés."
       }
+    },
+    "2026-12-01-20h": {
+      "id": "2026-12-01-20h",
+      "status": "incomplete",
+      "stage": "awaiting_editorial_recovery",
+      "checked_at": "2026-12-01T19:44:15.246Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "last_followup": {
+        "checked_at": "2026-12-01T19:44:15.246Z",
+        "trigger_at": "2026-12-01T19:42:30.907Z",
+        "nominal_check_paris": "2026-12-01 20:30 Europe/Paris",
+        "slot": "2026-12-01-20h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "repository_verified": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "method": "github_get_repo"
+        },
+        "collection": {
+          "fresh": false,
+          "coherent": true,
+          "last_wave_id": "local-20261201T145931Z",
+          "ages_minutes": {
+            "coverage": 284.7,
+            "inspection": 284.5,
+            "brief": 284.3,
+            "rss": 284.3
+          },
+          "last_coverage_at": "2026-12-01T14:59:31.599733+00:00",
+          "last_inspections_at": "2026-12-01T14:59:47.026412+00:00",
+          "last_brief_at": "2026-12-01T14:59:57.176560+00:00",
+          "last_rss_at": "2026-12-01T14:59:57.292162+00:00",
+          "last_sources_attempted": 182,
+          "last_sources_opened": 162,
+          "last_rss_parsed": 42,
+          "freshness_check_exit": 1,
+          "active_remote_runs": [],
+          "collectors_restarted_by_this_alert": 0
+        },
+        "publication_announced": false,
+        "publication_commit": null,
+        "exact_added_projects": [],
+        "editorial_files_unchanged_since_last_16h_publication": true,
+        "last_editorial_commit": "ce2444fd51322bb4097f30457bbd5c7412569044",
+        "latest_state_only_pages": {
+          "run_id": 46679530818,
+          "head": "d63ad589138603492046ef9870f05ae3c50c5a71",
+          "success": true,
+          "counts_as_20h_publication": false
+        },
+        "public_proof": {
+          "required_if_publication_announced": true,
+          "available_for_this_slot": false,
+          "previous_16h_proof_not_reused_for_20h": true
+        },
+        "regular_wave_count_before": 32,
+        "regular_wave_count_after": 32,
+        "regular_wave_count_unchanged": true,
+        "publications_by_this_alert": 0,
+        "workflow_dispatches_by_this_alert": 0,
+        "credential_access_by_this_alert": false,
+        "required_user_action": false,
+        "next_action": "Reprendre le créneau du 1er décembre à 20 h au prochain passage éditorial : rafraîchir la collecte et le RSS, puis rechercher et vérifier les nouveaux sujets et leur rendu. Cette alerte ne lance ni collecte ni publication. Ne pas compter les fiches de 16 h une seconde fois."
+      },
+      "notes": "À 20 h 42 Paris, aucun registre ni commit éditorial du créneau de 20 h trouvé ; rapports de 16 h périmés et aucun traitement GitHub actif. État récupérable à reprendre par la veille éditoriale. Ce constat ne signifie pas une décision éditoriale de publier zéro sujet et ne clôture pas la vague."
     }
   },
   "next_wave_preparation": {
@@ -7471,7 +7538,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-01T15:28:36.176Z",
+  "updated_at": "2026-12-01T19:44:15.246Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -7711,18 +7778,19 @@
       "notes": "Neuf nouveaux projets visibles sur trois créneaux, mais midi n’est pas publié. Le passage de 16 h a été exécuté avec retard ; aucun engagement de ponctualité parfaite ni quatre sur quatre annoncé."
     },
     "2026-12-01": {
-      "checked_at": "2026-12-01T15:14:44.169Z",
+      "checked_at": "2026-12-01T19:44:15.246Z",
       "verified_slots": [
         "2026-12-01-06h",
         "2026-12-01-12h",
         "2026-12-01-16h"
       ],
       "verified_new_projects": 9,
-      "upcoming_slots": [
-        "2026-12-01-20h"
-      ],
+      "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
-      "notes": "6 h livré avec retard après déclenchement de 9 h 31. Midi contrôlé à 12 h 08 Paris, 16 h contrôlé à 16 h 12 Paris. Le créneau de 20 h reste à traiter ; les retards et rattrapages historiques ne sont pas effacés."
+      "notes": "Trois créneaux vérifiés (6 h avec retard, 12 h, 16 h), neuf nouvelles fiches. Le créneau de 20 h est échu et à reprendre ; aucune publication ni preuve de 16 h ne lui est attribuée.",
+      "incomplete_slots": [
+        "2026-12-01-20h"
+      ]
     }
   }
 }
