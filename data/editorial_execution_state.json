@@ -7366,6 +7366,98 @@
         "artifact_digest_verified": true,
         "result": "Trois cartes et images authentiques vues, décryptages ouverts et surlignages présents. Intérêts DA effectivement issus de chaque analyse, comparés par Chromium. Couvertures du salon de groupe, du grand tigre et du geste de Kabbel vérifiées.",
         "capture_limit": "Bandeau fixe présent sur une bande des captures longues ; limite de capture déjà connue, texte intégral contrôlé dans le DOM."
+      },
+      "last_followup": {
+        "checked_at": "2026-12-01T15:28:36.176Z",
+        "trigger_at": "2026-12-01T15:27:12.421Z",
+        "nominal_check_paris": "2026-12-01 16:30 Europe/Paris",
+        "slot": "2026-12-01-16h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "early_trigger": true,
+        "early_trigger_note": "Contrôle déclenché à 16 h 27 Paris, sur la vague de 16 h déjà achevée ; aucune publication ni collecte relancée.",
+        "repository_verified": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "method": "github_get_repo"
+        },
+        "collection": {
+          "execution": "local",
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "local-20261201T145931Z",
+          "sources_attempted": 182,
+          "sources_opened": 162,
+          "inspections_opened": 160,
+          "rss_parsed": 42,
+          "ages_minutes": {
+            "coverage": 29.1,
+            "inspection": 28.8,
+            "brief": 28.7,
+            "rss": 28.6
+          },
+          "collectors_restarted_by_this_alert": 0
+        },
+        "publication_announced": true,
+        "publication_commit": "ce2444fd51322bb4097f30457bbd5c7412569044",
+        "commit_files": [
+          "data/analyses.json",
+          "data/feed.json",
+          "data/published-projects.json"
+        ],
+        "exact_added_projects": [
+          "withus-christmas-recipe-salon-gestes-communs-2026",
+          "jungle-book-national-marionnettes-contact-echelle-2026",
+          "kabbel-you-dont-matter-ombre-corps-projection-2026"
+        ],
+        "editorial_files_unchanged_since_publication": true,
+        "pages": {
+          "run_id": 46676170838,
+          "head": "ce2444fd51322bb4097f30457bbd5c7412569044",
+          "success": true
+        },
+        "latest_state_only_pages": {
+          "run_id": 46676765420,
+          "head": "7b581fef142bfbf0a370f3a4e1b6e7cec2c3717b",
+          "success": true
+        },
+        "public_proof": {
+          "run_id": 46676176601,
+          "success": true,
+          "artifact_id": 15502208789,
+          "sha256": "81f5ef072a58ab86ac2951b49517ed3528eff339d3b86c8551ff6dc5ae9185fb",
+          "current_github_metadata_digest_compared": true,
+          "verification_json_read_from_archive": true,
+          "head": "ce2444fd51322bb4097f30457bbd5c7412569044",
+          "verified_new_projects": [
+            "withus-christmas-recipe-salon-gestes-communs-2026",
+            "jungle-book-national-marionnettes-contact-echelle-2026",
+            "kabbel-you-dont-matter-ombre-corps-projection-2026"
+          ],
+          "verified_editorial_interest": [
+            {
+              "project_id": "withus-christmas-recipe-salon-gestes-communs-2026",
+              "text": "Les accessoires donnent une action commune aux interprètes et font du décor un lieu habité."
+            },
+            {
+              "project_id": "jungle-book-national-marionnettes-contact-echelle-2026",
+              "text": "L’échelle devient dramatique quand le grand volume conserve un point de contact lisible avec l’acteur."
+            },
+            {
+              "project_id": "kabbel-you-dont-matter-ombre-corps-projection-2026",
+              "text": "Le corps rend le message concret quand l’image projetée modifie ce que l’on voit de lui."
+            }
+          ],
+          "exact": true
+        },
+        "proof_exact": true,
+        "regular_wave_count_before": 32,
+        "regular_wave_count_after": 32,
+        "regular_wave_count_unchanged": true,
+        "publications_by_this_alert": 0,
+        "workflow_dispatches_by_this_alert": 0,
+        "credential_access_by_this_alert": false,
+        "required_user_action": false,
+        "next_action": "Aucune republication ; prochaine vague éditoriale prévue à 20 h. Validation de reprise déjà annoncée inchangée, rattrapages historiques séparés."
       }
     }
   },
@@ -7379,7 +7471,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-01T15:14:44.169Z",
+  "updated_at": "2026-12-01T15:28:36.176Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
