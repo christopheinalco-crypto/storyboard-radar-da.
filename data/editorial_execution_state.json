@@ -2256,6 +2256,45 @@
             "text": "La profondeur transforme la foule en relations de places, au lieu de laisser tous les corps se concurrencer."
           }
         ]
+      },
+      {
+        "id": "2026-12-01-16h",
+        "slot": "2026-12-01-16h",
+        "status": "public_verified",
+        "projects": [
+          "withus-christmas-recipe-salon-gestes-communs-2026",
+          "jungle-book-national-marionnettes-contact-echelle-2026",
+          "kabbel-you-dont-matter-ombre-corps-projection-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ce2444fd51322bb4097f30457bbd5c7412569044",
+        "trigger": "scheduled_editorial",
+        "feed_count": 194,
+        "verified_at": "2026-12-01T15:12:53.226Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46676170838",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46676176601",
+        "artifact_id": 15502208789,
+        "artifact_sha256": "81f5ef072a58ab86ac2951b49517ed3528eff339d3b86c8551ff6dc5ae9185fb",
+        "proof_head": "ce2444fd51322bb4097f30457bbd5c7412569044",
+        "verified_new_projects": [
+          "withus-christmas-recipe-salon-gestes-communs-2026",
+          "jungle-book-national-marionnettes-contact-echelle-2026",
+          "kabbel-you-dont-matter-ombre-corps-projection-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "withus-christmas-recipe-salon-gestes-communs-2026",
+            "text": "Les accessoires donnent une action commune aux interprètes et font du décor un lieu habité."
+          },
+          {
+            "project_id": "jungle-book-national-marionnettes-contact-echelle-2026",
+            "text": "L’échelle devient dramatique quand le grand volume conserve un point de contact lisible avec l’acteur."
+          },
+          {
+            "project_id": "kabbel-you-dont-matter-ombre-corps-projection-2026",
+            "text": "Le corps rend le message concret quand l’image projetée modifie ce que l’on voit de lui."
+          }
+        ]
       }
     ]
   },
@@ -7065,6 +7104,269 @@
         "required_user_action": false,
         "next_action": "Aucune republication ; prochaine vague éditoriale prévue à 16 h. Validation de reprise déjà annoncée inchangée, rattrapages historiques séparés."
       }
+    },
+    "2026-12-01-16h": {
+      "id": "2026-12-01-16h",
+      "status": "complete",
+      "stage": "public_verified",
+      "checked_at": "2026-12-01T15:14:44.169Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "collection": {
+        "wave_id": "local-20261201T145931Z",
+        "coverage_checked_at": "2026-12-01T14:59:31.599733+00:00",
+        "inspection_updated_at": "2026-12-01T14:59:47.026412+00:00",
+        "brief_prepared_at": "2026-12-01T14:59:57.176560+00:00",
+        "rss_collected_at": "2026-12-01T14:59:57.292162+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "inspections_attempted": 160,
+        "inspections_opened": 160,
+        "rss_parsed": 42,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "642e00dee02b3c7575e98d4de7aaf4491dbb018b",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "reason": "Quatre groupes de rapports périmés avant 16 h, aucune exécution distante active. Repli local public exécuté sans accéder aux identifiants précédemment refusés."
+      },
+      "publication": {
+        "id": "2026-12-01-16h",
+        "slot": "2026-12-01-16h",
+        "status": "public_verified",
+        "projects": [
+          "withus-christmas-recipe-salon-gestes-communs-2026",
+          "jungle-book-national-marionnettes-contact-echelle-2026",
+          "kabbel-you-dont-matter-ombre-corps-projection-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ce2444fd51322bb4097f30457bbd5c7412569044",
+        "trigger": "scheduled_editorial",
+        "feed_count": 194,
+        "verified_at": "2026-12-01T15:12:53.226Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46676170838",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46676176601",
+        "artifact_id": 15502208789,
+        "artifact_sha256": "81f5ef072a58ab86ac2951b49517ed3528eff339d3b86c8551ff6dc5ae9185fb",
+        "proof_head": "ce2444fd51322bb4097f30457bbd5c7412569044",
+        "verified_new_projects": [
+          "withus-christmas-recipe-salon-gestes-communs-2026",
+          "jungle-book-national-marionnettes-contact-echelle-2026",
+          "kabbel-you-dont-matter-ombre-corps-projection-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "withus-christmas-recipe-salon-gestes-communs-2026",
+            "text": "Les accessoires donnent une action commune aux interprètes et font du décor un lieu habité."
+          },
+          {
+            "project_id": "jungle-book-national-marionnettes-contact-echelle-2026",
+            "text": "L’échelle devient dramatique quand le grand volume conserve un point de contact lisible avec l’acteur."
+          },
+          {
+            "project_id": "kabbel-you-dont-matter-ombre-corps-projection-2026",
+            "text": "Le corps rend le message concret quand l’image projetée modifie ce que l’on voit de lui."
+          }
+        ]
+      },
+      "timing": {
+        "trigger_at": "2026-12-01T14:58:41.922Z",
+        "slot_paris": "2026-12-01 16:00 Europe/Paris",
+        "early_preparation": true,
+        "publication_prepared_at": "2026-12-01T15:11:23.568Z",
+        "publication_before_slot": false,
+        "note": "Préparation commencée à 15 h 58 Paris ; collecte et recherches poursuivies après 16 h. Commit éditorial poussé à 16 h 11, contrôle public en cours. Aucun créneau historique rebaptisé."
+      },
+      "research_audit": {
+        "checked_at": "2026-12-01T15:13:12.155Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 162,
+        "source_failures": 20,
+        "inspections_opened": 160,
+        "inspections_attempted": 160,
+        "rss_parsed": 42,
+        "rss_failures": 1,
+        "brief_candidates": 36,
+        "rss_candidates": 46,
+        "coverage_limit": "162 ouvertures automatisées sur 182 sources et 160 inspections de pages ; cela ne signifie pas 162 lectures éditoriales intégrales. Les 36 pistes du brief et 46 candidats RSS ont servi au tri ; les sources des projets retenus ont été ouvertes et relues individuellement.",
+        "accepted": [
+          {
+            "id": "withus-christmas-recipe-salon-gestes-communs-2026",
+            "url": "https://www.youtube.com/watch?v=kdQsPNkrIEI",
+            "score": 15,
+            "scores": {
+              "choice": 3,
+              "effect": 3,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "jungle-book-national-marionnettes-contact-echelle-2026",
+            "url": "https://www.nationaltheatre.org.uk/productions/the-jungle-book/",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "kabbel-you-dont-matter-ombre-corps-projection-2026",
+            "url": "https://www.youtube.com/watch?v=cIdNBgXEiqU",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          }
+        ],
+        "visual_review": "Christmas Recipe : onze planches L3 au pas de deux secondes toutes vues et vignette officielle. Kabbel : dix planches L3 au pas de deux secondes toutes vues et vignette officielle. Jungle Book : quatre photos distinctes examinées (tigre en large, tigre serré, éléphant, chat) ; vue large du tigre retenue, crédit Helen Maybanks. Pas de schéma ni d’image de substitution générée ; couvertures sobres. Aucune écoute ou animation continue inventée.",
+        "dates": "Christmas Recipe complet : 1er décembre 09:00:17 UTC. Kabbel complet : 30 novembre 08:51:35 UTC (horodatage corrigé avant écriture). Jungle Book : premières représentations le 13 novembre, nouvelles photos de production révélées le 30 novembre ; relation des animaux avec les acteurs dans l’espace complet du spectacle, pas création annoncée le 30. Source primaire PDF de novembre utilisée pour les crédits et l’intention, source de nouveauté distincte.",
+        "deduplication": "URL, identifiants vidéo et identités du flux, analyses et registre historique contrôlés par le générateur et les validateurs. Trois identités absentes du parent ; publications de 6 h et midi conservées.",
+        "theory": "Barnwell/Howard : accessoires en usage et relation de groupe pour Christmas Recipe. Howard : échelle et point de rencontre entre volume et acteur pour Jungle Book. Palmer/Auslander : contour du corps dans la projection et distinction des images de performance pour Kabbel. Références de la base existante, pas nouvelle lecture intégrale d’ouvrages prétendue.",
+        "opened_project_sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=kdQsPNkrIEI",
+            "opened_at": "2026-12-01T15:13:12.155Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.youtube.com/@WITHUS_ent",
+            "opened_at": "2026-12-01T15:13:12.155Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.genie.co.kr/magazine/subMain?ctid=1&mgz_seq=16580",
+            "locator": "Reportage de lancement ouvert : Apink (Chorong, Bomi, Namjoo, Hayoung), Whee In et HUI ; photos de tournage et présentation du projet de Noël. Page associée à la sortie du 1er décembre, distincte du teaser du 27 novembre.",
+            "opened_at": "2026-12-01T15:13:12.155Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.nationaltheatre.org.uk/productions/the-jungle-book/",
+            "opened_at": "2026-12-01T15:13:12.155Z",
+            "status": "inaccessible_403"
+          },
+          {
+            "url": "https://www.whatsonstage.com/news/national-theatre-releases-first-look-photos_1738641/",
+            "opened_at": "2026-12-01T15:13:12.155Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://images.nationaltheatre.org.uk/uploads/2026/11/Press-Release-First-Look-at-the-Junglees-of-The-Jungle-Book.pdf",
+            "locator": "Communiqué primaire lu : Indhu Rubasingham à la mise en scène ; Rajha Shakiry aux décors/costumes ; Lume (Nick Barnes et Finn Caldwell) aux marionnettes ; Oliver Fenwick à la lumière ; Ash J Woodward à la vidéo. Citation de la metteuse en scène sur les amis, la famille animale et les menaces autour de Mowgli. Premières représentations le 13 novembre, presse le 30.",
+            "opened_at": "2026-12-01T15:13:12.155Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.londonboxoffice.co.uk/news/post/the-jungle-book-national-theatre-production-photos",
+            "locator": "Annonce du 30 novembre ouverte, photographie du tigre face à Mowgli examinée, crédit Helen Maybanks.",
+            "opened_at": "2026-12-01T15:13:12.155Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://theartsdesk.com/theatre/jungle-book-national-theatre-review-bold-beautiful-and-dignified-reinvention-classic",
+            "locator": "Compte rendu de Rachel Halliburton du 1er décembre lu ; photographies de l’éléphant et du chat ouvertes directement et examinées. Analyse fondée sur ces images et la source primaire, pas sur une présence en salle revendiquée.",
+            "opened_at": "2026-12-01T15:13:12.155Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=cIdNBgXEiqU",
+            "opened_at": "2026-12-01T15:13:12.155Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.youtube.com/@kabbel",
+            "opened_at": "2026-12-01T15:13:12.155Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.verdammnis.com/news/kabbel-nous-rappelle-notre-extinction-imminente-dans-son-nouveau-clip",
+            "locator": "Article de Pierre Sopor du 1er décembre ouvert et lu : Gregory Hoepffner présente le clip comme une protestation contre les acteurs dominants de l’IA. Intention artistique attribuée ; chiffres et citations polémiques non validés ni reproduits.",
+            "opened_at": "2026-12-01T15:13:12.155Z",
+            "status": "opened_200"
+          }
+        ],
+        "other_candidates": [
+          {
+            "project": "Florence Road — Wish Upon You (RAK version)",
+            "url": "https://www.promonews.tv/videos/2026/12/01/florence-road-wish-upon-you-rak-version-harv-frost/97170",
+            "decision": "Nouvel article du 1er décembre lu, film primaire du 25 novembre : pas de nouvelle révélation DA substantielle dans le texte. Hors fenêtre, non retenu. Planches téléchargées, visionnage intégral non revendiqué."
+          },
+          {
+            "project": "Apashe — Pursuit",
+            "decision": "Article du 30 sur film du 13 novembre ; pas de nouveauté DA substantielle établie, écarté."
+          },
+          {
+            "project": "Mary Poppins — Step in Time",
+            "url": "https://www.broadwayworld.com/article/Video-Step-in-Time-from-MARY-POPPINS-at-Paper-Mill-Playhouse-20261130",
+            "decision": "Article du 30 ouvert et lu ; même production Paper Mill déjà publiée. Nouveau morceau ne crée pas une nouvelle identité, non republié."
+          },
+          {
+            "project": "Rockettes — Ring",
+            "decision": "Sources primaires de découverte dans les résultats datées d’octobre/début novembre ; aucun nouvel éclairage DA de moins de 72 h établi. Départ d’une chorégraphe n’est pas un projet de spectacle nouveau."
+          },
+          {
+            "project": "Savanah et Marie-Flore — Hypnotisée",
+            "url": "https://lecargo.org/clip-savanah-marie-flore-hypnotisee/",
+            "decision": "Article du 1er décembre lu, clip primaire daté du 19 novembre : avis musical récent sans révélation DA nouvelle. Non retenu."
+          },
+          {
+            "project": "YUQI — Stay",
+            "url": "https://www.youtube.com/watch?v=7EDdR40UCjA",
+            "decision": "Nouvelle vidéo du 30 novembre, cinq planches sur quinze examinées : compilation de prestations et costumes de concert. Dates des prestations et nouvelle information DA non établies, pas confondue avec un nouveau spectacle. Non retenue."
+          },
+          {
+            "project": "Lee Changsub et Solar — REC. FULL",
+            "url": "https://www.youtube.com/watch?v=zepuNHF_hjE",
+            "decision": "Film primaire du 1er décembre, description lue et deux planches examinées. Prise en studio : choix de DA insuffisamment spécifique dans les éléments vus ; retenue éditoriale refusée, visionnage complet non prétendu."
+          },
+          {
+            "project": "YongHoon — Always",
+            "url": "https://www.youtube.com/watch?v=lXVIbx3TZ-4",
+            "decision": "Film primaire du 30 novembre, deux planches examinées : extrait de film OST. Angle de DA propre au clip et preuves de fabrication insuffisants à ce stade ; non retenu."
+          },
+          {
+            "project": "Yoon Jong Shin — Sea Story",
+            "url": "https://www.youtube.com/watch?v=ze1VHUHMb3U",
+            "decision": "Description primaire du 30 lue : visuels produits par IA générative explicitement crédités. Quatre planches sur seize examinées ; pas d’analyse complète ni de décision de fabrication établie. Non retenu sans remplir artificiellement la vague."
+          },
+          {
+            "project": "Jack and the Beanstalk — Nottingham",
+            "decision": "Nouveau compte rendu du 30 novembre repéré, création du 28. Preuve visuelle/angle spécifique non complétés : piste en attente, pas publication de remplissage."
+          },
+          {
+            "project": "Autres résultats et rapports",
+            "decision": "Matériels, logiciels, postes, calendriers, statistiques et nominations exclus. Portfolios non datés ne rendent pas les projets récents. AKMU, EXO-KASE, Inter Alia, Ayla, Pokémon et Lowkey déjà publiés, exclus."
+          }
+        ],
+        "prepush_validation": {
+          "radar": "passed",
+          "publication": "passed",
+          "freshness": "passed",
+          "commit_scope": "Trois JSON éditoriaux seuls dans ce2444f ; six rapports dans 642e00d."
+        }
+      },
+      "notes": "Collecte locale fraîche puis trois publications en alternance et déploiement Pages réussi. verification.json du commit exact lu, archive comparée au SHA256 GitHub, trois captures inspectées. Vague de 16 h comptée une seule fois après contrôle à 16 h 12 Paris. Validation de reprise déjà annoncée inchangée ; rattrapages historiques séparés.",
+      "public_visual_review": {
+        "checked_at": "2026-12-01T15:14:44.169Z",
+        "screenshots_viewed": 3,
+        "run_id": 46676176601,
+        "verification_json_read": true,
+        "artifact_digest_verified": true,
+        "result": "Trois cartes et images authentiques vues, décryptages ouverts et surlignages présents. Intérêts DA effectivement issus de chaque analyse, comparés par Chromium. Couvertures du salon de groupe, du grand tigre et du geste de Kabbel vérifiées.",
+        "capture_limit": "Bandeau fixe présent sur une bande des captures longues ; limite de capture déjà connue, texte intégral contrôlé dans le DOM."
+      }
     }
   },
   "next_wave_preparation": {
@@ -7077,7 +7379,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-01T11:33:35.479Z",
+  "updated_at": "2026-12-01T15:14:44.169Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -7257,46 +7559,46 @@
       ],
       "verified_unique_count": 9,
       "proofs_rechecked_at": "2026-12-01T08:44:25.883Z",
-      "next_expected_slot": "2026-12-01-16h",
+      "next_expected_slot": "2026-12-01-20h",
       "scope": "Reprise du parcours collecte → publication → affichage public après ajout du repli sans identifiants. Cette validation ne vaut pas preuve de ponctualité parfaite des quatre créneaux ni résolution de chaque rattrapage historique.",
       "note": "Trois vagues conformes et neuf nouvelles identités uniques depuis le 30 novembre. Les trois verification.json exacts relus et archives comparées aux métadonnées GitHub. Veille régulière maintenue après cette validation."
     },
     "last_regular_wave": {
-      "id": "2026-12-01-12h",
-      "slot": "2026-12-01-12h",
+      "id": "2026-12-01-16h",
+      "slot": "2026-12-01-16h",
       "status": "public_verified",
       "projects": [
-        "akmu-guest-santas-corps-architecture-2026",
-        "kidman-carol-cinema-terrain-apparitions-2026",
-        "exo-kase-waking-city-profondeur-duo-2026"
+        "withus-christmas-recipe-salon-gestes-communs-2026",
+        "jungle-book-national-marionnettes-contact-echelle-2026",
+        "kabbel-you-dont-matter-ombre-corps-projection-2026"
       ],
       "count": 3,
-      "publication_commit": "9f2a0aba878b48bea7499de5733b2a0acc48692d",
+      "publication_commit": "ce2444fd51322bb4097f30457bbd5c7412569044",
       "trigger": "scheduled_editorial",
-      "feed_count": 191,
-      "verified_at": "2026-12-01T11:08:14.063Z",
-      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46633148546",
-      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46633148901",
-      "artifact_id": 15480806412,
-      "artifact_sha256": "9f14c41b210d24f42e3b3c222cdc49c33652ef66d147b2571b2282f9c461ac1b",
-      "proof_head": "9f2a0aba878b48bea7499de5733b2a0acc48692d",
+      "feed_count": 194,
+      "verified_at": "2026-12-01T15:12:53.226Z",
+      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46676170838",
+      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46676176601",
+      "artifact_id": 15502208789,
+      "artifact_sha256": "81f5ef072a58ab86ac2951b49517ed3528eff339d3b86c8551ff6dc5ae9185fb",
+      "proof_head": "ce2444fd51322bb4097f30457bbd5c7412569044",
       "verified_new_projects": [
-        "akmu-guest-santas-corps-architecture-2026",
-        "kidman-carol-cinema-terrain-apparitions-2026",
-        "exo-kase-waking-city-profondeur-duo-2026"
+        "withus-christmas-recipe-salon-gestes-communs-2026",
+        "jungle-book-national-marionnettes-contact-echelle-2026",
+        "kabbel-you-dont-matter-ombre-corps-projection-2026"
       ],
       "verified_editorial_interest": [
         {
-          "project_id": "akmu-guest-santas-corps-architecture-2026",
-          "text": "Un costume répété peut composer un lieu, puis changer sa lecture lorsque les corps se réorganisent."
+          "project_id": "withus-christmas-recipe-salon-gestes-communs-2026",
+          "text": "Les accessoires donnent une action commune aux interprètes et font du décor un lieu habité."
         },
         {
-          "project_id": "kidman-carol-cinema-terrain-apparitions-2026",
-          "text": "Un lieu fait pour regarder peut devenir une machine à faire apparaître."
+          "project_id": "jungle-book-national-marionnettes-contact-echelle-2026",
+          "text": "L’échelle devient dramatique quand le grand volume conserve un point de contact lisible avec l’acteur."
         },
         {
-          "project_id": "exo-kase-waking-city-profondeur-duo-2026",
-          "text": "La profondeur transforme la foule en relations de places, au lieu de laisser tous les corps se concurrencer."
+          "project_id": "kabbel-you-dont-matter-ombre-corps-projection-2026",
+          "text": "Le corps rend le message concret quand l’image projetée modifie ce que l’on voit de lui."
         }
       ]
     }
@@ -7317,18 +7619,18 @@
       "notes": "Neuf nouveaux projets visibles sur trois créneaux, mais midi n’est pas publié. Le passage de 16 h a été exécuté avec retard ; aucun engagement de ponctualité parfaite ni quatre sur quatre annoncé."
     },
     "2026-12-01": {
-      "checked_at": "2026-12-01T11:10:02.221Z",
+      "checked_at": "2026-12-01T15:14:44.169Z",
       "verified_slots": [
         "2026-12-01-06h",
-        "2026-12-01-12h"
+        "2026-12-01-12h",
+        "2026-12-01-16h"
       ],
-      "verified_new_projects": 6,
+      "verified_new_projects": 9,
       "upcoming_slots": [
-        "2026-12-01-16h",
         "2026-12-01-20h"
       ],
       "all_four_daily_slots_complete": false,
-      "notes": "6 h livré avec retard après déclenchement de 9 h 31. Midi préparé à 11 h 59, fiches préparées à 12 h 05 puis contrôle public à 12 h 08. Les créneaux de 16 h et 20 h restent à traiter."
+      "notes": "6 h livré avec retard après déclenchement de 9 h 31. Midi contrôlé à 12 h 08 Paris, 16 h contrôlé à 16 h 12 Paris. Le créneau de 20 h reste à traiter ; les retards et rattrapages historiques ne sont pas effacés."
     }
   }
 }
