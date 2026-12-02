@@ -2373,6 +2373,45 @@
             "text": "Garder le cadre stable permet de faire lire un changement de relation dans la seule disposition des corps."
           }
         ]
+      },
+      {
+        "id": "2026-12-02-16h",
+        "slot": "2026-12-02-16h",
+        "status": "public_verified",
+        "projects": [
+          "larc-soutennenshoku-costume-repere-mondes-2026",
+          "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+          "fcukers-lucky2-tokyo-surimpression-portraits-2026"
+        ],
+        "count": 3,
+        "publication_commit": "8b5904e8e61228f6e6666f6bc4d64c28dfcfd7d9",
+        "trigger": "scheduled_editorial_early_preparation",
+        "feed_count": 203,
+        "verified_at": "2026-12-02T15:04:14.058Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46909844119",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46909848402",
+        "artifact_id": 15620820424,
+        "artifact_sha256": "5d08bda113c750308f90b489e8b7b8dfdac0b4e91e5cf0314416dd2e12e47189",
+        "proof_head": "8b5904e8e61228f6e6666f6bc4d64c28dfcfd7d9",
+        "verified_new_projects": [
+          "larc-soutennenshoku-costume-repere-mondes-2026",
+          "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+          "fcukers-lucky2-tokyo-surimpression-portraits-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "larc-soutennenshoku-costume-repere-mondes-2026",
+            "text": "Un costume constant peut garder l’identité d’un personnage lorsque le film change les règles de son monde."
+          },
+          {
+            "project_id": "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+            "text": "Un dispositif commun peut donner le même statut visible à des lecteurs différents tout en gardant leurs visages singuliers."
+          },
+          {
+            "project_id": "fcukers-lucky2-tokyo-surimpression-portraits-2026",
+            "text": "Une surimpression reste lisible quand une silhouette stable permet de retrouver la figure dans la texture."
+          }
+        ]
       }
     ]
   },
@@ -8260,6 +8299,263 @@
         "required_user_action": false,
         "next_action": "Veille régulière de 16 h. Le créneau incomplet de 6 h reste séparé et à reprendre ; aucune identité de midi ne doit y être recomptée."
       }
+    },
+    "2026-12-02-16h": {
+      "id": "2026-12-02-16h",
+      "status": "complete",
+      "stage": "public_verified",
+      "checked_at": "2026-12-02T15:06:45.204Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "collection": {
+        "wave_id": "local-20261202T145621Z",
+        "coverage_checked_at": "2026-12-02T14:56:21.712236+00:00",
+        "inspection_updated_at": "2026-12-02T14:56:37.836748+00:00",
+        "brief_prepared_at": "2026-12-02T14:56:45.622812+00:00",
+        "rss_collected_at": "2026-12-02T14:56:45.725742+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "rss_parsed": 42,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "4a1fb76c6dd9eac1ddd9ef0252b21fb94a4d273e",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "reason": "Quatre rapports périmés avant 16 h, aucune exécution active ; repli public local validé. Pas d’extraction d’identifiants ni workflow dupliqué."
+      },
+      "publication": {
+        "id": "2026-12-02-16h",
+        "slot": "2026-12-02-16h",
+        "status": "public_verified",
+        "projects": [
+          "larc-soutennenshoku-costume-repere-mondes-2026",
+          "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+          "fcukers-lucky2-tokyo-surimpression-portraits-2026"
+        ],
+        "count": 3,
+        "publication_commit": "8b5904e8e61228f6e6666f6bc4d64c28dfcfd7d9",
+        "trigger": "scheduled_editorial_early_preparation",
+        "feed_count": 203,
+        "verified_at": "2026-12-02T15:04:14.058Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46909844119",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46909848402",
+        "artifact_id": 15620820424,
+        "artifact_sha256": "5d08bda113c750308f90b489e8b7b8dfdac0b4e91e5cf0314416dd2e12e47189",
+        "proof_head": "8b5904e8e61228f6e6666f6bc4d64c28dfcfd7d9",
+        "verified_new_projects": [
+          "larc-soutennenshoku-costume-repere-mondes-2026",
+          "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+          "fcukers-lucky2-tokyo-surimpression-portraits-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "larc-soutennenshoku-costume-repere-mondes-2026",
+            "text": "Un costume constant peut garder l’identité d’un personnage lorsque le film change les règles de son monde."
+          },
+          {
+            "project_id": "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+            "text": "Un dispositif commun peut donner le même statut visible à des lecteurs différents tout en gardant leurs visages singuliers."
+          },
+          {
+            "project_id": "fcukers-lucky2-tokyo-surimpression-portraits-2026",
+            "text": "Une surimpression reste lisible quand une silhouette stable permet de retrouver la figure dans la texture."
+          }
+        ]
+      },
+      "timing": {
+        "trigger_at": "2026-12-02T14:55:49.503Z",
+        "slot_paris": "2026-12-02 16:00 Europe/Paris",
+        "early_preparation": true,
+        "publication_prepared_at": "2026-12-02T15:02:57.877Z",
+        "publication_before_slot": false,
+        "note": "Préparation commencée à 15 h 55 Paris ; publication seulement après 16 h, garde horaire vérifié par le générateur."
+      },
+      "research_audit": {
+        "checked_at": "2026-12-02T15:04:05.656Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "rss_parsed": 42,
+        "brief_candidates": 33,
+        "rss_candidates": 61,
+        "coverage_limit": "Ouvertures automatisées du catalogue, pas lectures intégrales de 182 sites. Brief de 33 pistes et RSS de 61 candidats triés ; recherche extérieure de clips et spectacles des dernières 24 heures élargie à 72 heures.",
+        "accepted": [
+          {
+            "id": "larc-soutennenshoku-costume-repere-mondes-2026",
+            "url": "https://www.youtube.com/watch?v=ROJrygbi2C8",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 3,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+            "url": "https://www.youngvic.org/whats-on/the-pelicot-trial/",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "fcukers-lucky2-tokyo-surimpression-portraits-2026",
+            "url": "https://www.youtube.com/watch?v=ahXzxENdP2c",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 3,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          }
+        ],
+        "visual_review": "L’Arc-en-Ciel : quatorze planches L3 et vignette officielle toutes inspectées. Fcukers : onze planches L3 et vignette officielle toutes inspectées. Pelicot : six photos du dispositif vues (1, 6, 9, 20, 24, 28), sur une galerie de 33 ; pas visionnage complet de la captation. Couvertures sobres réelles, pas de schéma ni image générée de substitution.",
+        "dates": "L’Arc-en-Ciel : nouveau clip du 2 décembre à 11:00:07 UTC. Fcukers : nouveau clip du 1er décembre à 17:00:19 UTC, album à paraître le 18 décembre. The Pelicot Trial : première britannique le 30 novembre et nouvelle galerie le 1er décembre, première mondiale de juin 2025 explicitement distinguée.",
+        "theory": "Landis / Block : costume repère au milieu des changements d’univers. Howard / Auslander : acte de lecture visible et visage agrandi. Block : silhouette stable et surimpression urbaine. Base existante, pas nouvelle lecture intégrale revendiquée.",
+        "opened_project_sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=ROJrygbi2C8",
+            "opened_at": "2026-12-02T15:04:05.656Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://larc-en-ciel.com/s/n137en/news/detail/11471?ima=0557",
+            "opened_at": "2026-12-02T15:04:05.656Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://vif-music.com/2026/12/02/larc-en-ciel-95/",
+            "locator": "Présentation de sortie du 2 décembre ouverte et lue : portraits, collage et graphisme relient la couleur aux émotions et aux individualités. Pas de nouveau spectacle Summer Sonic inféré de la sortie du clip.",
+            "opened_at": "2026-12-02T15:04:05.656Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.youngvic.org/whats-on/the-pelicot-trial/",
+            "opened_at": "2026-12-02T15:04:05.656Z",
+            "status": "reader_opened_terminal_403"
+          },
+          {
+            "url": "https://www.broadwayworld.com/westend/article/Photos-Kate-Winslet-Brian-Cox-and-More-in-THE-PELICOT-TRIAL-20261201",
+            "opened_at": "2026-12-02T15:04:05.656Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=ahXzxENdP2c",
+            "opened_at": "2026-12-02T15:04:05.656Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.ninjatune.net/release/fcukers/o-2",
+            "opened_at": "2026-12-02T15:04:05.656Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://femmusic.com/2026/12/01/fcukers-ft-uffie-cassius-lucky2/",
+            "locator": "Article du 1er décembre ouvert et lu, vidéo officielle intégrée ; tournage du nouveau film à Tokyo, collaboration Uffie / Cassius. Données de promotion et chiffres d’audience écartés de l’analyse.",
+            "opened_at": "2026-12-02T15:04:05.656Z",
+            "status": "opened_200"
+          }
+        ],
+        "other_candidates": [
+          {
+            "project": "ONE OK ROCK — Fever",
+            "url": "https://www.youtube.com/watch?v=LppbWNVq2JU",
+            "decision": "Vidéo officielle, crédits complets et date du 1er décembre vérifiés. Trois planches clés vues sur quinze : route désertique et performance de groupe au coucher du soleil. Non retenu pour cette vague sans analyse complète ; ne pas le rebaptiser concert public pour remplir une catégorie."
+          },
+          {
+            "project": "Skittles — Pond",
+            "url": "https://www.youtube.com/watch?v=vgMmdjO4A2k",
+            "decision": "Checkpoint du matin relu, dix planches et couverture inspectées antérieurement. Reste à finaliser ; pas réattribué à 16 h ni compté comme publié."
+          },
+          {
+            "project": "Inter Alia, The Dead, A Kidman Carol, Wanted, NiziU, igloobay",
+            "decision": "Projets déjà publiés dans le flux, même si de nouvelles URLs ou photos apparaissent. Aucun doublon."
+          },
+          {
+            "project": "Lear, A Christmas Carol PAC, Spuck, Sombr, Ed Sheeran, ECHO",
+            "decision": "Relectures des pistes précédentes : photos anciennes, entretien ancien, texte de conception inaccessible ou projet déjà publié. Pas de nouvelle fiche depuis une date d’ouverture seule."
+          },
+          {
+            "project": "Fcukers — autres articles",
+            "decision": "Ninja Tune et FEMMUSIC lus ; reprises du communiqué repérées par recherche, pas comptées comme sources indépendantes supplémentaires."
+          },
+          {
+            "project": "Autres résultats",
+            "decision": "Produits de lumière, recrutement, gross recettes, casting, après-fêtes, livres de saison et dates de concerts seuls écartés. Raveleijn : pas encore de nouvelle captation primaire complète du show consignée."
+          }
+        ],
+        "historical_recovery": {
+          "reviewed_at": "2026-12-02T15:04:05.656Z",
+          "incomplete_slots_before": [
+            "2026-11-18-06h",
+            "2026-11-18-12h",
+            "2026-11-18-20h",
+            "2026-11-19-12h",
+            "2026-11-19-16h",
+            "2026-11-21-12h",
+            "2026-11-22-12h",
+            "2026-11-23-12h",
+            "2026-11-24-20h",
+            "2026-11-25-20h",
+            "2026-11-26-20h",
+            "2026-11-29-20h",
+            "2026-11-30-12h",
+            "2026-12-02-06h"
+          ],
+          "focused_slots": [
+            "2026-12-02-06h",
+            "2026-11-30-12h",
+            "2026-11-29-20h"
+          ],
+          "result": "Registre des pistes du matin relu ; Pond en attente et igloobay déjà compté exclusivement à midi. Les projets des anciens créneaux ne deviennent pas frais par une nouvelle collecte ; pas de réattribution des trois publications de 16 h."
+        },
+        "prepush_validation": {
+          "radar": "passed",
+          "publication": "passed",
+          "freshness": "passed",
+          "commit_scope": "Trois JSON éditoriaux seuls dans 8b5904e ; six rapports dans 4a1fb76."
+        }
+      },
+      "notes": "Trois nouvelles fiches de 16 h contrôlées publiquement à 16 h 04 Paris : commit exact, Pages réussi, archive Chromium comparée au SHA256 GitHub, verification.json relu et trois captures inspectées. Une seule vague comptée. Précision ultérieure d’un repère temporel de preuve sans nouvelle publication ni changement visible.",
+      "public_visual_review": {
+        "checked_at": "2026-12-02T15:06:45.204Z",
+        "screenshots_viewed": 3,
+        "run_id": 46909848402,
+        "verification_json_read": true,
+        "artifact_digest_verified": true,
+        "result": "Trois nouvelles cartes et images réelles chargées ; trois décryptages ouverts et surlignages présents. Intérêts DA comparés aux analyses par Chromium. Portrait de L’Arc-en-Ciel, pupitre et écran de The Pelicot Trial, superposition urbaine de Fcukers visibles.",
+        "capture_limit": "Le bandeau fixe couvre une bande des captures longues ; les textes et boutons complets sont contrôlés dans le DOM. Les vignettes officielles des clips restent agrandies et recadrées dans les cartes. Le contrôle valide chargement et parcours, sans promettre une reproduction intégrale des images sources."
+      },
+      "editorial_metadata_correction": {
+        "commit": "dd7b33a518f9ca583ec256db9bf180f7d5511624",
+        "project_id": "larc-soutennenshoku-costume-repere-mondes-2026",
+        "scope": "Repère temporel de la veste fuchsia corrigé de 1:56–2:04 vers 2:04–2:10 pour correspondre exactement aux cellules déjà identifiées. Trois occurrences dans les preuves ; aucun texte affiché, visuel, score, identité ou horodatage de publication modifié.",
+        "new_publications": 0,
+        "followup": {
+          "checked_at": "2026-12-02T15:08:08.885Z",
+          "pages_run": 46910463098,
+          "public_render_run": 46910465943,
+          "conclusion": "success",
+          "counts_as_new_wave": false,
+          "note": "Contrôle complémentaire sans nouvelle identité. La preuve de la vague demeure celle du commit éditorial 8b5904e et ses trois identifiants exacts."
+        }
+      }
     }
   },
   "next_wave_preparation": {
@@ -8272,7 +8568,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-02T11:30:51.282Z",
+  "updated_at": "2026-12-02T15:06:45.204Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -8452,46 +8748,46 @@
       ],
       "verified_unique_count": 9,
       "proofs_rechecked_at": "2026-12-01T08:44:25.883Z",
-      "next_expected_slot": "2026-12-02-16h",
+      "next_expected_slot": "2026-12-02-20h",
       "scope": "Reprise du parcours collecte → publication → affichage public après ajout du repli sans identifiants. Cette validation ne vaut pas preuve de ponctualité parfaite des quatre créneaux ni résolution de chaque rattrapage historique.",
       "note": "Trois vagues conformes et neuf nouvelles identités uniques depuis le 30 novembre. Les trois verification.json exacts relus et archives comparées aux métadonnées GitHub. Veille régulière maintenue après cette validation."
     },
     "last_regular_wave": {
-      "id": "2026-12-02-12h",
-      "slot": "2026-12-02-12h",
+      "id": "2026-12-02-16h",
+      "slot": "2026-12-02-16h",
       "status": "public_verified",
       "projects": [
-        "niziu-jolly-jolly-ville-cinema-reunion-2026",
-        "christmas-story-bristol-lampe-objet-dramatique-2026",
-        "igloobay-love-climate-bureau-distance-mains-2026"
+        "larc-soutennenshoku-costume-repere-mondes-2026",
+        "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+        "fcukers-lucky2-tokyo-surimpression-portraits-2026"
       ],
       "count": 3,
-      "publication_commit": "e0c3d523d8f833511e5b8fe1886f6d57a9e5ce94",
-      "trigger": "scheduled_editorial",
-      "feed_count": 200,
-      "verified_at": "2026-12-02T11:12:04.272Z",
-      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46868616346",
-      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46868620289",
-      "artifact_id": 15596812676,
-      "artifact_sha256": "11a8dd1860879ae9fa8abb817583655b0ced8f9e5e6ad1ea80aca842a4bf6f45",
-      "proof_head": "e0c3d523d8f833511e5b8fe1886f6d57a9e5ce94",
+      "publication_commit": "8b5904e8e61228f6e6666f6bc4d64c28dfcfd7d9",
+      "trigger": "scheduled_editorial_early_preparation",
+      "feed_count": 203,
+      "verified_at": "2026-12-02T15:04:14.058Z",
+      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46909844119",
+      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46909848402",
+      "artifact_id": 15620820424,
+      "artifact_sha256": "5d08bda113c750308f90b489e8b7b8dfdac0b4e91e5cf0314416dd2e12e47189",
+      "proof_head": "8b5904e8e61228f6e6666f6bc4d64c28dfcfd7d9",
       "verified_new_projects": [
-        "niziu-jolly-jolly-ville-cinema-reunion-2026",
-        "christmas-story-bristol-lampe-objet-dramatique-2026",
-        "igloobay-love-climate-bureau-distance-mains-2026"
+        "larc-soutennenshoku-costume-repere-mondes-2026",
+        "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+        "fcukers-lucky2-tokyo-surimpression-portraits-2026"
       ],
       "verified_editorial_interest": [
         {
-          "project_id": "niziu-jolly-jolly-ville-cinema-reunion-2026",
-          "text": "La position des corps peut faire passer une fête du spectacle partagé à la rencontre."
+          "project_id": "larc-soutennenshoku-costume-repere-mondes-2026",
+          "text": "Un costume constant peut garder l’identité d’un personnage lorsque le film change les règles de son monde."
         },
         {
-          "project_id": "christmas-story-bristol-lampe-objet-dramatique-2026",
-          "text": "Un accessoire devient dramatique quand son état et sa place changent les relations autour de lui."
+          "project_id": "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+          "text": "Un dispositif commun peut donner le même statut visible à des lecteurs différents tout en gardant leurs visages singuliers."
         },
         {
-          "project_id": "igloobay-love-climate-bureau-distance-mains-2026",
-          "text": "Garder le cadre stable permet de faire lire un changement de relation dans la seule disposition des corps."
+          "project_id": "fcukers-lucky2-tokyo-surimpression-portraits-2026",
+          "text": "Une surimpression reste lisible quand une silhouette stable permet de retrouver la figure dans la texture."
         }
       ]
     }
@@ -8527,21 +8823,21 @@
       "notes": "Quatre créneaux traités et douze nouvelles identités uniques vérifiées. 6 h livré à 9 h 42 après déclenchement à 9 h 31 ; 20 h livré à 21 h 00 après déclenchement à 20 h 44. Cette complétude éditoriale ne garantit pas la ponctualité du scheduler. Rattrapages historiques séparés."
     },
     "2026-12-02": {
-      "checked_at": "2026-12-02T11:14:22.029Z",
+      "checked_at": "2026-12-02T15:06:45.204Z",
       "verified_slots": [
-        "2026-12-02-12h"
+        "2026-12-02-12h",
+        "2026-12-02-16h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 6,
       "incomplete_slots": [
         "2026-12-02-06h"
       ],
       "upcoming_slots": [
-        "2026-12-02-16h",
         "2026-12-02-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "notes": "Midi publié et contrôlé à 12 h 12 Paris. La recherche du matin n’a pas constitué une vague conforme ; son créneau reste en reprise. Aucune ancienne fiche ni mise à jour de l’Atelier comptée."
+      "notes": "Midi et 16 h vérifiés, six nouvelles identités uniques. 16 h préparé dès 15 h 55, publié après l’heure et contrôlé à 16 h 04. Matin toujours incomplet, aucune réattribution des fiches de midi ou de 16 h."
     }
   }
 }
