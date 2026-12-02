@@ -8304,7 +8304,7 @@
       "id": "2026-12-02-16h",
       "status": "complete",
       "stage": "public_verified",
-      "checked_at": "2026-12-02T15:06:45.204Z",
+      "checked_at": "2026-12-02T15:28:01.171Z",
       "published_count": 3,
       "public_render_verified": true,
       "resume_required": false,
@@ -8555,6 +8555,78 @@
           "counts_as_new_wave": false,
           "note": "Contrôle complémentaire sans nouvelle identité. La preuve de la vague demeure celle du commit éditorial 8b5904e et ses trois identifiants exacts."
         }
+      },
+      "last_followup": {
+        "checked_at": "2026-12-02T15:28:01.171Z",
+        "trigger_at": "2026-12-02T15:26:49.537Z",
+        "nominal_check_paris": "2026-12-02 16:30 Europe/Paris",
+        "trigger_early": true,
+        "slot": "2026-12-02-16h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "repository_verified": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "method": "github_get_repo"
+        },
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "last_wave_id": "local-20261202T145621Z",
+          "ages_minutes": {
+            "coverage": 31.7,
+            "inspection": 31.4,
+            "brief": 31.3,
+            "rss": 31.3
+          },
+          "last_sources_attempted": 182,
+          "last_sources_opened": 163,
+          "last_rss_parsed": 42,
+          "freshness_check_exit": 0,
+          "collectors_restarted_by_this_alert": 0
+        },
+        "publication_announced": true,
+        "publication_commit": "8b5904e8e61228f6e6666f6bc4d64c28dfcfd7d9",
+        "exact_added_projects": [
+          "larc-soutennenshoku-costume-repere-mondes-2026",
+          "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+          "fcukers-lucky2-tokyo-surimpression-portraits-2026"
+        ],
+        "commit_scope": "Exactement les trois JSON éditoriaux",
+        "feed_and_identities_unchanged_since_publication": true,
+        "only_metadata_correction_since_publication_verified": true,
+        "metadata_correction_commit": "dd7b33a518f9ca583ec256db9bf180f7d5511624",
+        "pages": {
+          "run_id": 46909844119,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "8b5904e8e61228f6e6666f6bc4d64c28dfcfd7d9"
+        },
+        "public_proof": {
+          "run_id": 46909848402,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "8b5904e8e61228f6e6666f6bc4d64c28dfcfd7d9",
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 15620820424,
+          "artifact_sha256": "5d08bda113c750308f90b489e8b7b8dfdac0b4e91e5cf0314416dd2e12e47189",
+          "archive_digest_matches_github": true,
+          "exact_verified_new_projects": [
+            "larc-soutennenshoku-costume-repere-mondes-2026",
+            "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
+            "fcukers-lucky2-tokyo-surimpression-portraits-2026"
+          ],
+          "cards_and_editorial_interest_match": true,
+          "generic_render_not_counted": true,
+          "metadata_correction_followup_is_not_new_wave": true
+        },
+        "regular_wave_count_before": 35,
+        "regular_wave_count_after": 35,
+        "regular_wave_count_unchanged": true,
+        "publications_by_this_alert": 0,
+        "workflow_dispatches_by_this_alert": 0,
+        "credential_access_by_this_alert": false,
+        "required_user_action": false,
+        "next_action": "Veille régulière de 20 h. Reprise du créneau incomplet de 6 h séparée ; aucune identité des vagues de midi ou de 16 h à y recompter."
       }
     }
   },
@@ -8568,7 +8640,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-02T15:06:45.204Z",
+  "updated_at": "2026-12-02T15:28:01.171Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
