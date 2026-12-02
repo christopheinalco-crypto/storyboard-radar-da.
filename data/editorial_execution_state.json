@@ -7950,7 +7950,7 @@
       "id": "2026-12-02-12h",
       "status": "complete",
       "stage": "public_verified",
-      "checked_at": "2026-12-02T11:14:22.029Z",
+      "checked_at": "2026-12-02T11:30:51.282Z",
       "published_count": 3,
       "public_render_verified": true,
       "resume_required": false,
@@ -8191,6 +8191,74 @@
         "artifact_digest_verified": true,
         "result": "Trois cartes et visuels réels chargés ; décryptages ouverts et phrases surlignées observés. Intérêts DA comparés aux analyses par Chromium. Photos du groupe NiziU, de la lampe dans le salon et du groupe igloobay visibles.",
         "capture_limit": "Le bandeau fixe recouvre une bande des captures longues ; les textes et boutons complets sont contrôlés dans le DOM. La couverture NiziU est une vignette 480 × 360 agrandie et recadrée : le haut du visage d’un invité est coupé. Ce contrôle confirme le chargement et le parcours, sans prétendre à une qualité photographique maximale ni à une image entière visible dans chaque carte."
+      },
+      "last_followup": {
+        "checked_at": "2026-12-02T11:30:51.282Z",
+        "trigger_at": "2026-12-02T11:29:43.128Z",
+        "nominal_check_paris": "2026-12-02 12:30 Europe/Paris",
+        "slot": "2026-12-02-12h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "repository_verified": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "method": "github_get_repo"
+        },
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "last_wave_id": "local-20261202T110411Z",
+          "ages_minutes": {
+            "coverage": 26.7,
+            "inspection": 26.4,
+            "brief": 26.3,
+            "rss": 26.3
+          },
+          "last_sources_attempted": 182,
+          "last_sources_opened": 162,
+          "last_rss_parsed": 42,
+          "freshness_check_exit": 0,
+          "collectors_restarted_by_this_alert": 0
+        },
+        "publication_announced": true,
+        "publication_commit": "e0c3d523d8f833511e5b8fe1886f6d57a9e5ce94",
+        "exact_added_projects": [
+          "niziu-jolly-jolly-ville-cinema-reunion-2026",
+          "christmas-story-bristol-lampe-objet-dramatique-2026",
+          "igloobay-love-climate-bureau-distance-mains-2026"
+        ],
+        "commit_scope": "Exactement les trois JSON éditoriaux",
+        "editorial_data_unchanged_since_publication": true,
+        "pages": {
+          "run_id": 46868616346,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e0c3d523d8f833511e5b8fe1886f6d57a9e5ce94"
+        },
+        "public_proof": {
+          "run_id": 46868620289,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e0c3d523d8f833511e5b8fe1886f6d57a9e5ce94",
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 15596812676,
+          "artifact_sha256": "11a8dd1860879ae9fa8abb817583655b0ced8f9e5e6ad1ea80aca842a4bf6f45",
+          "archive_digest_matches_github": true,
+          "exact_verified_new_projects": [
+            "niziu-jolly-jolly-ville-cinema-reunion-2026",
+            "christmas-story-bristol-lampe-objet-dramatique-2026",
+            "igloobay-love-climate-bureau-distance-mains-2026"
+          ],
+          "cards_and_editorial_interest_match": true,
+          "generic_render_not_counted": true
+        },
+        "regular_wave_count_before": 34,
+        "regular_wave_count_after": 34,
+        "regular_wave_count_unchanged": true,
+        "publications_by_this_alert": 0,
+        "workflow_dispatches_by_this_alert": 0,
+        "credential_access_by_this_alert": false,
+        "required_user_action": false,
+        "next_action": "Veille régulière de 16 h. Le créneau incomplet de 6 h reste séparé et à reprendre ; aucune identité de midi ne doit y être recomptée."
       }
     }
   },
@@ -8204,7 +8272,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-02T11:14:22.029Z",
+  "updated_at": "2026-12-02T11:30:51.282Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
