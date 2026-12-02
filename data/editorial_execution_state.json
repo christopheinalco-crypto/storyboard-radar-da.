@@ -2412,6 +2412,53 @@
             "text": "Une surimpression reste lisible quand une silhouette stable permet de retrouver la figure dans la texture."
           }
         ]
+      },
+      {
+        "id": "2026-12-02-20h",
+        "slot": "2026-12-02-20h",
+        "status": "public_verified",
+        "projects": [
+          "skittles-pond-banquet-costume-service-2026",
+          "jumpers-hampstead-corps-jaunes-architecture-2026",
+          "susannah-joffe-like-a-sister-accessoires-rupture-2026",
+          "cinderella-bristol-ella-costume-oiseaux-2026"
+        ],
+        "count": 4,
+        "publication_commit": "a2a17237fc7779693ea5970c99c3d12511257fb7",
+        "trigger": "scheduled_editorial_early_preparation",
+        "feed_count": 207,
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46947045059",
+        "pages_head": "a2a17237fc7779693ea5970c99c3d12511257fb7",
+        "pages_conclusion": "success",
+        "verified_at": "2026-12-02T19:13:02.954Z",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46948744797",
+        "artifact_id": 15643467194,
+        "artifact_sha256": "78684400d2a900e56ec03325f8779fd025036de01301bcf5f81acd2ae963a7c3",
+        "proof_head": "a2a17237fc7779693ea5970c99c3d12511257fb7",
+        "verified_new_projects": [
+          "skittles-pond-banquet-costume-service-2026",
+          "jumpers-hampstead-corps-jaunes-architecture-2026",
+          "susannah-joffe-like-a-sister-accessoires-rupture-2026",
+          "cinderella-bristol-ella-costume-oiseaux-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "skittles-pond-banquet-costume-service-2026",
+            "text": "Un costume peut rendre visible une obligation de rôle plutôt qu’un privilège."
+          },
+          {
+            "project_id": "jumpers-hampstead-corps-jaunes-architecture-2026",
+            "text": "Un ensemble de corps peut devenir une matière de décor lorsque costume commun et composition lui donnent une forme lisible."
+          },
+          {
+            "project_id": "susannah-joffe-like-a-sister-accessoires-rupture-2026",
+            "text": "Un accessoire récurrent peut changer de sens lorsque la relation entre les corps se défait."
+          },
+          {
+            "project_id": "cinderella-bristol-ella-costume-oiseaux-2026",
+            "text": "Une transformation de costume peut révéler l’appartenance d’un personnage à son monde."
+          }
+        ]
       }
     ]
   },
@@ -8631,12 +8678,12 @@
     },
     "2026-12-02-20h": {
       "id": "2026-12-02-20h",
-      "status": "incomplete",
-      "stage": "exact_public_render_missing",
-      "checked_at": "2026-12-02T19:10:12.558Z",
+      "status": "complete",
+      "stage": "public_verified",
+      "checked_at": "2026-12-02T19:36:24.758Z",
       "published_count": 4,
-      "public_render_verified": false,
-      "resume_required": true,
+      "public_render_verified": true,
+      "resume_required": false,
       "collection": {
         "wave_id": "local-20261202T185640Z",
         "coverage_checked_at": "2026-12-02T18:56:40.432174+00:00",
@@ -8661,7 +8708,7 @@
       "publication": {
         "id": "2026-12-02-20h",
         "slot": "2026-12-02-20h",
-        "status": "pages_deployed_public_render_pending",
+        "status": "public_verified",
         "projects": [
           "skittles-pond-banquet-costume-service-2026",
           "jumpers-hampstead-corps-jaunes-architecture-2026",
@@ -8674,7 +8721,36 @@
         "feed_count": 207,
         "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46947045059",
         "pages_head": "a2a17237fc7779693ea5970c99c3d12511257fb7",
-        "pages_conclusion": "success"
+        "pages_conclusion": "success",
+        "verified_at": "2026-12-02T19:13:02.954Z",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46948744797",
+        "artifact_id": 15643467194,
+        "artifact_sha256": "78684400d2a900e56ec03325f8779fd025036de01301bcf5f81acd2ae963a7c3",
+        "proof_head": "a2a17237fc7779693ea5970c99c3d12511257fb7",
+        "verified_new_projects": [
+          "skittles-pond-banquet-costume-service-2026",
+          "jumpers-hampstead-corps-jaunes-architecture-2026",
+          "susannah-joffe-like-a-sister-accessoires-rupture-2026",
+          "cinderella-bristol-ella-costume-oiseaux-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "skittles-pond-banquet-costume-service-2026",
+            "text": "Un costume peut rendre visible une obligation de rôle plutôt qu’un privilège."
+          },
+          {
+            "project_id": "jumpers-hampstead-corps-jaunes-architecture-2026",
+            "text": "Un ensemble de corps peut devenir une matière de décor lorsque costume commun et composition lui donnent une forme lisible."
+          },
+          {
+            "project_id": "susannah-joffe-like-a-sister-accessoires-rupture-2026",
+            "text": "Un accessoire récurrent peut changer de sens lorsque la relation entre les corps se défait."
+          },
+          {
+            "project_id": "cinderella-bristol-ella-costume-oiseaux-2026",
+            "text": "Une transformation de costume peut révéler l’appartenance d’un personnage à son monde."
+          }
+        ]
       },
       "timing": {
         "trigger_at": "2026-12-02T18:56:04.099Z",
@@ -8863,7 +8939,7 @@
           "commit_scope": "Quatre nouvelles identités dans les trois JSON éditoriaux seuls a2a1723 ; six rapports dans 1374599."
         }
       },
-      "notes": "Quatre fiches committées et données publiquement servies, quatre réponses image valides. Pages exact réussi. Le workflow Chromium pourtant actif n’a pas d’exécution pour ce push ; aucune preuve de rendu exacte disponible. La tentative de reprise par Chrome a été interrompue par Computer Use faute de détermination fiable de l’URL, puis arrêtée. Vague conservée incomplète et hors décompte, aucune nouvelle publication à refaire.",
+      "notes": "Le rendu push du commit exact est apparu après le checkpoint et a réussi à 20 h 13 Paris. Au suivi de 20 h 34, archive comparée au SHA256 GitHub, verification.json relu et quatre captures inspectées. Quatre nouvelles identités comptées une seule fois après contrôle, aucune republication ni contournement du navigateur interrompu. Matin toujours incomplet.",
       "public_data_check": {
         "checked_at": "2026-12-02T19:09:27.504Z",
         "feed_count": 207,
@@ -8922,13 +8998,98 @@
           "auth_dialog_automated": false,
           "note": "Aucun autre navigateur, fenêtre ou moyen de contrôle local utilisé pour contourner cette interruption. Aucune saisie d’identifiant ni de secret."
         },
-        "exact_artifact_available": false,
-        "verification_json_read": false,
+        "exact_artifact_available": true,
+        "verification_json_read": true,
         "regular_wave_count_before": 35,
         "regular_wave_count_after": 35,
         "regular_wave_count_unchanged": true,
         "required_user_action": false,
-        "next_action": "Au prochain contrôle, rechercher une exécution de rendu du commit exact. Dès qu’une voie de workflow_dispatch existante est disponible, lancer radar-public-render.yml sur main avec publication_sha=a2a17237fc7779693ea5970c99c3d12511257fb7, sans republier les quatre fiches. Lire verification.json dans son artefact réussi, comparer les quatre identifiants exacts et inspecter quatre captures avant de compter. Le contrôle HTTPS des données ne suffit pas."
+        "next_action": "Contrôle exact récupéré sans nouvelle publication ni autre action de navigateur. Poursuivre la veille régulière ; conserver la trace de l’interruption Computer Use.",
+        "resolved_at": "2026-12-02T19:36:24.758Z",
+        "resolved_by": "existing_push_run_arrived_late",
+        "resolved_run_id": 46948744797,
+        "workflow_dispatches": 0
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-02T19:36:24.758Z",
+        "screenshots_viewed": 4,
+        "run_id": 46948744797,
+        "verification_json_read": true,
+        "artifact_digest_verified": true,
+        "result": "Quatre cartes et visuels réels chargés ; quatre décryptages ouverts et surlignages présents. Intérêts DA comparés aux analyses par Chromium. Garçon habillé et cloche, pyramide jaune, portrait dans la voiture et ailes d’Ella visibles.",
+        "capture_limit": "Bandeau fixe présent sur une bande des captures longues ; les textes et boutons complets sont contrôlés dans le DOM. Les couvertures sont recadrées par les cartes, notamment le haut de la tête du garçon. Les images sources entières ont été contrôlées séparément."
+      },
+      "last_followup": {
+        "checked_at": "2026-12-02T19:36:24.758Z",
+        "trigger_at": "2026-12-02T19:34:04.742Z",
+        "nominal_check_paris": "2026-12-02 20:30 Europe/Paris",
+        "slot": "2026-12-02-20h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "repository_verified": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "method": "github_get_repo"
+        },
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "last_wave_id": "local-20261202T185640Z",
+          "ages_minutes": {
+            "coverage": 39.7,
+            "inspection": 39.5,
+            "brief": 39.3,
+            "rss": 39.3
+          },
+          "last_sources_attempted": 182,
+          "last_sources_opened": 167,
+          "last_rss_parsed": 41,
+          "freshness_check_exit": 0,
+          "collectors_restarted_by_this_alert": 0
+        },
+        "publication_announced": true,
+        "publication_commit": "a2a17237fc7779693ea5970c99c3d12511257fb7",
+        "exact_added_projects": [
+          "skittles-pond-banquet-costume-service-2026",
+          "jumpers-hampstead-corps-jaunes-architecture-2026",
+          "susannah-joffe-like-a-sister-accessoires-rupture-2026",
+          "cinderella-bristol-ella-costume-oiseaux-2026"
+        ],
+        "commit_scope": "Exactement les trois JSON éditoriaux",
+        "editorial_data_unchanged_since_publication": true,
+        "pages": {
+          "run_id": 46947045059,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a2a17237fc7779693ea5970c99c3d12511257fb7"
+        },
+        "public_proof": {
+          "run_id": 46948744797,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a2a17237fc7779693ea5970c99c3d12511257fb7",
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 15643467194,
+          "artifact_sha256": "78684400d2a900e56ec03325f8779fd025036de01301bcf5f81acd2ae963a7c3",
+          "archive_digest_matches_github": true,
+          "exact_verified_new_projects": [
+            "skittles-pond-banquet-costume-service-2026",
+            "jumpers-hampstead-corps-jaunes-architecture-2026",
+            "susannah-joffe-like-a-sister-accessoires-rupture-2026",
+            "cinderella-bristol-ella-costume-oiseaux-2026"
+          ],
+          "screenshots_viewed": 4,
+          "cards_and_editorial_interest_match": true,
+          "generic_render_not_counted": true
+        },
+        "regular_wave_count_before": 35,
+        "regular_wave_count_after": 36,
+        "regular_wave_count_unchanged": false,
+        "reason_for_count_change": "Première validation exacte de la vague déjà publiée ; une vague ajoutée, aucune nouvelle fiche par l’alerte.",
+        "publications_by_this_alert": 0,
+        "workflow_dispatches_by_this_alert": 0,
+        "credential_access_by_this_alert": false,
+        "required_user_action": false,
+        "next_action": "Veille régulière du 3 décembre 6 h. Le créneau incomplet du 2 décembre 6 h reste séparé ; aucune identité des vagues terminées ne doit y être réattribuée."
       }
     }
   },
@@ -8942,7 +9103,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-02T19:10:12.558Z",
+  "updated_at": "2026-12-02T19:36:24.758Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -9122,46 +9283,54 @@
       ],
       "verified_unique_count": 9,
       "proofs_rechecked_at": "2026-12-01T08:44:25.883Z",
-      "next_expected_slot": "2026-12-02-20h",
+      "next_expected_slot": "2026-12-03-06h",
       "scope": "Reprise du parcours collecte → publication → affichage public après ajout du repli sans identifiants. Cette validation ne vaut pas preuve de ponctualité parfaite des quatre créneaux ni résolution de chaque rattrapage historique.",
       "note": "Trois vagues conformes et neuf nouvelles identités uniques depuis le 30 novembre. Les trois verification.json exacts relus et archives comparées aux métadonnées GitHub. Veille régulière maintenue après cette validation."
     },
     "last_regular_wave": {
-      "id": "2026-12-02-16h",
-      "slot": "2026-12-02-16h",
+      "id": "2026-12-02-20h",
+      "slot": "2026-12-02-20h",
       "status": "public_verified",
       "projects": [
-        "larc-soutennenshoku-costume-repere-mondes-2026",
-        "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
-        "fcukers-lucky2-tokyo-surimpression-portraits-2026"
+        "skittles-pond-banquet-costume-service-2026",
+        "jumpers-hampstead-corps-jaunes-architecture-2026",
+        "susannah-joffe-like-a-sister-accessoires-rupture-2026",
+        "cinderella-bristol-ella-costume-oiseaux-2026"
       ],
-      "count": 3,
-      "publication_commit": "8b5904e8e61228f6e6666f6bc4d64c28dfcfd7d9",
+      "count": 4,
+      "publication_commit": "a2a17237fc7779693ea5970c99c3d12511257fb7",
       "trigger": "scheduled_editorial_early_preparation",
-      "feed_count": 203,
-      "verified_at": "2026-12-02T15:04:14.058Z",
-      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46909844119",
-      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46909848402",
-      "artifact_id": 15620820424,
-      "artifact_sha256": "5d08bda113c750308f90b489e8b7b8dfdac0b4e91e5cf0314416dd2e12e47189",
-      "proof_head": "8b5904e8e61228f6e6666f6bc4d64c28dfcfd7d9",
+      "feed_count": 207,
+      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46947045059",
+      "pages_head": "a2a17237fc7779693ea5970c99c3d12511257fb7",
+      "pages_conclusion": "success",
+      "verified_at": "2026-12-02T19:13:02.954Z",
+      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46948744797",
+      "artifact_id": 15643467194,
+      "artifact_sha256": "78684400d2a900e56ec03325f8779fd025036de01301bcf5f81acd2ae963a7c3",
+      "proof_head": "a2a17237fc7779693ea5970c99c3d12511257fb7",
       "verified_new_projects": [
-        "larc-soutennenshoku-costume-repere-mondes-2026",
-        "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
-        "fcukers-lucky2-tokyo-surimpression-portraits-2026"
+        "skittles-pond-banquet-costume-service-2026",
+        "jumpers-hampstead-corps-jaunes-architecture-2026",
+        "susannah-joffe-like-a-sister-accessoires-rupture-2026",
+        "cinderella-bristol-ella-costume-oiseaux-2026"
       ],
       "verified_editorial_interest": [
         {
-          "project_id": "larc-soutennenshoku-costume-repere-mondes-2026",
-          "text": "Un costume constant peut garder l’identité d’un personnage lorsque le film change les règles de son monde."
+          "project_id": "skittles-pond-banquet-costume-service-2026",
+          "text": "Un costume peut rendre visible une obligation de rôle plutôt qu’un privilège."
         },
         {
-          "project_id": "pelicot-trial-countyhall-pupitre-visage-collectif-2026",
-          "text": "Un dispositif commun peut donner le même statut visible à des lecteurs différents tout en gardant leurs visages singuliers."
+          "project_id": "jumpers-hampstead-corps-jaunes-architecture-2026",
+          "text": "Un ensemble de corps peut devenir une matière de décor lorsque costume commun et composition lui donnent une forme lisible."
         },
         {
-          "project_id": "fcukers-lucky2-tokyo-surimpression-portraits-2026",
-          "text": "Une surimpression reste lisible quand une silhouette stable permet de retrouver la figure dans la texture."
+          "project_id": "susannah-joffe-like-a-sister-accessoires-rupture-2026",
+          "text": "Un accessoire récurrent peut changer de sens lorsque la relation entre les corps se défait."
+        },
+        {
+          "project_id": "cinderella-bristol-ella-costume-oiseaux-2026",
+          "text": "Une transformation de costume peut révéler l’appartenance d’un personnage à son monde."
         }
       ]
     }
@@ -9197,26 +9366,20 @@
       "notes": "Quatre créneaux traités et douze nouvelles identités uniques vérifiées. 6 h livré à 9 h 42 après déclenchement à 9 h 31 ; 20 h livré à 21 h 00 après déclenchement à 20 h 44. Cette complétude éditoriale ne garantit pas la ponctualité du scheduler. Rattrapages historiques séparés."
     },
     "2026-12-02": {
-      "checked_at": "2026-12-02T19:10:12.558Z",
+      "checked_at": "2026-12-02T19:36:24.758Z",
       "verified_slots": [
         "2026-12-02-12h",
-        "2026-12-02-16h"
-      ],
-      "verified_new_projects": 6,
-      "incomplete_slots": [
-        "2026-12-02-06h",
+        "2026-12-02-16h",
         "2026-12-02-20h"
+      ],
+      "verified_new_projects": 10,
+      "incomplete_slots": [
+        "2026-12-02-06h"
       ],
       "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "committed_but_not_public_render_verified_projects": [
-        "skittles-pond-banquet-costume-service-2026",
-        "jumpers-hampstead-corps-jaunes-architecture-2026",
-        "susannah-joffe-like-a-sister-accessoires-rupture-2026",
-        "cinderella-bristol-ella-costume-oiseaux-2026"
-      ],
-      "notes": "Midi et 16 h vérifiés, six identités comptées. Quatre autres fiches de 20 h déployées, réponses JSON et images contrôlées, mais rendu exact encore manquant. Matin incomplet. Aucun projet ou contrôle générique recompté."
+      "notes": "Trois créneaux vérifiés (midi, 16 h, 20 h), dix nouvelles identités uniques. Vague de 20 h : quatre fiches, preuve automatique terminée à 20 h 13 et relue au suivi de 20 h 34. Le matin reste incomplet ; ce résultat n’est pas une garantie de quatre publications quotidiennes ponctuelles."
     }
   }
 }
