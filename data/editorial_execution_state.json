@@ -7800,6 +7800,106 @@
         "result": "Trois nouvelles cartes et images authentiques vues ; décryptages ouverts et phrases surlignées présentes. Intérêts DA comparés aux analyses par Chromium. Couvertures du cinéma, de la table et du portrait de Seungmin chargées.",
         "capture_limit": "Bandeau fixe présent sur une bande des captures longues ; texte intégral contrôlé dans le DOM. La couverture Sugababes reçoit le recadrage central de la carte : les fauteuils sont visibles mais les têtes en haut de l’image sont partiellement coupées. Image source entière contrôlée séparément."
       }
+    },
+    "2026-12-02-06h": {
+      "id": "2026-12-02-06h",
+      "status": "incomplete",
+      "stage": "awaiting_editorial_recovery",
+      "checked_at": "2026-12-02T05:28:49.166Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "last_followup": {
+        "checked_at": "2026-12-02T05:28:49.166Z",
+        "trigger_at": "2026-12-02T05:27:07.674Z",
+        "nominal_check_paris": "2026-12-02 06:30 Europe/Paris",
+        "trigger_early": true,
+        "slot": "2026-12-02-06h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "repository_verified": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "method": "github_get_repo"
+        },
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "last_wave_id": "local-20261202T050503Z",
+          "ages_minutes": {
+            "coverage": 23.8,
+            "inspection": 23.5,
+            "brief": 23.3,
+            "rss": 23.3
+          },
+          "last_coverage_at": "2026-12-02T05:05:04.018387+00:00",
+          "last_inspections_at": "2026-12-02T05:05:20.105191+00:00",
+          "last_brief_at": "2026-12-02T05:05:30.869168+00:00",
+          "last_rss_at": "2026-12-02T05:05:30.979806+00:00",
+          "last_sources_attempted": 182,
+          "last_sources_opened": 162,
+          "last_rss_parsed": 42,
+          "inspection_attempted": 160,
+          "inspection_opened": 158,
+          "brief_candidates": 34,
+          "rss_candidates": 60,
+          "freshness_check_exit": 0,
+          "active_remote_runs": [],
+          "collectors_restarted_by_this_alert": 0,
+          "execution": "local",
+          "reports_pending_separate_collection_commit": true,
+          "notes": "Rapports du passage éditorial de 6 h présents localement et frais ; cette alerte ne les a pas générés et ne les publie pas. Ouvertures automatisées, pas 182 lectures éditoriales."
+        },
+        "publication_announced": false,
+        "publication_commit": null,
+        "exact_added_projects": [],
+        "editorial_files_unchanged_since_last_publication": true,
+        "last_editorial_commit": "b63ce97f765c8514dcdd5a06d6ef59aaa08c848e",
+        "latest_noneditorial_pages": {
+          "run_id": 46813936943,
+          "head": "034e3abf4464784f874ea5a28d10d0fd26d2320d",
+          "success": true,
+          "scope": "Mise à jour de l’Atelier dans index.html uniquement",
+          "counts_as_06h_publication": false
+        },
+        "latest_noneditorial_render": {
+          "run_id": 46813939396,
+          "success": true,
+          "counts_as_exact_new_wave_proof": false
+        },
+        "public_proof": {
+          "required_if_publication_announced": true,
+          "available_for_this_slot": false,
+          "previous_20h_proof_not_reused_for_06h": true,
+          "generic_render_not_counted": true
+        },
+        "regular_wave_count_before": 33,
+        "regular_wave_count_after": 33,
+        "regular_wave_count_unchanged": true,
+        "publications_by_this_alert": 0,
+        "workflow_dispatches_by_this_alert": 0,
+        "credential_access_by_this_alert": false,
+        "required_user_action": false,
+        "next_action": "Reprendre au prochain passage éditorial le créneau du 2 décembre à 6 h : finaliser les sources des deux clips et trouver un spectacle admissible, ou consigner une décision éditoriale motivée sans remplissage. Après publication des trois JSON ensemble, contrôler Pages et verification.json du commit exact. Rafraîchir les rapports s’ils ont dépassé une heure. Cette alerte ne publie aucune fiche."
+      },
+      "research_checkpoint": {
+        "origin": "Recherche du passage éditorial de 6 h, conservée depuis le contexte de reprise ; aucun nouveau visionnage par cette alerte.",
+        "candidates": [
+          {
+            "project": "Skittles — Pond",
+            "url": "https://www.youtube.com/watch?v=vgMmdjO4A2k",
+            "status": "pending_final_editorial_review",
+            "evidence": "Dix planches L3 au pas de cinq secondes et vignette inspectées au passage éditorial ; garçon habillé portant une cloche, table dans l’herbe et rôle du costume. Crédits et source primaire à finaliser ; aucun score validé ni publication."
+          },
+          {
+            "project": "igloobay — Love Climate",
+            "url": "https://www.youtube.com/watch?v=nu001hX3kUU",
+            "status": "pending_final_editorial_review",
+            "evidence": "Treize planches L3 au pas de deux secondes et vignette inspectées au passage éditorial ; bureau, deux femmes et tableau de groupe dans une ouverture ovale. Éviter toute profession ou relation inventée ; sources et analyse à finaliser."
+          }
+        ],
+        "show_status": "Aucun spectacle pleinement admissible consigné. Ed Sheeran et Sombr : articles PLSN récents mais texte détaillé inaccessible et sources primaires anciennes ; ECHO déjà publié. Spuck : entretien ancien ; Jack and the Beanstalk : détail DA/fraîcheur insuffisamment établis. Ne pas transformer ces pistes en fiches pour remplir le quota."
+      },
+      "notes": "Contrôle anticipé de quelques minutes pour le suivi de 6 h 30 : collecte fraîche, recherche éditoriale non achevée, aucun commit de nouvelle fiche. Le rendu réussi de l’Atelier ne valide pas cette vague. État récupérable à reprendre, sans décision de zéro sujet ni clôture artificielle."
     }
   },
   "next_wave_preparation": {
@@ -7812,7 +7912,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-01T20:02:31.479Z",
+  "updated_at": "2026-12-02T05:28:49.166Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -8065,6 +8165,21 @@
       "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "notes": "Quatre créneaux traités et douze nouvelles identités uniques vérifiées. 6 h livré à 9 h 42 après déclenchement à 9 h 31 ; 20 h livré à 21 h 00 après déclenchement à 20 h 44. Cette complétude éditoriale ne garantit pas la ponctualité du scheduler. Rattrapages historiques séparés."
+    },
+    "2026-12-02": {
+      "checked_at": "2026-12-02T05:28:49.166Z",
+      "completed_slots": [],
+      "incomplete_slots": [
+        "2026-12-02-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-02-12h",
+        "2026-12-02-16h",
+        "2026-12-02-20h"
+      ],
+      "published_count": 0,
+      "all_four_daily_slots_complete": false,
+      "notes": "Le créneau de 6 h reste à terminer par le passage éditorial. Aucune publication antérieure ou mise à jour de l’Atelier comptée."
     }
   }
 }
