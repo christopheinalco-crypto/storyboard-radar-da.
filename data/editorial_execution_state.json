@@ -2459,6 +2459,63 @@
             "text": "Une transformation de costume peut révéler l’appartenance d’un personnage à son monde."
           }
         ]
+      },
+      {
+        "id": "2026-12-03-20h",
+        "slot": "2026-12-03-20h",
+        "status": "public_verified",
+        "projects": [
+          "freya-skye-crushed-distance-brume-seuil-2026",
+          "elektra-zurich-maison-memoire-doubles-2026",
+          "mmj-dawnbird-cheveux-ombres-liens-2026",
+          "hackney-jack-dame-costume-objet-2026",
+          "hanabie-matcha-hiyori-costume-mission-2026",
+          "all-is-calm-atlanta-costumes-ennemis-groupe-2026"
+        ],
+        "count": 6,
+        "publication_commit": "1d7fa7ff207f18708f6bf30b521aa9edea173bb5",
+        "trigger": "scheduled_editorial_delayed",
+        "feed_count": 213,
+        "verified_at": "2026-12-03T21:29:19.355Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47206939560",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47206941722",
+        "artifact_id": 15775716183,
+        "artifact_sha256": "321a3da9c16e5f5473bf49a8c5db00d51a88a34eae244ffaccb91f5a67c7d419",
+        "proof_head": "1d7fa7ff207f18708f6bf30b521aa9edea173bb5",
+        "verified_new_projects": [
+          "freya-skye-crushed-distance-brume-seuil-2026",
+          "elektra-zurich-maison-memoire-doubles-2026",
+          "mmj-dawnbird-cheveux-ombres-liens-2026",
+          "hackney-jack-dame-costume-objet-2026",
+          "hanabie-matcha-hiyori-costume-mission-2026",
+          "all-is-calm-atlanta-costumes-ennemis-groupe-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "freya-skye-crushed-distance-brume-seuil-2026",
+            "text": "Un même lieu peut faire varier l’intimité en changeant la place laissée autour du corps."
+          },
+          {
+            "project_id": "elektra-zurich-maison-memoire-doubles-2026",
+            "text": "Le souvenir peut devenir un espace scénique quand ses signes persistent au milieu des corps du présent."
+          },
+          {
+            "project_id": "mmj-dawnbird-cheveux-ombres-liens-2026",
+            "text": "Montrer les attaches d’une silhouette peut faire du costume une relation plutôt qu’une surface."
+          },
+          {
+            "project_id": "hackney-jack-dame-costume-objet-2026",
+            "text": "Un costume comique peut donner au corps la silhouette d’un objet tout en préservant les points d’expression du jeu."
+          },
+          {
+            "project_id": "hanabie-matcha-hiyori-costume-mission-2026",
+            "text": "Un code de genre produit un décalage quand il reste intact autour d’un objet qui en change l’enjeu."
+          },
+          {
+            "project_id": "all-is-calm-atlanta-costumes-ennemis-groupe-2026",
+            "text": "Une composition collective peut montrer un lien commun sans effacer les différences qui lui donnent son enjeu."
+          }
+        ]
       }
     ]
   },
@@ -8026,10 +8083,10 @@
       },
       "notes": "Contrôle anticipé de quelques minutes pour le suivi de 6 h 30 : collecte fraîche, recherche éditoriale non achevée, aucun commit de nouvelle fiche. Le rendu réussi de l’Atelier ne valide pas cette vague. État récupérable à reprendre, sans décision de zéro sujet ni clôture artificielle.",
       "last_editorial_recovery": {
-        "checked_at": "2026-12-02T19:05:37.691Z",
+        "checked_at": "2026-12-03T21:30:18.119Z",
         "status": "incomplete",
         "projects_published_for_this_slot": [],
-        "note": "Les deux clips de la piste initiale ont été finalisés à midi (igloobay) et à 20 h (Pond), chacun compté exclusivement pour son créneau réel. Ne pas les republier ni les réattribuer au matin ; aucune vague conforme de 6 h constituée."
+        "note": "Les deux clips du checkpoint sont déjà publiés le 2 décembre : igloobay à midi, Pond à 20 h. Ils ne peuvent pas servir une seconde fois au matin ; aucune nouvelle fiche réattribuée."
       }
     },
     "2026-12-02-12h": {
@@ -9094,12 +9151,12 @@
     },
     "2026-12-03-20h": {
       "id": "2026-12-03-20h",
-      "status": "incomplete",
-      "stage": "awaiting_editorial_recovery",
-      "checked_at": "2026-12-03T21:16:46.909Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "complete",
+      "stage": "public_verified",
+      "checked_at": "2026-12-03T21:32:01.198Z",
+      "published_count": 6,
+      "public_render_verified": true,
+      "resume_required": false,
       "last_followup": {
         "checked_at": "2026-12-03T21:16:46.909Z",
         "trigger_at": "2026-12-03T21:15:04.560Z",
@@ -9165,7 +9222,410 @@
         "required_user_action": false,
         "next_action": "Au prochain passage éditorial, reprendre le créneau échu du 3 décembre à 20 h : rafraîchir les rapports, poursuivre la sélection et la relecture, publier seulement les sujets admissibles puis contrôler le commit des trois JSON, Pages et verification.json exact. Une décision motivée sans sujet validé reste possible ; elle n’a pas été prise par cette alerte. Ne pas réattribuer les publications du 2 décembre au 3 décembre."
       },
-      "notes": "Aucune entrée d’exécution éditoriale pour le 3 décembre lors du suivi retardé de 20 h 30. Dernière publication éditoriale : 2 décembre à 20 h. Les collectes et déploiements de rapports du jour ne sont pas des nouvelles fiches. Ne pas conclure à une décision éditoriale de zéro sujet."
+      "collection": {
+        "wave_id": "local-20261203T211744Z",
+        "coverage_checked_at": "2026-12-03T21:17:44.696399+00:00",
+        "inspection_updated_at": "2026-12-03T21:18:00.341717+00:00",
+        "brief_prepared_at": "2026-12-03T21:18:07.412601+00:00",
+        "rss_collected_at": "2026-12-03T21:18:07.558869+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_parsed": 42,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "57cc8f4a78f29383c14a7eb573c92b83ffc24f3f",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "reason": "Rapports de 12 h 42–12 h 52 UTC périmés et aucun collecteur en cours. Seul un déploiement Pages de registre était actif ; repli public local lancé sans extraction d’identifiant."
+      },
+      "publication": {
+        "id": "2026-12-03-20h",
+        "slot": "2026-12-03-20h",
+        "status": "public_verified",
+        "projects": [
+          "freya-skye-crushed-distance-brume-seuil-2026",
+          "elektra-zurich-maison-memoire-doubles-2026",
+          "mmj-dawnbird-cheveux-ombres-liens-2026",
+          "hackney-jack-dame-costume-objet-2026",
+          "hanabie-matcha-hiyori-costume-mission-2026",
+          "all-is-calm-atlanta-costumes-ennemis-groupe-2026"
+        ],
+        "count": 6,
+        "publication_commit": "1d7fa7ff207f18708f6bf30b521aa9edea173bb5",
+        "trigger": "scheduled_editorial_delayed",
+        "feed_count": 213,
+        "verified_at": "2026-12-03T21:29:19.355Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47206939560",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47206941722",
+        "artifact_id": 15775716183,
+        "artifact_sha256": "321a3da9c16e5f5473bf49a8c5db00d51a88a34eae244ffaccb91f5a67c7d419",
+        "proof_head": "1d7fa7ff207f18708f6bf30b521aa9edea173bb5",
+        "verified_new_projects": [
+          "freya-skye-crushed-distance-brume-seuil-2026",
+          "elektra-zurich-maison-memoire-doubles-2026",
+          "mmj-dawnbird-cheveux-ombres-liens-2026",
+          "hackney-jack-dame-costume-objet-2026",
+          "hanabie-matcha-hiyori-costume-mission-2026",
+          "all-is-calm-atlanta-costumes-ennemis-groupe-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "freya-skye-crushed-distance-brume-seuil-2026",
+            "text": "Un même lieu peut faire varier l’intimité en changeant la place laissée autour du corps."
+          },
+          {
+            "project_id": "elektra-zurich-maison-memoire-doubles-2026",
+            "text": "Le souvenir peut devenir un espace scénique quand ses signes persistent au milieu des corps du présent."
+          },
+          {
+            "project_id": "mmj-dawnbird-cheveux-ombres-liens-2026",
+            "text": "Montrer les attaches d’une silhouette peut faire du costume une relation plutôt qu’une surface."
+          },
+          {
+            "project_id": "hackney-jack-dame-costume-objet-2026",
+            "text": "Un costume comique peut donner au corps la silhouette d’un objet tout en préservant les points d’expression du jeu."
+          },
+          {
+            "project_id": "hanabie-matcha-hiyori-costume-mission-2026",
+            "text": "Un code de genre produit un décalage quand il reste intact autour d’un objet qui en change l’enjeu."
+          },
+          {
+            "project_id": "all-is-calm-atlanta-costumes-ennemis-groupe-2026",
+            "text": "Une composition collective peut montrer un lien commun sans effacer les différences qui lui donnent son enjeu."
+          }
+        ]
+      },
+      "timing": {
+        "trigger_at": "2026-12-03T21:17:04.499Z",
+        "slot_paris": "2026-12-03 20:00 Europe/Paris",
+        "early_preparation": false,
+        "publication_prepared_at": "2026-12-03T21:28:03.775Z",
+        "publication_before_slot": false,
+        "trigger_delayed": true,
+        "note": "Déclenchement à 22 h 17 Paris pour le créneau échu de 20 h. Six fiches publiées à 22 h 28 ; ne pas prétendre à une livraison ponctuelle ni les attribuer aux autres créneaux du jour."
+      },
+      "research_audit": {
+        "checked_at": "2026-12-03T21:30:18.119Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_parsed": 42,
+        "brief_candidates": 33,
+        "rss_candidates": 59,
+        "coverage_limit": "Ouvertures automatisées du catalogue, pas lectures intégrales de 182 sites. 33 titres du brief et 59 candidats RSS triés, complétés par les nouvelles galeries régionales, les sources primaires et les clips officiels. Articles de matériel, annonces et galeries de personnes en événement non sélectionnés comme choix de DA.",
+        "accepted": [
+          {
+            "id": "freya-skye-crushed-distance-brume-seuil-2026",
+            "url": "https://www.youtube.com/watch?v=9YqBc0zc-LU",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "elektra-zurich-maison-memoire-doubles-2026",
+            "url": "https://www.opernhaus.ch/en/spielplan/calendar/elektra-1/",
+            "score": 18,
+            "scores": {
+              "choice": 5,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          },
+          {
+            "id": "mmj-dawnbird-cheveux-ombres-liens-2026",
+            "url": "https://www.youtube.com/watch?v=oMrTZ105vx0",
+            "score": 18,
+            "scores": {
+              "choice": 5,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          },
+          {
+            "id": "hackney-jack-dame-costume-objet-2026",
+            "url": "https://hackneyempire.co.uk/events/jack-and-the-beanstalk/",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 3,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "hanabie-matcha-hiyori-costume-mission-2026",
+            "url": "https://www.youtube.com/watch?v=eig2a9sGQJ0",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "all-is-calm-atlanta-costumes-ennemis-groupe-2026",
+            "url": "https://www.theatricaloutfit.org/all-is-calm/",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          }
+        ],
+        "visual_review": "Freya : onze planches de deux secondes et couverture toutes vues. mmj : onze planches de deux secondes et couverture toutes vues. HANABIE : douze planches de deux secondes et couverture toutes vues. Elektra : huit photos sur onze, couverture de vraie photo de plateau et crédit primaire Monika Rittershaus. Hackney : six photos sur vingt-cinq, Manuel Harlan. All Is Calm : six photos sur seize, puis deux photos primaires comparées ; couverture officielle créditée Casey G Ford. Aucune illustration générée ou schéma de substitution.",
+        "dates": "Freya : sortie 2 décembre à 18:00:08 UTC, tournage fin octobre distinct. mmj : 1er décembre à 07:16:24 UTC. HANABIE : vidéo 3 décembre à 09:00:08 UTC, album japonais du 2. Elektra : production du 22 novembre, nouvel éclairage de conception du 2 décembre. Hackney : galerie du 2 décembre, pas de date unique de première inventée. All Is Calm : galerie du 3 décembre et page primaire 2026/27, pas œuvre nouvelle historiquement.",
+        "theory": "Base existante consultée : Block / Barnwell sur espace et distance ; Howard / Landis sur mémoire, lieu et signes du costume ; Landis sur attaches visibles et silhouettes-objets ; Barnwell sur attente de genre et rôle de l’objet. Pas de nouvelle lecture intégrale des livres revendiquée.",
+        "opened_project_sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=9YqBc0zc-LU",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://femmusic.com/2026/12/02/freya-skye-crushed/",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/9YqBc0zc-LU/hqdefault.jpg",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "image_200"
+          },
+          {
+            "url": "https://www.opernhaus.ch/en/spielplan/calendar/elektra-1/",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.broadwayworld.com/article/How-AI-Turned-Zurich-Operas-ELEKTRA-Into-a-Haunted-Home-Movie-20261202",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.opernhaus.ch/site/assets/files/0/02/25/726/elektra_ls_248.640x426.jpg",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "image_200"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=oMrTZ105vx0",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://femmusic.com/2026/12/01/mmj-dawnbird/",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/oMrTZ105vx0/hqdefault.jpg",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "image_200"
+          },
+          {
+            "url": "https://hackneyempire.co.uk/events/jack-and-the-beanstalk/",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.broadwayworld.com/westend/article/Photos-First-Look-at-Hackney-Empires-125th-Anniversary-Panto-JACK-AND-THE-BEANSTALK-20261202",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://cloudimages2.broadwayworld.com/upload13/2474637/tn-500_jack-079-1.jpg",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "image_200"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=eig2a9sGQJ0",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://femmusic.com/2026/12/03/hanabie-umami/",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/eig2a9sGQJ0/hqdefault.jpg",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "image_200"
+          },
+          {
+            "url": "https://www.theatricaloutfit.org/all-is-calm/",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.broadwayworld.com/bwwopera/article/Photos-ALL-IS-CALM-THE-CHRISTMAS-TRUCE-OF-1914-at-Theatrical-Outfit-and-The-Atlanta-Opera-20261203",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.theatricaloutfit.org/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-9.52.44-PM.png",
+            "opened_at": "2026-12-03T21:30:18.119Z",
+            "status": "image_200"
+          }
+        ],
+        "other_candidates": [
+          {
+            "project": "Flower Face — Life’s So Boring",
+            "url": "https://www.youtube.com/watch?v=lnZq5_A6aUg",
+            "status": "pending_sober_authentic_cover",
+            "evidence": "Clip du 3 décembre, quinze planches au pas de deux secondes toutes vues. Angle possible : décalage entre portrait figé et groupes/couloirs contraignants. Réalisation Caraz, propos de Ruby McKinnon lus dans FEMMUSIC. Vignette avec figure dénudée à l’arrière-plan et portrait presse JF Sauvé trop découvert pour la sobriété voulue : non retenus. Recherche ouverte sur site primaire et label, aucun visuel alternatif adéquat examiné à ce stade. Ne pas publier cette piste avant un visuel conforme."
+          },
+          {
+            "project": "Anna Meredith — Mink",
+            "url": "https://www.youtube.com/watch?v=faXJn12epek",
+            "status": "not_published_stale_project_date",
+            "evidence": "Article Promonews du 3 décembre, mais vidéo primaire du 25 novembre 09:30:29 UTC. Description et crédits lus, sept planches téléchargées sans visionnage revendiqué. Aucun nouvel élément de fabrication daté établi au-delà du texte déjà primaire ; pas de fraîcheur artificielle par nouvel article."
+          },
+          {
+            "project": "Califato 3/4 — La Paloma",
+            "url": "https://www.promonews.tv/videos/2026/12/03/califato-34-la-paloma-alex-orma/97188",
+            "status": "pending_primary_temporal_evidence",
+            "evidence": "Page Promonews du jour ouverte en HTTPS 200 et texte lu ; lien primaire Vimeo 1248291897 identifié. Film complet et plans non inspectés ; pas de score ni publication par simple description."
+          },
+          {
+            "project": "Sports Team — Anywhere But This",
+            "url": "https://femmusic.com/2026/12/03/sports-team-anywhere-but-this/",
+            "status": "pending_visual_evidence",
+            "evidence": "Article du jour ouvert et lu, vidéo p1sMLhArUIc identifiée. Images non inspectées, pas de score ni publication."
+          },
+          {
+            "project": "Harry Potter — Rupert Grint",
+            "status": "not_selected_da_angle_insufficient",
+            "evidence": "Nouvelles photos du 2 décembre : annonce de distribution et portraits de costume pour entrée en février 2027, sans nouveau choix scénographique établi. Pas de fiche remplissage."
+          },
+          {
+            "project": "Raveleijn",
+            "status": "pending_new_show_visual_evidence",
+            "evidence": "Ouverture publique du 3 décembre recoupée avec source Efteling et nouvelles informations. Preview sans photographie autorisée dans la salle et photos préparatoires anciennes : aucune captation actuelle inspectée, pas de critique de spectacle inventée."
+          }
+        ],
+        "historical_recovery": {
+          "reviewed_at": "2026-12-03T21:30:18.119Z",
+          "incomplete_slots_before": [
+            "2026-11-18-06h",
+            "2026-11-18-12h",
+            "2026-11-18-20h",
+            "2026-11-19-12h",
+            "2026-11-19-16h",
+            "2026-11-21-12h",
+            "2026-11-22-12h",
+            "2026-11-23-12h",
+            "2026-11-24-20h",
+            "2026-11-25-20h",
+            "2026-11-26-20h",
+            "2026-11-29-20h",
+            "2026-11-30-12h",
+            "2026-12-02-06h",
+            "2026-12-03-20h"
+          ],
+          "focused_slots": [
+            "2026-12-02-06h",
+            "2026-11-30-12h",
+            "2026-11-29-20h"
+          ],
+          "result": "Checkpoints et handoffs relus. Pond et igloobay déjà publiés le 2 décembre à leurs créneaux réels : exclus de toute réattribution. Pistes Emiway (28 novembre), Skepta (17 novembre, article du 27) et ANOSORA sans nouvelle preuve fraîche : aucune publication au titre de rattrapage artificiel. Best Artist attend toujours une captation vérifiable, pas une annonce. Les six nouvelles identités restent exclusivement au créneau courant de 20 h."
+        },
+        "prepush_validation": {
+          "radar": "passed",
+          "publication": "passed",
+          "freshness": "passed",
+          "commit_scope": "Trois JSON éditoriaux seuls dans 1d7fa7f ; six rapports dans 57cc8f4."
+        }
+      },
+      "notes": "Six nouvelles identités, trois clips et trois spectacles alternés, déploiement exact réussi et preuve publique terminée à 22 h 29 Paris. Archive comparée au SHA256 GitHub, verification.json relu, six captures inspectées. Une seule vague comptée pour 20 h. Déclenchement tardif à 22 h 17 ; les autres créneaux du 3 décembre ne sont pas déclarés livrés.",
+      "public_visual_review": {
+        "checked_at": "2026-12-03T21:32:01.198Z",
+        "screenshots_viewed": 6,
+        "run_id": 47206941722,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "freya-skye-crushed-distance-brume-seuil-2026",
+          "elektra-zurich-maison-memoire-doubles-2026",
+          "mmj-dawnbird-cheveux-ombres-liens-2026",
+          "hackney-jack-dame-costume-objet-2026",
+          "hanabie-matcha-hiyori-costume-mission-2026",
+          "all-is-calm-atlanta-costumes-ennemis-groupe-2026"
+        ],
+        "cards_and_editorial_interest_match": true,
+        "result": "Six cartes, six visuels authentiques et six décryptages ouverts inspectés dans les captures du run exact. Six phrases surlignées présentes et intérêts DA comparés aux analyses par Chromium. Portrait Freya, maison à deux niveaux, cheveux et attaches, tenue de glace, costumes d’agents et poignée de main effectivement vus.",
+        "capture_limit": "Le bandeau fixe recouvre une bande des captures longues, déjà observé auparavant. Le DOM complet et les boutons sont contrôlés par Chromium ; cette preuve ne garantit pas une mise en page sans recouvrement. Les sources photographiques entières ont été contrôlées séparément ; les cartes recadrent les couvertures."
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 47206939560,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "1d7fa7ff207f18708f6bf30b521aa9edea173bb5"
+        },
+        "chromium": {
+          "run_id": 47206941722,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "1d7fa7ff207f18708f6bf30b521aa9edea173bb5"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true
+      }
+    },
+    "2026-12-03-06h": {
+      "id": "2026-12-03-06h",
+      "status": "incomplete",
+      "stage": "editorial_pass_missing",
+      "checked_at": "2026-12-03T21:32:01.198Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "notes": "Créneau échu sans entrée d’exécution éditoriale retrouvée lors de la reprise du soir. Les seuls commits du jour avant 20 h concernent des rapports de collecte. Aucun sujet publié ne lui est attribué, aucune décision éditoriale de zéro sujet n’est inventée. Reprise distincte de la vague de 20 h."
+    },
+    "2026-12-03-12h": {
+      "id": "2026-12-03-12h",
+      "status": "incomplete",
+      "stage": "editorial_pass_missing",
+      "checked_at": "2026-12-03T21:32:01.198Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "notes": "Créneau échu sans entrée d’exécution éditoriale retrouvée lors de la reprise du soir. Les seuls commits du jour avant 20 h concernent des rapports de collecte. Aucun sujet publié ne lui est attribué, aucune décision éditoriale de zéro sujet n’est inventée. Reprise distincte de la vague de 20 h."
+    },
+    "2026-12-03-16h": {
+      "id": "2026-12-03-16h",
+      "status": "incomplete",
+      "stage": "editorial_pass_missing",
+      "checked_at": "2026-12-03T21:32:01.198Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "notes": "Créneau échu sans entrée d’exécution éditoriale retrouvée lors de la reprise du soir. Les seuls commits du jour avant 20 h concernent des rapports de collecte. Aucun sujet publié ne lui est attribué, aucune décision éditoriale de zéro sujet n’est inventée. Reprise distincte de la vague de 20 h."
     }
   },
   "next_wave_preparation": {
@@ -9178,7 +9638,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-03T21:16:46.909Z",
+  "updated_at": "2026-12-03T21:32:01.198Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -9358,54 +9818,64 @@
       ],
       "verified_unique_count": 9,
       "proofs_rechecked_at": "2026-12-01T08:44:25.883Z",
-      "next_expected_slot": "2026-12-03-06h",
+      "next_expected_slot": "2026-12-04-06h",
       "scope": "Reprise du parcours collecte → publication → affichage public après ajout du repli sans identifiants. Cette validation ne vaut pas preuve de ponctualité parfaite des quatre créneaux ni résolution de chaque rattrapage historique.",
       "note": "Trois vagues conformes et neuf nouvelles identités uniques depuis le 30 novembre. Les trois verification.json exacts relus et archives comparées aux métadonnées GitHub. Veille régulière maintenue après cette validation."
     },
     "last_regular_wave": {
-      "id": "2026-12-02-20h",
-      "slot": "2026-12-02-20h",
+      "id": "2026-12-03-20h",
+      "slot": "2026-12-03-20h",
       "status": "public_verified",
       "projects": [
-        "skittles-pond-banquet-costume-service-2026",
-        "jumpers-hampstead-corps-jaunes-architecture-2026",
-        "susannah-joffe-like-a-sister-accessoires-rupture-2026",
-        "cinderella-bristol-ella-costume-oiseaux-2026"
+        "freya-skye-crushed-distance-brume-seuil-2026",
+        "elektra-zurich-maison-memoire-doubles-2026",
+        "mmj-dawnbird-cheveux-ombres-liens-2026",
+        "hackney-jack-dame-costume-objet-2026",
+        "hanabie-matcha-hiyori-costume-mission-2026",
+        "all-is-calm-atlanta-costumes-ennemis-groupe-2026"
       ],
-      "count": 4,
-      "publication_commit": "a2a17237fc7779693ea5970c99c3d12511257fb7",
-      "trigger": "scheduled_editorial_early_preparation",
-      "feed_count": 207,
-      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46947045059",
-      "pages_head": "a2a17237fc7779693ea5970c99c3d12511257fb7",
-      "pages_conclusion": "success",
-      "verified_at": "2026-12-02T19:13:02.954Z",
-      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/46948744797",
-      "artifact_id": 15643467194,
-      "artifact_sha256": "78684400d2a900e56ec03325f8779fd025036de01301bcf5f81acd2ae963a7c3",
-      "proof_head": "a2a17237fc7779693ea5970c99c3d12511257fb7",
+      "count": 6,
+      "publication_commit": "1d7fa7ff207f18708f6bf30b521aa9edea173bb5",
+      "trigger": "scheduled_editorial_delayed",
+      "feed_count": 213,
+      "verified_at": "2026-12-03T21:29:19.355Z",
+      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47206939560",
+      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47206941722",
+      "artifact_id": 15775716183,
+      "artifact_sha256": "321a3da9c16e5f5473bf49a8c5db00d51a88a34eae244ffaccb91f5a67c7d419",
+      "proof_head": "1d7fa7ff207f18708f6bf30b521aa9edea173bb5",
       "verified_new_projects": [
-        "skittles-pond-banquet-costume-service-2026",
-        "jumpers-hampstead-corps-jaunes-architecture-2026",
-        "susannah-joffe-like-a-sister-accessoires-rupture-2026",
-        "cinderella-bristol-ella-costume-oiseaux-2026"
+        "freya-skye-crushed-distance-brume-seuil-2026",
+        "elektra-zurich-maison-memoire-doubles-2026",
+        "mmj-dawnbird-cheveux-ombres-liens-2026",
+        "hackney-jack-dame-costume-objet-2026",
+        "hanabie-matcha-hiyori-costume-mission-2026",
+        "all-is-calm-atlanta-costumes-ennemis-groupe-2026"
       ],
       "verified_editorial_interest": [
         {
-          "project_id": "skittles-pond-banquet-costume-service-2026",
-          "text": "Un costume peut rendre visible une obligation de rôle plutôt qu’un privilège."
+          "project_id": "freya-skye-crushed-distance-brume-seuil-2026",
+          "text": "Un même lieu peut faire varier l’intimité en changeant la place laissée autour du corps."
         },
         {
-          "project_id": "jumpers-hampstead-corps-jaunes-architecture-2026",
-          "text": "Un ensemble de corps peut devenir une matière de décor lorsque costume commun et composition lui donnent une forme lisible."
+          "project_id": "elektra-zurich-maison-memoire-doubles-2026",
+          "text": "Le souvenir peut devenir un espace scénique quand ses signes persistent au milieu des corps du présent."
         },
         {
-          "project_id": "susannah-joffe-like-a-sister-accessoires-rupture-2026",
-          "text": "Un accessoire récurrent peut changer de sens lorsque la relation entre les corps se défait."
+          "project_id": "mmj-dawnbird-cheveux-ombres-liens-2026",
+          "text": "Montrer les attaches d’une silhouette peut faire du costume une relation plutôt qu’une surface."
         },
         {
-          "project_id": "cinderella-bristol-ella-costume-oiseaux-2026",
-          "text": "Une transformation de costume peut révéler l’appartenance d’un personnage à son monde."
+          "project_id": "hackney-jack-dame-costume-objet-2026",
+          "text": "Un costume comique peut donner au corps la silhouette d’un objet tout en préservant les points d’expression du jeu."
+        },
+        {
+          "project_id": "hanabie-matcha-hiyori-costume-mission-2026",
+          "text": "Un code de genre produit un décalage quand il reste intact autour d’un objet qui en change l’enjeu."
+        },
+        {
+          "project_id": "all-is-calm-atlanta-costumes-ennemis-groupe-2026",
+          "text": "Une composition collective peut montrer un lien commun sans effacer les différences qui lui donnent son enjeu."
         }
       ]
     }
@@ -9457,13 +9927,17 @@
       "notes": "Trois créneaux vérifiés (midi, 16 h, 20 h), dix nouvelles identités uniques. Vague de 20 h : quatre fiches, preuve automatique terminée à 20 h 13 et relue au suivi de 20 h 34. Le matin reste incomplet ; ce résultat n’est pas une garantie de quatre publications quotidiennes ponctuelles."
     },
     "2026-12-03": {
-      "checked_at": "2026-12-03T21:16:46.909Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-03T21:32:01.198Z",
+      "verified_slots": [
         "2026-12-03-20h"
       ],
-      "unrecorded_elapsed_slots": [
+      "verified_new_projects": 6,
+      "incomplete_slots": [
+        "2026-12-03-06h",
+        "2026-12-03-12h",
+        "2026-12-03-16h"
+      ],
+      "previously_unrecorded_elapsed_slots": [
         "2026-12-03-06h",
         "2026-12-03-12h",
         "2026-12-03-16h"
@@ -9471,7 +9945,7 @@
       "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "notes": "Aucune nouvelle identité éditoriale depuis la publication du 2 décembre à 20 h. Le suivi porte sur le créneau échu de 20 h ; les trois créneaux antérieurs du jour n’ont pas d’entrée d’exécution et restent à auditer séparément. Ni remplissage, ni réattribution, ni décision artificielle de zéro sujet."
+      "notes": "Six nouvelles identités uniques vérifiées pour le créneau de 20 h livré à 22 h 29 après déclenchement à 22 h 17. Les créneaux 6 h, midi et 16 h n’avaient pas de passage éditorial consigné et restent séparément incomplets ; les six projets du soir ne les remplacent pas. Validation initiale de reprise trois vagues/neuf projets conservée, pas de nouvelle annonce de cette ancienne validation."
     }
   }
 }
