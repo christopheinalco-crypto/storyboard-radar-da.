@@ -10736,6 +10736,92 @@
         "user_action_required": false,
         "notes": "Suivi de 16 h 30 déclenché à 18 h 11 Paris. Quatre identités originales et trois fichiers éditoriaux vérifiés ; Pages et Chromium réussis, ZIP relu directement et empreinte comparée aux métadonnées GitHub. Les trois fichiers publics correspondent toujours au commit. Rapports maintenant vieux de plus d’une heure, bien que frais lors de la publication : les rafraîchir avant la prochaine veille. Aucun collecteur en cours, aucune collecte relancée et aucune fiche publiée par cette alerte. Décompte maintenu à une vague et quatre identités pour la nouvelle série ; 20 h reste à effectuer."
       }
+    },
+    "2026-12-04-20h": {
+      "id": "2026-12-04-20h",
+      "status": "incomplete",
+      "stage": "candidate_evidence",
+      "checked_at": "2026-12-04T19:32:58.045Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "collection": {
+        "wave_id": "github-47406192256",
+        "coverage_checked_at": "2026-12-04T19:14:26.610024+00:00",
+        "inspection_updated_at": "2026-12-04T19:14:44.913526+00:00",
+        "brief_prepared_at": "2026-12-04T19:14:57.660523+00:00",
+        "rss_collected_at": "2026-12-04T19:26:24.144493+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 159,
+        "source_failures": 23,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "rss_parsed": 42,
+        "rss_candidates": 59,
+        "brief_candidates": 33,
+        "execution": "remote_refresh_after_local_research",
+        "local_rss_preserved_outside_repository": true,
+        "credential_access": false,
+        "workflow_dispatches": 0
+      },
+      "timing": {
+        "trigger_at": "2026-12-04T19:04:12.718Z",
+        "slot_paris": "2026-12-04 20:00 Europe/Paris",
+        "early_preparation": false
+      },
+      "last_followup": {
+        "automation": "radar-da-alerte-de-suivi",
+        "trigger_at": "2026-12-04T19:30:43.205Z",
+        "checked_at": "2026-12-04T19:32:58.045Z",
+        "slot_paris": "2026-12-04 20:00 Europe/Paris",
+        "followup_due_paris": "2026-12-04 20:30 Europe/Paris",
+        "status": "editorial_research_to_resume",
+        "publications_created_by_followup": 0,
+        "regular_wave_count_before": 40,
+        "regular_wave_count_after": 40,
+        "collection_fresh": true,
+        "collection_coherent": true,
+        "collection_ages_minutes": {
+          "coverage": 19,
+          "inspection": 18,
+          "brief": 18,
+          "rss": 7
+        },
+        "active_collectors": [],
+        "publication_announced": false,
+        "publication_artifact_required": false,
+        "new_projects_verified": [],
+        "public_feed_count": 225,
+        "current_three_public_files_equal_repository": true,
+        "current_feed_equal_last_verified_16h_commit": true,
+        "generic_render_not_counted": true,
+        "publication_recovery_required": true,
+        "user_action_required": false,
+        "notes": "Collecte et RSS rafraichis automatiquement depuis la recherche initiale de 20 h. Recherche editoriale commencee mais aucune selection validee ni publication annoncee pour ce creneau. Les 225 fiches publiques restent celles du dernier commit editorial verifie de 16 h. Ce suivi ne publie aucune fiche et ne compte aucune nouvelle vague. Reprendre exactement 2026-12-04-20h lors du prochain passage editorial, verifier les projets et visuels puis le verification.json exact avant validation."
+      },
+      "research_checkpoint": {
+        "status": "unverified_candidates_only",
+        "initial_research_at": "2026-12-04T19:06:33Z",
+        "sources": [
+          "https://femmusic.com/2026/12/04/starcrawler-pretending-today/",
+          "https://femmusic.com/2026/12/04/eleine-the-water-taste-of-blood/",
+          "https://femmusic.com/2026/12/04/angus-julia-stone-someone-you-loved/",
+          "https://femmusic.com/2026/12/04/everything-but-the-girl-scala/",
+          "https://everything-theatre.co.uk/2026/12/review-lear-the-yard-theatre/"
+        ],
+        "pending": "Confirmer date reelle, source primaire, doublons, choix DA observable, images authentiques vues, analyse et score. Aucun de ces candidats n est declare acceptable par ce controle.",
+        "local_research_directory": "C:/Users/chris.DESKTOP-7ITQ4T7/AppData/Local/Temp",
+        "saved_files": [
+          "star20.html",
+          "eleine20.html",
+          "angus20.html",
+          "ebtg20.html",
+          "et20.html",
+          "fem20.html"
+        ]
+      }
     }
   },
   "next_wave_preparation": {
@@ -10748,7 +10834,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-04T17:12:49.716Z",
+  "updated_at": "2026-12-04T19:32:58.045Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -11058,21 +11144,21 @@
       "notes": "Six nouvelles identités uniques vérifiées pour le créneau de 20 h livré à 22 h 29 après déclenchement à 22 h 17. Les créneaux 6 h, midi et 16 h n’avaient pas de passage éditorial consigné et restent séparément incomplets ; les six projets du soir ne les remplacent pas. Validation initiale de reprise trois vagues/neuf projets conservée, pas de nouvelle annonce de cette ancienne validation."
     },
     "2026-12-04": {
-      "checked_at": "2026-12-04T17:12:49.716Z",
+      "checked_at": "2026-12-04T19:32:58.045Z",
       "verified_slots": [
         "2026-12-04-06h",
         "2026-12-04-12h",
         "2026-12-04-16h"
       ],
       "verified_new_projects": 12,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+      "incomplete_slots": [
         "2026-12-04-20h"
       ],
+      "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "notes": "Douze nouvelles identités uniques sur trois créneaux vérifiés. Le matin et midi ont nécessité des réparations de visuels ; 16 h a réussi son contrôle à 16 h 14 Paris sans correction. 20 h reste à effectuer. Série de validation de la reprise à une vague et quatre identités, sans confondre les douze projets de la journée avec trois tests postérieurs au correctif.",
-      "last_followup_slot": "2026-12-04-16h"
+      "notes": "Douze nouvelles identites sur trois creneaux verifies. La veille de 20 h reste a reprendre : collecte fraiche, recherche amorcee mais aucune nouvelle fiche publiee. La nouvelle serie de validation reste a une vague et quatre identites; aucune reattribution des fiches de 16 h.",
+      "last_followup_slot": "2026-12-04-20h"
     }
   },
   "public_render_format_recovery": {
