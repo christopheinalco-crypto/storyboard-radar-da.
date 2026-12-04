@@ -2565,6 +2565,55 @@
             "text": "Un support vidéo peut appartenir au décor familier tout en laissant une autre réalité l’envahir."
           }
         ]
+      },
+      {
+        "id": "2026-12-04-12h",
+        "slot": "2026-12-04-12h",
+        "status": "public_verified",
+        "projects": [
+          "avery-cochrane-supersonic-robowife-corps-role-2026",
+          "pinocchio-globe-corps-leger-manipulation-2026",
+          "jadu-heart-thats-life-gestes-soin-piece-2026",
+          "sherlock-christmas-decor-objets-enquete-2026"
+        ],
+        "count": 4,
+        "publication_commit": "d6e2419906b3338937739cfa26eea91f07d0c350",
+        "trigger": "scheduled_editorial",
+        "feed_count": 221,
+        "original_publication_commit": "75ca4b936b01c85408223e248b5f1358628985e7",
+        "correction_pending": false,
+        "cover_repair_commit": "d6e2419906b3338937739cfa26eea91f07d0c350",
+        "verified_at": "2026-12-04T11:28:12.998Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47325347717",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47325348176",
+        "artifact_id": 15835018534,
+        "artifact_sha256": "0504195bdf614203f67ac0d03dfded28defae74c03ae564e15c2a5a86c9fccb9",
+        "proof_head": "d6e2419906b3338937739cfa26eea91f07d0c350",
+        "proof_base": "07bdd277b40d163fb6dc1c222784c06f53b87c7d",
+        "verified_new_projects": [
+          "avery-cochrane-supersonic-robowife-corps-role-2026",
+          "pinocchio-globe-corps-leger-manipulation-2026",
+          "jadu-heart-thats-life-gestes-soin-piece-2026",
+          "sherlock-christmas-decor-objets-enquete-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "avery-cochrane-supersonic-robowife-corps-role-2026",
+            "text": "Un même corps peut relier des rôles opposés quand le décor montre qui le regarde et qui commande l’image."
+          },
+          {
+            "project_id": "pinocchio-globe-corps-leger-manipulation-2026",
+            "text": "L’apparence d’une matière et le poids réel de l’objet doivent être pensés avec les corps qui le font vivre."
+          },
+          {
+            "project_id": "jadu-heart-thats-life-gestes-soin-piece-2026",
+            "text": "Un lieu ordinaire gagne une charge affective quand les gestes y rendent les relations visibles."
+          },
+          {
+            "project_id": "sherlock-christmas-decor-objets-enquete-2026",
+            "text": "Relier les objets du décor peut rendre une pensée visible sans sortir les personnages de leur monde."
+          }
+        ]
       }
     ]
   },
@@ -9972,8 +10021,10 @@
           {
             "project": "Avery Cochrane — Supersonic!",
             "url": "https://www.youtube.com/watch?v=xs1WvYyj_Nk",
-            "status": "pending_sober_authentic_cover",
-            "evidence": "Clip du 3 décembre, quatorze planches de deux secondes et vignette toutes vues, crédits Charlotte Kennett / Mother Fever / Celine Viravong lus. Angle fort possible : corps de Robowife recevant des images de pouvoir, puis contrôle et rupture ; intention de la réalisatrice et de l’artiste lue dans FEMMUSIC. Vignette de lingerie sur fusée trop découverte. Portrait Samantha Klegerman FEMMUSIC et version TheNeedleDrop, puis photo d’événement Music Existence vues : trop découvertes pour la sobriété voulue. Source label ouverte, aucun autre portrait approprié examiné. Garder en attente plutôt que contourner le principe visuel."
+            "status": "published_in_later_slot",
+            "evidence": "Clip du 3 décembre, quatorze planches de deux secondes et vignette toutes vues, crédits Charlotte Kennett / Mother Fever / Celine Viravong lus. Angle fort possible : corps de Robowife recevant des images de pouvoir, puis contrôle et rupture ; intention de la réalisatrice et de l’artiste lue dans FEMMUSIC. Vignette de lingerie sur fusée trop découverte. Portrait Samantha Klegerman FEMMUSIC et version TheNeedleDrop, puis photo d’événement Music Existence vues : trop découvertes pour la sobriété voulue. Source label ouverte, aucun autre portrait approprié examiné. Garder en attente plutôt que contourner le principe visuel. Couverture hq1 originale sobre trouvée à midi ; fiche maintenant publiée une seule fois dans le créneau de midi.",
+            "publication_slot": "2026-12-04-12h",
+            "publication_commit": "d6e2419906b3338937739cfa26eea91f07d0c350"
           },
           {
             "project": "Mothica — Ivory",
@@ -10062,12 +10113,12 @@
     },
     "2026-12-04-12h": {
       "id": "2026-12-04-12h",
-      "status": "incomplete",
-      "stage": "repaired_public_render_pending",
-      "checked_at": "2026-12-04T11:27:41.709Z",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-04T11:30:06.969Z",
       "published_count": 4,
-      "public_render_verified": false,
-      "resume_required": true,
+      "public_render_verified": true,
+      "resume_required": false,
       "collection": {
         "wave_id": "local-20261204T110403Z",
         "coverage_checked_at": "2026-12-04T11:04:03.394068+00:00",
@@ -10092,7 +10143,7 @@
       "publication": {
         "id": "2026-12-04-12h",
         "slot": "2026-12-04-12h",
-        "status": "committed_public_render_pending",
+        "status": "public_verified",
         "projects": [
           "avery-cochrane-supersonic-robowife-corps-role-2026",
           "pinocchio-globe-corps-leger-manipulation-2026",
@@ -10104,8 +10155,39 @@
         "trigger": "scheduled_editorial",
         "feed_count": 221,
         "original_publication_commit": "75ca4b936b01c85408223e248b5f1358628985e7",
-        "correction_pending": true,
-        "cover_repair_commit": "d6e2419906b3338937739cfa26eea91f07d0c350"
+        "correction_pending": false,
+        "cover_repair_commit": "d6e2419906b3338937739cfa26eea91f07d0c350",
+        "verified_at": "2026-12-04T11:28:12.998Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47325347717",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47325348176",
+        "artifact_id": 15835018534,
+        "artifact_sha256": "0504195bdf614203f67ac0d03dfded28defae74c03ae564e15c2a5a86c9fccb9",
+        "proof_head": "d6e2419906b3338937739cfa26eea91f07d0c350",
+        "proof_base": "07bdd277b40d163fb6dc1c222784c06f53b87c7d",
+        "verified_new_projects": [
+          "avery-cochrane-supersonic-robowife-corps-role-2026",
+          "pinocchio-globe-corps-leger-manipulation-2026",
+          "jadu-heart-thats-life-gestes-soin-piece-2026",
+          "sherlock-christmas-decor-objets-enquete-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "avery-cochrane-supersonic-robowife-corps-role-2026",
+            "text": "Un même corps peut relier des rôles opposés quand le décor montre qui le regarde et qui commande l’image."
+          },
+          {
+            "project_id": "pinocchio-globe-corps-leger-manipulation-2026",
+            "text": "L’apparence d’une matière et le poids réel de l’objet doivent être pensés avec les corps qui le font vivre."
+          },
+          {
+            "project_id": "jadu-heart-thats-life-gestes-soin-piece-2026",
+            "text": "Un lieu ordinaire gagne une charge affective quand les gestes y rendent les relations visibles."
+          },
+          {
+            "project_id": "sherlock-christmas-decor-objets-enquete-2026",
+            "text": "Relier les objets du décor peut rendre une pensée visible sans sortir les personnages de leur monde."
+          }
+        ]
       },
       "timing": {
         "trigger_at": "2026-12-04T11:02:22.258Z",
@@ -10219,7 +10301,7 @@
         ],
         "recovered_candidate": "Avery Supersonic! provenait de l’attente du matin : couverture originale alternative sobre trouvée, sans générer une image ni contourner la préférence vestimentaire."
       },
-      "notes": "Quatre fiches alternées C/S/C/S et analyses de 279–320 mots. Les pistes supplémentaires non étayées restent hors décompte. Attendre la preuve Chromium au SHA éditorial et ses quatre captures. Remplacement de couverture committé en d6e2419906b3338937739cfa26eea91f07d0c350, sans nouvelle identité. Reprendre ce SHA correctif si le passage est interrompu. Les deux modes de réparation passent chacun un cas valide et neuf refus. Le premier ajout du test avait révélé une différence entre propriété absente et undefined ; corrigée avant ce commit de couverture.",
+      "notes": "Quatre nouvelles identités uniques du créneau de midi publiées à 12 h 16 Paris. Premier rendu échoué sur Sherlock après trois captures ; couverture authentique alternative d’une source déjà consultée, crédit et empreinte revus, aucun doublon. Rendu corrigé réussi à 12 h 28 Paris, quatre captures relues. La reprise de 6 h demeure une vague distincte. Les deux réparations existantes ne sont pas de nouvelles vagues de la série remise à zéro après renforcement.",
       "public_render_failure": {
         "run_id": 47323732530,
         "url": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47323732530",
@@ -10228,6 +10310,41 @@
         "artifact_sha256": "76767d34e9f363d9fdddaddf02050672e2d8c6a75b1b426930a4eb24f7774b13",
         "artifact_is_success_proof": false,
         "verified_new_projects": 0
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-04T11:30:06.969Z",
+        "screenshots_viewed": 4,
+        "run_id": 47325348176,
+        "verification_json_read": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "avery-cochrane-supersonic-robowife-corps-role-2026",
+          "pinocchio-globe-corps-leger-manipulation-2026",
+          "jadu-heart-thats-life-gestes-soin-piece-2026",
+          "sherlock-christmas-decor-objets-enquete-2026"
+        ],
+        "result": "Quatre cartes et décryptages ouverts vus : manuel dans la couverture sobre Avery, marionnette au Globe, figure nocturne Jadu, deux enquêteurs Sherlock. Quatre surlignages présents et intérêts DA conformes aux analyses. La couverture Sherlock alternative est celle effectivement inspectée ; empreinte contrôlée par le vérificateur.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues ; cette vérification ne garantit pas une mise en page sans recouvrement. Le cadrage de couverture Avery coupe le haut du visage mais conserve le manuel ; image source entière vue et sobre. Aucun changement de l’interface dans la veille."
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 47325347717,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "d6e2419906b3338937739cfa26eea91f07d0c350"
+        },
+        "chromium": {
+          "run_id": 47325348176,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "d6e2419906b3338937739cfa26eea91f07d0c350"
+        },
+        "artifact_digest_matches_github": true,
+        "original_commit_exactly_three_editorial_files": true,
+        "repair_commit_only_feed_cover_metadata": true,
+        "reviewed_replacement_sha256_verified_by_chromium_job": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true
       }
     }
   },
@@ -10241,7 +10358,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-04T11:27:41.709Z",
+  "updated_at": "2026-12-04T11:30:06.969Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -10551,21 +10668,20 @@
       "notes": "Six nouvelles identités uniques vérifiées pour le créneau de 20 h livré à 22 h 29 après déclenchement à 22 h 17. Les créneaux 6 h, midi et 16 h n’avaient pas de passage éditorial consigné et restent séparément incomplets ; les six projets du soir ne les remplacent pas. Validation initiale de reprise trois vagues/neuf projets conservée, pas de nouvelle annonce de cette ancienne validation."
     },
     "2026-12-04": {
-      "checked_at": "2026-12-04T11:12:38.440Z",
+      "checked_at": "2026-12-04T11:30:06.969Z",
       "verified_slots": [
-        "2026-12-04-06h"
-      ],
-      "verified_new_projects": 4,
-      "incomplete_slots": [
+        "2026-12-04-06h",
         "2026-12-04-12h"
       ],
+      "verified_new_projects": 8,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-04-16h",
         "2026-12-04-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "notes": "6 h vérifié après réparation du format original de RENT. Midi en cours, sans réattribution des quatre fiches du matin."
+      "notes": "Huit nouvelles identités uniques sur deux créneaux, vérifiées après réparation de deux visuels. 6 h livré tardivement après déclenchement à 8 h 13 et rendu réparé à 12 h 07 ; midi publié à 12 h 16 et vérifié à 12 h 28. Les vagues de 16 h et 20 h restent à effectuer. Aucune garantie de ponctualité parfaite ; rattrapages historiques séparés."
     }
   },
   "public_render_format_recovery": {
@@ -10580,10 +10696,27 @@
       "waves": [],
       "reset_at": "2026-12-04T11:26:10.150Z",
       "failure_run": 47323732530,
-      "note": "Échec sur Sherlock avant validation de la première vague après changement. Série remise à zéro ; les réparations des publications existantes ne sont pas de nouvelles vagues. Trois futurs créneaux réellement publiés et neuf identités minimum doivent être vérifiés après ce renforcement."
+      "note": "Échec sur Sherlock avant validation de la première vague après changement. Série remise à zéro ; les réparations des publications existantes ne sont pas de nouvelles vagues. Trois futurs créneaux réellement publiés et neuf identités minimum doivent être vérifiés après ce renforcement.",
+      "next_eligible_slots": [
+        "2026-12-04-16h",
+        "2026-12-04-20h",
+        "2026-12-05-06h"
+      ]
     },
     "extended_at": "2026-12-04T11:26:10.150Z",
-    "scope": "Encodage de la même image ou remplacement par une couverture authentique relue provenant d’une source déjà consultée ; métadonnées et empreinte obligatoires."
+    "scope": "Encodage de la même image ou remplacement par une couverture authentique relue provenant d’une source déjà consultée ; métadonnées et empreinte obligatoires.",
+    "latest_repaired_proof": {
+      "slot": "2026-12-04-12h",
+      "head": "d6e2419906b3338937739cfa26eea91f07d0c350",
+      "run_id": 47325348176,
+      "projects": [
+        "avery-cochrane-supersonic-robowife-corps-role-2026",
+        "pinocchio-globe-corps-leger-manipulation-2026",
+        "jadu-heart-thats-life-gestes-soin-piece-2026",
+        "sherlock-christmas-decor-objets-enquete-2026"
+      ],
+      "counts_as_new_validation_wave": false
+    }
   },
   "image_repair_reviews": {
     "sherlock-christmas-decor-objets-enquete-2026": {
@@ -10604,5 +10737,28 @@
       },
       "reason": "Le run Chromium a capturé les trois premières cartes puis échoué au décodage de la photographie Sherlock. Terminal Windows : JPEG 200 ; cause réseau ou encodage dans Chromium non établie. Choix d’un autre visuel de la même production sur une source déjà lue, sans contourner le serveur initial."
     }
+  },
+  "historical_recovery_review": {
+    "checked_at": "2026-12-04T11:30:06.969Z",
+    "incomplete_slots": [
+      "2026-11-18-06h",
+      "2026-11-18-12h",
+      "2026-11-18-20h",
+      "2026-11-19-12h",
+      "2026-11-19-16h",
+      "2026-11-21-12h",
+      "2026-11-22-12h",
+      "2026-11-23-12h",
+      "2026-11-24-20h",
+      "2026-11-25-20h",
+      "2026-11-26-20h",
+      "2026-11-29-20h",
+      "2026-11-30-12h",
+      "2026-12-02-06h",
+      "2026-12-03-06h",
+      "2026-12-03-12h",
+      "2026-12-03-16h"
+    ],
+    "result": "Créneaux incomplets et pistes déjà consignées relus. Avery repris avec couverture originale sobre puis publié à midi. Les anciennes pistes Anna Lapwood / tripleS / ANOSORA nécessitent de nouvelles preuves et une fraîcheur établie ; aucune réattribution des huit identités du jour aux retards historiques. Les clips igloobay et Pond déjà publiés restent exclus de la reprise du 2 décembre matin."
   }
 }
