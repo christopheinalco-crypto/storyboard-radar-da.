@@ -10396,6 +10396,170 @@
         "user_action_required": false,
         "notes": "Quatre identités originales de midi, quatre captures déjà relues lors de la veille. Preuve ZIP relue au suivi et empreinte comparée aux métadonnées GitHub ; les trois JSON publics correspondent encore au commit corrigé. Les anciennes exécutions échouées ne sont pas assimilées à la preuve réussie. Huit identités aujourd’hui sur deux créneaux ; 16 h et 20 h restent à effectuer. Série de validation après renforcement toujours à zéro, aucune nouvelle vague comptée par cette alerte."
       }
+    },
+    "2026-12-04-16h": {
+      "id": "2026-12-04-16h",
+      "status": "incomplete",
+      "stage": "public_render_pending",
+      "checked_at": "2026-12-04T15:15:07.546Z",
+      "published_count": 4,
+      "public_render_verified": false,
+      "resume_required": true,
+      "collection": {
+        "wave_id": "local-20261204T150347Z",
+        "coverage_checked_at": "2026-12-04T15:03:47.911059+00:00",
+        "inspection_updated_at": "2026-12-04T15:04:03.186319+00:00",
+        "brief_prepared_at": "2026-12-04T15:04:10.614695+00:00",
+        "rss_collected_at": "2026-12-04T15:04:10.729116+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 161,
+        "source_failures": 21,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_parsed": 42,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "200e92b0799875656c980a9bba12a39540ca3eec",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "reason": "Quatre rapports de midi périmés et aucun collecteur actif au démarrage. Connecteur sans workflow_dispatch ; repli public local autorisé, sans réessayer les identifiants refusés."
+      },
+      "publication": {
+        "id": "2026-12-04-16h",
+        "slot": "2026-12-04-16h",
+        "status": "committed_public_render_pending",
+        "projects": [
+          "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+          "afronauts-royal-court-sphere-structure-collectif-2026",
+          "isobel-paracord-figurines-souvenir-echelle-2026",
+          "singin-rain-sheffield-eau-lumiere-geste-2026"
+        ],
+        "count": 4,
+        "publication_commit": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
+        "trigger": "scheduled_editorial",
+        "feed_count": 225
+      },
+      "timing": {
+        "trigger_at": "2026-12-04T15:02:55.690Z",
+        "slot_paris": "2026-12-04 16:00 Europe/Paris",
+        "early_preparation": false,
+        "publication_prepared_at": "2026-12-04T15:13:42.335Z",
+        "publication_before_slot": false,
+        "note": "Traitement du créneau échu de 16 h. Les huit fiches déjà vérifiées ce jour ne sont pas réattribuées à cette vague."
+      },
+      "research_audit": {
+        "checked_at": "2026-12-04T15:15:07.546Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 161,
+        "source_failures": 21,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_parsed": 42,
+        "brief_candidates": 32,
+        "rss_candidates": 63,
+        "coverage_limit": "Ouvertures automatisées du catalogue, pas lectures intégrales de 182 sites. Brief et RSS triés mécaniquement ; recherche éditoriale complémentaire dans les sorties FEMMUSIC du jour, les sources primaires et les nouveaux comptes rendus de spectacles.",
+        "accepted": [
+          {
+            "id": "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+            "url": "https://www.youtube.com/watch?v=lnZq5_A6aUg",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "afronauts-royal-court-sphere-structure-collectif-2026",
+            "url": "https://royalcourttheatre.com/events/afronauts/",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          },
+          {
+            "id": "isobel-paracord-figurines-souvenir-echelle-2026",
+            "url": "https://www.youtube.com/watch?v=BspbEY2BF04",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 3,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "singin-rain-sheffield-eau-lumiere-geste-2026",
+            "url": "https://www.sheffieldtheatres.co.uk/events/singin-in-the-rain-2026",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          }
+        ],
+        "visual_review": "Flower Face : quinze planches L3 au pas de deux secondes toutes revues ; hq1/hq2/hq3 vues et couverture hq1 sobre choisie. isobel : douze planches L3 toutes vues et trois variantes de couverture vues, choix hq3 en gros plan. Afronauts : cinq photos de galerie primaire sur sept vues, plus couverture de presse ; sphère ouverte, groupe autour de la coque et table avec radios réellement observés. Singin : photo primaire 3147 et photo de groupe 5861 vues, crédit Johan Persson. Quatre images directes 200 et JPEG avec Accept de navigateur. Les deux photos de presse sont utilisées directement, pas le paramètre auto=format du CDN primaire.",
+        "dates": "Flower Face : 3 décembre 05:00:10 UTC. isobel : 4 décembre 05:01:27 UTC. Afronauts : production du 14 novembre au 19 décembre, presse le 23 novembre ; nouveaux détails de critique du 4 décembre 08:45:11 UTC. Singin : reprise du 26 novembre, nouvelles photos du 2 décembre et critique du 4 décembre 13:48:42 UTC. Ne pas dater les ouvertures de spectacles depuis les seules plages restantes du calendrier.",
+        "theory": "Base existante consultée : Barnwell / Howard / Block sur usage des lieux, limites du cadre, échelle et objets ; Palmer sur lumière et visibilité de la matière ; Auslander sur image projetée et présence physique. Aucune nouvelle lecture intégrale d’ouvrage revendiquée.",
+        "other_candidates": [
+          {
+            "project": "Annabel Gutherz — Alchemy",
+            "url": "https://www.youtube.com/watch?v=4Coksgs2se8",
+            "status": "not_selected_editorial_specificity",
+            "evidence": "Clip du 4 décembre 05:05:59 UTC, neuf planches de deux secondes toutes vues et couverture vue : promenade, vêtements sur portants et retour devant une façade. Intention de connexion documentée dans l’article, mais pas de leçon DA assez spécifique établie ; aucune cinquième fiche pour remplir."
+          },
+          {
+            "project": "Lemon Drink — Uptight/Untied",
+            "url": "https://www.youtube.com/watch?v=4oD4NkWpBec",
+            "status": "rejected_no_film_angle",
+            "evidence": "Page primaire : chaîne Topic et distribution Emubands, morceau annoncé pour le 4 décembre. Première planche vue : pochette fixe répétée ; aucun film distinct identifié ni angle DA approfondi."
+          },
+          {
+            "project": "H.UI — Held Against My Ribcage",
+            "url": "https://www.youtube.com/watch?v=cz_0HIqXP5E",
+            "status": "rejected_no_film_angle",
+            "evidence": "Article du jour et métadonnées primaires lus, chaîne Topic. Première planche vue : image de pochette fixe ; propos biographique et sonore insuffisant pour une analyse DA de film."
+          },
+          {
+            "project": "IFULKI — Eyes On Us",
+            "url": "https://www.youtube.com/watch?v=H0ETMvHo6Qo",
+            "status": "rejected_older_than_72h",
+            "evidence": "L’article du jour concerne un nouvel EP, mais ce visualiser officiel date du 8 octobre. Pas de révélation DA récente établie ; ne pas le redater avec l’album."
+          },
+          {
+            "project": "Saeira — Solar da Estátua",
+            "url": "https://femmusic.com/2026/12/04/saeira-solar-da-estatua/",
+            "status": "pending_actual_live_visuals",
+            "evidence": "Article lu : travail danse/voix intéressant, mais aucune captation ou série de plans du projet identifiée dans la page. Ne pas transformer la présentation d’artiste en preuve d’un dispositif scénique."
+          },
+          {
+            "project": "Rockie Rode — Babylon",
+            "url": "https://femmusic.com/2026/12/03/rockie-rode-babylon/",
+            "status": "pending_primary_dates_and_images",
+            "evidence": "Article du 3 ouvert, trois vidéos embarquées identifiées mais pas inspectées. Publication du disque ne prouve pas une nouvelle date de film."
+          },
+          {
+            "project": "Califato / Sung Holly / Lear / Midnight",
+            "status": "pending_previous_noon_evidence",
+            "evidence": "Pistes consignées à midi relues : fraîcheur du film ou visuels/séquences manquants. Pas de nouvelle validation par la seule nouvelle collecte."
+          }
+        ],
+        "recovered_candidate": "Flower Face attendait une couverture sobre depuis le 3 décembre et le matin du 4 : variante officielle hq1 examinée puis retenue, sans schéma ni substitution."
+      },
+      "notes": "Quatre fiches alternées C/S/C/S et analyses de 294–305 mots. Attendre la preuve Chromium au SHA original et les quatre captures avant le décompte."
     }
   },
   "next_wave_preparation": {
@@ -10408,7 +10572,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-04T11:34:08.913Z",
+  "updated_at": "2026-12-04T15:15:07.546Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -10752,7 +10916,18 @@
         "2026-12-04-16h",
         "2026-12-04-20h",
         "2026-12-05-06h"
-      ]
+      ],
+      "pending_wave": {
+        "slot": "2026-12-04-16h",
+        "publication_commit": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
+        "projects": [
+          "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+          "afronauts-royal-court-sphere-structure-collectif-2026",
+          "isobel-paracord-figurines-souvenir-echelle-2026",
+          "singin-rain-sheffield-eau-lumiere-geste-2026"
+        ],
+        "counted": false
+      }
     },
     "extended_at": "2026-12-04T11:26:10.150Z",
     "scope": "Encodage de la même image ou remplacement par une couverture authentique relue provenant d’une source déjà consultée ; métadonnées et empreinte obligatoires.",
