@@ -10682,6 +10682,59 @@
         "commit_exactly_three_editorial_files": true,
         "verified_new_projects_exact": true,
         "generic_render_not_counted": true
+      },
+      "last_followup": {
+        "automation": "radar-da-alerte-de-suivi",
+        "trigger_at": "2026-12-04T17:11:10.988Z",
+        "checked_at": "2026-12-04T17:12:49.716Z",
+        "slot_paris": "2026-12-04 16:00 Europe/Paris",
+        "followup_due_paris": "2026-12-04 16:30 Europe/Paris",
+        "trigger_delayed": true,
+        "status": "publication_verified_collection_refresh_due",
+        "publications_created_by_followup": 0,
+        "regular_wave_count_before": 40,
+        "regular_wave_count_after": 40,
+        "collection_fresh": false,
+        "collection_fresh_at_publication": true,
+        "collection_ages_minutes": {
+          "coverage": 129,
+          "inspection": 129,
+          "brief": 129,
+          "rss": 129
+        },
+        "collection_coherent": true,
+        "source_attempts": 182,
+        "sources_opened": 161,
+        "rss_parsed": 42,
+        "active_collectors": 0,
+        "collection_refresh_required_before_next_editorial_publication": true,
+        "publication_commit": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
+        "commit_files": [
+          "data/analyses.json",
+          "data/feed.json",
+          "data/published-projects.json"
+        ],
+        "pages_run": 47362541417,
+        "pages_success": true,
+        "chromium_run": 47362543788,
+        "chromium_success": true,
+        "artifact_id": 15854652194,
+        "artifact_sha256": "524afb8bc140c60febe14c50a2348c01ec30877fb8509708a94285f10675fe6d",
+        "artifact_digest_matches_github": true,
+        "verification_json_read_directly_from_zip": true,
+        "proof_head_exact": true,
+        "verified_new_projects_exact": [
+          "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+          "afronauts-royal-court-sphere-structure-collectif-2026",
+          "isobel-paracord-figurines-souvenir-echelle-2026",
+          "singin-rain-sheffield-eau-lumiere-geste-2026"
+        ],
+        "current_three_public_files_equal_verified_commit": true,
+        "public_feed_count": 225,
+        "render_is_not_generic": true,
+        "publication_recovery_required": false,
+        "user_action_required": false,
+        "notes": "Suivi de 16 h 30 déclenché à 18 h 11 Paris. Quatre identités originales et trois fichiers éditoriaux vérifiés ; Pages et Chromium réussis, ZIP relu directement et empreinte comparée aux métadonnées GitHub. Les trois fichiers publics correspondent toujours au commit. Rapports maintenant vieux de plus d’une heure, bien que frais lors de la publication : les rafraîchir avant la prochaine veille. Aucun collecteur en cours, aucune collecte relancée et aucune fiche publiée par cette alerte. Décompte maintenu à une vague et quatre identités pour la nouvelle série ; 20 h reste à effectuer."
       }
     }
   },
@@ -10695,7 +10748,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-04T17:10:25.392Z",
+  "updated_at": "2026-12-04T17:12:49.716Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -11005,7 +11058,7 @@
       "notes": "Six nouvelles identités uniques vérifiées pour le créneau de 20 h livré à 22 h 29 après déclenchement à 22 h 17. Les créneaux 6 h, midi et 16 h n’avaient pas de passage éditorial consigné et restent séparément incomplets ; les six projets du soir ne les remplacent pas. Validation initiale de reprise trois vagues/neuf projets conservée, pas de nouvelle annonce de cette ancienne validation."
     },
     "2026-12-04": {
-      "checked_at": "2026-12-04T17:10:25.392Z",
+      "checked_at": "2026-12-04T17:12:49.716Z",
       "verified_slots": [
         "2026-12-04-06h",
         "2026-12-04-12h",
@@ -11018,7 +11071,8 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "notes": "Douze nouvelles identités uniques sur trois créneaux vérifiés. Le matin et midi ont nécessité des réparations de visuels ; 16 h a réussi son contrôle à 16 h 14 Paris sans correction. 20 h reste à effectuer. Série de validation de la reprise à une vague et quatre identités, sans confondre les douze projets de la journée avec trois tests postérieurs au correctif."
+      "notes": "Douze nouvelles identités uniques sur trois créneaux vérifiés. Le matin et midi ont nécessité des réparations de visuels ; 16 h a réussi son contrôle à 16 h 14 Paris sans correction. 20 h reste à effectuer. Série de validation de la reprise à une vague et quatre identités, sans confondre les douze projets de la journée avec trois tests postérieurs au correctif.",
+      "last_followup_slot": "2026-12-04-16h"
     }
   },
   "public_render_format_recovery": {
