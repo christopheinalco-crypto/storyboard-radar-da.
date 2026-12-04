@@ -9630,9 +9630,9 @@
     "2026-12-04-06h": {
       "id": "2026-12-04-06h",
       "status": "incomplete",
-      "stage": "awaiting_editorial_recovery",
-      "checked_at": "2026-12-04T07:12:34.167Z",
-      "published_count": 0,
+      "stage": "image_format_repair_pending",
+      "checked_at": "2026-12-04T11:05:42.306Z",
+      "published_count": 4,
       "public_render_verified": false,
       "resume_required": true,
       "last_followup": {
@@ -9702,8 +9702,248 @@
         "required_user_action": false,
         "next_action": "Au prochain passage éditorial, reprendre le créneau du 4 décembre à 6 h : rafraîchir uniquement les rapports périmés en vérifiant les collecteurs actifs, reprendre les pistes non publiées du 3 décembre et prospecter les nouveautés ; ne pas réattribuer les six fiches déjà vérifiées de la veille. Publier les trois JSON ensemble uniquement après sélection admissible puis contrôler Pages et verification.json exact. Une décision motivée sans sujet validé reste possible ; elle n’a pas été prise par cette alerte."
       },
-      "candidate_handoff_reference": "scheduled_wave_recovery.2026-12-03-20h.research_audit.other_candidates",
-      "notes": "Suivi de 6 h 30 déclenché à 8 h 11 Paris. Aucune entrée d’exécution éditoriale pour le matin et aucune nouvelle fiche depuis la vague précédente. État récupérable à reprendre ; pas de décision artificielle de zéro sujet ni de blocage nécessitant l’utilisateur."
+      "collection": {
+        "wave_id": "local-20261204T071322Z",
+        "coverage_checked_at": "2026-12-04T07:13:22.896124+00:00",
+        "inspection_updated_at": "2026-12-04T07:13:38.969853+00:00",
+        "brief_prepared_at": "2026-12-04T07:13:46.615132+00:00",
+        "rss_collected_at": "2026-12-04T07:13:46.746070+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "rss_parsed": 42,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "467095fceebda8a9979c6b0a2cb980c2d7006200",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "reason": "Quatre rapports périmés et aucun collecteur en cours ; repli local public autorisé, sans accès aux identifiants. Le déploiement Pages de suivi n’est pas assimilé à un collecteur."
+      },
+      "publication": {
+        "id": "2026-12-04-06h",
+        "slot": "2026-12-04-06h",
+        "status": "committed_public_render_pending",
+        "projects": [
+          "danz-cm-lum-miniature-echelle-compagnon-2026",
+          "rent-santa-barbara-table-estrade-intimite-2026",
+          "sports-team-anywhere-but-this-deux-ages-costume-2026",
+          "inquest-big-house-ecrans-fragments-jardin-2026"
+        ],
+        "count": 4,
+        "publication_commit": "82042d2648c40b493d9ad55af8e21631d57f9f87",
+        "trigger": "scheduled_editorial_delayed",
+        "feed_count": 217,
+        "original_publication_commit": "82042d2648c40b493d9ad55af8e21631d57f9f87",
+        "correction_pending": true
+      },
+      "timing": {
+        "trigger_at": "2026-12-04T07:13:01.444Z",
+        "slot_paris": "2026-12-04 06:00 Europe/Paris",
+        "trigger_delayed": true,
+        "early_preparation": false,
+        "publication_prepared_at": "2026-12-04T07:23:13.855Z",
+        "publication_before_slot": false,
+        "note": "Déclenchement à 8 h 13 et publication à 8 h 23 Paris pour le créneau échu de 6 h. Aucune ponctualité parfaite revendiquée, aucune réattribution aux créneaux manquants de la veille."
+      },
+      "research_audit": {
+        "checked_at": "2026-12-04T07:24:34.149Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "rss_parsed": 42,
+        "brief_candidates": 35,
+        "rss_candidates": 64,
+        "coverage_limit": "Ouvertures automatisées du catalogue, pas lectures intégrales de 182 sites. 35 titres du brief et 64 candidats RSS triés, complétés par clips officiels, galeries régionales, deux critiques et les sources primaires des productions.",
+        "accepted": [
+          {
+            "id": "danz-cm-lum-miniature-echelle-compagnon-2026",
+            "url": "https://www.youtube.com/watch?v=VY3K0gcF1GY",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "rent-santa-barbara-table-estrade-intimite-2026",
+            "url": "https://etcsb.org/production/rent/",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 3,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "sports-team-anywhere-but-this-deux-ages-costume-2026",
+            "url": "https://www.youtube.com/watch?v=p1sMLhArUIc",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "inquest-big-house-ecrans-fragments-jardin-2026",
+            "url": "https://thebighouse.uk.com/theatre/the-inquest/",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          }
+        ],
+        "visual_review": "Danz CM : treize planches L3 au pas de deux secondes et couverture toutes vues. Sports Team : onze planches de deux secondes et couverture toutes vues. RENT : six photos sur douze vues (1, 2, 4, 6, 9, 12), Zach Mendez. The Inquest : photographie créditée Dylan Nolte vue sur Everything Theatre et version de couverture BWW comparée ; parcours et changement des contenus du jardin documentés par des comptes rendus, pas vus dans une captation. Quatre images directes HTTP 200 contrôlées.",
+        "dates": "Danz et Sports Team : vidéos du 3 décembre à 05:00:09 et 00:30:20 UTC. RENT : avant-premières depuis le 2 décembre, ouverture officielle le 5 ; nouvelle galerie du 3. The Inquest : représentation depuis le 25 novembre, deux nouveaux comptes rendus du 3 décembre détaillent le dispositif. Ne pas présenter ces spectacles comme des créations historiques de décembre.",
+        "theory": "Base existante consultée : Barnwell / Block sur échelle, usage et espace ; Howard sur corps et objet de quotidien ; Landis sur costume et deux âges ; Howard / Auslander sur supports de médiation et parcours. Aucune lecture intégrale nouvelle des livres revendiquée.",
+        "opened_project_sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=VY3K0gcF1GY",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://femmusic.com/2026/12/03/danz-cm-the-sound-of-lum/",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/VY3K0gcF1GY/hqdefault.jpg",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "image_200"
+          },
+          {
+            "url": "https://www.nexadream.net/",
+            "locator": "Site de fiction officiel relié par la description vidéo, ouvert : univers des LUMs et société de voyageurs temporels, © Danz CM. Ces descriptions appartiennent à une fiction ; pas prises pour des faits scientifiques ni des services réels.",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://etcsb.org/production/rent/",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://www.broadwayworld.com/los-angeles/article/Photos-RENT-30th-Anniversary-Production-at-Ensemble-Theatre-Company-of-Santa-Barbara-20261203",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://cloudimages2.broadwayworld.com/upload13/2475081/gmail-1a23de3e4d6cc1a6-rent-2.jpg?format=auto&width=800",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "image_200"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=p1sMLhArUIc",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://femmusic.com/2026/12/03/sports-team-anywhere-but-this/",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/p1sMLhArUIc/hqdefault.jpg",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "image_200"
+          },
+          {
+            "url": "https://thebighouse.uk.com/theatre/the-inquest/",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://everything-theatre.co.uk/2026/12/review-the-inquest-the-big-house/",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "opened_200"
+          },
+          {
+            "url": "https://everything-theatre.co.uk/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-23.30.32-780x470.png",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "image_200"
+          },
+          {
+            "url": "https://www.broadwayworld.com/westend/article/Review-THE-INQUEST-The-Big-House-20261203",
+            "locator": "Critique de Franco Milazzo du 3 décembre ouverte et lue : proximité du public et circulation entre les pièces recoupées. Production distincte du Pelicot Trial déjà publié ; ne pas les confondre.",
+            "opened_at": "2026-12-04T07:24:34.149Z",
+            "status": "opened_200"
+          }
+        ],
+        "other_candidates": [
+          {
+            "project": "Avery Cochrane — Supersonic!",
+            "url": "https://www.youtube.com/watch?v=xs1WvYyj_Nk",
+            "status": "pending_sober_authentic_cover",
+            "evidence": "Clip du 3 décembre, quatorze planches de deux secondes et vignette toutes vues, crédits Charlotte Kennett / Mother Fever / Celine Viravong lus. Angle fort possible : corps de Robowife recevant des images de pouvoir, puis contrôle et rupture ; intention de la réalisatrice et de l’artiste lue dans FEMMUSIC. Vignette de lingerie sur fusée trop découverte. Portrait Samantha Klegerman FEMMUSIC et version TheNeedleDrop, puis photo d’événement Music Existence vues : trop découvertes pour la sobriété voulue. Source label ouverte, aucun autre portrait approprié examiné. Garder en attente plutôt que contourner le principe visuel."
+          },
+          {
+            "project": "Mothica — Ivory",
+            "url": "https://www.youtube.com/watch?v=Ak8H2dER_VY",
+            "status": "not_selected_da_angle_insufficient",
+            "evidence": "Métadonnées, crédits et propos lus. Dix planches téléchargées ; seules 0 et 4 vues : plan de feu et typographie lyrique, angle de couleur et sépulture trop générique à ce stade. Pas de totalité du film regardée ni de score validé."
+          },
+          {
+            "project": "The Rise",
+            "url": "https://www.revue-as.fr/2026/12/03/the-rise-au-dome-de-paris/",
+            "status": "pending_accessible_design_evidence",
+            "evidence": "Nouvel article du 3 décembre, introduction ouverte en HTTPS 200 et lue : L-ISA, conception sonore et scénographie cinétique. Suite réservée aux abonnés, pas lue ni contournée. Film de communication ancien du 17 juillet ne fournit pas de nouvelle preuve de perception sonore. Source insuffisante pour un décryptage de nouvelle DA sonore."
+          },
+          {
+            "project": "Fourteen Again",
+            "url": "https://www.broadwayworld.com/westend/article/Review-FOURTEEN-AGAIN-Menier-Chocolate-Factory-20261203",
+            "status": "not_selected_pending_specific_visual_angle",
+            "evidence": "Critique du 3 décembre lue, dispositif de tournette et écrans décrit. Aucune galerie inspectée ni décision DA suffisamment spécifique établie ; pas de fiche de remplissage."
+          },
+          {
+            "project": "Sienna Spiro / The End Of The World",
+            "status": "pending_visual_evidence",
+            "evidence": "Article FEMMUSIC ouvert et lu, plusieurs identifiants vidéo identifiés. Pas d’inspection visuelle de la vidéo primaire ; aucune sélection par renommée ni par annonce de bande originale."
+          }
+        ],
+        "historical_recovery": {
+          "reviewed_at": "2026-12-04T07:24:34.149Z",
+          "focused_slots": [
+            "2026-12-03-06h",
+            "2026-12-03-12h",
+            "2026-12-03-16h",
+            "2026-12-02-06h"
+          ],
+          "result": "Les pistes non publiées du soir ont été reprises : Sports Team réellement inspecté et finalisé ce matin ; Avery approfondie mais retenue en attente pour la couverture ; Flower Face, Califato et Raveleijn restent en recherche, pas republiés depuis une description. Les six identités du 3 décembre et les quatre du matin ne sont attribuées qu’à leurs créneaux réels. Pond et igloobay déjà publiés ne sont pas recomptés. Les anciens créneaux incomplets restent ouverts, sans décision artificielle de zéro sujet."
+        },
+        "prepush_validation": {
+          "radar": "passed",
+          "publication": "passed",
+          "freshness": "passed",
+          "commit_scope": "Trois JSON éditoriaux seuls dans 82042d2 ; six rapports dans 467095f."
+        }
+      },
+      "notes": "Quatre nouvelles identités alternées clip/spectacle/clip/spectacle ; contrôle exact 47288798334 en cours. Aucun ajout au compteur avant preuve et quatre captures.",
+      "public_render_failure": {
+        "run_id": 47288798334,
+        "url": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47288798334",
+        "error": "Chromium img.decode(): EncodingError sur la deuxième fiche RENT. La négociation format=auto renvoie image/avif ; la même photographie avec format=jpg renvoie image/jpeg, 61 225 octets FF D8, et a été revue.",
+        "verified_new_projects": 0,
+        "artifact_id": 15818792092,
+        "artifact_is_success_proof": false
+      }
     }
   },
   "next_wave_preparation": {
@@ -10040,6 +10280,19 @@
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "notes": "Le créneau de 6 h est échu et sans passage éditorial retrouvé au suivi de 8 h 11. Les six fiches du 3 décembre ne sont pas comptées ce matin. Les créneaux suivants ne sont pas encore échus."
+    }
+  },
+  "public_render_format_recovery": {
+    "started_at": "2026-12-04T11:05:42.307Z",
+    "reason": "Conserver une preuve des identités originales après correction du seul encodage d’une image. Les contrôles de publication originaux et de correction restent séparés et obligatoires.",
+    "validation": {
+      "status": "pending",
+      "required_waves": 3,
+      "required_unique_projects": 9,
+      "completed_waves": 0,
+      "unique_projects": [],
+      "waves": [],
+      "note": "Les quatre identités publiées avant ce correctif ne constituent pas une nouvelle vague de test. Vérifier les prochaines vraies vagues et leur preuve exacte."
     }
   }
 }

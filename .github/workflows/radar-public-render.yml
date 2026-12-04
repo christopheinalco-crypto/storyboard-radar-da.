@@ -16,6 +16,7 @@ on:
       - 'service-worker.js'
       - 'scripts/verify-public-feed.cjs'
       - 'scripts/validate-publication.cjs'
+      - 'scripts/resolve-public-render-base.cjs'
       - '.github/workflows/radar-public-render.yml'
 permissions:
   contents: read
@@ -33,6 +34,7 @@ jobs:
       - name: Vérifier les données et préparer Chromium
         run: |
           node scripts/validate-radar.cjs
+          node scripts/test-public-render-repair.cjs
           npm install --no-save playwright
           npx playwright install --with-deps chromium
       - name: Vérifier le site après le déploiement Pages
@@ -48,11 +50,7 @@ jobs:
             BASE_SHA="$(git rev-parse "$HEAD_SHA^")"
             git restore --source="$HEAD_SHA" -- data/feed.json data/analyses.json data/published-projects.json
           fi
-          if [[ -n "$BASE_SHA" && ! "$BASE_SHA" =~ ^0+$ ]]; then
-            node scripts/validate-publication.cjs "$BASE_SHA" "$HEAD_SHA"
-          else
-            export BASE_SHA=""
-          fi
+          BASE_SHA="$(node scripts/resolve-public-render-base.cjs "$BASE_SHA" "$HEAD_SHA")"
           for attempt in {1..8}; do
             if timeout 60s node scripts/verify-public-feed.cjs "$BASE_SHA" "$HEAD_SHA"; then exit 0; fi
             if [ "$attempt" -lt 8 ]; then sleep 30; fi
