@@ -2614,8 +2614,64 @@
             "text": "Relier les objets du décor peut rendre une pensée visible sans sortir les personnages de leur monde."
           }
         ]
+      },
+      {
+        "id": "2026-12-04-16h",
+        "slot": "2026-12-04-16h",
+        "status": "public_verified",
+        "projects": [
+          "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+          "afronauts-royal-court-sphere-structure-collectif-2026",
+          "isobel-paracord-figurines-souvenir-echelle-2026",
+          "singin-rain-sheffield-eau-lumiere-geste-2026"
+        ],
+        "count": 4,
+        "publication_commit": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
+        "trigger": "scheduled_editorial",
+        "feed_count": 225,
+        "verified_at": "2026-12-04T15:14:48.533Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47362541417",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47362543788",
+        "artifact_id": 15854652194,
+        "artifact_sha256": "524afb8bc140c60febe14c50a2348c01ec30877fb8509708a94285f10675fe6d",
+        "proof_head": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
+        "proof_base": "200e92b0799875656c980a9bba12a39540ca3eec",
+        "verified_new_projects": [
+          "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+          "afronauts-royal-court-sphere-structure-collectif-2026",
+          "isobel-paracord-figurines-souvenir-echelle-2026",
+          "singin-rain-sheffield-eau-lumiere-geste-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+            "text": "Un lieu familier devient inquiétant quand les relations entre les corps ne laissent plus d’espace de retrait."
+          },
+          {
+            "project_id": "afronauts-royal-court-sphere-structure-collectif-2026",
+            "text": "Un objet scénique peut rendre un rêve collectif concret en montrant à la fois sa construction et les corps qui le portent."
+          },
+          {
+            "project_id": "isobel-paracord-figurines-souvenir-echelle-2026",
+            "text": "Un souvenir peut prendre corps dans l’image quand il devient assez petit pour tenir dans une main."
+          },
+          {
+            "project_id": "singin-rain-sheffield-eau-lumiere-geste-2026",
+            "text": "Une matière scénique devient un partenaire quand le geste en change la forme visible."
+          }
+        ]
       }
-    ]
+    ],
+    "current_recovery": {
+      "state_path": "public_render_format_recovery.validation",
+      "status": "in_progress",
+      "verified_waves": 1,
+      "verified_unique_projects": 4,
+      "required_waves": 3,
+      "required_unique_projects": 9,
+      "latest_publication_commit": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
+      "latest_public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47362543788"
+    }
   },
   "scheduled_wave_recovery": {
     "2026-11-16-12h": {
@@ -9591,8 +9647,10 @@
           {
             "project": "Flower Face — Life’s So Boring",
             "url": "https://www.youtube.com/watch?v=lnZq5_A6aUg",
-            "status": "pending_sober_authentic_cover",
-            "evidence": "Clip du 3 décembre, quinze planches au pas de deux secondes toutes vues. Angle possible : décalage entre portrait figé et groupes/couloirs contraignants. Réalisation Caraz, propos de Ruby McKinnon lus dans FEMMUSIC. Vignette avec figure dénudée à l’arrière-plan et portrait presse JF Sauvé trop découvert pour la sobriété voulue : non retenus. Recherche ouverte sur site primaire et label, aucun visuel alternatif adéquat examiné à ce stade. Ne pas publier cette piste avant un visuel conforme."
+            "status": "published_in_later_slot",
+            "evidence": "Clip du 3 décembre, quinze planches au pas de deux secondes toutes vues. Angle possible : décalage entre portrait figé et groupes/couloirs contraignants. Réalisation Caraz, propos de Ruby McKinnon lus dans FEMMUSIC. Vignette avec figure dénudée à l’arrière-plan et portrait presse JF Sauvé trop découvert pour la sobriété voulue : non retenus. Recherche ouverte sur site primaire et label, aucun visuel alternatif adéquat examiné à ce stade. Ne pas publier cette piste avant un visuel conforme. Couverture hq1 originale sobre trouvée et fiche publiée une seule fois à 16 h le 4 décembre.",
+            "publication_slot": "2026-12-04-16h",
+            "publication_commit": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e"
           },
           {
             "project": "Anna Meredith — Mink",
@@ -10399,12 +10457,12 @@
     },
     "2026-12-04-16h": {
       "id": "2026-12-04-16h",
-      "status": "incomplete",
-      "stage": "public_render_pending",
-      "checked_at": "2026-12-04T15:15:07.546Z",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-04T17:10:25.392Z",
       "published_count": 4,
-      "public_render_verified": false,
-      "resume_required": true,
+      "public_render_verified": true,
+      "resume_required": false,
       "collection": {
         "wave_id": "local-20261204T150347Z",
         "coverage_checked_at": "2026-12-04T15:03:47.911059+00:00",
@@ -10430,7 +10488,7 @@
       "publication": {
         "id": "2026-12-04-16h",
         "slot": "2026-12-04-16h",
-        "status": "committed_public_render_pending",
+        "status": "public_verified",
         "projects": [
           "flower-face-lifes-so-boring-corps-espace-hostile-2026",
           "afronauts-royal-court-sphere-structure-collectif-2026",
@@ -10440,7 +10498,38 @@
         "count": 4,
         "publication_commit": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
         "trigger": "scheduled_editorial",
-        "feed_count": 225
+        "feed_count": 225,
+        "verified_at": "2026-12-04T15:14:48.533Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47362541417",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47362543788",
+        "artifact_id": 15854652194,
+        "artifact_sha256": "524afb8bc140c60febe14c50a2348c01ec30877fb8509708a94285f10675fe6d",
+        "proof_head": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
+        "proof_base": "200e92b0799875656c980a9bba12a39540ca3eec",
+        "verified_new_projects": [
+          "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+          "afronauts-royal-court-sphere-structure-collectif-2026",
+          "isobel-paracord-figurines-souvenir-echelle-2026",
+          "singin-rain-sheffield-eau-lumiere-geste-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+            "text": "Un lieu familier devient inquiétant quand les relations entre les corps ne laissent plus d’espace de retrait."
+          },
+          {
+            "project_id": "afronauts-royal-court-sphere-structure-collectif-2026",
+            "text": "Un objet scénique peut rendre un rêve collectif concret en montrant à la fois sa construction et les corps qui le portent."
+          },
+          {
+            "project_id": "isobel-paracord-figurines-souvenir-echelle-2026",
+            "text": "Un souvenir peut prendre corps dans l’image quand il devient assez petit pour tenir dans une main."
+          },
+          {
+            "project_id": "singin-rain-sheffield-eau-lumiere-geste-2026",
+            "text": "Une matière scénique devient un partenaire quand le geste en change la forme visible."
+          }
+        ]
       },
       "timing": {
         "trigger_at": "2026-12-04T15:02:55.690Z",
@@ -10559,7 +10648,41 @@
         ],
         "recovered_candidate": "Flower Face attendait une couverture sobre depuis le 3 décembre et le matin du 4 : variante officielle hq1 examinée puis retenue, sans schéma ni substitution."
       },
-      "notes": "Quatre fiches alternées C/S/C/S et analyses de 294–305 mots. Attendre la preuve Chromium au SHA original et les quatre captures avant le décompte."
+      "notes": "Quatre identités uniques du créneau de 16 h, en alternance C/S/C/S. Déploiement Pages et contrôle exact réussis sans réparation de cette vague ; preuve terminée à 16 h 14 Paris et quatre captures relues. Première vraie vague après le renforcement de reprise du midi ; quatre identités sur les neuf minimum, une vague sur trois. Aucune validation complète annoncée.",
+      "public_visual_review": {
+        "checked_at": "2026-12-04T17:10:25.392Z",
+        "screenshots_viewed": 4,
+        "run_id": 47362543788,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+          "afronauts-royal-court-sphere-structure-collectif-2026",
+          "isobel-paracord-figurines-souvenir-echelle-2026",
+          "singin-rain-sheffield-eau-lumiere-geste-2026"
+        ],
+        "result": "Quatre cartes et décryptages ouverts revus : gros plan sobre au casque Flower Face, groupe autour de la capsule orange, portrait d’isobel la joue dans la main, ensemble sous la pluie au Crucible. Quatre images authentiques chargées, quatre surlignages présents et intérêts DA comparés aux analyses par Chromium.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues ; cette vérification ne garantit pas une mise en page sans recouvrement. Les couvertures sont recadrées par les cartes ; images sources entières examinées séparément. Aucune modification de l’interface dans la veille."
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 47362541417,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e"
+        },
+        "chromium": {
+          "run_id": 47362543788,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true
+      }
     }
   },
   "next_wave_preparation": {
@@ -10572,7 +10695,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-04T15:15:07.546Z",
+  "updated_at": "2026-12-04T17:10:25.392Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -10882,52 +11005,92 @@
       "notes": "Six nouvelles identités uniques vérifiées pour le créneau de 20 h livré à 22 h 29 après déclenchement à 22 h 17. Les créneaux 6 h, midi et 16 h n’avaient pas de passage éditorial consigné et restent séparément incomplets ; les six projets du soir ne les remplacent pas. Validation initiale de reprise trois vagues/neuf projets conservée, pas de nouvelle annonce de cette ancienne validation."
     },
     "2026-12-04": {
-      "checked_at": "2026-12-04T11:34:08.913Z",
+      "checked_at": "2026-12-04T17:10:25.392Z",
       "verified_slots": [
         "2026-12-04-06h",
-        "2026-12-04-12h"
+        "2026-12-04-12h",
+        "2026-12-04-16h"
       ],
-      "verified_new_projects": 8,
+      "verified_new_projects": 12,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-04-16h",
         "2026-12-04-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "notes": "Huit nouvelles identités uniques sur deux créneaux, vérifiées après réparation de deux visuels. 6 h livré tardivement après déclenchement à 8 h 13 et rendu réparé à 12 h 07 ; midi publié à 12 h 16 et vérifié à 12 h 28. Les vagues de 16 h et 20 h restent à effectuer. Aucune garantie de ponctualité parfaite ; rattrapages historiques séparés.",
-      "last_followup_slot": "2026-12-04-12h"
+      "notes": "Douze nouvelles identités uniques sur trois créneaux vérifiés. Le matin et midi ont nécessité des réparations de visuels ; 16 h a réussi son contrôle à 16 h 14 Paris sans correction. 20 h reste à effectuer. Série de validation de la reprise à une vague et quatre identités, sans confondre les douze projets de la journée avec trois tests postérieurs au correctif."
     }
   },
   "public_render_format_recovery": {
     "started_at": "2026-12-04T11:05:42.307Z",
     "reason": "Conserver une preuve des identités originales après correction du seul encodage d’une image. Les contrôles de publication originaux et de correction restent séparés et obligatoires.",
     "validation": {
-      "status": "pending",
+      "status": "in_progress",
       "required_waves": 3,
       "required_unique_projects": 9,
-      "completed_waves": 0,
-      "unique_projects": [],
-      "waves": [],
+      "completed_waves": 1,
+      "unique_projects": [
+        "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+        "afronauts-royal-court-sphere-structure-collectif-2026",
+        "isobel-paracord-figurines-souvenir-echelle-2026",
+        "singin-rain-sheffield-eau-lumiere-geste-2026"
+      ],
+      "waves": [
+        {
+          "id": "2026-12-04-16h",
+          "slot": "2026-12-04-16h",
+          "status": "public_verified",
+          "projects": [
+            "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+            "afronauts-royal-court-sphere-structure-collectif-2026",
+            "isobel-paracord-figurines-souvenir-echelle-2026",
+            "singin-rain-sheffield-eau-lumiere-geste-2026"
+          ],
+          "count": 4,
+          "publication_commit": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
+          "trigger": "scheduled_editorial",
+          "feed_count": 225,
+          "verified_at": "2026-12-04T15:14:48.533Z",
+          "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47362541417",
+          "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47362543788",
+          "artifact_id": 15854652194,
+          "artifact_sha256": "524afb8bc140c60febe14c50a2348c01ec30877fb8509708a94285f10675fe6d",
+          "proof_head": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
+          "proof_base": "200e92b0799875656c980a9bba12a39540ca3eec",
+          "verified_new_projects": [
+            "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+            "afronauts-royal-court-sphere-structure-collectif-2026",
+            "isobel-paracord-figurines-souvenir-echelle-2026",
+            "singin-rain-sheffield-eau-lumiere-geste-2026"
+          ],
+          "verified_editorial_interest": [
+            {
+              "project_id": "flower-face-lifes-so-boring-corps-espace-hostile-2026",
+              "text": "Un lieu familier devient inquiétant quand les relations entre les corps ne laissent plus d’espace de retrait."
+            },
+            {
+              "project_id": "afronauts-royal-court-sphere-structure-collectif-2026",
+              "text": "Un objet scénique peut rendre un rêve collectif concret en montrant à la fois sa construction et les corps qui le portent."
+            },
+            {
+              "project_id": "isobel-paracord-figurines-souvenir-echelle-2026",
+              "text": "Un souvenir peut prendre corps dans l’image quand il devient assez petit pour tenir dans une main."
+            },
+            {
+              "project_id": "singin-rain-sheffield-eau-lumiere-geste-2026",
+              "text": "Une matière scénique devient un partenaire quand le geste en change la forme visible."
+            }
+          ]
+        }
+      ],
       "reset_at": "2026-12-04T11:26:10.150Z",
       "failure_run": 47323732530,
-      "note": "Échec sur Sherlock avant validation de la première vague après changement. Série remise à zéro ; les réparations des publications existantes ne sont pas de nouvelles vagues. Trois futurs créneaux réellement publiés et neuf identités minimum doivent être vérifiés après ce renforcement.",
+      "note": "Première nouvelle vague conforme après le renforcement : 4 décembre 16 h, quatre nouvelles identités, preuve exacte 47362543788 et quatre captures relues. La série exige encore deux vrais créneaux et au moins neuf identités au total ; les corrections du matin et du midi ne sont pas ajoutées au décompte.",
       "next_eligible_slots": [
-        "2026-12-04-16h",
         "2026-12-04-20h",
         "2026-12-05-06h"
       ],
-      "pending_wave": {
-        "slot": "2026-12-04-16h",
-        "publication_commit": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
-        "projects": [
-          "flower-face-lifes-so-boring-corps-espace-hostile-2026",
-          "afronauts-royal-court-sphere-structure-collectif-2026",
-          "isobel-paracord-figurines-souvenir-echelle-2026",
-          "singin-rain-sheffield-eau-lumiere-geste-2026"
-        ],
-        "counted": false
-      }
+      "last_verified_at": "2026-12-04T15:14:48.533Z"
     },
     "extended_at": "2026-12-04T11:26:10.150Z",
     "scope": "Encodage de la même image ou remplacement par une couverture authentique relue provenant d’une source déjà consultée ; métadonnées et empreinte obligatoires.",
