@@ -10059,6 +10059,164 @@
         "verified_new_projects_exact": true,
         "generic_render_not_counted": true
       }
+    },
+    "2026-12-04-12h": {
+      "id": "2026-12-04-12h",
+      "status": "incomplete",
+      "stage": "public_render_pending",
+      "checked_at": "2026-12-04T11:17:25.488Z",
+      "published_count": 4,
+      "public_render_verified": false,
+      "resume_required": true,
+      "collection": {
+        "wave_id": "local-20261204T110403Z",
+        "coverage_checked_at": "2026-12-04T11:04:03.394068+00:00",
+        "inspection_updated_at": "2026-12-04T11:04:18.925880+00:00",
+        "brief_prepared_at": "2026-12-04T11:04:25.858322+00:00",
+        "rss_collected_at": "2026-12-04T11:04:25.995491+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_parsed": 42,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "07bdd27",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "reason": "Rapports de 8 h 40 UTC périmés et aucun collecteur en cours ; repli public local autorisé. Aucun accès aux identifiants refusés."
+      },
+      "publication": {
+        "id": "2026-12-04-12h",
+        "slot": "2026-12-04-12h",
+        "status": "committed_public_render_pending",
+        "projects": [
+          "avery-cochrane-supersonic-robowife-corps-role-2026",
+          "pinocchio-globe-corps-leger-manipulation-2026",
+          "jadu-heart-thats-life-gestes-soin-piece-2026",
+          "sherlock-christmas-decor-objets-enquete-2026"
+        ],
+        "count": 4,
+        "publication_commit": "75ca4b936b01c85408223e248b5f1358628985e7",
+        "trigger": "scheduled_editorial",
+        "feed_count": 221
+      },
+      "timing": {
+        "trigger_at": "2026-12-04T11:02:22.258Z",
+        "slot_paris": "2026-12-04 12:00 Europe/Paris",
+        "early_preparation": false,
+        "publication_prepared_at": "2026-12-04T11:16:06.681Z",
+        "publication_before_slot": false,
+        "note": "Reprise prioritaire de la publication de 6 h déjà engagée, correction du format de RENT et preuve exacte relue avant la publication de midi. Les quatre identités du matin ne sont pas réattribuées à midi."
+      },
+      "research_audit": {
+        "checked_at": "2026-12-04T11:17:25.488Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_parsed": 42,
+        "brief_candidates": 33,
+        "rss_candidates": 65,
+        "coverage_limit": "Ouvertures automatisées du catalogue, pas lectures intégrales de 182 sites. 33 titres de brief et 65 candidats RSS triés, complétés par FEMMUSIC, deux clips officiels et deux dossiers de spectacle.",
+        "accepted": [
+          {
+            "id": "avery-cochrane-supersonic-robowife-corps-role-2026",
+            "url": "https://www.youtube.com/watch?v=xs1WvYyj_Nk",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "pinocchio-globe-corps-leger-manipulation-2026",
+            "url": "https://www.shakespearesglobe.com/whats-on/pinocchio/",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          },
+          {
+            "id": "jadu-heart-thats-life-gestes-soin-piece-2026",
+            "url": "https://www.youtube.com/watch?v=YdFFvzSH5po",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          },
+          {
+            "id": "sherlock-christmas-decor-objets-enquete-2026",
+            "url": "https://sherlockchristmasonstage.com/media/",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          }
+        ],
+        "visual_review": "Avery : quatorze planches déjà toutes vues au matin, six repères relus puis deux autres ; hq1/hq2/hq3 vues, choix hq1 montrant le manuel, sans tenue trop découverte. Jadu : quatorze planches de deux secondes toutes vues et vignette originale. Pinocchio : trois photos d’entretien vues, dont répétition et créature bleue, crédits Johan Persson ; millésime des prises de vue non affirmé. Sherlock : cinq photos de production primaires vues en entier, Marc Brenner. Quatre images HTTP 200 vérifiées aussi avec Accept de navigateur, JPEG/PNG.",
+        "dates": "Avery 3 décembre 05:00:09 UTC ; Jadu 2 décembre 18:00:09 UTC, distinct de l’article du 3. Pinocchio : entretien 2 décembre 07:50:15 UTC et reprise du 28 novembre. Sherlock : métadonnée 2 décembre 23:52:14 UTC, modification 3 décembre 10:09:10 UTC ; production londonienne depuis le 24 novembre, photographies diffusées fin novembre. Fraîcheur des spectacles rattachée aux détails récents de conception, pas à une création mondiale fictive.",
+        "theory": "Base existante : Barnwell pour usages du lieu, Howard pour corps/objet/public, Landis pour silhouettes et rôles, Block pour stabilité et orientation de l’attention. Aucune nouvelle lecture intégrale d’ouvrage revendiquée.",
+        "other_candidates": [
+          {
+            "project": "Meg Donnelly — Technicolor Kisses",
+            "url": "https://www.youtube.com/watch?v=oqEeBEv5mF8",
+            "status": "not_selected_editorial_specificity",
+            "evidence": "Clip du 4 décembre 05:00:10 UTC, onze planches de deux secondes toutes vues, crédits Julie Trinh / Max Pham / Landon Rivera lus. Déambulation diurne et nocturne, casque, manteau, façades et couloir. L’intention de liberté nocturne est documentée, mais aucun angle DA assez spécifique établi pour justifier une cinquième fiche ; pas de score approuvé."
+          },
+          {
+            "project": "Califato 3/4 — La Paloma",
+            "url": "https://www.promonews.tv/videos/2026/12/03/califato-34-la-paloma-alex-orma/97188",
+            "status": "pending_freshness_and_full_video",
+            "evidence": "Article public 200 et Vimeo 1248291897 identifié ; pages tierces datées d’environ deux semaines. Pas de vidéo intégrale inspectée ni de nouveauté de conception établie dans les 72 h ; ne pas publier pour la seule date Promonews."
+          },
+          {
+            "project": "Sung Holly — Is Four Years A Long Time?",
+            "url": "https://www.promonews.tv/videos/2026/12/03/sung-holly-four-years-long-time-brandon-j-chen/97182",
+            "status": "pending_visuals_and_freshness",
+            "evidence": "Source ouverte 200, trois visualisers et supercut Brandon J Chen décrits ; aucune série d’images inspectée, pas de date primaire récente vérifiée."
+          },
+          {
+            "project": "MIX AND MASTER",
+            "url": "https://www.broadwayworld.com/article/Photos-MIX-AND-MASTER-Arrives-on-Broadway-20261203",
+            "status": "rejected_not_stage_evidence",
+            "evidence": "Page lue : photos de marquise du théâtre, pas de production scénique. Avant-premières le 5 janvier 2027 ; ne pas les présenter comme un décor déjà observé."
+          },
+          {
+            "project": "Lear — The Yard",
+            "url": "https://everything-theatre.co.uk/2026/12/review-lear-the-yard-theatre/",
+            "status": "pending_image_review",
+            "evidence": "Compte rendu lu : chaises, loge, miroir et surtitres. Aucune série de photographies inspectée ni nouvelle fiche rédigée."
+          },
+          {
+            "project": "Todrick Hall — Midnight",
+            "url": "https://www.broadwayworld.com/article/Video-Watch-Songs-From-Todrick-Halls-MIDNIGHT-Off-Broadway-20261203",
+            "status": "pending_actual_excerpts",
+            "evidence": "Article lu, trois extraits Instagram listés ; aucune vidéo regardée ni nouveau dispositif démontré."
+          }
+        ],
+        "recovered_candidate": "Avery Supersonic! provenait de l’attente du matin : couverture originale alternative sobre trouvée, sans générer une image ni contourner la préférence vestimentaire."
+      },
+      "notes": "Quatre fiches alternées C/S/C/S et analyses de 279–320 mots. Les pistes supplémentaires non étayées restent hors décompte. Attendre la preuve Chromium au SHA éditorial et ses quatre captures."
     }
   },
   "next_wave_preparation": {
@@ -10071,7 +10229,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-04T11:12:38.440Z",
+  "updated_at": "2026-12-04T11:17:25.488Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
