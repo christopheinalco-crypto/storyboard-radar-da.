@@ -2516,6 +2516,55 @@
             "text": "Une composition collective peut montrer un lien commun sans effacer les différences qui lui donnent son enjeu."
           }
         ]
+      },
+      {
+        "id": "2026-12-04-06h",
+        "slot": "2026-12-04-06h",
+        "status": "public_verified",
+        "projects": [
+          "danz-cm-lum-miniature-echelle-compagnon-2026",
+          "rent-santa-barbara-table-estrade-intimite-2026",
+          "sports-team-anywhere-but-this-deux-ages-costume-2026",
+          "inquest-big-house-ecrans-fragments-jardin-2026"
+        ],
+        "count": 4,
+        "publication_commit": "e148338016453b039c4ef3d365a6745d26519603",
+        "trigger": "scheduled_editorial_delayed",
+        "feed_count": 217,
+        "original_publication_commit": "82042d2648c40b493d9ad55af8e21631d57f9f87",
+        "correction_pending": false,
+        "format_repair_commit": "e148338016453b039c4ef3d365a6745d26519603",
+        "verified_at": "2026-12-04T11:07:50.085Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47322214380",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47322214993",
+        "artifact_id": 15833433148,
+        "artifact_sha256": "516c7e2ca1accc39b4c7b414a92408f5f670e23dcd173c9836fe95b2a0b0c90a",
+        "proof_head": "e148338016453b039c4ef3d365a6745d26519603",
+        "proof_base": "467095fceebda8a9979c6b0a2cb980c2d7006200",
+        "verified_new_projects": [
+          "danz-cm-lum-miniature-echelle-compagnon-2026",
+          "rent-santa-barbara-table-estrade-intimite-2026",
+          "sports-team-anywhere-but-this-deux-ages-costume-2026",
+          "inquest-big-house-ecrans-fragments-jardin-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "danz-cm-lum-miniature-echelle-compagnon-2026",
+            "text": "Un personnage miniature prend place dans un monde quand le décor lui offre des usages à sa taille."
+          },
+          {
+            "project_id": "rent-santa-barbara-table-estrade-intimite-2026",
+            "text": "Un mobilier de quotidien peut porter une parole collective tout en gardant la mémoire d’un espace intime."
+          },
+          {
+            "project_id": "sports-team-anywhere-but-this-deux-ages-costume-2026",
+            "text": "Faire cohabiter deux âges dans les mêmes lieux peut rendre le passé présent sans recourir à un décor de souvenir."
+          },
+          {
+            "project_id": "inquest-big-house-ecrans-fragments-jardin-2026",
+            "text": "Un support vidéo peut appartenir au décor familier tout en laissant une autre réalité l’envahir."
+          }
+        ]
       }
     ]
   },
@@ -9629,12 +9678,12 @@
     },
     "2026-12-04-06h": {
       "id": "2026-12-04-06h",
-      "status": "incomplete",
-      "stage": "image_format_repair_pending",
-      "checked_at": "2026-12-04T11:05:42.306Z",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-04T11:12:38.440Z",
       "published_count": 4,
-      "public_render_verified": false,
-      "resume_required": true,
+      "public_render_verified": true,
+      "resume_required": false,
       "last_followup": {
         "checked_at": "2026-12-04T07:12:34.167Z",
         "trigger_at": "2026-12-04T07:11:01.515Z",
@@ -9726,7 +9775,7 @@
       "publication": {
         "id": "2026-12-04-06h",
         "slot": "2026-12-04-06h",
-        "status": "committed_public_render_pending",
+        "status": "public_verified",
         "projects": [
           "danz-cm-lum-miniature-echelle-compagnon-2026",
           "rent-santa-barbara-table-estrade-intimite-2026",
@@ -9734,11 +9783,43 @@
           "inquest-big-house-ecrans-fragments-jardin-2026"
         ],
         "count": 4,
-        "publication_commit": "82042d2648c40b493d9ad55af8e21631d57f9f87",
+        "publication_commit": "e148338016453b039c4ef3d365a6745d26519603",
         "trigger": "scheduled_editorial_delayed",
         "feed_count": 217,
         "original_publication_commit": "82042d2648c40b493d9ad55af8e21631d57f9f87",
-        "correction_pending": true
+        "correction_pending": false,
+        "format_repair_commit": "e148338016453b039c4ef3d365a6745d26519603",
+        "verified_at": "2026-12-04T11:07:50.085Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47322214380",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47322214993",
+        "artifact_id": 15833433148,
+        "artifact_sha256": "516c7e2ca1accc39b4c7b414a92408f5f670e23dcd173c9836fe95b2a0b0c90a",
+        "proof_head": "e148338016453b039c4ef3d365a6745d26519603",
+        "proof_base": "467095fceebda8a9979c6b0a2cb980c2d7006200",
+        "verified_new_projects": [
+          "danz-cm-lum-miniature-echelle-compagnon-2026",
+          "rent-santa-barbara-table-estrade-intimite-2026",
+          "sports-team-anywhere-but-this-deux-ages-costume-2026",
+          "inquest-big-house-ecrans-fragments-jardin-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "danz-cm-lum-miniature-echelle-compagnon-2026",
+            "text": "Un personnage miniature prend place dans un monde quand le décor lui offre des usages à sa taille."
+          },
+          {
+            "project_id": "rent-santa-barbara-table-estrade-intimite-2026",
+            "text": "Un mobilier de quotidien peut porter une parole collective tout en gardant la mémoire d’un espace intime."
+          },
+          {
+            "project_id": "sports-team-anywhere-but-this-deux-ages-costume-2026",
+            "text": "Faire cohabiter deux âges dans les mêmes lieux peut rendre le passé présent sans recourir à un décor de souvenir."
+          },
+          {
+            "project_id": "inquest-big-house-ecrans-fragments-jardin-2026",
+            "text": "Un support vidéo peut appartenir au décor familier tout en laissant une autre réalité l’envahir."
+          }
+        ]
       },
       "timing": {
         "trigger_at": "2026-12-04T07:13:01.444Z",
@@ -9935,7 +10016,7 @@
           "commit_scope": "Trois JSON éditoriaux seuls dans 82042d2 ; six rapports dans 467095f."
         }
       },
-      "notes": "Quatre nouvelles identités alternées clip/spectacle/clip/spectacle ; contrôle exact 47288798334 en cours. Aucun ajout au compteur avant preuve et quatre captures.",
+      "notes": "Quatre identités originales du créneau de 6 h, publiées à 8 h 23 Paris ; rendu initial échoué puis corrigé sans duplication. Preuve exacte du flux corrigé terminée à 12 h 07 Paris et quatre captures relues. La correction ne compte pas comme nouvelle vague ni comme premier test après changement du mécanisme.",
       "public_render_failure": {
         "run_id": 47288798334,
         "url": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47288798334",
@@ -9943,6 +10024,40 @@
         "verified_new_projects": 0,
         "artifact_id": 15818792092,
         "artifact_is_success_proof": false
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-04T11:12:38.440Z",
+        "screenshots_viewed": 4,
+        "run_id": 47322214993,
+        "verification_json_read": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "danz-cm-lum-miniature-echelle-compagnon-2026",
+          "rent-santa-barbara-table-estrade-intimite-2026",
+          "sports-team-anywhere-but-this-deux-ages-costume-2026",
+          "inquest-big-house-ecrans-fragments-jardin-2026"
+        ],
+        "result": "Quatre cartes et décryptages ouverts revus ; photographie originale de RENT chargée après forçage JPEG. Surlignages et intérêts DA conformes aux analyses.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues ; pas de garantie de mise en page sans recouvrement. Couvertures parfois recadrées. Aucun changement de l’interface dans la veille."
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 47322214380,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e148338016453b039c4ef3d365a6745d26519603"
+        },
+        "chromium": {
+          "run_id": 47322214993,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e148338016453b039c4ef3d365a6745d26519603"
+        },
+        "artifact_digest_matches_github": true,
+        "original_commit_exactly_three_editorial_files": true,
+        "repair_commit_only_feed_image_format": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true
       }
     }
   },
@@ -9956,7 +10071,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-04T07:12:34.167Z",
+  "updated_at": "2026-12-04T11:12:38.440Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -10266,20 +10381,21 @@
       "notes": "Six nouvelles identités uniques vérifiées pour le créneau de 20 h livré à 22 h 29 après déclenchement à 22 h 17. Les créneaux 6 h, midi et 16 h n’avaient pas de passage éditorial consigné et restent séparément incomplets ; les six projets du soir ne les remplacent pas. Validation initiale de reprise trois vagues/neuf projets conservée, pas de nouvelle annonce de cette ancienne validation."
     },
     "2026-12-04": {
-      "checked_at": "2026-12-04T07:12:34.167Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-04T11:12:38.440Z",
+      "verified_slots": [
         "2026-12-04-06h"
       ],
+      "verified_new_projects": 4,
+      "incomplete_slots": [
+        "2026-12-04-12h"
+      ],
       "upcoming_slots": [
-        "2026-12-04-12h",
         "2026-12-04-16h",
         "2026-12-04-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "notes": "Le créneau de 6 h est échu et sans passage éditorial retrouvé au suivi de 8 h 11. Les six fiches du 3 décembre ne sont pas comptées ce matin. Les créneaux suivants ne sont pas encore échus."
+      "notes": "6 h vérifié après réparation du format original de RENT. Midi en cours, sans réattribution des quatre fiches du matin."
     }
   },
   "public_render_format_recovery": {
