@@ -45,7 +45,8 @@ function validateCoverRepair(original,repaired,newIds,reviews,analyses) {
     assert(analyses[before.url].publication_review.sources.some(x=>x.url===review.source_url),'Source de remplacement non consultée lors de la publication');
     for(const field of ['image_source_url','image_credit','image_alt','image_kind']) {
       assert.equal(after[field],review[field],'Métadonnée non relue : '+field);
-      after[field]=before[field];
+      if(Object.hasOwn(before,field)) after[field]=before[field];
+      else delete after[field];
     }
     assert(['project','contextual'].includes(review.image_kind));
     assert(review.image_credit.trim() && review.image_alt.trim());
