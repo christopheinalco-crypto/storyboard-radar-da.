@@ -10063,7 +10063,7 @@
     "2026-12-04-12h": {
       "id": "2026-12-04-12h",
       "status": "incomplete",
-      "stage": "public_render_pending",
+      "stage": "cover_repair_pending",
       "checked_at": "2026-12-04T11:17:25.488Z",
       "published_count": 4,
       "public_render_verified": false,
@@ -10102,7 +10102,9 @@
         "count": 4,
         "publication_commit": "75ca4b936b01c85408223e248b5f1358628985e7",
         "trigger": "scheduled_editorial",
-        "feed_count": 221
+        "feed_count": 221,
+        "original_publication_commit": "75ca4b936b01c85408223e248b5f1358628985e7",
+        "correction_pending": true
       },
       "timing": {
         "trigger_at": "2026-12-04T11:02:22.258Z",
@@ -10216,7 +10218,16 @@
         ],
         "recovered_candidate": "Avery Supersonic! provenait de l’attente du matin : couverture originale alternative sobre trouvée, sans générer une image ni contourner la préférence vestimentaire."
       },
-      "notes": "Quatre fiches alternées C/S/C/S et analyses de 279–320 mots. Les pistes supplémentaires non étayées restent hors décompte. Attendre la preuve Chromium au SHA éditorial et ses quatre captures."
+      "notes": "Quatre fiches alternées C/S/C/S et analyses de 279–320 mots. Les pistes supplémentaires non étayées restent hors décompte. Attendre la preuve Chromium au SHA éditorial et ses quatre captures.",
+      "public_render_failure": {
+        "run_id": 47323732530,
+        "url": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47323732530",
+        "error": "EncodingError sur la quatrième carte Sherlock après trois captures ; première tentative avant propagation Pages, puis échecs répétés de décodage. Une tentative de chargement du flux a expiré.",
+        "artifact_id": 15835212534,
+        "artifact_sha256": "76767d34e9f363d9fdddaddf02050672e2d8c6a75b1b426930a4eb24f7774b13",
+        "artifact_is_success_proof": false,
+        "verified_new_projects": 0
+      }
     }
   },
   "next_wave_preparation": {
@@ -10229,7 +10240,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-04T11:17:25.488Z",
+  "updated_at": "2026-12-04T11:26:10.150Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -10566,7 +10577,31 @@
       "completed_waves": 0,
       "unique_projects": [],
       "waves": [],
-      "note": "Les quatre identités publiées avant ce correctif ne constituent pas une nouvelle vague de test. Vérifier les prochaines vraies vagues et leur preuve exacte."
+      "reset_at": "2026-12-04T11:26:10.150Z",
+      "failure_run": 47323732530,
+      "note": "Échec sur Sherlock avant validation de la première vague après changement. Série remise à zéro ; les réparations des publications existantes ne sont pas de nouvelles vagues. Trois futurs créneaux réellement publiés et neuf identités minimum doivent être vérifiés après ce renforcement."
+    },
+    "extended_at": "2026-12-04T11:26:10.150Z",
+    "scope": "Encodage de la même image ou remplacement par une couverture authentique relue provenant d’une source déjà consultée ; métadonnées et empreinte obligatoires."
+  },
+  "image_repair_reviews": {
+    "sherlock-christmas-decor-objets-enquete-2026": {
+      "original_image": "https://sherlockchristmasonstage.com/wp-content/uploads/Sherlock-Christmas-PROD-07016-scaled.jpg",
+      "image_url": "https://everything-theatre.co.uk/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-23.47.09-780x470.png",
+      "source_url": "https://everything-theatre.co.uk/2026/12/review-sherlock-holmes-and-the-12-days-of-christmas-alexandra-palace-theatre/",
+      "image_source_url": "https://everything-theatre.co.uk/2026/12/review-sherlock-holmes-and-the-12-days-of-christmas-alexandra-palace-theatre/",
+      "image_credit": "© Marc Brenner — photographie de production de Sherlock Holmes and the 12 Days of Christmas publiée par Everything Theatre, avec crédit explicite. Tous droits réservés ; aucune licence ouverte attribuée.",
+      "image_alt": "Watson et Sherlock Holmes devant la silhouette des toits de Londres, photographie de production de Marc Brenner publiée par Everything Theatre.",
+      "image_kind": "project",
+      "sha256": "1afc5bc5bf48a6e9334aedfed09d9e7df86673ce52e290bf9f12307033c10065",
+      "checked_at": "2026-12-04T11:26:10.150Z",
+      "authentic": true,
+      "visual_review": {
+        "method": "Photographie ouverte et vue en entier : même composition que la photo primaire PROD-06640 déjà examinée, cadrage plus serré. Deux enquêteurs et skyline ; pas de rubans prétendus dans cette couverture. Analyse maintenue sur les cinq photos de la galerie primaire.",
+        "source_credit_checked": true,
+        "previous_source_already_opened": true
+      },
+      "reason": "Le run Chromium a capturé les trois premières cartes puis échoué au décodage de la photographie Sherlock. Terminal Windows : JPEG 200 ; cause réseau ou encodage dans Chromium non établie. Choix d’un autre visuel de la même production sur une source déjà lue, sans contourner le serveur initial."
     }
   }
 }

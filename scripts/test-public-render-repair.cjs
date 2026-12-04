@@ -8,3 +8,15 @@ for(const mutate of [v=>v.items[0].title='Rewritten',v=>v.updated_at='2026-12-04
 }
 assert.throws(()=>validateImageRepair(source,source,['new']));
 console.log('Réparation de format acceptée ; 9 altérations ou faux contrôles rejetés.');
+const {validateCoverRepair}=require('./resolve-public-render-base.cjs');
+const replacement=correct();replacement.items[0].image='https://press.example.com/photo.png';replacement.items[0].image_source_url='https://press.example.com/article';replacement.items[0].image_credit='Photographer';replacement.items[0].image_alt='Real production photo';replacement.items[0].image_kind='project';
+const review={original_image:source.items[0].image,image_url:replacement.items[0].image,source_url:replacement.items[0].image_source_url,sha256:'a'.repeat(64),checked_at:new Date().toISOString(),authentic:true,visual_review:{method:'Original photo inspected'},image_source_url:replacement.items[0].image_source_url,image_credit:replacement.items[0].image_credit,image_alt:replacement.items[0].image_alt,image_kind:'project'};
+const readings={'https://example.com/new':{publication_review:{sources:[{url:review.source_url}]}}};
+assert.deepEqual(validateCoverRepair(source,replacement,['new'],{new:review},readings),['new']);
+assert.throws(()=>validateCoverRepair(source,replacement,['new'],{},readings));
+assert.throws(()=>validateCoverRepair(source,replacement,['old'],{new:review},readings));
+for(const change of [r=>delete r.sha256,r=>r.authentic=false,r=>r.checked_at='2999-01-01',r=>r.source_url='https://unknown.example',r=>r.image_url='https://wrong.example/photo.png',r=>r.image_credit='Unreviewed']) {
+ const r=structuredClone(review);change(r);assert.throws(()=>validateCoverRepair(source,replacement,['new'],{new:r},readings));
+}
+const bad=structuredClone(replacement);bad.items[0].title='Changed';assert.throws(()=>validateCoverRepair(source,bad,['new'],{new:review},readings));
+console.log('Couverture authentique relue acceptée ; 9 remplacements non justifiés ou altérations rejetés.');
