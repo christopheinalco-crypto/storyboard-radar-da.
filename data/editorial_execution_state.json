@@ -10345,6 +10345,56 @@
         "reviewed_replacement_sha256_verified_by_chromium_job": true,
         "verified_new_projects_exact": true,
         "generic_render_not_counted": true
+      },
+      "last_followup": {
+        "automation": "radar-da-alerte-de-suivi",
+        "trigger_at": "2026-12-04T11:32:22.174Z",
+        "checked_at": "2026-12-04T11:34:08.913Z",
+        "slot_paris": "2026-12-04 12:00 Europe/Paris",
+        "status": "healthy_publication_verified",
+        "publications_created_by_followup": 0,
+        "regular_wave_count_before": 39,
+        "regular_wave_count_after": 39,
+        "collection_fresh": true,
+        "collection_ages_minutes": {
+          "coverage": 30,
+          "inspection": 30,
+          "brief": 30,
+          "rss": 30
+        },
+        "collection_coherent": true,
+        "source_attempts": 182,
+        "sources_opened": 162,
+        "rss_parsed": 42,
+        "original_publication_commit": "75ca4b936b01c85408223e248b5f1358628985e7",
+        "original_commit_files": [
+          "data/analyses.json",
+          "data/feed.json",
+          "data/published-projects.json"
+        ],
+        "corrective_publication_commit": "d6e2419906b3338937739cfa26eea91f07d0c350",
+        "correction_scope": "Quatre champs de couverture Sherlock dans le seul flux ; texte, date, identité, analyses et registre conservés.",
+        "pages_run": 47325347717,
+        "pages_success": true,
+        "chromium_run": 47325348176,
+        "chromium_success": true,
+        "artifact_id": 15835018534,
+        "artifact_sha256": "0504195bdf614203f67ac0d03dfded28defae74c03ae564e15c2a5a86c9fccb9",
+        "artifact_digest_matches_github": true,
+        "verification_json_read_directly_from_zip": true,
+        "proof_head_exact": true,
+        "verified_new_projects_exact": [
+          "avery-cochrane-supersonic-robowife-corps-role-2026",
+          "pinocchio-globe-corps-leger-manipulation-2026",
+          "jadu-heart-thats-life-gestes-soin-piece-2026",
+          "sherlock-christmas-decor-objets-enquete-2026"
+        ],
+        "current_three_public_files_equal_verified_commit": true,
+        "public_feed_count": 221,
+        "render_is_not_generic": true,
+        "recovery_required": false,
+        "user_action_required": false,
+        "notes": "Quatre identités originales de midi, quatre captures déjà relues lors de la veille. Preuve ZIP relue au suivi et empreinte comparée aux métadonnées GitHub ; les trois JSON publics correspondent encore au commit corrigé. Les anciennes exécutions échouées ne sont pas assimilées à la preuve réussie. Huit identités aujourd’hui sur deux créneaux ; 16 h et 20 h restent à effectuer. Série de validation après renforcement toujours à zéro, aucune nouvelle vague comptée par cette alerte."
       }
     }
   },
@@ -10358,7 +10408,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-04T11:30:06.969Z",
+  "updated_at": "2026-12-04T11:34:08.913Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -10668,7 +10718,7 @@
       "notes": "Six nouvelles identités uniques vérifiées pour le créneau de 20 h livré à 22 h 29 après déclenchement à 22 h 17. Les créneaux 6 h, midi et 16 h n’avaient pas de passage éditorial consigné et restent séparément incomplets ; les six projets du soir ne les remplacent pas. Validation initiale de reprise trois vagues/neuf projets conservée, pas de nouvelle annonce de cette ancienne validation."
     },
     "2026-12-04": {
-      "checked_at": "2026-12-04T11:30:06.969Z",
+      "checked_at": "2026-12-04T11:34:08.913Z",
       "verified_slots": [
         "2026-12-04-06h",
         "2026-12-04-12h"
@@ -10681,7 +10731,8 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "notes": "Huit nouvelles identités uniques sur deux créneaux, vérifiées après réparation de deux visuels. 6 h livré tardivement après déclenchement à 8 h 13 et rendu réparé à 12 h 07 ; midi publié à 12 h 16 et vérifié à 12 h 28. Les vagues de 16 h et 20 h restent à effectuer. Aucune garantie de ponctualité parfaite ; rattrapages historiques séparés."
+      "notes": "Huit nouvelles identités uniques sur deux créneaux, vérifiées après réparation de deux visuels. 6 h livré tardivement après déclenchement à 8 h 13 et rendu réparé à 12 h 07 ; midi publié à 12 h 16 et vérifié à 12 h 28. Les vagues de 16 h et 20 h restent à effectuer. Aucune garantie de ponctualité parfaite ; rattrapages historiques séparés.",
+      "last_followup_slot": "2026-12-04-12h"
     }
   },
   "public_render_format_recovery": {
