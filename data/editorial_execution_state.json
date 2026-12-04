@@ -10063,8 +10063,8 @@
     "2026-12-04-12h": {
       "id": "2026-12-04-12h",
       "status": "incomplete",
-      "stage": "cover_repair_pending",
-      "checked_at": "2026-12-04T11:17:25.488Z",
+      "stage": "repaired_public_render_pending",
+      "checked_at": "2026-12-04T11:27:41.709Z",
       "published_count": 4,
       "public_render_verified": false,
       "resume_required": true,
@@ -10100,11 +10100,12 @@
           "sherlock-christmas-decor-objets-enquete-2026"
         ],
         "count": 4,
-        "publication_commit": "75ca4b936b01c85408223e248b5f1358628985e7",
+        "publication_commit": "d6e2419906b3338937739cfa26eea91f07d0c350",
         "trigger": "scheduled_editorial",
         "feed_count": 221,
         "original_publication_commit": "75ca4b936b01c85408223e248b5f1358628985e7",
-        "correction_pending": true
+        "correction_pending": true,
+        "cover_repair_commit": "d6e2419906b3338937739cfa26eea91f07d0c350"
       },
       "timing": {
         "trigger_at": "2026-12-04T11:02:22.258Z",
@@ -10218,7 +10219,7 @@
         ],
         "recovered_candidate": "Avery Supersonic! provenait de l’attente du matin : couverture originale alternative sobre trouvée, sans générer une image ni contourner la préférence vestimentaire."
       },
-      "notes": "Quatre fiches alternées C/S/C/S et analyses de 279–320 mots. Les pistes supplémentaires non étayées restent hors décompte. Attendre la preuve Chromium au SHA éditorial et ses quatre captures.",
+      "notes": "Quatre fiches alternées C/S/C/S et analyses de 279–320 mots. Les pistes supplémentaires non étayées restent hors décompte. Attendre la preuve Chromium au SHA éditorial et ses quatre captures. Remplacement de couverture committé en d6e2419906b3338937739cfa26eea91f07d0c350, sans nouvelle identité. Reprendre ce SHA correctif si le passage est interrompu. Les deux modes de réparation passent chacun un cas valide et neuf refus. Le premier ajout du test avait révélé une différence entre propriété absente et undefined ; corrigée avant ce commit de couverture.",
       "public_render_failure": {
         "run_id": 47323732530,
         "url": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47323732530",
@@ -10240,7 +10241,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-04T11:26:10.150Z",
+  "updated_at": "2026-12-04T11:27:41.709Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
