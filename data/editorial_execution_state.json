@@ -9626,6 +9626,84 @@
       "public_render_verified": false,
       "resume_required": true,
       "notes": "Créneau échu sans entrée d’exécution éditoriale retrouvée lors de la reprise du soir. Les seuls commits du jour avant 20 h concernent des rapports de collecte. Aucun sujet publié ne lui est attribué, aucune décision éditoriale de zéro sujet n’est inventée. Reprise distincte de la vague de 20 h."
+    },
+    "2026-12-04-06h": {
+      "id": "2026-12-04-06h",
+      "status": "incomplete",
+      "stage": "awaiting_editorial_recovery",
+      "checked_at": "2026-12-04T07:12:34.167Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "last_followup": {
+        "checked_at": "2026-12-04T07:12:34.167Z",
+        "trigger_at": "2026-12-04T07:11:01.515Z",
+        "nominal_check_paris": "2026-12-04 06:30 Europe/Paris",
+        "trigger_delayed": true,
+        "slot": "2026-12-04-06h",
+        "automation_id": "radar-da-alerte-de-suivi",
+        "repository_verified": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "method": "github_get_repo"
+        },
+        "remote_head_before_check": "20af68876c953b40679e7ee9af6299d249226f76",
+        "collection": {
+          "fresh": false,
+          "coherent": true,
+          "last_wave_id": "local-20261203T211744Z",
+          "ages_minutes": {
+            "coverage": 594.8,
+            "inspection": 594.6,
+            "brief": 594.4,
+            "rss": 594.4
+          },
+          "last_coverage_at": "2026-12-03T21:17:44.696399+00:00",
+          "last_inspections_at": "2026-12-03T21:18:00.341717+00:00",
+          "last_brief_at": "2026-12-03T21:18:07.412601+00:00",
+          "last_rss_at": "2026-12-03T21:18:07.558869+00:00",
+          "last_sources_attempted": 182,
+          "last_sources_opened": 163,
+          "inspection_attempted": 160,
+          "inspection_opened": 157,
+          "brief_candidates": 33,
+          "rss_candidates": 59,
+          "last_rss_parsed": 42,
+          "freshness_check_exit": 1,
+          "active_remote_runs": [],
+          "collectors_restarted_by_this_alert": 0,
+          "notes": "Les quatre rapports cohérents du 3 décembre au soir sont périmés ; aucun collecteur en cours dans les exécutions récentes. Cette alerte ne les relance pas et ne publie pas."
+        },
+        "publication_announced": false,
+        "publication_commit": null,
+        "exact_added_projects": [],
+        "last_editorial_commit": "1d7fa7ff207f18708f6bf30b521aa9edea173bb5",
+        "editorial_files_unchanged_since_last_publication": true,
+        "latest_noneditorial_pages": {
+          "run_id": 47207651431,
+          "head": "20af68876c953b40679e7ee9af6299d249226f76",
+          "success": true,
+          "scope": "Registre de validation de la vague précédente uniquement",
+          "counts_as_06h_publication": false
+        },
+        "public_proof": {
+          "available_for_this_slot": false,
+          "previous_20h_proof_not_reused_for_06h": true,
+          "generic_render_not_counted": true,
+          "verification_json_read_for_this_slot": false,
+          "reason": "Aucune nouvelle publication annoncée pour le 4 décembre à 6 h ; le rendu réussi du 3 décembre ne valide pas ce créneau."
+        },
+        "regular_wave_count_before": 37,
+        "regular_wave_count_after": 37,
+        "regular_wave_count_unchanged": true,
+        "publications_by_this_alert": 0,
+        "workflow_dispatches_by_this_alert": 0,
+        "credential_access_by_this_alert": false,
+        "required_user_action": false,
+        "next_action": "Au prochain passage éditorial, reprendre le créneau du 4 décembre à 6 h : rafraîchir uniquement les rapports périmés en vérifiant les collecteurs actifs, reprendre les pistes non publiées du 3 décembre et prospecter les nouveautés ; ne pas réattribuer les six fiches déjà vérifiées de la veille. Publier les trois JSON ensemble uniquement après sélection admissible puis contrôler Pages et verification.json exact. Une décision motivée sans sujet validé reste possible ; elle n’a pas été prise par cette alerte."
+      },
+      "candidate_handoff_reference": "scheduled_wave_recovery.2026-12-03-20h.research_audit.other_candidates",
+      "notes": "Suivi de 6 h 30 déclenché à 8 h 11 Paris. Aucune entrée d’exécution éditoriale pour le matin et aucune nouvelle fiche depuis la vague précédente. État récupérable à reprendre ; pas de décision artificielle de zéro sujet ni de blocage nécessitant l’utilisateur."
     }
   },
   "next_wave_preparation": {
@@ -9638,7 +9716,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-03T21:32:01.198Z",
+  "updated_at": "2026-12-04T07:12:34.167Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -9946,6 +10024,22 @@
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "notes": "Six nouvelles identités uniques vérifiées pour le créneau de 20 h livré à 22 h 29 après déclenchement à 22 h 17. Les créneaux 6 h, midi et 16 h n’avaient pas de passage éditorial consigné et restent séparément incomplets ; les six projets du soir ne les remplacent pas. Validation initiale de reprise trois vagues/neuf projets conservée, pas de nouvelle annonce de cette ancienne validation."
+    },
+    "2026-12-04": {
+      "checked_at": "2026-12-04T07:12:34.167Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-04-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-04-12h",
+        "2026-12-04-16h",
+        "2026-12-04-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "notes": "Le créneau de 6 h est échu et sans passage éditorial retrouvé au suivi de 8 h 11. Les six fiches du 3 décembre ne sont pas comptées ce matin. Les créneaux suivants ne sont pas encore échus."
     }
   }
 }
