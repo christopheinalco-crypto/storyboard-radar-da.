@@ -2726,18 +2726,70 @@
             "text": "Le costume donne une règle commune, le geste conserve les différences."
           }
         ]
+      },
+      {
+        "id": "2026-12-06-12h",
+        "slot": "2026-12-06-12h",
+        "status": "public_verified",
+        "projects": [
+          "smino-irridescent-objets-premier-plan-proximite-2026",
+          "don-toliver-snl-laboratoire-costumes-machines-2026",
+          "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+          "wind-soul-rauxa-matiere-legere-figure-2026",
+          "takara-furui-jardin-mineral-surfaces-numeriques-2026"
+        ],
+        "count": 5,
+        "publication_commit": "fdd458aad787c281c28157674da099bc04269aa6",
+        "trigger": "scheduled_editorial",
+        "feed_count": 234,
+        "verified_at": "2026-12-06T11:16:41.819Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47642837326",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47642837636",
+        "artifact_id": 15983874750,
+        "artifact_sha256": "fb8ff067788940aa68c9df7c7770df28235fc1864532d14a3869dcd992883bea",
+        "proof_head": "fdd458aad787c281c28157674da099bc04269aa6",
+        "proof_base": "2622745d1456071ec6cdfca78469c70ddb381232",
+        "verified_new_projects": [
+          "smino-irridescent-objets-premier-plan-proximite-2026",
+          "don-toliver-snl-laboratoire-costumes-machines-2026",
+          "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+          "wind-soul-rauxa-matiere-legere-figure-2026",
+          "takara-furui-jardin-mineral-surfaces-numeriques-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "smino-irridescent-objets-premier-plan-proximite-2026",
+            "text": "Le premier plan donne ici une place au spectateur : on regarde depuis les objets et les interstices d’une situation partagée."
+          },
+          {
+            "project_id": "don-toliver-snl-laboratoire-costumes-machines-2026",
+            "text": "L’unité du blanc rend le lieu et le groupe immédiatement cohérents ; les détails du costume et la lumière peuvent alors redistribuer l’attention."
+          },
+          {
+            "project_id": "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+            "text": "Le collectif devient une découverte parce que le premier cadre avait organisé son absence."
+          },
+          {
+            "project_id": "wind-soul-rauxa-matiere-legere-figure-2026",
+            "text": "La silhouette doit rester reconnaissable avec peu de matière, tout en laissant cette matière répondre à l’air."
+          },
+          {
+            "project_id": "takara-furui-jardin-mineral-surfaces-numeriques-2026",
+            "text": "Un repère de forme et de matière permet de retrouver les artistes même lorsque la densité de l’image change fortement."
+          }
+        ]
       }
     ],
     "current_recovery": {
       "state_path": "public_render_format_recovery.validation",
-      "status": "in_progress",
-      "verified_waves": 2,
-      "verified_unique_projects": 8,
+      "status": "complete",
+      "verified_waves": 3,
+      "verified_unique_projects": 13,
       "required_waves": 3,
       "required_unique_projects": 9,
-      "latest_publication_commit": "c5b306500cc5604b7a276e9850b4de54328f1c25",
-      "latest_public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47632111198",
-      "current_editorial_revision": "210bb86dab73121ba55273906d2dc15ed3aa7a9f"
+      "completed_at": "2026-12-06T11:18:27.963Z",
+      "latest_publication_commit": "fdd458aad787c281c28157674da099bc04269aa6",
+      "latest_public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47642837636"
     }
   },
   "scheduled_wave_recovery": {
@@ -11113,8 +11165,10 @@
           {
             "project": "Don Toliver - SNL",
             "url": "https://www.youtube.com/watch?v=3trMIWbTwLM",
-            "status": "pending_multiple_visual_evidence",
-            "evidence": "Deux pages officielles SNL ouvertes, medley du 6 decembre 07:13:47 UTC et E85 07:50:42 UTC. Aucun storyboard disponible pour les deux captations; pas de serie de plans inspectee. Priorite show TV maintenue mais une description de presse et une vignette ne suffisent pas pour publier."
+            "status": "published_in_later_slot",
+            "evidence": "Deux pages officielles SNL ouvertes, medley du 6 decembre 07:13:47 UTC et E85 07:50:42 UTC. Aucun storyboard disponible pour les deux captations; pas de serie de plans inspectee. Priorite show TV maintenue mais une description de presse et une vignette ne suffisent pas pour publier. Variantes officielles comparees et fiche limitee aux etats fixes publiee a midi; aucune analyse de sequence ou son inventee.",
+            "publication_slot": "2026-12-06-12h",
+            "publication_commit": "fdd458aad787c281c28157674da099bc04269aa6"
           },
           {
             "project": "Finn Wolfhard / Sarah Kinsley / Omar Apollo / Taeyeon",
@@ -11252,6 +11306,229 @@
       "resume_required": true,
       "discovered_by_followup": "2026-12-06-06h",
       "notes": "Aucune trace de passage editorial ni publication specifique au creneau dans le registre distant consulte. Etat non valide, sans conclure a une recherche achevee sans sujet."
+    },
+    "2026-12-06-12h": {
+      "id": "2026-12-06-12h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-06T11:18:27.963Z",
+      "published_count": 5,
+      "public_render_verified": true,
+      "resume_required": false,
+      "collection": {
+        "wave_id": "local-20261206T110422Z",
+        "coverage_checked_at": "2026-12-06T11:04:22.378318+00:00",
+        "inspection_updated_at": "2026-12-06T11:04:37.755311+00:00",
+        "brief_prepared_at": "2026-12-06T11:04:44.564629+00:00",
+        "rss_collected_at": "2026-12-06T11:04:44.675511+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "rss_parsed": 42,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "2622745d1456071ec6cdfca78469c70ddb381232",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "reason": "Quatre rapports perimes et aucun collecteur actif au demarrage. Connecteur sans workflow_dispatch; repli local public autorise, sans reessayer les identifiants refuses."
+      },
+      "publication": {
+        "id": "2026-12-06-12h",
+        "slot": "2026-12-06-12h",
+        "status": "public_verified",
+        "projects": [
+          "smino-irridescent-objets-premier-plan-proximite-2026",
+          "don-toliver-snl-laboratoire-costumes-machines-2026",
+          "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+          "wind-soul-rauxa-matiere-legere-figure-2026",
+          "takara-furui-jardin-mineral-surfaces-numeriques-2026"
+        ],
+        "count": 5,
+        "publication_commit": "fdd458aad787c281c28157674da099bc04269aa6",
+        "trigger": "scheduled_editorial",
+        "feed_count": 234,
+        "verified_at": "2026-12-06T11:16:41.819Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47642837326",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47642837636",
+        "artifact_id": 15983874750,
+        "artifact_sha256": "fb8ff067788940aa68c9df7c7770df28235fc1864532d14a3869dcd992883bea",
+        "proof_head": "fdd458aad787c281c28157674da099bc04269aa6",
+        "proof_base": "2622745d1456071ec6cdfca78469c70ddb381232",
+        "verified_new_projects": [
+          "smino-irridescent-objets-premier-plan-proximite-2026",
+          "don-toliver-snl-laboratoire-costumes-machines-2026",
+          "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+          "wind-soul-rauxa-matiere-legere-figure-2026",
+          "takara-furui-jardin-mineral-surfaces-numeriques-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "smino-irridescent-objets-premier-plan-proximite-2026",
+            "text": "Le premier plan donne ici une place au spectateur : on regarde depuis les objets et les interstices d’une situation partagée."
+          },
+          {
+            "project_id": "don-toliver-snl-laboratoire-costumes-machines-2026",
+            "text": "L’unité du blanc rend le lieu et le groupe immédiatement cohérents ; les détails du costume et la lumière peuvent alors redistribuer l’attention."
+          },
+          {
+            "project_id": "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+            "text": "Le collectif devient une découverte parce que le premier cadre avait organisé son absence."
+          },
+          {
+            "project_id": "wind-soul-rauxa-matiere-legere-figure-2026",
+            "text": "La silhouette doit rester reconnaissable avec peu de matière, tout en laissant cette matière répondre à l’air."
+          },
+          {
+            "project_id": "takara-furui-jardin-mineral-surfaces-numeriques-2026",
+            "text": "Un repère de forme et de matière permet de retrouver les artistes même lorsque la densité de l’image change fortement."
+          }
+        ]
+      },
+      "timing": {
+        "trigger_at": "2026-12-06T11:03:26.981Z",
+        "slot_paris": "2026-12-06 12:00 Europe/Paris",
+        "early_preparation": false,
+        "publication_prepared_at": "2026-12-06T11:15:06.036Z",
+        "publication_before_slot": false
+      },
+      "research_audit": {
+        "checked_at": "2026-12-06T11:16:22.889Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "rss_parsed": 42,
+        "brief_candidates": 34,
+        "rss_candidates": 45,
+        "coverage_limit": "Ouvertures et inspections automatisees, pas lectures integrales de 182 sites. Prospection editoriale complemetaire : sorties du 4 et 5, nouveaux shows TV, presse musicale et technique, dossiers primaires.",
+        "accepted": [
+          {
+            "id": "smino-irridescent-objets-premier-plan-proximite-2026",
+            "url": "https://www.youtube.com/watch?v=I_vE8GJgXSA",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "don-toliver-snl-laboratoire-costumes-machines-2026",
+            "url": "https://www.youtube.com/watch?v=3trMIWbTwLM",
+            "score": 16,
+            "scores": {
+              "choice": 4,
+              "effect": 3,
+              "lesson": 4,
+              "evidence": 2,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+            "url": "https://www.youtube.com/watch?v=nwJUQphsDbU",
+            "score": 18,
+            "scores": {
+              "choice": 5,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          },
+          {
+            "id": "wind-soul-rauxa-matiere-legere-figure-2026",
+            "url": "https://www.rauxacia.com/copia-de-la-crisis-de-la-imaginaci%C3%B3n?lang=en",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          },
+          {
+            "id": "takara-furui-jardin-mineral-surfaces-numeriques-2026",
+            "url": "https://www.youtube.com/watch?v=iOKafiw3Erw",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          }
+        ],
+        "visual_review": "Smino : onze planches L3 au pas de deux secondes toutes vues et quatre couvertures vues. Angele : quinze planches L3 de deux secondes toutes vues, making-of planches 0/2/5 vues seulement, quatre couvertures vues et hq3 de profil retenue. TAKARA : onze planches L3 de deux secondes toutes vues et quatre couvertures vues. SNL : huit images officielles des deux prestations vues; hq2 du medley et hq2/hq3 E85 documentent des etats fixes, pas la sequence ni le son. Rauxa : trois photos primaires vues, troisieme via copie reduite; pas de mouvement observe. Cinq images originales JPEG 200 avec Accept navigateur.",
+        "dates": "Smino : 4 decembre 05:00:36 UTC. Angele : performance 3 decembre 17:00:08 UTC dans les 72 h et making-of du 5 a 17:00:07 UTC. TAKARA : nouveau film du 5 a 11:00:06 UTC, single et EP dates distincts. SNL : emission du 5 a New York, captations primaires du 6 a 07:13:47 et 07:50:42 UTC. Wind and Soul : ancien projet et passage de Pampelune du 23 au 25 octobre; nouvelle explication de fabrication du 5 decembre 09:50 UTC. Pas de creation du spectacle redatie.",
+        "theory": "Base existante relue : Block / Albers pour taille, densite, geometrie et valeurs; Howard / Auslander pour espace, collectif et fabrication visible; Barnwell pour objets; Landis pour costume et decor; Foster pour corps percu dans une silhouette. Aucune nouvelle lecture integrale de livre revendiquee.",
+        "other_candidates": [
+          {
+            "project": "Starcrawler / ELEINE / Angus & Julia Stone",
+            "status": "not_selected_previous_editorial_review",
+            "evidence": "Pistes recentes deja examinees le matin : parti pris specifique insuffisant pour Starcrawler, declinaison de pochette pour ELEINE, Topic fixe pour Angus & Julia. Aucun score monte pour remplir."
+          },
+          {
+            "project": "Finn Wolfhard / Sarah Kinsley / Taeyeon / Omar Apollo",
+            "status": "not_selected_old_or_duplicate",
+            "evidence": "Films sortis avant la fenetre ou deja publies, malgre roundup du 5 decembre. Maintenus hors nouvelles fiches."
+          },
+          {
+            "project": "Projets du brief et RSS",
+            "status": "triaged_research_only",
+            "evidence": "34 pistes de brief et 45 candidats RSS, annonces de dates/casting, pages generales de studios, materiel et albums sans nouveau film exclus comme nouveautes DA non verifiees."
+          }
+        ],
+        "recovered_candidates": "Don Toliver SNL attendait plusieurs reperes visuels depuis le matin. Les variantes officielles montrent maintenant plusieurs etats fixes du laboratoire; analyse limitee a ces preuves et note preuves 2/3. Wind and Soul ressort du brief frais; reprise de collecte puis croisement du dossier primaire, des photos et de la nouvelle explication technique.",
+        "editorial_accuracy": "TAKARA : le media secondaire indique Katsuki Watanabe, mais le generique officiel nomme Masaki Watanabe, retenu. NME : photo de tete du concert REVOLVE du 11 avril exclue du show SNL. Sony : requete terminal 403 consignée, texte primaire lu par le web public; pas de contournement de connexion."
+      },
+      "notes": "Cinq nouvelles identites en alternance C/S/C/S/C, preuve exacte et cinq captures relues. Troisieme vague conforme de la serie ouverte apres le renforcement du 4 decembre : treize identites uniques au total. Cadence reguliere maintenue; rattrapages historiques et retards du scheduler restent separes.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 47642837326,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "fdd458aad787c281c28157674da099bc04269aa6"
+        },
+        "chromium": {
+          "run_id": 47642837636,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "fdd458aad787c281c28157674da099bc04269aa6"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-06T11:18:27.963Z",
+        "screenshots_viewed": 5,
+        "flux_screenshots_viewed": 1,
+        "run_id": 47642837636,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "smino-irridescent-objets-premier-plan-proximite-2026",
+          "don-toliver-snl-laboratoire-costumes-machines-2026",
+          "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+          "wind-soul-rauxa-matiere-legere-figure-2026",
+          "takara-furui-jardin-mineral-surfaces-numeriques-2026"
+        ],
+        "result": "Cinq cartes et decryptages ouverts vus : Smino avec fleurs gonflables, laboratoire SNL, Angele de profil au micro, figure de Rauxa devant ventilateur, jardin mineral de TAKARA. Cinq images authentiques chargees, interets de cartes propres aux projets et deux surlignages par analyse visibles.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de mise en page sans recouvrement. Couvertures recadrees par les cartes, images sources examinees separement. Pas de modification de l interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
@@ -11264,7 +11541,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-06T09:21:03.457Z",
+  "updated_at": "2026-12-06T11:18:27.963Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -11606,30 +11883,30 @@
       "notes": "Quatre creneaux non consignes constates au suivi du 6 decembre. Aucune nouvelle fiche specifique verifiee et aucune reattribution du flux existant."
     },
     "2026-12-06": {
-      "checked_at": "2026-12-06T09:21:03.457Z",
+      "checked_at": "2026-12-06T11:18:27.963Z",
       "verified_slots": [
-        "2026-12-06-06h"
+        "2026-12-06-06h",
+        "2026-12-06-12h"
       ],
-      "verified_new_projects": 4,
+      "verified_new_projects": 9,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-06-12h",
         "2026-12-06-16h",
         "2026-12-06-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "notes": "6 h livre apres declenchement a 10 h 07 Paris; quatre nouvelles fiches et leurs images verifiees. La serie de reprise atteint deux vagues et huit identites, sans reattribuer les nouvelles fiches aux creneaux incomplets du 4 ou du 5."
+      "notes": "Neuf nouvelles identites sur deux creneaux verifies ce jour. 6 h declenche a 10 h 07 Paris; midi livre a 12 h 16 avec cinq nouvelles fiches. Serie de validation de reprise complete sur trois vrais creneaux avec treize projets, en incluant le 4 decembre 16 h; cette serie ne remplace pas les creneaux manquants du 4 et du 5."
     }
   },
   "public_render_format_recovery": {
     "started_at": "2026-12-04T11:05:42.307Z",
     "reason": "Conserver une preuve des identités originales après correction du seul encodage d’une image. Les contrôles de publication originaux et de correction restent séparés et obligatoires.",
     "validation": {
-      "status": "in_progress",
+      "status": "complete",
       "required_waves": 3,
       "required_unique_projects": 9,
-      "completed_waves": 2,
+      "completed_waves": 3,
       "unique_projects": [
         "flower-face-lifes-so-boring-corps-espace-hostile-2026",
         "afronauts-royal-court-sphere-structure-collectif-2026",
@@ -11638,7 +11915,12 @@
         "sienna-spiro-end-world-cercle-orchestre-2026",
         "global-majority-bush-plateau-entretien-television-2026",
         "ebtg-scala-instruments-absence-souvenir-2026",
-        "little-wimmin-costume-protection-cocktail-2026"
+        "little-wimmin-costume-protection-cocktail-2026",
+        "smino-irridescent-objets-premier-plan-proximite-2026",
+        "don-toliver-snl-laboratoire-costumes-machines-2026",
+        "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+        "wind-soul-rauxa-matiere-legere-figure-2026",
+        "takara-furui-jardin-mineral-surfaces-numeriques-2026"
       ],
       "waves": [
         {
@@ -11752,15 +12034,72 @@
               "text": "Le costume donne une règle commune, le geste conserve les différences."
             }
           ]
+        },
+        {
+          "id": "2026-12-06-12h",
+          "slot": "2026-12-06-12h",
+          "status": "public_verified",
+          "projects": [
+            "smino-irridescent-objets-premier-plan-proximite-2026",
+            "don-toliver-snl-laboratoire-costumes-machines-2026",
+            "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+            "wind-soul-rauxa-matiere-legere-figure-2026",
+            "takara-furui-jardin-mineral-surfaces-numeriques-2026"
+          ],
+          "count": 5,
+          "publication_commit": "fdd458aad787c281c28157674da099bc04269aa6",
+          "trigger": "scheduled_editorial",
+          "feed_count": 234,
+          "verified_at": "2026-12-06T11:16:41.819Z",
+          "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47642837326",
+          "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47642837636",
+          "artifact_id": 15983874750,
+          "artifact_sha256": "fb8ff067788940aa68c9df7c7770df28235fc1864532d14a3869dcd992883bea",
+          "proof_head": "fdd458aad787c281c28157674da099bc04269aa6",
+          "proof_base": "2622745d1456071ec6cdfca78469c70ddb381232",
+          "verified_new_projects": [
+            "smino-irridescent-objets-premier-plan-proximite-2026",
+            "don-toliver-snl-laboratoire-costumes-machines-2026",
+            "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+            "wind-soul-rauxa-matiere-legere-figure-2026",
+            "takara-furui-jardin-mineral-surfaces-numeriques-2026"
+          ],
+          "verified_editorial_interest": [
+            {
+              "project_id": "smino-irridescent-objets-premier-plan-proximite-2026",
+              "text": "Le premier plan donne ici une place au spectateur : on regarde depuis les objets et les interstices d’une situation partagée."
+            },
+            {
+              "project_id": "don-toliver-snl-laboratoire-costumes-machines-2026",
+              "text": "L’unité du blanc rend le lieu et le groupe immédiatement cohérents ; les détails du costume et la lumière peuvent alors redistribuer l’attention."
+            },
+            {
+              "project_id": "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+              "text": "Le collectif devient une découverte parce que le premier cadre avait organisé son absence."
+            },
+            {
+              "project_id": "wind-soul-rauxa-matiere-legere-figure-2026",
+              "text": "La silhouette doit rester reconnaissable avec peu de matière, tout en laissant cette matière répondre à l’air."
+            },
+            {
+              "project_id": "takara-furui-jardin-mineral-surfaces-numeriques-2026",
+              "text": "Un repère de forme et de matière permet de retrouver les artistes même lorsque la densité de l’image change fortement."
+            }
+          ]
         }
       ],
       "reset_at": "2026-12-04T11:26:10.150Z",
       "failure_run": 47323732530,
-      "note": "Deux vraies vagues apres le renforcement de midi du 4 decembre : 4 decembre 16 h, puis 6 decembre 6 h. Huit identites originales. Les creneaux non executes restent hors decompte et la correction de surlignage n ajoute aucune vague. Il reste une future vague conforme pour atteindre trois et au moins neuf identites.",
-      "next_eligible_slots": [
-        "2026-12-06-12h"
-      ],
-      "last_verified_at": "2026-12-06T09:19:53.293Z"
+      "note": "Serie du 4 decembre 16 h (4 projets), 6 decembre 6 h (4) et 6 decembre 12 h (5) : trois preuves originales exactes relues et archives comparees aux empreintes GitHub, treize identites uniques. La correction de surlignage du matin reste un controle supplementaire sans nouvelle identite. Veille reguliere continue.",
+      "last_verified_at": "2026-12-06T11:16:41.819Z",
+      "completed_at": "2026-12-06T11:18:27.963Z",
+      "proofs_rechecked_at": "2026-12-06T11:18:27.963Z",
+      "exact_artifact_count": 3,
+      "artifact_digests_compared_to_github": true,
+      "verification_json_read_directly_from_each_zip": true,
+      "next_regular_slot": "2026-12-06-16h",
+      "scope": "Validation du parcours collecte, selection, publication des trois JSON et affichage public avec images. Ne prouve ni ponctualite parfaite des quatre horaires ni resolution de tous les anciens creneaux incomplets.",
+      "validation_notification_prepared_at": "2026-12-06T11:18:27.963Z"
     },
     "extended_at": "2026-12-04T11:26:10.150Z",
     "scope": "Encodage de la même image ou remplacement par une couverture authentique relue provenant d’une source déjà consultée ; métadonnées et empreinte obligatoires.",
