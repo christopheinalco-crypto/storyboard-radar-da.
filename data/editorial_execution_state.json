@@ -2778,6 +2778,46 @@
             "text": "Un repère de forme et de matière permet de retrouver les artistes même lorsque la densité de l’image change fortement."
           }
         ]
+      },
+      {
+        "id": "2026-12-06-20h",
+        "slot": "2026-12-06-20h",
+        "status": "public_verified",
+        "projects": [
+          "antje-duvekot-snow-white-carnet-recit-corrige-2026",
+          "lear-yard-chaise-fleurs-corps-absent-2026",
+          "monaleo-parking-lot-pimpin-voitures-surfaces-jeu-2026"
+        ],
+        "count": 3,
+        "publication_commit": "553a612e9b813600e8fd41570b9ff0131fca9346",
+        "trigger": "scheduled_editorial",
+        "feed_count": 237,
+        "verified_at": "2026-12-06T19:13:21.509Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47690003485",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47690004414",
+        "artifact_id": 16005035125,
+        "artifact_sha256": "38bb6ea2c84f16e5d8a2c6fb189f4cb389c38d336daea967cbfc698c7c451132",
+        "proof_head": "553a612e9b813600e8fd41570b9ff0131fca9346",
+        "proof_base": "44835ea3be63dddfdc8da2d914a1ae5d94837401",
+        "verified_new_projects": [
+          "antje-duvekot-snow-white-carnet-recit-corrige-2026",
+          "lear-yard-chaise-fleurs-corps-absent-2026",
+          "monaleo-parking-lot-pimpin-voitures-surfaces-jeu-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "antje-duvekot-snow-white-carnet-recit-corrige-2026",
+            "text": "La correction devient une action visible : le décor du conte est aussi l’outil qui permet de le modifier."
+          },
+          {
+            "project_id": "lear-yard-chaise-fleurs-corps-absent-2026",
+            "text": "Un accessoire prend une place humaine quand la composition lui donne une adresse, un écart et une relation avec l’interprète."
+          },
+          {
+            "project_id": "monaleo-parking-lot-pimpin-voitures-surfaces-jeu-2026",
+            "text": "Les véhicules ne remplissent pas seulement le fond : leurs volumes distribuent les corps et leurs parties ouvertes deviennent des surfaces d’image."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -11697,6 +11737,225 @@
         "require_exact_public_proof": true
       },
       "notes": "Suivi de 16 h 30 sans publication. Creneau incomplet conserve pour reprise; ne constitue ni une vague validee ni une decision editoriale terminee a zero sujet."
+    },
+    "2026-12-06-20h": {
+      "id": "2026-12-06-20h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-06T19:17:10.829Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "collection": {
+        "wave_id": "local-20261206T185900Z",
+        "coverage_checked_at": "2026-12-06T18:59:00.824197+00:00",
+        "inspection_updated_at": "2026-12-06T18:59:16.844315+00:00",
+        "brief_prepared_at": "2026-12-06T18:59:24.465626+00:00",
+        "rss_collected_at": "2026-12-06T18:59:24.594439+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "rss_parsed": 42,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "44835ea3be63dddfdc8da2d914a1ae5d94837401",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0
+      },
+      "publication": {
+        "id": "2026-12-06-20h",
+        "slot": "2026-12-06-20h",
+        "status": "public_verified",
+        "projects": [
+          "antje-duvekot-snow-white-carnet-recit-corrige-2026",
+          "lear-yard-chaise-fleurs-corps-absent-2026",
+          "monaleo-parking-lot-pimpin-voitures-surfaces-jeu-2026"
+        ],
+        "count": 3,
+        "publication_commit": "553a612e9b813600e8fd41570b9ff0131fca9346",
+        "trigger": "scheduled_editorial",
+        "feed_count": 237,
+        "verified_at": "2026-12-06T19:13:21.509Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47690003485",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47690004414",
+        "artifact_id": 16005035125,
+        "artifact_sha256": "38bb6ea2c84f16e5d8a2c6fb189f4cb389c38d336daea967cbfc698c7c451132",
+        "proof_head": "553a612e9b813600e8fd41570b9ff0131fca9346",
+        "proof_base": "44835ea3be63dddfdc8da2d914a1ae5d94837401",
+        "verified_new_projects": [
+          "antje-duvekot-snow-white-carnet-recit-corrige-2026",
+          "lear-yard-chaise-fleurs-corps-absent-2026",
+          "monaleo-parking-lot-pimpin-voitures-surfaces-jeu-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "antje-duvekot-snow-white-carnet-recit-corrige-2026",
+            "text": "La correction devient une action visible : le décor du conte est aussi l’outil qui permet de le modifier."
+          },
+          {
+            "project_id": "lear-yard-chaise-fleurs-corps-absent-2026",
+            "text": "Un accessoire prend une place humaine quand la composition lui donne une adresse, un écart et une relation avec l’interprète."
+          },
+          {
+            "project_id": "monaleo-parking-lot-pimpin-voitures-surfaces-jeu-2026",
+            "text": "Les véhicules ne remplissent pas seulement le fond : leurs volumes distribuent les corps et leurs parties ouvertes deviennent des surfaces d’image."
+          }
+        ]
+      },
+      "timing": {
+        "trigger_at": "2026-12-06T18:58:08.359Z",
+        "slot_paris": "2026-12-06 20:00 Europe/Paris",
+        "early_preparation": true,
+        "publication_prepared_at": "2026-12-06T19:11:37.255Z",
+        "publication_before_slot": false
+      },
+      "research_audit": {
+        "checked_at": "2026-12-06T19:14:17.144Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "rss_parsed": 42,
+        "brief_candidates": 34,
+        "rss_candidates": 30,
+        "coverage_limit": "Ouvertures et inspections automatisees, pas lectures integrales de 182 sites. Prospection complementaire des films du vendredi et captations du week-end; reprise de Lear avec une nouvelle source substantielle du 4 decembre.",
+        "accepted": [
+          {
+            "id": "antje-duvekot-snow-white-carnet-recit-corrige-2026",
+            "url": "https://www.youtube.com/watch?v=Y_SKzgRMBnM",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "lear-yard-chaise-fleurs-corps-absent-2026",
+            "url": "https://www.theyardtheatre.co.uk/events/lear",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          },
+          {
+            "id": "monaleo-parking-lot-pimpin-voitures-surfaces-jeu-2026",
+            "url": "https://www.youtube.com/watch?v=vGvcHgPh5TM",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            }
+          }
+        ],
+        "visual_review": "Antje Duvekot : seize planches L3 de deux secondes toutes vues et quatre couvertures vues, hq1 noire exclue. Monaleo : dix planches L3 de deux secondes toutes vues, quatre couvertures vues; hq2 de visage choisie pour eviter les tenues denudees. Lear : trois photos de Marc Brenner chez Plays International et couverture officielle du Yard vues. Pas de spectacle entier ou audio pretendument visionne. Deux JPEG et un WebP originaux testes 200 avec Accept navigateur.",
+        "dates": "Antje : 4 decembre 20:15:33 UTC. Monaleo : film du 4 a 17:05:28 UTC. Lear : production depuis le 17 novembre; nouvelle analyse detaillee du 4 decembre 00:55:01 UTC, sans redater le spectacle.",
+        "theory": "Base existante relue : Barnwell et Howard pour objets et places, Block pour profondeur, valeurs et continuite de matiere; McCloud pour les etats du carnet. Aucune nouvelle lecture integrale de livre revendiquee.",
+        "other_candidates": [
+          {
+            "project": "femtanyl - The Wall",
+            "url": "https://www.youtube.com/watch?v=WdFBXI9TZ_M",
+            "status": "not_selected_editorial_veto",
+            "evidence": "Neuf planches L3 de deux secondes toutes vues. Ecran dans un espace sombre, logo et personnage graphique avec variations glitch; lien choix-effet-enseignement trop peu specifique dans la lecture disponible pour retenir la fiche."
+          },
+          {
+            "project": "Teminne - Room Full Of Men / Antje - No",
+            "status": "excluded_old_video",
+            "evidence": "Les articles du 4 decembre annoncent les albums; videos primaires du 18 septembre et du 16 octobre. Dates controlees, pas de recyclage du film ancien."
+          },
+          {
+            "project": "Rebekah Snyder - Wonder Who",
+            "status": "not_selected_topic_audio",
+            "evidence": "Video auto-generee Topic du 3 decembre 10:01:57 UTC, hors 72 h au moment de ce passage; aucune nouvelle mise en images verifiee."
+          },
+          {
+            "project": "Thom Chapman - In Deep",
+            "url": "https://www.thomchapman.com/in-deep",
+            "status": "not_selected_old_prologue",
+            "evidence": "Site actualise pour le single du 4 decembre mais lien video vers un prologue de 34 secondes publie le 2 octobre. La nouvelle video complete n’est pas etablie; ne pas confondre sortie musicale et nouveau film."
+          },
+          {
+            "project": "ILLIT - Inkigayo 6 decembre",
+            "url": "https://www.youtube.com/watch?v=DAnG5z84bK4",
+            "status": "not_selected_repeat_visual_language",
+            "evidence": "Planches L3 0,1,3,6 vues uniquement; rubans jaunes et code policier. Comparaison avec les deux productions ILLIT deja publiees (MMA et Blue Dragon) : nouvelle contribution DA insuffisante dans la lecture disponible, aucune duplication creee."
+          },
+          {
+            "project": "ENHYPEN - Inkigayo 6 decembre",
+            "url": "https://www.youtube.com/watch?v=NXbCdbR1RLk",
+            "status": "pending_additional_visual_reading",
+            "evidence": "Metadata et description primaires lues, seule planche 0 vue. Decor de rue festive; ne pas en deduire une analyse complete. Clip du meme titre et MAMA deja traites sont des productions distinctes a ne pas republier."
+          },
+          {
+            "project": "OSEES & Dynasty Handbag - Loose",
+            "url": "https://www.youtube.com/watch?v=icLv1wqMNdk",
+            "status": "pending_editorial_specificity",
+            "evidence": "Nouveau film du 4 decembre 08:16:56 UTC, ancien concert. Credits primaires et Bandcamp consultes, planches 0,1,4,7,10 vues uniquement; pas de nouveau choix DA suffisamment etabli pour retenir la fiche."
+          },
+          {
+            "project": "GIMS - Ensemble",
+            "url": "https://www.youtube.com/watch?v=rkKZ7e5_BsQ",
+            "status": "pending_fabrication_and_editorial_reading",
+            "evidence": "Nouveau film officiel du 4 decembre 17:55:53 UTC; planches 0,1,3,5,8 vues seulement. Univers multiples et costumes, fabrication et intention non documentees dans les credits accessibles : aucune affirmation de tournage pratique ou d’IA, pas de fiche retenue."
+          },
+          {
+            "project": "Compagnie Bivouac - Perceptions",
+            "status": "excluded_old_new_information",
+            "evidence": "Lien primaire Revue AS du 28 novembre, hors fenetre malgre presence en une."
+          }
+        ],
+        "recovered_candidates": "La piste Lear etait ouverte depuis le matin. La nouvelle critique du 4 decembre fournit une explication precise des chaises et des corps, recoupee visuellement et avec la page du theatre. Elle est attribuee a cette nouvelle vague de 20 h, jamais comptee aussi pour 16 h."
+      },
+      "notes": "Trois nouvelles identites en alternance C/S/C pour le seul creneau de 20 h. Pages et Chromium au SHA editorial reussis; archive relue directement et empreinte comparee a GitHub, trois captures et flux vus. La serie de reprise deja validee reste inchangee. Le creneau de 16 h demeure separe et a reprendre.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 47690003485,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "553a612e9b813600e8fd41570b9ff0131fca9346"
+        },
+        "chromium": {
+          "run_id": 47690004414,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "553a612e9b813600e8fd41570b9ff0131fca9346"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-06T19:17:10.829Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 47690004414,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "antje-duvekot-snow-white-carnet-recit-corrige-2026",
+          "lear-yard-chaise-fleurs-corps-absent-2026",
+          "monaleo-parking-lot-pimpin-voitures-surfaces-jeu-2026"
+        ],
+        "result": "Trois cartes et decryptages ouverts vus : carnet original anime de Snow White, chaise fleurie de Lear, portrait sobre de Monaleo. Trois images chargees et deux surlignages par analyse, extrait d interet propre a chaque projet.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de mise en page sans recouvrement. Image du carnet et portrait agrandis depuis des couvertures modestes; pas de modification de l interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
@@ -11709,7 +11968,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-06T15:35:29.859Z",
+  "updated_at": "2026-12-06T19:17:10.829Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -12051,21 +12310,20 @@
       "notes": "Quatre creneaux non consignes constates au suivi du 6 decembre. Aucune nouvelle fiche specifique verifiee et aucune reattribution du flux existant."
     },
     "2026-12-06": {
-      "checked_at": "2026-12-06T15:35:29.859Z",
+      "checked_at": "2026-12-06T19:17:10.829Z",
       "verified_slots": [
         "2026-12-06-06h",
-        "2026-12-06-12h"
+        "2026-12-06-12h",
+        "2026-12-06-20h"
       ],
-      "verified_new_projects": 9,
+      "verified_new_projects": 12,
       "incomplete_slots": [
         "2026-12-06-16h"
       ],
-      "upcoming_slots": [
-        "2026-12-06-20h"
-      ],
+      "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "notes": "Neuf nouvelles identites sur deux creneaux verifies ce jour. 6 h declenche a 10 h 07 Paris; midi livre a 12 h 16 avec cinq nouvelles fiches. Serie de validation de reprise complete sur trois vrais creneaux avec treize projets, en incluant le 4 decembre 16 h; cette serie ne remplace pas les creneaux manquants du 4 et du 5.",
+      "notes": "Douze nouvelles identites sur trois creneaux verifies (6 h, midi, 20 h). 16 h reste incomplet; ses pistes sont reprises separement. Les treize identites de la serie de reprise deja complete ne remplacent pas ce creneau ni les rattrapages historiques.",
       "last_followup_slot": "2026-12-06-16h",
       "resume_priority": "2026-12-06-16h"
     }
