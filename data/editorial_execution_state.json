@@ -11582,6 +11582,121 @@
         "user_action_required": false,
         "notes": "Cinq identites propres au creneau de midi, trois JSON dans le commit annonce, Pages et Chromium au meme SHA reussis. verification.json relu directement dans le ZIP et empreinte comparee aux metadonnees GitHub. Donnees publiques toujours identiques au commit; rapports frais et coherents. Aucun nouveau projet ni vague ajoute par ce suivi. Validation de reprise deja annoncee, maintenue a trois vagues et treize identites sans seconde notification."
       }
+    },
+    "2026-12-06-16h": {
+      "id": "2026-12-06-16h",
+      "status": "incomplete",
+      "stage": "candidate_evidence_pending",
+      "checked_at": "2026-12-06T15:35:29.859Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "timing": {
+        "trigger_at": "2026-12-06T15:03:02.468Z",
+        "slot_paris": "2026-12-06 16:00 Europe/Paris",
+        "followup_at": "2026-12-06T15:32:30.923Z",
+        "publication_before_slot": false
+      },
+      "collection": {
+        "wave_id": "local-20261206T150412Z",
+        "coverage_checked_at": "2026-12-06T15:04:12.637718+00:00",
+        "inspection_updated_at": "2026-12-06T15:04:28.206968+00:00",
+        "brief_prepared_at": "2026-12-06T15:04:36.282816+00:00",
+        "rss_collected_at": "2026-12-06T15:04:36.397106+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "rss_parsed": 42,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "d83bc80b4bf63b94015cbfd315c4f6cb00151726",
+        "credential_access": false,
+        "workflow_dispatches": 0
+      },
+      "research_audit": {
+        "status": "not_completed",
+        "automated_openings_are_not_editorial_reads": true,
+        "qualified_new_projects": 0,
+        "notes": "La collecte publique du creneau a termine et est conservee. La qualification editoriale avec dates, doublons, reperes visuels et analyses reste a effectuer; aucun candidat ne recoit un score de validation par defaut."
+      },
+      "last_followup": {
+        "automation": "radar-da-alerte-de-suivi",
+        "trigger_at": "2026-12-06T15:32:30.923Z",
+        "checked_at": "2026-12-06T15:35:29.859Z",
+        "slot_paris": "2026-12-06 16:00 Europe/Paris",
+        "followup_due_paris": "2026-12-06 16:30 Europe/Paris",
+        "trigger_delayed": false,
+        "status": "editorial_resume_required",
+        "publications_created_by_followup": 0,
+        "regular_wave_count_before": 42,
+        "regular_wave_count_after": 42,
+        "collection_fresh": true,
+        "collection_coherent": true,
+        "collection_ages_minutes": {
+          "coverage": 31,
+          "inspection": 31,
+          "brief": 31,
+          "rss": 31
+        },
+        "active_remote_collectors": 0,
+        "public_feed_count": 234,
+        "current_three_public_files_equal_last_verified_commit": true,
+        "last_verified_publication_slot": "2026-12-06-12h",
+        "last_verified_publication_commit": "fdd458aad787c281c28157674da099bc04269aa6",
+        "last_verified_publication_files": [
+          "data/analyses.json",
+          "data/feed.json",
+          "data/published-projects.json"
+        ],
+        "last_verified_publication_runs": [
+          {
+            "id": 47642837326,
+            "status": "completed",
+            "conclusion": "success",
+            "head": "fdd458aad787c281c28157674da099bc04269aa6"
+          },
+          {
+            "id": 47642837636,
+            "status": "completed",
+            "conclusion": "success",
+            "head": "fdd458aad787c281c28157674da099bc04269aa6"
+          }
+        ],
+        "last_verified_artifact_id": 15983874750,
+        "last_verified_artifact_sha256": "fb8ff067788940aa68c9df7c7770df28235fc1864532d14a3869dcd992883bea",
+        "artifact_digest_matches_github": true,
+        "verification_json_read_directly_from_zip": true,
+        "last_verified_new_projects_exact": [
+          "smino-irridescent-objets-premier-plan-proximite-2026",
+          "don-toliver-snl-laboratoire-costumes-machines-2026",
+          "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+          "wind-soul-rauxa-matiere-legere-figure-2026",
+          "takara-furui-jardin-mineral-surfaces-numeriques-2026"
+        ],
+        "latest_observed_pages_commit": "938e47cda2e06747e741f74e2f941234eb8d9065",
+        "latest_observed_pages_run": 47657927326,
+        "latest_observed_pages_is_collection_only": true,
+        "latest_pages_not_counted_as_new_wave": true,
+        "user_action_required": false,
+        "notes": "Aucune publication attribuable a 16 h. Les trois JSON publics restent ceux des cinq fiches de midi, dont le commit et la preuve Chromium sont controles. Les deploiements de rapports ne sont pas comptes comme vagues editoriales. Collecte fraiche conservee; reprendre ce meme creneau au prochain passage editorial, en reverifiant la fraicheur avant toute publication."
+      },
+      "resume_plan": {
+        "slot": "2026-12-06-16h",
+        "first_step": "candidate_evidence",
+        "next_editorial_pass_paris": "2026-12-06 20:00 Europe/Paris",
+        "refresh_collection_if_older_than_minutes": 60,
+        "recheck_dates_at_resume": true,
+        "deduplicate_against_all_three_editorial_files": true,
+        "required_new_projects_min": 3,
+        "required_new_projects_max": 7,
+        "no_quota_filler": true,
+        "require_exact_public_proof": true
+      },
+      "notes": "Suivi de 16 h 30 sans publication. Creneau incomplet conserve pour reprise; ne constitue ni une vague validee ni une decision editoriale terminee a zero sujet."
     }
   },
   "next_wave_preparation": {
@@ -11594,7 +11709,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-06T11:32:19.177Z",
+  "updated_at": "2026-12-06T15:35:29.859Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -11936,21 +12051,23 @@
       "notes": "Quatre creneaux non consignes constates au suivi du 6 decembre. Aucune nouvelle fiche specifique verifiee et aucune reattribution du flux existant."
     },
     "2026-12-06": {
-      "checked_at": "2026-12-06T11:32:19.177Z",
+      "checked_at": "2026-12-06T15:35:29.859Z",
       "verified_slots": [
         "2026-12-06-06h",
         "2026-12-06-12h"
       ],
       "verified_new_projects": 9,
-      "incomplete_slots": [],
+      "incomplete_slots": [
+        "2026-12-06-16h"
+      ],
       "upcoming_slots": [
-        "2026-12-06-16h",
         "2026-12-06-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "notes": "Neuf nouvelles identites sur deux creneaux verifies ce jour. 6 h declenche a 10 h 07 Paris; midi livre a 12 h 16 avec cinq nouvelles fiches. Serie de validation de reprise complete sur trois vrais creneaux avec treize projets, en incluant le 4 decembre 16 h; cette serie ne remplace pas les creneaux manquants du 4 et du 5.",
-      "last_followup_slot": "2026-12-06-12h"
+      "last_followup_slot": "2026-12-06-16h",
+      "resume_priority": "2026-12-06-16h"
     }
   },
   "public_render_format_recovery": {
