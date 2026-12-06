@@ -2818,6 +2818,46 @@
             "text": "Les véhicules ne remplissent pas seulement le fond : leurs volumes distribuent les corps et leurs parties ouvertes deviennent des surfaces d’image."
           }
         ]
+      },
+      {
+        "id": "2026-12-06-16h",
+        "slot": "2026-12-06-16h",
+        "status": "public_verified",
+        "projects": [
+          "offset-my-heart-uniforme-larmes-ballet-2026",
+          "talking-dog-nvt-masques-humains-double-eddy-2026",
+          "currents-lost-trames-corps-paysage-2026"
+        ],
+        "count": 3,
+        "publication_commit": "529939025d5d6396f7692ea7d53cef5c595d952a",
+        "trigger": "delayed_slot_recovery",
+        "feed_count": 240,
+        "verified_at": "2026-12-06T19:27:55.112Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47691499854",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47691500181",
+        "artifact_id": 16004787513,
+        "artifact_sha256": "f1c505a2ce9ed7647efe67596d63ed6181ab41b2c111e59be94e12173bd829a7",
+        "proof_head": "529939025d5d6396f7692ea7d53cef5c595d952a",
+        "proof_base": "61b9d47224d5004f241a22f55ae717272de8d501",
+        "verified_new_projects": [
+          "offset-my-heart-uniforme-larmes-ballet-2026",
+          "talking-dog-nvt-masques-humains-double-eddy-2026",
+          "currents-lost-trames-corps-paysage-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "offset-my-heart-uniforme-larmes-ballet-2026",
+            "text": "Le maquillage fait échouer l’image de maîtrise que le costume semblait promettre."
+          },
+          {
+            "project_id": "talking-dog-nvt-masques-humains-double-eddy-2026",
+            "text": "Le masque distribue ici les points de vue avant de distinguer les espèces."
+          },
+          {
+            "project_id": "currents-lost-trames-corps-paysage-2026",
+            "text": "Le brouillage est plus lisible parce que le film conserve des repères simples de performance."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -11625,24 +11665,28 @@
     },
     "2026-12-06-16h": {
       "id": "2026-12-06-16h",
-      "status": "incomplete",
-      "stage": "candidate_evidence_pending",
-      "checked_at": "2026-12-06T15:35:29.859Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-06T19:29:33.777Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "timing": {
         "trigger_at": "2026-12-06T15:03:02.468Z",
         "slot_paris": "2026-12-06 16:00 Europe/Paris",
         "followup_at": "2026-12-06T15:32:30.923Z",
-        "publication_before_slot": false
+        "publication_before_slot": false,
+        "resumed_at": "2026-12-06T19:27:49.684Z",
+        "publication_prepared_at": "2026-12-06T19:26:15.986Z",
+        "delayed": true,
+        "recovery_not_reassigned_to_20h": true
       },
       "collection": {
-        "wave_id": "local-20261206T150412Z",
-        "coverage_checked_at": "2026-12-06T15:04:12.637718+00:00",
-        "inspection_updated_at": "2026-12-06T15:04:28.206968+00:00",
-        "brief_prepared_at": "2026-12-06T15:04:36.282816+00:00",
-        "rss_collected_at": "2026-12-06T15:04:36.397106+00:00",
+        "wave_id": "local-20261206T185900Z",
+        "coverage_checked_at": "2026-12-06T18:59:00.824197+00:00",
+        "inspection_updated_at": "2026-12-06T18:59:16.844315+00:00",
+        "brief_prepared_at": "2026-12-06T18:59:24.465626+00:00",
+        "rss_collected_at": "2026-12-06T18:59:24.594439+00:00",
         "fresh": true,
         "coherent": true,
         "sources_attempted": 182,
@@ -11653,15 +11697,96 @@
         "rss_parsed": 42,
         "execution": "local",
         "entrypoint": "scripts/run-local-collection.py",
-        "collection_commit": "d83bc80b4bf63b94015cbfd315c4f6cb00151726",
+        "collection_commit": "44835ea3be63dddfdc8da2d914a1ae5d94837401",
         "credential_access": false,
-        "workflow_dispatches": 0
+        "workflow_dispatches": 0,
+        "shared_batch_with": "2026-12-06-20h",
+        "notes": "Reprise du rattrapage apres publication de 20 h. Recontrole de fraicheur reussi avant l ecriture, sans pretendre a une seconde collecte distincte."
       },
       "research_audit": {
-        "status": "not_completed",
+        "checked_at": "2026-12-06T19:27:49.684Z",
+        "status": "completed_with_exact_public_proof",
         "automated_openings_are_not_editorial_reads": true,
-        "qualified_new_projects": 0,
-        "notes": "La collecte publique du creneau a termine et est conservee. La qualification editoriale avec dates, doublons, reperes visuels et analyses reste a effectuer; aucun candidat ne recoit un score de validation par defaut."
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "rss_parsed": 42,
+        "brief_candidates": 34,
+        "rss_candidates": 30,
+        "qualified_new_projects": 3,
+        "accepted": [
+          {
+            "id": "offset-my-heart-uniforme-larmes-ballet-2026",
+            "url": "https://www.youtube.com/watch?v=OU9aJeP8fE8",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "date": "2026-12-04T17:00:10Z",
+            "image": "https://i.ytimg.com/vi/OU9aJeP8fE8/hq1.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=OU9aJeP8fE8",
+            "image_credit": "Offset / Motown Records / OffsetVEVO — vignette officielle de My Heart. Réalisation SheShe Pendleton et DeVaughn Ballinger. Image liée au film, sans licence ouverte présumée.",
+            "second_reading": "Seconde lecture : la découverte porte sur la contradiction costume/maquillage et la distance entre les corps, pas sur la seule présence de ballerines. Repères de BASE_ANALYSE_DA : Landis et Sarah Street, costume comme code narratif en situation; Block, retour d’un contraste. Aucun uniforme réel, récit biographique, intention des réalisateurs ni synchronisation sonore attribués. Douze planches et quatre couvertures examinées; vignette sans arme ni corps dénudé retenue. Veto éditorial passé : choix, mécanisme et leçon propres à My Heart."
+          },
+          {
+            "id": "talking-dog-nvt-masques-humains-double-eddy-2026",
+            "url": "https://newventure.org.uk/index.php/whats-on?view=article&id=114:talking-dog-dec-26&catid=8",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "date": "2026-12-04",
+            "image": "https://viewfromthegods.co.uk/wp-content/uploads/2026/12/Dog-3.jpg",
+            "image_source_url": "https://viewfromthegods.co.uk/2026/12/05/talking-dog-nvt-brighton/",
+            "image_credit": "Photographie Strat Mastoris — Talking Dog, New Venture Theatre, publiée par View from the Gods. Elaine Larkin, marionnette Eddy et Laurits Hiroshi Arengodt Bjerrum. Sans licence ouverte présumée.",
+            "second_reading": "Seconde lecture : il ne suffit pas d’admirer une marionnette. La répartition des masques déplace le point de vue et le double conserve un personnage pendant un changement de rôle. Angle Howard de la BASE_ANALYSE_DA : relation entre matière, interprète et spectateur; Landis, costume et statut du personnage. Programme primaire et deux critiques distinctes recoupés; FringeReview et View from the Gods sont le même texte de Jenner, non deux témoignages. Quatre photos de production vues, plus affiche, répétition et portrait explicitement séparés. Pas de représentation intégrale vue, pas de rythme, son ou accueil général déduit des photos. Veto éditorial passé : méthode utile à la conception de personnages et relais scéniques."
+          },
+          {
+            "id": "currents-lost-trames-corps-paysage-2026",
+            "url": "https://www.youtube.com/watch?v=6cyC2IdjXJc",
+            "score": 16,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "date": "2026-12-04T05:00:26Z",
+            "image": "https://i.ytimg.com/vi/6cyC2IdjXJc/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=6cyC2IdjXJc",
+            "image_credit": "Currents / Rise Records — vignette officielle de Lost. Réalisation Errick Easterday et Chris Klumpp; image authentique du clip, sans licence ouverte présumée.",
+            "second_reading": "Seconde lecture : angle limité à la coexistence repères/déformation et à la parenté des surfaces humaines et naturelles; pas simple éloge du glitch. Base Block : ressemblance et contraste des valeurs et lignes dans deux états; Prince : ne pas attribuer une technique sans preuve. Les images ne permettent pas d’affirmer projection en studio, algorithme, synchronisation ou réception live. Le communiqué documente un thème relationnel du morceau mais pas l’intention du traitement. Score 16, pas de prime à la seule sortie récente. Veto éditorial passé pour l’articulation précise entre repères de performance et déformation."
+          }
+        ],
+        "visual_review": "Offset : douze planches L3 intervalle deux secondes toutes examinees et quatre couvertures officielles vues; portrait hq1 sans arme et sobre retenu. Currents : quatorze planches L3 toutes vues et quatre couvertures officielles vues, hqdefault montrant le groupe et les trames retenue. Talking Dog : quatre photos de production Strat Mastoris vues, plus affiche, repetition explicitement legendee et portrait chez Latest; aucune confusion entre ces corpus. Pas de representation entiere ou de bande sonore pretendument observee.",
+        "source_reading": "Programmes primaires NVT et metadonnees officielles des deux clips lus. Articles Streetaddictz et Distorted Sound ouverts, deux critiques distinctes Talking Dog de Jenner et Kay ouvertes. Reprise Jenner sur FringeReview et View from the Gods comptee comme un seul temoignage.",
+        "dates": "Offset : film 4 decembre 17:00:10 UTC, distinct de GMFU paru en novembre. Currents : 3 decembre 21:00:26 -08:00 = 4 decembre 05:00:26 UTC. Talking Dog : production du 4 au 12 decembre, texte de 2011; photos et critiques nouvelles du 5 decembre. Toutes les nouvelles informations restent dans les 72 h de la publication effective.",
+        "theory": "BASE_ANALYSE_DA relue : Landis et Street pour codes du costume, Howard pour interpretation et matiere, Block pour contrastes et continuite des lignes; Prince pour ne pas inventer le procede des effets. Aucune nouvelle lecture integrale de livre revendiquee.",
+        "other_candidates": [
+          {
+            "project": "Calva Louise - Chains",
+            "url": "https://www.youtube.com/watch?v=w2RX8z3Zh6o",
+            "status": "excluded_old_video_at_resume",
+            "evidence": "Metadonnees primaires : 3 decembre 10:00:06 -08:00 = 18:00:06 UTC; plus de 72 h a la reprise vers 19:25 UTC le 6. Les articles du 4 ne rajeunissent pas le film. Credits lus, seize planches telechargees mais non examinees : aucune analyse visuelle pretendument achevee."
+          },
+          {
+            "project": "Jack Harlow - 610 Magnolia / Justice - Ambulance Ride",
+            "status": "not_selected_freshness_or_format",
+            "evidence": "Articles du 3 deja hors fenetre a la reprise, aucune preuve d un nouveau film dans les 72 h. Pas de recyclage d une synthese du vendredi."
+          }
+        ],
+        "notes": "Pistes distinctes de la vague de 20 h; Lear deja attribue exclusivement a 20 h. Aucune identite de 20 h reimputee au rattrapage."
       },
       "last_followup": {
         "automation": "radar-da-alerte-de-suivi",
@@ -11726,17 +11851,114 @@
       },
       "resume_plan": {
         "slot": "2026-12-06-16h",
-        "first_step": "candidate_evidence",
-        "next_editorial_pass_paris": "2026-12-06 20:00 Europe/Paris",
+        "first_step": "completed",
+        "next_editorial_pass_paris": null,
         "refresh_collection_if_older_than_minutes": 60,
         "recheck_dates_at_resume": true,
         "deduplicate_against_all_three_editorial_files": true,
         "required_new_projects_min": 3,
         "required_new_projects_max": 7,
         "no_quota_filler": true,
-        "require_exact_public_proof": true
+        "require_exact_public_proof": true,
+        "completed_at": "2026-12-06T19:27:55.112Z"
       },
-      "notes": "Suivi de 16 h 30 sans publication. Creneau incomplet conserve pour reprise; ne constitue ni une vague validee ni une decision editoriale terminee a zero sujet."
+      "notes": "Trois nouvelles identites en alternance C/S/C pour le seul rattrapage du creneau de 16 h. Pages et Chromium au SHA editorial reussis; archive relue directement et empreinte comparee a GitHub, trois captures et flux vus. Publication en retard apres celle de 20 h; ne pas pretendre a la ponctualite. La serie de reprise deja validee reste inchangee.",
+      "collection_history": [
+        {
+          "wave_id": "local-20261206T150412Z",
+          "coverage_checked_at": "2026-12-06T15:04:12.637718+00:00",
+          "inspection_updated_at": "2026-12-06T15:04:28.206968+00:00",
+          "brief_prepared_at": "2026-12-06T15:04:36.282816+00:00",
+          "rss_collected_at": "2026-12-06T15:04:36.397106+00:00",
+          "fresh": true,
+          "coherent": true,
+          "sources_attempted": 182,
+          "sources_opened": 164,
+          "source_failures": 18,
+          "inspections_attempted": 160,
+          "inspections_opened": 156,
+          "rss_parsed": 42,
+          "execution": "local",
+          "entrypoint": "scripts/run-local-collection.py",
+          "collection_commit": "d83bc80b4bf63b94015cbfd315c4f6cb00151726",
+          "credential_access": false,
+          "workflow_dispatches": 0
+        }
+      ],
+      "publication": {
+        "id": "2026-12-06-16h",
+        "slot": "2026-12-06-16h",
+        "status": "public_verified",
+        "projects": [
+          "offset-my-heart-uniforme-larmes-ballet-2026",
+          "talking-dog-nvt-masques-humains-double-eddy-2026",
+          "currents-lost-trames-corps-paysage-2026"
+        ],
+        "count": 3,
+        "publication_commit": "529939025d5d6396f7692ea7d53cef5c595d952a",
+        "trigger": "delayed_slot_recovery",
+        "feed_count": 240,
+        "verified_at": "2026-12-06T19:27:55.112Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47691499854",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47691500181",
+        "artifact_id": 16004787513,
+        "artifact_sha256": "f1c505a2ce9ed7647efe67596d63ed6181ab41b2c111e59be94e12173bd829a7",
+        "proof_head": "529939025d5d6396f7692ea7d53cef5c595d952a",
+        "proof_base": "61b9d47224d5004f241a22f55ae717272de8d501",
+        "verified_new_projects": [
+          "offset-my-heart-uniforme-larmes-ballet-2026",
+          "talking-dog-nvt-masques-humains-double-eddy-2026",
+          "currents-lost-trames-corps-paysage-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "offset-my-heart-uniforme-larmes-ballet-2026",
+            "text": "Le maquillage fait échouer l’image de maîtrise que le costume semblait promettre."
+          },
+          {
+            "project_id": "talking-dog-nvt-masques-humains-double-eddy-2026",
+            "text": "Le masque distribue ici les points de vue avant de distinguer les espèces."
+          },
+          {
+            "project_id": "currents-lost-trames-corps-paysage-2026",
+            "text": "Le brouillage est plus lisible parce que le film conserve des repères simples de performance."
+          }
+        ]
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 47691499854,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "529939025d5d6396f7692ea7d53cef5c595d952a"
+        },
+        "chromium": {
+          "run_id": 47691500181,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "529939025d5d6396f7692ea7d53cef5c595d952a"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-06T19:29:33.777Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 47691500181,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "offset-my-heart-uniforme-larmes-ballet-2026",
+          "talking-dog-nvt-masques-humains-double-eddy-2026",
+          "currents-lost-trames-corps-paysage-2026"
+        ],
+        "result": "Trois cartes et decryptages ouverts vus : portrait d Offset sans arme, photo de plateau du double d Eddy dans Talking Dog, musiciens dans les trames de Lost. Trois images chargees et deux surlignages par analyse, extrait d interet propre a chaque projet.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de mise en page sans recouvrement. Le cadrage automatique coupe le haut des tetes sur Talking Dog; photo originale entiere vue. Le portrait Offset est agrandi depuis une vignette modeste. Aucune modification de l interface pendant la veille."
+      }
     },
     "2026-12-06-20h": {
       "id": "2026-12-06-20h",
@@ -11968,7 +12190,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-06T19:17:10.829Z",
+  "updated_at": "2026-12-06T19:29:33.777Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -12310,22 +12532,21 @@
       "notes": "Quatre creneaux non consignes constates au suivi du 6 decembre. Aucune nouvelle fiche specifique verifiee et aucune reattribution du flux existant."
     },
     "2026-12-06": {
-      "checked_at": "2026-12-06T19:17:10.829Z",
+      "checked_at": "2026-12-06T19:29:33.777Z",
       "verified_slots": [
         "2026-12-06-06h",
         "2026-12-06-12h",
+        "2026-12-06-16h",
         "2026-12-06-20h"
       ],
-      "verified_new_projects": 12,
-      "incomplete_slots": [
-        "2026-12-06-16h"
-      ],
+      "verified_new_projects": 15,
+      "incomplete_slots": [],
       "upcoming_slots": [],
-      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
-      "notes": "Douze nouvelles identites sur trois creneaux verifies (6 h, midi, 20 h). 16 h reste incomplet; ses pistes sont reprises separement. Les treize identites de la serie de reprise deja complete ne remplacent pas ce creneau ni les rattrapages historiques.",
+      "notes": "Quinze nouvelles identites uniques sur quatre creneaux verifies (6 h 4, midi 5, 16 h 3, 20 h 3). Le creneau de 16 h a ete rattrape apres 20 h, pas a l heure. Les treize identites de la serie de reprise deja validee restent hors de ce total quotidien lorsqu elles appartiennent a d autres jours; aucun rattrapage ne cree deux identites.",
       "last_followup_slot": "2026-12-06-16h",
-      "resume_priority": "2026-12-06-16h"
+      "resume_priority": null
     }
   },
   "public_render_format_recovery": {
