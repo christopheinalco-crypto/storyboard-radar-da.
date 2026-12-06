@@ -11528,6 +11528,59 @@
         ],
         "result": "Cinq cartes et decryptages ouverts vus : Smino avec fleurs gonflables, laboratoire SNL, Angele de profil au micro, figure de Rauxa devant ventilateur, jardin mineral de TAKARA. Cinq images authentiques chargees, interets de cartes propres aux projets et deux surlignages par analyse visibles.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de mise en page sans recouvrement. Couvertures recadrees par les cartes, images sources examinees separement. Pas de modification de l interface pendant la veille."
+      },
+      "last_followup": {
+        "automation": "radar-da-alerte-de-suivi",
+        "trigger_at": "2026-12-06T11:30:57.295Z",
+        "checked_at": "2026-12-06T11:32:19.177Z",
+        "slot_paris": "2026-12-06 12:00 Europe/Paris",
+        "followup_due_paris": "2026-12-06 12:30 Europe/Paris",
+        "trigger_delayed": false,
+        "status": "publication_verified",
+        "publications_created_by_followup": 0,
+        "regular_wave_count_before": 42,
+        "regular_wave_count_after": 42,
+        "collection_fresh": true,
+        "collection_fresh_at_publication": true,
+        "collection_ages_minutes": {
+          "coverage": 28,
+          "inspection": 28,
+          "brief": 28,
+          "rss": 28
+        },
+        "collection_coherent": true,
+        "source_attempts": 182,
+        "sources_opened": 164,
+        "rss_parsed": 42,
+        "active_collectors": 0,
+        "publication_commit": "fdd458aad787c281c28157674da099bc04269aa6",
+        "commit_files": [
+          "data/analyses.json",
+          "data/feed.json",
+          "data/published-projects.json"
+        ],
+        "pages_run": 47642837326,
+        "pages_success": true,
+        "chromium_run": 47642837636,
+        "chromium_success": true,
+        "artifact_id": 15983874750,
+        "artifact_sha256": "fb8ff067788940aa68c9df7c7770df28235fc1864532d14a3869dcd992883bea",
+        "artifact_digest_matches_github": true,
+        "verification_json_read_directly_from_zip": true,
+        "proof_head_exact": true,
+        "verified_new_projects_exact": [
+          "smino-irridescent-objets-premier-plan-proximite-2026",
+          "don-toliver-snl-laboratoire-costumes-machines-2026",
+          "angele-on-verra-neiro-sortie-cadre-collectif-2026",
+          "wind-soul-rauxa-matiere-legere-figure-2026",
+          "takara-furui-jardin-mineral-surfaces-numeriques-2026"
+        ],
+        "current_three_public_files_equal_verified_commit": true,
+        "public_feed_count": 234,
+        "render_is_not_generic": true,
+        "publication_recovery_required": false,
+        "user_action_required": false,
+        "notes": "Cinq identites propres au creneau de midi, trois JSON dans le commit annonce, Pages et Chromium au meme SHA reussis. verification.json relu directement dans le ZIP et empreinte comparee aux metadonnees GitHub. Donnees publiques toujours identiques au commit; rapports frais et coherents. Aucun nouveau projet ni vague ajoute par ce suivi. Validation de reprise deja annoncee, maintenue a trois vagues et treize identites sans seconde notification."
       }
     }
   },
@@ -11541,7 +11594,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-06T11:18:27.963Z",
+  "updated_at": "2026-12-06T11:32:19.177Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -11883,7 +11936,7 @@
       "notes": "Quatre creneaux non consignes constates au suivi du 6 decembre. Aucune nouvelle fiche specifique verifiee et aucune reattribution du flux existant."
     },
     "2026-12-06": {
-      "checked_at": "2026-12-06T11:18:27.963Z",
+      "checked_at": "2026-12-06T11:32:19.177Z",
       "verified_slots": [
         "2026-12-06-06h",
         "2026-12-06-12h"
@@ -11896,7 +11949,8 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "notes": "Neuf nouvelles identites sur deux creneaux verifies ce jour. 6 h declenche a 10 h 07 Paris; midi livre a 12 h 16 avec cinq nouvelles fiches. Serie de validation de reprise complete sur trois vrais creneaux avec treize projets, en incluant le 4 decembre 16 h; cette serie ne remplace pas les creneaux manquants du 4 et du 5."
+      "notes": "Neuf nouvelles identites sur deux creneaux verifies ce jour. 6 h declenche a 10 h 07 Paris; midi livre a 12 h 16 avec cinq nouvelles fiches. Serie de validation de reprise complete sur trois vrais creneaux avec treize projets, en incluant le 4 decembre 16 h; cette serie ne remplace pas les creneaux manquants du 4 et du 5.",
+      "last_followup_slot": "2026-12-06-12h"
     }
   },
   "public_render_format_recovery": {
