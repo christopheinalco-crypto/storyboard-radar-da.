@@ -12177,6 +12177,88 @@
         ],
         "result": "Trois cartes et decryptages ouverts vus : carnet original anime de Snow White, chaise fleurie de Lear, portrait sobre de Monaleo. Trois images chargees et deux surlignages par analyse, extrait d interet propre a chaque projet.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de mise en page sans recouvrement. Image du carnet et portrait agrandis depuis des couvertures modestes; pas de modification de l interface pendant la veille."
+      },
+      "last_followup": {
+        "automation": "radar-da-alerte-de-suivi",
+        "trigger_at": "2026-12-06T19:33:38.979Z",
+        "checked_at": "2026-12-06T19:35:29.825Z",
+        "slot_paris": "2026-12-06 20:00 Europe/Paris",
+        "followup_due_paris": "2026-12-06 20:30 Europe/Paris",
+        "trigger_delayed": false,
+        "status": "verified_publication_healthy",
+        "publications_created_by_followup": 0,
+        "regular_wave_count_before": 44,
+        "regular_wave_count_after": 44,
+        "collection_fresh": true,
+        "collection_coherent": true,
+        "collection_ages_minutes": {
+          "coverage": 35,
+          "inspection": 35,
+          "brief": 35,
+          "rss": 35
+        },
+        "collection_execution": "local",
+        "collector_dispatches_by_followup": 0,
+        "source_catalogue_attempted": 182,
+        "sources_opened": 164,
+        "source_failures": 18,
+        "rss_sources_parsed": 42,
+        "automated_openings_are_not_full_editorial_reads": true,
+        "publication_commit": "553a612e9b813600e8fd41570b9ff0131fca9346",
+        "publication_files": [
+          "data/analyses.json",
+          "data/feed.json",
+          "data/published-projects.json"
+        ],
+        "publication_commit_exactly_three_files": true,
+        "publication_runs": [
+          {
+            "id": 47690003485,
+            "status": "completed",
+            "conclusion": "success",
+            "head": "553a612e9b813600e8fd41570b9ff0131fca9346"
+          },
+          {
+            "id": 47690004414,
+            "status": "completed",
+            "conclusion": "success",
+            "head": "553a612e9b813600e8fd41570b9ff0131fca9346"
+          }
+        ],
+        "artifact_id": 16005035125,
+        "artifact_sha256": "38bb6ea2c84f16e5d8a2c6fb189f4cb389c38d336daea967cbfc698c7c451132",
+        "artifact_digest_matches_github": true,
+        "verification_json_read_directly_from_zip": true,
+        "verified_new_projects_exact": [
+          "antje-duvekot-snow-white-carnet-recit-corrige-2026",
+          "lear-yard-chaise-fleurs-corps-absent-2026",
+          "monaleo-parking-lot-pimpin-voitures-surfaces-jeu-2026"
+        ],
+        "public_feed_count": 240,
+        "current_three_public_files_equal_latest_editorial": true,
+        "latest_verified_publication_slot": "2026-12-06-16h",
+        "latest_verified_publication_commit": "529939025d5d6396f7692ea7d53cef5c595d952a",
+        "later_recovery_does_not_replace_20h": true,
+        "latest_publication_projects_still_present": true,
+        "additional_recovery_checked": {
+          "slot": "2026-12-06-16h",
+          "head": "529939025d5d6396f7692ea7d53cef5c595d952a",
+          "base": "61b9d47224d5004f241a22f55ae717272de8d501",
+          "feed_count": 240,
+          "verified_new_projects": [
+            "offset-my-heart-uniforme-larmes-ballet-2026",
+            "talking-dog-nvt-masques-humains-double-eddy-2026",
+            "currents-lost-trames-corps-paysage-2026"
+          ],
+          "artifact_id": 16004787513,
+          "artifact_sha256": "f1c505a2ce9ed7647efe67596d63ed6181ab41b2c111e59be94e12173bd829a7",
+          "artifact_digest_matches_github": true,
+          "verification_json_read_directly_from_zip": true
+        },
+        "all_four_daily_slots_complete": true,
+        "all_four_daily_slots_on_time": false,
+        "user_action_required": false,
+        "notes": "Les trois fiches de 20 h restent presentes. La publication ulterieure du rattrapage de 16 h ajoute trois autres identites : les 240 entrees publiques et les trois fichiers correspondent exactement a son commit editorial. Deux archives relues directement, empreintes comparees aux metadonnees GitHub, quatre executions Pages/Chromium reussies avec les SHA exacts; aucune nouvelle vague creee par ce suivi. Le rattrapage de 16 h ne prouve pas une publication ponctuelle."
       }
     }
   },
@@ -12190,7 +12272,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-06T19:29:33.777Z",
+  "updated_at": "2026-12-06T19:35:29.825Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -12532,7 +12614,7 @@
       "notes": "Quatre creneaux non consignes constates au suivi du 6 decembre. Aucune nouvelle fiche specifique verifiee et aucune reattribution du flux existant."
     },
     "2026-12-06": {
-      "checked_at": "2026-12-06T19:29:33.777Z",
+      "checked_at": "2026-12-06T19:35:29.825Z",
       "verified_slots": [
         "2026-12-06-06h",
         "2026-12-06-12h",
@@ -12545,8 +12627,9 @@
       "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "notes": "Quinze nouvelles identites uniques sur quatre creneaux verifies (6 h 4, midi 5, 16 h 3, 20 h 3). Le creneau de 16 h a ete rattrape apres 20 h, pas a l heure. Les treize identites de la serie de reprise deja validee restent hors de ce total quotidien lorsqu elles appartiennent a d autres jours; aucun rattrapage ne cree deux identites.",
-      "last_followup_slot": "2026-12-06-16h",
-      "resume_priority": null
+      "last_followup_slot": "2026-12-06-20h",
+      "resume_priority": null,
+      "last_followup_status": "verified_publications_healthy"
     }
   },
   "public_render_format_recovery": {
