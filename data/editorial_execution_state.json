@@ -10822,6 +10822,118 @@
           "fem20.html"
         ]
       }
+    },
+    "2026-12-06-06h": {
+      "id": "2026-12-06-06h",
+      "status": "incomplete",
+      "stage": "collection_refresh_required",
+      "checked_at": "2026-12-06T09:06:42.997Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "editorial_execution_recorded": false,
+      "collection": {
+        "wave_id": "github-47573999788",
+        "coverage_checked_at": "2026-12-05T21:56:32.640281+00:00",
+        "inspection_updated_at": "2026-12-05T21:56:48.214058+00:00",
+        "brief_prepared_at": "2026-12-05T21:56:58.323301+00:00",
+        "rss_collected_at": "2026-12-05T21:59:47.507479+00:00",
+        "fresh": false,
+        "coherent": true,
+        "ages_minutes": {
+          "coverage": 670,
+          "inspection": 670,
+          "brief": 670,
+          "rss": 667
+        },
+        "sources_attempted": 182,
+        "sources_opened": 160,
+        "source_failures": 22,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_candidates": 38,
+        "brief_candidates": 33,
+        "refresh_required_before_editorial_publication": true,
+        "automated_openings_are_not_full_editorial_reads": true
+      },
+      "last_followup": {
+        "automation": "radar-da-alerte-de-suivi",
+        "trigger_at": "2026-12-06T09:04:55.141Z",
+        "checked_at": "2026-12-06T09:06:42.997Z",
+        "slot_paris": "2026-12-06 06:00 Europe/Paris",
+        "followup_due_paris": "2026-12-06 06:30 Europe/Paris",
+        "trigger_delayed": true,
+        "status": "editorial_pass_not_recorded_collection_stale",
+        "publications_created_by_followup": 0,
+        "regular_wave_count_before": 40,
+        "regular_wave_count_after": 40,
+        "collection_fresh": false,
+        "collection_coherent": true,
+        "collection_ages_minutes": {
+          "coverage": 670,
+          "inspection": 670,
+          "brief": 670,
+          "rss": 667
+        },
+        "active_collectors": [],
+        "publication_announced": false,
+        "publication_artifact_required": false,
+        "new_projects_verified": [],
+        "public_feed_count": 225,
+        "current_three_public_files_equal_repository": true,
+        "current_feed_equal_last_verified_commit": true,
+        "last_verified_publication_commit": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
+        "generic_render_not_counted": true,
+        "publication_recovery_required": true,
+        "user_action_required": false,
+        "notes": "Declenchement du suivi de 6 h 30 recu a 10 h 04 Paris. Aucun passage editorial de 6 h consigne et aucune publication annoncee. Rapports du 5 decembre au soir coherents mais perimes. Les trois fichiers publics correspondent au depot, le flux reste celui de la vague verifiee du 4 decembre a 16 h. Aucun deploiement technique ou collecte ne compte comme nouvelle fiche. Reprendre ce meme creneau au prochain passage editorial apres rafraichissement des rapports; cette alerte ne publie aucune fiche."
+      }
+    },
+    "2026-12-05-06h": {
+      "id": "2026-12-05-06h",
+      "status": "incomplete",
+      "stage": "editorial_execution_not_recorded",
+      "checked_at": "2026-12-06T09:06:42.997Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "discovered_by_followup": "2026-12-06-06h",
+      "notes": "Aucune trace de passage editorial ni publication specifique au creneau dans le registre distant consulte. Etat non valide, sans conclure a une recherche achevee sans sujet."
+    },
+    "2026-12-05-12h": {
+      "id": "2026-12-05-12h",
+      "status": "incomplete",
+      "stage": "editorial_execution_not_recorded",
+      "checked_at": "2026-12-06T09:06:42.997Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "discovered_by_followup": "2026-12-06-06h",
+      "notes": "Aucune trace de passage editorial ni publication specifique au creneau dans le registre distant consulte. Etat non valide, sans conclure a une recherche achevee sans sujet."
+    },
+    "2026-12-05-16h": {
+      "id": "2026-12-05-16h",
+      "status": "incomplete",
+      "stage": "editorial_execution_not_recorded",
+      "checked_at": "2026-12-06T09:06:42.997Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "discovered_by_followup": "2026-12-06-06h",
+      "notes": "Aucune trace de passage editorial ni publication specifique au creneau dans le registre distant consulte. Etat non valide, sans conclure a une recherche achevee sans sujet."
+    },
+    "2026-12-05-20h": {
+      "id": "2026-12-05-20h",
+      "status": "incomplete",
+      "stage": "editorial_execution_not_recorded",
+      "checked_at": "2026-12-06T09:06:42.997Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "discovered_by_followup": "2026-12-06-06h",
+      "notes": "Aucune trace de passage editorial ni publication specifique au creneau dans le registre distant consulte. Etat non valide, sans conclure a une recherche achevee sans sujet."
     }
   },
   "next_wave_preparation": {
@@ -10834,7 +10946,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-04T19:32:58.045Z",
+  "updated_at": "2026-12-06T09:06:42.997Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -11159,6 +11271,38 @@
       "all_four_daily_slots_on_time": false,
       "notes": "Douze nouvelles identites sur trois creneaux verifies. La veille de 20 h reste a reprendre : collecte fraiche, recherche amorcee mais aucune nouvelle fiche publiee. La nouvelle serie de validation reste a une vague et quatre identites; aucune reattribution des fiches de 16 h.",
       "last_followup_slot": "2026-12-04-20h"
+    },
+    "2026-12-05": {
+      "checked_at": "2026-12-06T09:06:42.997Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-05-06h",
+        "2026-12-05-12h",
+        "2026-12-05-16h",
+        "2026-12-05-20h"
+      ],
+      "upcoming_slots": [],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "notes": "Quatre creneaux non consignes constates au suivi du 6 decembre. Aucune nouvelle fiche specifique verifiee et aucune reattribution du flux existant."
+    },
+    "2026-12-06": {
+      "checked_at": "2026-12-06T09:06:42.997Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-06-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-06-12h",
+        "2026-12-06-16h",
+        "2026-12-06-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "last_followup_slot": "2026-12-06-06h",
+      "notes": "6 h reste a reprendre. Aucun nouveau projet verifie par cette alerte; la serie de validation reste a une vague et quatre identites."
     }
   },
   "public_render_format_recovery": {
