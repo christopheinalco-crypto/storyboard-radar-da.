@@ -2660,17 +2660,84 @@
             "text": "Une matière scénique devient un partenaire quand le geste en change la forme visible."
           }
         ]
+      },
+      {
+        "id": "2026-12-06-06h",
+        "slot": "2026-12-06-06h",
+        "status": "public_verified",
+        "projects": [
+          "sienna-spiro-end-world-cercle-orchestre-2026",
+          "global-majority-bush-plateau-entretien-television-2026",
+          "ebtg-scala-instruments-absence-souvenir-2026",
+          "little-wimmin-costume-protection-cocktail-2026"
+        ],
+        "count": 4,
+        "publication_commit": "c5b306500cc5604b7a276e9850b4de54328f1c25",
+        "trigger": "scheduled_editorial_delayed",
+        "feed_count": 229,
+        "verified_at": "2026-12-06T09:19:53.293Z",
+        "new_projects_verified_at": "2026-12-06T09:16:13.776Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47632109877",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47632111198",
+        "artifact_id": 15980496488,
+        "artifact_sha256": "8d206b8f5aaddfb0c9c551d7923fa2c953f161893abbd9779bd0c8f98448123f",
+        "proof_head": "c5b306500cc5604b7a276e9850b4de54328f1c25",
+        "proof_base": "ddba4f1d864de44e51ed944f87660ab4bd71b055",
+        "verified_new_projects": [
+          "sienna-spiro-end-world-cercle-orchestre-2026",
+          "global-majority-bush-plateau-entretien-television-2026",
+          "ebtg-scala-instruments-absence-souvenir-2026",
+          "little-wimmin-costume-protection-cocktail-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "sienna-spiro-end-world-cercle-orchestre-2026",
+            "text": "Dans le clip de « The End Of The World », réalisé par Sophia French, Sienna Spiro se tient au centre d’un disque blanc."
+          },
+          {
+            "project_id": "global-majority-bush-plateau-entretien-television-2026",
+            "text": "Au Bush Theatre, « Global Majority » de Chris Fung soumet Brian Tran à un entretien pour accéder au pouvoir."
+          },
+          {
+            "project_id": "ebtg-scala-instruments-absence-souvenir-2026",
+            "text": "Pour « Scala », Everything But The Girl confie à Edward Bishop un lyric video peuplé d’instruments et de places vides."
+          },
+          {
+            "project_id": "little-wimmin-costume-protection-cocktail-2026",
+            "text": "Après ses représentations des 2 et 3 décembre à Soho Theatre Walthamstow, « Little Wimmin » fait l’objet d’un nouveau compte rendu le 5."
+          }
+        ],
+        "current_editorial_revision": "210bb86dab73121ba55273906d2dc15ed3aa7a9f",
+        "current_verified_editorial_interest": [
+          {
+            "project_id": "sienna-spiro-end-world-cercle-orchestre-2026",
+            "text": "C’est la combinaison du sol, du costume et du point de vue qui construit ces distances, plutôt qu’une accumulation de lieux."
+          },
+          {
+            "project_id": "global-majority-bush-plateau-entretien-television-2026",
+            "text": "Le pouvoir se lit alors dans les positions attribuées et dans l’image publique que l’écran fabrique de la rencontre."
+          },
+          {
+            "project_id": "ebtg-scala-instruments-absence-souvenir-2026",
+            "text": "Le cadre fournit un climat et des traces d’usage ; la typographie conduit le récit."
+          },
+          {
+            "project_id": "little-wimmin-costume-protection-cocktail-2026",
+            "text": "Le costume donne une règle commune, le geste conserve les différences."
+          }
+        ]
       }
     ],
     "current_recovery": {
       "state_path": "public_render_format_recovery.validation",
       "status": "in_progress",
-      "verified_waves": 1,
-      "verified_unique_projects": 4,
+      "verified_waves": 2,
+      "verified_unique_projects": 8,
       "required_waves": 3,
       "required_unique_projects": 9,
-      "latest_publication_commit": "6efaf2aa95b3ca5426620f3e7f941fcb098c320e",
-      "latest_public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47362543788"
+      "latest_publication_commit": "c5b306500cc5604b7a276e9850b4de54328f1c25",
+      "latest_public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47632111198",
+      "current_editorial_revision": "210bb86dab73121ba55273906d2dc15ed3aa7a9f"
     }
   },
   "scheduled_wave_recovery": {
@@ -10825,38 +10892,34 @@
     },
     "2026-12-06-06h": {
       "id": "2026-12-06-06h",
-      "status": "incomplete",
-      "stage": "collection_refresh_required",
-      "checked_at": "2026-12-06T09:06:42.997Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
-      "editorial_execution_recorded": false,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-06T09:21:03.457Z",
+      "published_count": 4,
+      "public_render_verified": true,
+      "resume_required": false,
+      "editorial_execution_recorded": true,
       "collection": {
-        "wave_id": "github-47573999788",
-        "coverage_checked_at": "2026-12-05T21:56:32.640281+00:00",
-        "inspection_updated_at": "2026-12-05T21:56:48.214058+00:00",
-        "brief_prepared_at": "2026-12-05T21:56:58.323301+00:00",
-        "rss_collected_at": "2026-12-05T21:59:47.507479+00:00",
-        "fresh": false,
+        "wave_id": "local-20261206T090834Z",
+        "coverage_checked_at": "2026-12-06T09:08:34.334208+00:00",
+        "inspection_updated_at": "2026-12-06T09:08:49.712665+00:00",
+        "brief_prepared_at": "2026-12-06T09:08:56.559600+00:00",
+        "rss_collected_at": "2026-12-06T09:08:56.685959+00:00",
+        "fresh": true,
         "coherent": true,
-        "ages_minutes": {
-          "coverage": 670,
-          "inspection": 670,
-          "brief": 670,
-          "rss": 667
-        },
         "sources_attempted": 182,
-        "sources_opened": 160,
-        "source_failures": 22,
+        "sources_opened": 164,
+        "source_failures": 18,
         "inspections_attempted": 160,
-        "inspections_opened": 155,
-        "rss_parsed": 41,
-        "rss_failed": 2,
-        "rss_candidates": 38,
-        "brief_candidates": 33,
-        "refresh_required_before_editorial_publication": true,
-        "automated_openings_are_not_full_editorial_reads": true
+        "inspections_opened": 156,
+        "rss_parsed": 42,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "ddba4f1d864de44e51ed944f87660ab4bd71b055",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "reason": "Quatre rapports perimes et aucun collecteur en cours. Connecteur sans workflow_dispatch; repli local public autorise par AGENTS, sans reessayer les identifiants dont l acces a ete refuse."
       },
       "last_followup": {
         "automation": "radar-da-alerte-de-suivi",
@@ -10889,6 +10952,261 @@
         "publication_recovery_required": true,
         "user_action_required": false,
         "notes": "Declenchement du suivi de 6 h 30 recu a 10 h 04 Paris. Aucun passage editorial de 6 h consigne et aucune publication annoncee. Rapports du 5 decembre au soir coherents mais perimes. Les trois fichiers publics correspondent au depot, le flux reste celui de la vague verifiee du 4 decembre a 16 h. Aucun deploiement technique ou collecte ne compte comme nouvelle fiche. Reprendre ce meme creneau au prochain passage editorial apres rafraichissement des rapports; cette alerte ne publie aucune fiche."
+      },
+      "publication": {
+        "id": "2026-12-06-06h",
+        "slot": "2026-12-06-06h",
+        "status": "public_verified",
+        "projects": [
+          "sienna-spiro-end-world-cercle-orchestre-2026",
+          "global-majority-bush-plateau-entretien-television-2026",
+          "ebtg-scala-instruments-absence-souvenir-2026",
+          "little-wimmin-costume-protection-cocktail-2026"
+        ],
+        "count": 4,
+        "publication_commit": "c5b306500cc5604b7a276e9850b4de54328f1c25",
+        "trigger": "scheduled_editorial_delayed",
+        "feed_count": 229,
+        "verified_at": "2026-12-06T09:19:53.293Z",
+        "new_projects_verified_at": "2026-12-06T09:16:13.776Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47632109877",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47632111198",
+        "artifact_id": 15980496488,
+        "artifact_sha256": "8d206b8f5aaddfb0c9c551d7923fa2c953f161893abbd9779bd0c8f98448123f",
+        "proof_head": "c5b306500cc5604b7a276e9850b4de54328f1c25",
+        "proof_base": "ddba4f1d864de44e51ed944f87660ab4bd71b055",
+        "verified_new_projects": [
+          "sienna-spiro-end-world-cercle-orchestre-2026",
+          "global-majority-bush-plateau-entretien-television-2026",
+          "ebtg-scala-instruments-absence-souvenir-2026",
+          "little-wimmin-costume-protection-cocktail-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "sienna-spiro-end-world-cercle-orchestre-2026",
+            "text": "Dans le clip de « The End Of The World », réalisé par Sophia French, Sienna Spiro se tient au centre d’un disque blanc."
+          },
+          {
+            "project_id": "global-majority-bush-plateau-entretien-television-2026",
+            "text": "Au Bush Theatre, « Global Majority » de Chris Fung soumet Brian Tran à un entretien pour accéder au pouvoir."
+          },
+          {
+            "project_id": "ebtg-scala-instruments-absence-souvenir-2026",
+            "text": "Pour « Scala », Everything But The Girl confie à Edward Bishop un lyric video peuplé d’instruments et de places vides."
+          },
+          {
+            "project_id": "little-wimmin-costume-protection-cocktail-2026",
+            "text": "Après ses représentations des 2 et 3 décembre à Soho Theatre Walthamstow, « Little Wimmin » fait l’objet d’un nouveau compte rendu le 5."
+          }
+        ],
+        "current_editorial_revision": "210bb86dab73121ba55273906d2dc15ed3aa7a9f",
+        "current_verified_editorial_interest": [
+          {
+            "project_id": "sienna-spiro-end-world-cercle-orchestre-2026",
+            "text": "C’est la combinaison du sol, du costume et du point de vue qui construit ces distances, plutôt qu’une accumulation de lieux."
+          },
+          {
+            "project_id": "global-majority-bush-plateau-entretien-television-2026",
+            "text": "Le pouvoir se lit alors dans les positions attribuées et dans l’image publique que l’écran fabrique de la rencontre."
+          },
+          {
+            "project_id": "ebtg-scala-instruments-absence-souvenir-2026",
+            "text": "Le cadre fournit un climat et des traces d’usage ; la typographie conduit le récit."
+          },
+          {
+            "project_id": "little-wimmin-costume-protection-cocktail-2026",
+            "text": "Le costume donne une règle commune, le geste conserve les différences."
+          }
+        ]
+      },
+      "timing": {
+        "trigger_at": "2026-12-06T09:07:55.070Z",
+        "slot_paris": "2026-12-06 06:00 Europe/Paris",
+        "early_preparation": false,
+        "publication_prepared_at": "2026-12-06T09:14:46.452Z",
+        "publication_before_slot": false,
+        "note": "Declenchement recu a 10 h 07 Paris; traitement de 6 h en retard. Les creneaux incomplets du 4 et du 5 restent separes."
+      },
+      "research_audit": {
+        "checked_at": "2026-12-06T09:15:59.458Z",
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "rss_parsed": 42,
+        "brief_candidates": 34,
+        "rss_candidates": 45,
+        "coverage_limit": "Ouvertures et inspections automatisees, pas lectures integrales de 182 sites. Lecture editoriale complementaire des sorties FEMMUSIC, Promonews, Stereogum, nouvelles critiques de spectacles et dossiers primaires. Pas de licence ouverte inventee.",
+        "accepted": [
+          {
+            "id": "sienna-spiro-end-world-cercle-orchestre-2026",
+            "url": "https://www.youtube.com/watch?v=_e2zsZGYQ_g",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            }
+          },
+          {
+            "id": "global-majority-bush-plateau-entretien-television-2026",
+            "url": "https://www.bushtheatre.co.uk/event/global-majority/",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          },
+          {
+            "id": "ebtg-scala-instruments-absence-souvenir-2026",
+            "url": "https://www.youtube.com/watch?v=uXvliw1C0gE",
+            "score": 16,
+            "scores": {
+              "choice": 4,
+              "effect": 3,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          },
+          {
+            "id": "little-wimmin-costume-protection-cocktail-2026",
+            "url": "https://sohotheatre.com/events/figs-in-wigs-little-wimmin/",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            }
+          }
+        ],
+        "visual_review": "Sienna : dix planches L3 au pas de deux secondes toutes vues et couverture officielle vue. Scala : douze planches L3 au pas de deux secondes toutes vues, y compris derniere planche noire; couverture vue. Global Majority : trois photographies primaires distinctes vues plus couverture PNG de presse. Little Wimmin : photographie Rosie Collins vue en grand, critique et primaire lus; deux reperes distincts photo/temoignage. Ne pas presenter une photo comme preuve de mouvement ou du son. Quatre couvertures originales sobres, aucune image de substitution.",
+        "dates": "Sienna et Scala : pages officielles du 4 decembre a 05:00:26 et 05:00:36 UTC. Sienna article chemin /12/03 mais publication metadata le 4. Global Majority : nouveaux details de critique le 5 a 21:02:13 UTC, pas une ouverture datee du 5. Little Wimmin : representations 2 et 3 decembre, nouveau compte rendu le 5 a 12:10:38 UTC; photographie de production sans lieu/date exact de prise de vue certifies.",
+        "theory": "Base existante relue : Howard / Block sur cadre, geometrie et position du public; Barnwell sur traces d usage dans le decor; Landis / Street sur costume et action; Auslander sur visibilite mediatisee. Aucune nouvelle lecture integrale de livre revendiquee.",
+        "other_candidates": [
+          {
+            "project": "Starcrawler - Pretending Today",
+            "url": "https://www.youtube.com/watch?v=doqSt8lOxqE",
+            "status": "not_selected_editorial_specificity",
+            "evidence": "Clip du 4 decembre 05:00:02 UTC, dix planches L3 de deux secondes toutes vues et couverture vue. Studio sombre, alternance des musiciens et paroles blanches/roses. Choix observes mais lecon moins specifique que les fiches retenues; pas de cinquieme fiche pour remplir."
+          },
+          {
+            "project": "Angus & Julia Stone - Someone You Loved",
+            "url": "https://www.youtube.com/watch?v=kkC6lQC3dVg",
+            "status": "rejected_no_film_angle",
+            "evidence": "Page Topic et premiere planche vue : pochette fixe repetee. Nouvelle sortie du 4 decembre mais aucun film de DA distinct etabli."
+          },
+          {
+            "project": "ELEINE - The Water Taste Of Blood",
+            "url": "https://www.youtube.com/watch?v=_0NN05vyJOM",
+            "status": "not_selected_visualizer_angle",
+            "evidence": "Metadata primaire du 4 decembre et premiere planche vue : declinaison graphique de pochette et titres. Pas de parti pris approfondi assez specifique etabli."
+          },
+          {
+            "project": "Don Toliver - SNL",
+            "url": "https://www.youtube.com/watch?v=3trMIWbTwLM",
+            "status": "pending_multiple_visual_evidence",
+            "evidence": "Deux pages officielles SNL ouvertes, medley du 6 decembre 07:13:47 UTC et E85 07:50:42 UTC. Aucun storyboard disponible pour les deux captations; pas de serie de plans inspectee. Priorite show TV maintenue mais une description de presse et une vignette ne suffisent pas pour publier."
+          },
+          {
+            "project": "Finn Wolfhard / Sarah Kinsley / Omar Apollo / Taeyeon",
+            "status": "not_selected_old_or_duplicate",
+            "evidence": "Roundup Socialite Life du 5 decembre lu : premieres sorties du 2, 1, 27 novembre et 30 novembre; hors 72 h pour les nouveaux clips. Taeyeon deja publie, ne pas redater ces films avec le roundup."
+          },
+          {
+            "project": "Califato / Anna Meredith / Sung Holly",
+            "status": "pending_previous_freshness_evidence",
+            "evidence": "Pistes des anciens passages relues depuis Promonews. Actualite du film et nouvelle information DA dans les 72 h non etablies a cette date; ne pas assimiler article ancien de trois jours a nouvelle sortie."
+          },
+          {
+            "project": "Catalogue RSS et brief",
+            "status": "triaged_research_only",
+            "evidence": "45 candidats RSS et 34 pistes de brief; nombreuses annonces, materiels, archives, pages de studios, nouvelles de casting et albums sans film. Aucun score automatique ne vaut validation DA."
+          }
+        ],
+        "recovered_candidates": "Scala avait ete repere le 4 a 20 h sans inspection de film : douze planches toutes revues dans ce passage. Sienna reperee dans les pages du 4, premiere analyse et publication ici uniquement; aucune fiche attribuee retroactivement aux anciens creneaux."
+      },
+      "notes": "Quatre nouvelles identites en alternance clip/spectacle/clip/spectacle. Preuve exacte au commit original, quatre captures vues, puis correction des surlignages et seconde preuve sans nouvelle identite. Deuxieme vague de la nouvelle serie, huit identites; aucune validation complete de trois vagues annoncee.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 47632109877,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "c5b306500cc5604b7a276e9850b4de54328f1c25"
+        },
+        "chromium": {
+          "run_id": 47632111198,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "c5b306500cc5604b7a276e9850b4de54328f1c25"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true
+      },
+      "editorial_refinement": {
+        "commit": "210bb86dab73121ba55273906d2dc15ed3aa7a9f",
+        "new_projects": 0,
+        "reason": "Le premier controle montrait en interet de carte la phrase d observation factuelle. Quatre phrases deja presentes dans Idee & DA ont ete surlignees pour faire apparaitre le mecanisme de creation. Aucun fait, visuel, date, identite ou texte non marque modifie; les relectures sont consignees.",
+        "pages_run": 47632430467,
+        "chromium_run": 47632431283,
+        "artifact_id": 15979769931,
+        "artifact_sha256": "31f01067534a95ee0cb81864f61258dcc71c2daa18e19ffd8b1ad898c0dc4123",
+        "proof_head": "210bb86dab73121ba55273906d2dc15ed3aa7a9f",
+        "proof_base": "c5b306500cc5604b7a276e9850b4de54328f1c25",
+        "verified_new_projects": [],
+        "verified_cards": [
+          "sienna-spiro-end-world-cercle-orchestre-2026",
+          "global-majority-bush-plateau-entretien-television-2026",
+          "ebtg-scala-instruments-absence-souvenir-2026",
+          "little-wimmin-costume-protection-cocktail-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "sienna-spiro-end-world-cercle-orchestre-2026",
+            "text": "C’est la combinaison du sol, du costume et du point de vue qui construit ces distances, plutôt qu’une accumulation de lieux."
+          },
+          {
+            "project_id": "global-majority-bush-plateau-entretien-television-2026",
+            "text": "Le pouvoir se lit alors dans les positions attribuées et dans l’image publique que l’écran fabrique de la rencontre."
+          },
+          {
+            "project_id": "ebtg-scala-instruments-absence-souvenir-2026",
+            "text": "Le cadre fournit un climat et des traces d’usage ; la typographie conduit le récit."
+          },
+          {
+            "project_id": "little-wimmin-costume-protection-cocktail-2026",
+            "text": "Le costume donne une règle commune, le geste conserve les différences."
+          }
+        ],
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_matches_github": true,
+        "not_counted_as_an_additional_wave": true,
+        "prepush_review_guard": "Premier envoi refuse par le hook car la relecture etait identique. Relecture de chaque point consignée, commit local non publie amende puis envoi accepte sans desactiver le hook."
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-06T09:21:03.457Z",
+        "screenshots_viewed": 8,
+        "flux_screenshots_viewed": 2,
+        "new_project_proof_run": 47632111198,
+        "current_text_proof_run": 47632431283,
+        "exact_verified_new_projects": [
+          "sienna-spiro-end-world-cercle-orchestre-2026",
+          "global-majority-bush-plateau-entretien-television-2026",
+          "ebtg-scala-instruments-absence-souvenir-2026",
+          "little-wimmin-costume-protection-cocktail-2026"
+        ],
+        "result": "Quatre cartes et decryptages du premier rendu vus, puis quatre cartes corrigees et decryptages revus. Images authentiques decodees, deux surlignages par analyse et interets de cartes propres aux choix DA. Aucune nouvelle fiche creee par la correction.",
+        "capture_limit": "Le bandeau fixe recouvre une bande des captures longues; aucune garantie de mise en page sans recouvrement. Les cartes recadrent les couvertures, dont le haut du portrait Sienna; les images sources entieres ont ete vues. Aucune modification de l interface pendant la veille."
       }
     },
     "2026-12-05-06h": {
@@ -10946,7 +11264,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-06T09:06:42.997Z",
+  "updated_at": "2026-12-06T09:21:03.457Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -11288,12 +11606,12 @@
       "notes": "Quatre creneaux non consignes constates au suivi du 6 decembre. Aucune nouvelle fiche specifique verifiee et aucune reattribution du flux existant."
     },
     "2026-12-06": {
-      "checked_at": "2026-12-06T09:06:42.997Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-06T09:21:03.457Z",
+      "verified_slots": [
         "2026-12-06-06h"
       ],
+      "verified_new_projects": 4,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-06-12h",
         "2026-12-06-16h",
@@ -11301,8 +11619,7 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "last_followup_slot": "2026-12-06-06h",
-      "notes": "6 h reste a reprendre. Aucun nouveau projet verifie par cette alerte; la serie de validation reste a une vague et quatre identites."
+      "notes": "6 h livre apres declenchement a 10 h 07 Paris; quatre nouvelles fiches et leurs images verifiees. La serie de reprise atteint deux vagues et huit identites, sans reattribuer les nouvelles fiches aux creneaux incomplets du 4 ou du 5."
     }
   },
   "public_render_format_recovery": {
@@ -11312,12 +11629,16 @@
       "status": "in_progress",
       "required_waves": 3,
       "required_unique_projects": 9,
-      "completed_waves": 1,
+      "completed_waves": 2,
       "unique_projects": [
         "flower-face-lifes-so-boring-corps-espace-hostile-2026",
         "afronauts-royal-court-sphere-structure-collectif-2026",
         "isobel-paracord-figurines-souvenir-echelle-2026",
-        "singin-rain-sheffield-eau-lumiere-geste-2026"
+        "singin-rain-sheffield-eau-lumiere-geste-2026",
+        "sienna-spiro-end-world-cercle-orchestre-2026",
+        "global-majority-bush-plateau-entretien-television-2026",
+        "ebtg-scala-instruments-absence-souvenir-2026",
+        "little-wimmin-costume-protection-cocktail-2026"
       ],
       "waves": [
         {
@@ -11365,16 +11686,81 @@
               "text": "Une matière scénique devient un partenaire quand le geste en change la forme visible."
             }
           ]
+        },
+        {
+          "id": "2026-12-06-06h",
+          "slot": "2026-12-06-06h",
+          "status": "public_verified",
+          "projects": [
+            "sienna-spiro-end-world-cercle-orchestre-2026",
+            "global-majority-bush-plateau-entretien-television-2026",
+            "ebtg-scala-instruments-absence-souvenir-2026",
+            "little-wimmin-costume-protection-cocktail-2026"
+          ],
+          "count": 4,
+          "publication_commit": "c5b306500cc5604b7a276e9850b4de54328f1c25",
+          "trigger": "scheduled_editorial_delayed",
+          "feed_count": 229,
+          "verified_at": "2026-12-06T09:19:53.293Z",
+          "new_projects_verified_at": "2026-12-06T09:16:13.776Z",
+          "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47632109877",
+          "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47632111198",
+          "artifact_id": 15980496488,
+          "artifact_sha256": "8d206b8f5aaddfb0c9c551d7923fa2c953f161893abbd9779bd0c8f98448123f",
+          "proof_head": "c5b306500cc5604b7a276e9850b4de54328f1c25",
+          "proof_base": "ddba4f1d864de44e51ed944f87660ab4bd71b055",
+          "verified_new_projects": [
+            "sienna-spiro-end-world-cercle-orchestre-2026",
+            "global-majority-bush-plateau-entretien-television-2026",
+            "ebtg-scala-instruments-absence-souvenir-2026",
+            "little-wimmin-costume-protection-cocktail-2026"
+          ],
+          "verified_editorial_interest": [
+            {
+              "project_id": "sienna-spiro-end-world-cercle-orchestre-2026",
+              "text": "Dans le clip de « The End Of The World », réalisé par Sophia French, Sienna Spiro se tient au centre d’un disque blanc."
+            },
+            {
+              "project_id": "global-majority-bush-plateau-entretien-television-2026",
+              "text": "Au Bush Theatre, « Global Majority » de Chris Fung soumet Brian Tran à un entretien pour accéder au pouvoir."
+            },
+            {
+              "project_id": "ebtg-scala-instruments-absence-souvenir-2026",
+              "text": "Pour « Scala », Everything But The Girl confie à Edward Bishop un lyric video peuplé d’instruments et de places vides."
+            },
+            {
+              "project_id": "little-wimmin-costume-protection-cocktail-2026",
+              "text": "Après ses représentations des 2 et 3 décembre à Soho Theatre Walthamstow, « Little Wimmin » fait l’objet d’un nouveau compte rendu le 5."
+            }
+          ],
+          "current_editorial_revision": "210bb86dab73121ba55273906d2dc15ed3aa7a9f",
+          "current_verified_editorial_interest": [
+            {
+              "project_id": "sienna-spiro-end-world-cercle-orchestre-2026",
+              "text": "C’est la combinaison du sol, du costume et du point de vue qui construit ces distances, plutôt qu’une accumulation de lieux."
+            },
+            {
+              "project_id": "global-majority-bush-plateau-entretien-television-2026",
+              "text": "Le pouvoir se lit alors dans les positions attribuées et dans l’image publique que l’écran fabrique de la rencontre."
+            },
+            {
+              "project_id": "ebtg-scala-instruments-absence-souvenir-2026",
+              "text": "Le cadre fournit un climat et des traces d’usage ; la typographie conduit le récit."
+            },
+            {
+              "project_id": "little-wimmin-costume-protection-cocktail-2026",
+              "text": "Le costume donne une règle commune, le geste conserve les différences."
+            }
+          ]
         }
       ],
       "reset_at": "2026-12-04T11:26:10.150Z",
       "failure_run": 47323732530,
-      "note": "Première nouvelle vague conforme après le renforcement : 4 décembre 16 h, quatre nouvelles identités, preuve exacte 47362543788 et quatre captures relues. La série exige encore deux vrais créneaux et au moins neuf identités au total ; les corrections du matin et du midi ne sont pas ajoutées au décompte.",
+      "note": "Deux vraies vagues apres le renforcement de midi du 4 decembre : 4 decembre 16 h, puis 6 decembre 6 h. Huit identites originales. Les creneaux non executes restent hors decompte et la correction de surlignage n ajoute aucune vague. Il reste une future vague conforme pour atteindre trois et au moins neuf identites.",
       "next_eligible_slots": [
-        "2026-12-04-20h",
-        "2026-12-05-06h"
+        "2026-12-06-12h"
       ],
-      "last_verified_at": "2026-12-04T15:14:48.533Z"
+      "last_verified_at": "2026-12-06T09:19:53.293Z"
     },
     "extended_at": "2026-12-04T11:26:10.150Z",
     "scope": "Encodage de la même image ou remplacement par une couverture authentique relue provenant d’une source déjà consultée ; métadonnées et empreinte obligatoires.",
