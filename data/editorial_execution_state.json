@@ -12260,6 +12260,105 @@
         "user_action_required": false,
         "notes": "Les trois fiches de 20 h restent presentes. La publication ulterieure du rattrapage de 16 h ajoute trois autres identites : les 240 entrees publiques et les trois fichiers correspondent exactement a son commit editorial. Deux archives relues directement, empreintes comparees aux metadonnees GitHub, quatre executions Pages/Chromium reussies avec les SHA exacts; aucune nouvelle vague creee par ce suivi. Le rattrapage de 16 h ne prouve pas une publication ponctuelle."
       }
+    },
+    "2026-12-07-06h": {
+      "id": "2026-12-07-06h",
+      "status": "incomplete",
+      "stage": "candidate_evidence_pending",
+      "checked_at": "2026-12-07T08:26:12.087Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "timing": {
+        "first_observed_by": "radar-da-alerte-de-suivi",
+        "followup_trigger_at": "2026-12-07T08:22:17.386Z",
+        "slot_paris": "2026-12-07 06:00 Europe/Paris",
+        "editorial_checkpoint_observed": false,
+        "publication_before_slot": false,
+        "delayed": true
+      },
+      "collection": {
+        "wave_id": "local-20261207T082337Z",
+        "coverage_checked_at": "2026-12-07T08:23:38.070892+00:00",
+        "inspection_updated_at": "2026-12-07T08:23:55.109235+00:00",
+        "brief_prepared_at": "2026-12-07T08:24:03.179885+00:00",
+        "rss_collected_at": "2026-12-07T08:24:03.290606+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_attempted": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "a7741fd25b218f4dd05e214210597bc5bc9ef3fb",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0
+      },
+      "research_audit": {
+        "status": "not_completed",
+        "automated_openings_are_not_editorial_reads": true,
+        "brief_unapproved_candidates": 34,
+        "rss_unapproved_candidates": 39,
+        "qualified_new_projects": 0,
+        "editorial_selection_completed": false,
+        "notes": "Rapports de recherche et pistes seulement; aucune analyse nouvelle ni refus editorial exhaustif ne sont revendiques par le suivi."
+      },
+      "last_followup": {
+        "automation": "radar-da-alerte-de-suivi",
+        "trigger_at": "2026-12-07T08:22:17.386Z",
+        "checked_at": "2026-12-07T08:26:12.087Z",
+        "slot_paris": "2026-12-07 06:00 Europe/Paris",
+        "followup_due_paris": "2026-12-07 06:30 Europe/Paris",
+        "trigger_delayed": true,
+        "delay_after_followup_due_minutes": 172,
+        "status": "editorial_resume_required",
+        "publications_created_by_followup": 0,
+        "regular_wave_count_before": 44,
+        "regular_wave_count_after": 44,
+        "collection_fresh_initially": false,
+        "initial_report_dates": {
+          "coverage": "2026-12-06T21:57:25.159799+00:00",
+          "inspection": "2026-12-06T21:57:42.814786+00:00",
+          "brief": "2026-12-06T21:57:54.551961+00:00",
+          "rss": "2026-12-06T22:03:51.514933+00:00"
+        },
+        "active_remote_collectors": 0,
+        "collector_dispatches_by_followup": 0,
+        "local_refresh_performed": true,
+        "collection_fresh_after_refresh": true,
+        "collection_coherent": true,
+        "public_feed_count": 240,
+        "current_three_public_files_equal_last_verified_commit": true,
+        "last_verified_publication_slot": "2026-12-06-16h",
+        "last_verified_publication_commit": "529939025d5d6396f7692ea7d53cef5c595d952a",
+        "latest_observed_pages_commit": "22e0023b3d3c566581ee22eef6746959a3e1c536",
+        "latest_observed_pages_run": 47707811016,
+        "latest_observed_pages_is_collection_only": true,
+        "latest_pages_not_counted_as_new_wave": true,
+        "no_artifact_claimed_for_missing_publication": true,
+        "user_action_required": false,
+        "notes": "Le suivi retarde de 6 h 30 arrive a 9 h 22 Paris et reste rattache au creneau de 6 h. Aucun checkpoint ni commit editorial nouveau pour ce creneau. Les deploiements de rapports du soir precedent ne sont pas des vagues. Collectes publiques rafraichies localement apres controle des files distantes vides, sans acces aux identifiants. Le suivi ne publie aucune fiche; reprendre la qualification au prochain passage editorial."
+      },
+      "resume_plan": {
+        "slot": "2026-12-07-06h",
+        "first_step": "candidate_evidence",
+        "next_editorial_pass_paris": "2026-12-07 12:00 Europe/Paris",
+        "refresh_collection_if_older_than_minutes": 60,
+        "recheck_dates_at_resume": true,
+        "deduplicate_against_all_three_editorial_files": true,
+        "required_new_projects_min": 3,
+        "required_new_projects_max": 7,
+        "no_quota_filler": true,
+        "require_exact_public_proof": true,
+        "recovery_kept_separate_from_next_scheduled_slot": true
+      },
+      "notes": "Creneau incomplet, et non vague terminee avec decision de zero sujet. Les rapports du matin sont conserves pour reprise editoriale; le suivi ne cree aucune publication et ne valide aucune nouvelle vague."
     }
   },
   "next_wave_preparation": {
@@ -12272,7 +12371,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-06T19:35:29.825Z",
+  "updated_at": "2026-12-07T08:26:12.087Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -12630,6 +12729,25 @@
       "last_followup_slot": "2026-12-06-20h",
       "resume_priority": null,
       "last_followup_status": "verified_publications_healthy"
+    },
+    "2026-12-07": {
+      "checked_at": "2026-12-07T08:26:12.087Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-07-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-07-12h",
+        "2026-12-07-16h",
+        "2026-12-07-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "last_followup_slot": "2026-12-07-06h",
+      "last_followup_status": "editorial_resume_required",
+      "resume_priority": "2026-12-07-06h",
+      "notes": "Le suivi de 6 h 30, declenche a 9 h 22 Paris, constate une collecte initialement perimee et aucune nouvelle vague pour 6 h. Les rapports ont ete rafraichis sans publication; reprendre ce creneau distinctement des suivants."
     }
   },
   "public_render_format_recovery": {
