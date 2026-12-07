@@ -2938,6 +2938,46 @@
             "text": "L’interface change le statut de l’accessoire : il devient une donnée du monde représenté, pas seulement un objet de décor."
           }
         ]
+      },
+      {
+        "id": "2026-12-07-16h",
+        "slot": "2026-12-07-16h",
+        "status": "public_verified",
+        "projects": [
+          "befirst-dance-on-christmas-seuils-fete-2026",
+          "enhypen-inkigayo-rue-saisons-corps-2026",
+          "kaia-posible-ville-appuis-groupe-2026"
+        ],
+        "count": 3,
+        "publication_commit": "d12e4ca59bcb11a200529dbbc65834c37c0dd711",
+        "trigger": "scheduled_editorial",
+        "feed_count": 249,
+        "verified_at": "2026-12-07T15:10:42.223Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47850590989",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47850592492",
+        "artifact_id": 16072229005,
+        "artifact_sha256": "fdd3a313cb80784b0b2407150b0500f00c7f94ae4cca65876d7567dca96544cb",
+        "proof_head": "d12e4ca59bcb11a200529dbbc65834c37c0dd711",
+        "proof_base": "e78b685d254bf28bc5123eda2fb0bce98023849d",
+        "verified_new_projects": [
+          "befirst-dance-on-christmas-seuils-fete-2026",
+          "enhypen-inkigayo-rue-saisons-corps-2026",
+          "kaia-posible-ville-appuis-groupe-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "befirst-dance-on-christmas-seuils-fete-2026",
+            "text": "Le décor change notre place dans la fête."
+          },
+          {
+            "project_id": "enhypen-inkigayo-rue-saisons-corps-2026",
+            "text": "L’espace change de densité sans demander aux corps de disparaître dans le décor."
+          },
+          {
+            "project_id": "kaia-posible-ville-appuis-groupe-2026",
+            "text": "La ville fournit des appuis qui changent la forme du groupe."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -13043,6 +13083,310 @@
         "user_action_required": false,
         "notes": "Les trois fiches de midi sont toujours presentes; les trois JSON publics correspondent exactement au commit editorial. Pages et Chromium au meme SHA restent reussis; archive relue directement et empreinte comparee aux metadonnees GitHub. Le deploiement ulterieur du registre ne cree aucune nouvelle fiche. Aucune publication ou nouvelle vague de validation par ce suivi."
       }
+    },
+    "2026-12-07-16h": {
+      "id": "2026-12-07-16h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-07T15:12:20.970Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-07T14:56:54.178Z",
+        "slot_paris": "2026-12-07 16:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-07T15:09:27.051Z",
+        "publication_before_slot": false,
+        "early_preparation": true
+      },
+      "collection": {
+        "wave_id": "github-47848401096",
+        "coverage_checked_at": "2026-12-07T14:59:12.704922+00:00",
+        "inspection_updated_at": "2026-12-07T14:59:30.895937+00:00",
+        "brief_prepared_at": "2026-12-07T14:59:41.800624+00:00",
+        "rss_collected_at": "2026-12-07T14:58:10.654568+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 159,
+        "source_failures": 23,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_attempted": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "execution": "github_source_collector_and_local_rss",
+        "collection_commit": "1eb2df6",
+        "rss_commit": "e78b685d254bf28bc5123eda2fb0bce98023849d",
+        "local_fallback_completed": true,
+        "local_sources_attempted": 182,
+        "local_sources_opened": 164,
+        "local_inspections_attempted": 160,
+        "local_inspections_opened": 155,
+        "local_reports_backed_up_before_sync": true,
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_local_start": 0,
+        "initially_stale": true,
+        "note": "Relance distante non disponible via connecteur. Repli public local execute avant heure; au fetch, collecte GitHub plus recente a 14:59 presente sur main. Cinq rapports distants conserves, RSS local frais seul ajoute. Aucune extraction d identifiants, aucun doublon de dispatch."
+      },
+      "publication": {
+        "id": "2026-12-07-16h",
+        "slot": "2026-12-07-16h",
+        "status": "public_verified",
+        "projects": [
+          "befirst-dance-on-christmas-seuils-fete-2026",
+          "enhypen-inkigayo-rue-saisons-corps-2026",
+          "kaia-posible-ville-appuis-groupe-2026"
+        ],
+        "count": 3,
+        "publication_commit": "d12e4ca59bcb11a200529dbbc65834c37c0dd711",
+        "trigger": "scheduled_editorial",
+        "feed_count": 249,
+        "verified_at": "2026-12-07T15:10:42.223Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47850590989",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47850592492",
+        "artifact_id": 16072229005,
+        "artifact_sha256": "fdd3a313cb80784b0b2407150b0500f00c7f94ae4cca65876d7567dca96544cb",
+        "proof_head": "d12e4ca59bcb11a200529dbbc65834c37c0dd711",
+        "proof_base": "e78b685d254bf28bc5123eda2fb0bce98023849d",
+        "verified_new_projects": [
+          "befirst-dance-on-christmas-seuils-fete-2026",
+          "enhypen-inkigayo-rue-saisons-corps-2026",
+          "kaia-posible-ville-appuis-groupe-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "befirst-dance-on-christmas-seuils-fete-2026",
+            "text": "Le décor change notre place dans la fête."
+          },
+          {
+            "project_id": "enhypen-inkigayo-rue-saisons-corps-2026",
+            "text": "L’espace change de densité sans demander aux corps de disparaître dans le décor."
+          },
+          {
+            "project_id": "kaia-posible-ville-appuis-groupe-2026",
+            "text": "La ville fournit des appuis qui changent la forme du groupe."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-07T15:10:26.070Z",
+        "automated_openings_are_not_editorial_reads": true,
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 159,
+        "source_failures": 23,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "brief_unapproved_candidates": 33,
+        "rss_unapproved_candidates": 45,
+        "qualified_new_projects": 3,
+        "accepted": [
+          {
+            "id": "befirst-dance-on-christmas-seuils-fete-2026",
+            "url": "https://www.youtube.com/watch?v=Qkfdl-udUxA",
+            "date": "2026-12-06T03:00:08Z",
+            "image": "https://i.ytimg.com/vi/Qkfdl-udUxA/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=Qkfdl-udUxA",
+            "image_credit": "© BE:FIRST / B-ME — vignette photographique officielle du clip, publiée par BE:FIRST Official. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 19,
+            "scores": {
+              "choice": 5,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Seconde lecture des quinze planches et des quatre couvertures officielles comparées. BARKS intégral et OTOTOY lus : concept attribué à SOTA/JUNON seulement, sans attribuer nos conclusions au décorateur. Barnwell, rubrique Décor et narration de BASE_ANALYSE_DA, aide à comparer les seuils ; aucune citation de livre inventée. Pas d’écoute, de continuité de caméra ni de fabrication d’effets prétendue. Couverture hqdefault photographique, habillée et collective retenue. Single du 30 novembre distinct du film nouveau du 6 décembre."
+          },
+          {
+            "id": "enhypen-inkigayo-rue-saisons-corps-2026",
+            "url": "https://www.youtube.com/watch?v=NXbCdbR1RLk",
+            "date": "2026-12-06T07:22:59Z",
+            "image": "https://i.ytimg.com/vi/NXbCdbR1RLk/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=NXbCdbR1RLk",
+            "image_credit": "© SBS — vignette photographique officielle de la prestation, publiée par SBSKPOP X INKIGAYO. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 16,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Seconde lecture des treize planches de deux secondes toutes vues et des quatre couvertures officielles. Rôles du fond, du sol et des costumes établis sur des plans larges, limites de contraste reconnues ; pas de synchronisation musicale, de déplacement de caméra continu, de technologie de sol ni d’auteur de décor inventés. BASE_ANALYSE_DA : Block pour valeurs et continuité, Auslander pour attribuer les effets à la captation plutôt qu’à toute la salle. Fiche SBS et index officiel lus ; Weverse via texte public uniquement pour la date de préenregistrement. Couverture hqdefault authentique et sobre, portrait de la prestation et non vue générale du plateau. Cette production du 6 décembre est distincte du MV et de MAMA déjà publiés ; aucune prétention à une intention documentée sur les saisons."
+          },
+          {
+            "id": "kaia-posible-ville-appuis-groupe-2026",
+            "url": "https://www.youtube.com/watch?v=EdctHkZ9wnQ",
+            "date": "2026-12-06T13:00:07Z",
+            "image": "https://i.ytimg.com/vi/EdctHkZ9wnQ/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=EdctHkZ9wnQ",
+            "image_credit": "© KAIA / Sony Music Entertainment Philippines — vignette photographique officielle du clip publiée par KAIA Official. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Seconde lecture des onze planches L3 de deux secondes et comparaison des quatre couvertures. Billboard Philippines intégral lu via recherche web publique ; refus 403 terminal enregistré sans contournement. Le site kaia-is-here.com, consulté, est explicitement un projet de fans sans affiliation : exclu des sources primaires et de la preuve. Intentions limitées à l’ouverture interprétative documentée ; notre lecture porte sur les positions et les costumes observables. Barnwell pour espace et situation, Block pour continuité et contraste dans BASE_ANALYSE_DA ; aucun ouvrage complet prétendu relu ni citation inventée. Couverture photographique hqdefault collective et sobre, pas de schéma ni d’image générée."
+          }
+        ],
+        "visual_review": "BE:FIRST : quinze planches L3 intervalle deux secondes toutes vues, debut et seuils revus lors de la seconde lecture, quatre couvertures officielles comparees. KAIA : onze planches L3 deux secondes toutes vues et quatre couvertures comparees. ENHYPEN : treize planches L3 deux secondes toutes vues et quatre couvertures comparees. Couvertures hqdefault photographiques authentiques, sobres; ENHYPEN portrait de la prestation et non image du plateau entier. Aucun visionnage continu ni ecoute pretendus.",
+        "dates": "Trois films primaires du 6 decembre, moins de 48 heures au moment de publier; ne pas confondre clips nouveaux BE:FIRST/KAIA avec singles du 30/27 novembre. Production TV Inkigayo du 6 distincte du MV et de MAMA deja traites.",
+        "theory": "BASE_ANALYSE_DA relue : Barnwell pour seuils et situations ; Block pour valeurs, costumes et continuite ; Auslander pour distinguer captation et salle. Aucun ouvrage complet pretendu relu.",
+        "other_candidates": [
+          {
+            "project": "Puy de Lumieres - AV du 7 decembre",
+            "url": "https://www.avinteractive.com/territories-news/europe/laser-projectors-used-for-first-time-to-map-french-volcano-07-12-2026/",
+            "status": "excluded_reissued_old_da_information",
+            "evidence": "Article integral lu. Primaires Puy de Lumieres du 5 mars et Barco/Barcocenter du 1 juillet deja sur passage au laser et treize projecteurs. Date de reprise AV ne suffit pas a prouver une nouvelle DA de moins de 72 h."
+          },
+          {
+            "project": "Nuits Indiennes - Light Zoom Lumiere du 7 decembre",
+            "url": "https://www.lightzoomlumiere.fr/evenement/nuits-indiennes-linde-illuminee-au-festival-des-lanternes-2026/",
+            "status": "excluded_daily_flux_old_da_information_archive_candidate",
+            "evidence": "Dossier integral lu, photos seulement reperees non ouvertes. Debut le 27 novembre; details 150 jours, 16000 m2 de tissu, 18000 LED deja publics le 27 novembre dans Direct Actu. A garder comme reference possible, pas comme nouveaute du jour.",
+            "earlier_source": "https://direct-actu.fr/2026/11/27/nuits-indiennes-le-jardin-dacclimatation-2026/"
+          },
+          {
+            "project": "Treasure Island Wolverhampton - synthese du 7",
+            "url": "https://www.bestoftheatre.co.uk/blog/post/review-roundup-treasure-island-wolverhampton-grand-theatre",
+            "status": "excluded_old_production_no_new_da",
+            "evidence": "Synthese ouverte, critique du 3 decembre deja publique et photos du 1. Pas de revelation DA substantielle etablie dans les 72 h."
+          },
+          {
+            "project": "All The More Reason - Old Fitz",
+            "url": "https://www.stagenoise.com/review/2026/all-the-more-reason",
+            "status": "pending_visuals_and_editorial_specificity",
+            "evidence": "Critique du 7 lue integralement. Decor de salle a manger et ellipses dix-huit ans decrits ; aucune photo ouverte, mecanisme visuel pas assez approfondi pour retenir."
+          },
+          {
+            "project": "Inter Alia Broadway",
+            "status": "excluded_duplicate",
+            "evidence": "Deja present dans analyses et flux, pas de republication."
+          },
+          {
+            "project": "Dolly Broadway",
+            "url": "https://www.broadwayworld.com/article/Meet-the-Cast-of-DOLLY-A-TRUE-ORIGINAL-MUSICAL-Now-Playing-on-Broadway-20261207",
+            "status": "pending_actual_new_production_evidence",
+            "evidence": "Article distribution lu. Previews prevus le 7 au soir, ouverture le 19 janvier. Anciennes vues Nashville 2025 non presentees comme nouvelles vues Broadway."
+          },
+          {
+            "project": "kaia-is-here.com",
+            "url": "https://kaia-is-here.com/",
+            "status": "excluded_as_primary_source",
+            "evidence": "Page entiere lue; mention explicite fan project, sans affiliation ou endorsement. Non utilisee pour prouver les faits ou l intention."
+          }
+        ],
+        "historical_incomplete_slots_checked": [
+          {
+            "id": "2026-11-26-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-29-20h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-30-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-02-06h",
+            "stage": "awaiting_editorial_recovery",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-06h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-16h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-04-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-06h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-12h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-16h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-20h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          }
+        ],
+        "historical_recovery_limit": "Creaneaux historiques et pistes reconsultees restent distincts. Trois identites nouvelles comptees uniquement pour 16 h. Deux clips nouveaux et prestation TV reprises des pistes en attente du passage precedent puis approfondies avec toutes leurs planches."
+      },
+      "notes": "Trois nouvelles identites en alternance C/S/C pour le seul creneau du 7 decembre 16 h. Preparation anticipee a 15 h 56 Paris, publication a 16 h 09, controle public a 16 h 10. Pages et Chromium au SHA editorial reussis; archive relue directement et empreinte comparee a GitHub, trois captures et flux vus. La serie de reprise deja validee reste inchangee; 20 h a venir.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 47850590989,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "d12e4ca59bcb11a200529dbbc65834c37c0dd711"
+        },
+        "chromium": {
+          "run_id": 47850592492,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "d12e4ca59bcb11a200529dbbc65834c37c0dd711"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-07T15:12:20.970Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 47850592492,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "befirst-dance-on-christmas-seuils-fete-2026",
+          "enhypen-inkigayo-rue-saisons-corps-2026",
+          "kaia-posible-ville-appuis-groupe-2026"
+        ],
+        "result": "Trois cartes et decryptages ouverts vus : BE:FIRST rassemblement photographique, portrait de prestation SBS ENHYPEN et groupe KAIA sur passerelle. Trois couvertures chargees et extraits d interet propres, surlignages lisibles dans les analyses. Sources et boutons de decryptage presents. Titres francais et coreen lisibles.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de mise en page sans recouvrement. Vignettes officielles de resolution modeste agrandies et recadrees ; le titre graphique de la couverture BE:FIRST sort du recadrage de carte. ENHYPEN montre un portrait de prestation, pas une vue generale du plateau ; description et credit le precisent. Aucune modification de l interface pendant la veille."
+      },
+      "resume_plan": {
+        "slot": "2026-12-07-16h",
+        "first_step": "completed",
+        "completed_at": "2026-12-07T15:10:42.223Z"
+      }
     }
   },
   "next_wave_preparation": {
@@ -13055,7 +13399,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-07T11:35:39.848Z",
+  "updated_at": "2026-12-07T15:12:20.970Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -13415,15 +13759,15 @@
       "last_followup_status": "verified_publications_healthy"
     },
     "2026-12-07": {
-      "checked_at": "2026-12-07T11:35:39.848Z",
+      "checked_at": "2026-12-07T15:12:20.970Z",
       "verified_slots": [
         "2026-12-07-06h",
-        "2026-12-07-12h"
+        "2026-12-07-12h",
+        "2026-12-07-16h"
       ],
-      "verified_new_projects": 6,
+      "verified_new_projects": 9,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-07-16h",
         "2026-12-07-20h"
       ],
       "all_four_daily_slots_complete": false,
@@ -13431,7 +13775,7 @@
       "last_followup_slot": "2026-12-07-12h",
       "last_followup_status": "verified_publications_healthy",
       "resume_priority": null,
-      "notes": "Six nouvelles identites uniques verifiees sur les creneaux de 6 h (publication retardee apres declenchement a 9 h 27) et midi (controle public a 12 h 12 Paris). 16 h et 20 h restent a venir. Ni collecte ni deploiement de registre ne sont comptes comme nouvelle vague."
+      "notes": "Neuf nouvelles identites uniques verifiees sur les creneaux de 6 h (publication retardee apres declenchement a 9 h 27), midi (controle public a 12 h 12) et 16 h (publication a 16 h 09, controle a 16 h 10 Paris). 20 h reste a venir. Ni collecte ni deploiement de registre ne sont comptes comme nouvelle vague. Les retards historiques restent separes."
     }
   },
   "public_render_format_recovery": {
