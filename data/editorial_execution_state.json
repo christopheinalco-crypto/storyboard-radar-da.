@@ -2978,6 +2978,46 @@
             "text": "La ville fournit des appuis qui changent la forme du groupe."
           }
         ]
+      },
+      {
+        "id": "2026-12-07-20h",
+        "slot": "2026-12-07-20h",
+        "status": "public_verified",
+        "projects": [
+          "president-sleepwalker-scenes-ecrans-autorite-2026",
+          "cinderella-palladium-costume-enseigne-salle-2026",
+          "yaksta-rumours-objets-statut-plantation-2026"
+        ],
+        "count": 3,
+        "publication_commit": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4",
+        "trigger": "scheduled_editorial",
+        "feed_count": 252,
+        "verified_at": "2026-12-07T19:14:36.087Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47899525048",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47899531088",
+        "artifact_id": 16096675965,
+        "artifact_sha256": "fed952e35ce0bd164957fe4acaa0df2a60c339b998c24af53d0ad778a20df54b",
+        "proof_head": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4",
+        "proof_base": "94f6cedd099b5381bb2156c839396683b7ee097f",
+        "verified_new_projects": [
+          "president-sleepwalker-scenes-ecrans-autorite-2026",
+          "cinderella-palladium-costume-enseigne-salle-2026",
+          "yaksta-rumours-objets-statut-plantation-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "president-sleepwalker-scenes-ecrans-autorite-2026",
+            "text": "un corps peut devenir beaucoup plus grand que sa présence réelle dans l’espace, simplement parce que son image est diffusée autour des autres."
+          },
+          {
+            "project_id": "cinderella-palladium-costume-enseigne-salle-2026",
+            "text": "Le vêtement devient une enseigne que le public peut reconnaître d’un seul regard."
+          },
+          {
+            "project_id": "yaksta-rumours-objets-statut-plantation-2026",
+            "text": "les mêmes objets peuvent marquer le service, la circulation d’un pouvoir ou la prise de possession du lieu."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -13455,6 +13495,355 @@
         "user_action_required": false,
         "notes": "Les trois fiches de 16 h sont toujours presentes; les trois JSON publics correspondent exactement au commit editorial. Pages et Chromium au meme SHA restent reussis; archive relue directement et empreinte comparee aux metadonnees GitHub. Le deploiement ulterieur du registre ne cree aucune nouvelle fiche. Aucune publication ou nouvelle vague de validation par ce suivi."
       }
+    },
+    "2026-12-07-20h": {
+      "id": "2026-12-07-20h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-07T19:16:43.205Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-07T19:00:03.692Z",
+        "slot_paris": "2026-12-07 20:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-07T19:12:10.594Z",
+        "publication_before_slot": false,
+        "early_preparation": false
+      },
+      "collection": {
+        "wave_id": "local-20261207T190121Z",
+        "coverage_checked_at": "2026-12-07T19:01:22.092399+00:00",
+        "inspection_updated_at": "2026-12-07T19:01:37.890413+00:00",
+        "brief_prepared_at": "2026-12-07T19:01:46.366794+00:00",
+        "rss_collected_at": "2026-12-07T19:01:46.476405+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "rss_attempted": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "94f6cedd099b5381bb2156c839396683b7ee097f",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale": true,
+        "note": "Apres fetch, couverture/inspection/brief du 7 a 15:43 UTC et RSS a 16:15 perimes pour 19 h UTC. Aucune execution distante active ou en file. Connecteur sans dispatch; extraction d identifiants refusee precedemment non retentee. Repli public local execute avec succes, six rapports ensemble en commit distinct."
+      },
+      "publication": {
+        "id": "2026-12-07-20h",
+        "slot": "2026-12-07-20h",
+        "status": "public_verified",
+        "projects": [
+          "president-sleepwalker-scenes-ecrans-autorite-2026",
+          "cinderella-palladium-costume-enseigne-salle-2026",
+          "yaksta-rumours-objets-statut-plantation-2026"
+        ],
+        "count": 3,
+        "publication_commit": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4",
+        "trigger": "scheduled_editorial",
+        "feed_count": 252,
+        "verified_at": "2026-12-07T19:14:36.087Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47899525048",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47899531088",
+        "artifact_id": 16096675965,
+        "artifact_sha256": "fed952e35ce0bd164957fe4acaa0df2a60c339b998c24af53d0ad778a20df54b",
+        "proof_head": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4",
+        "proof_base": "94f6cedd099b5381bb2156c839396683b7ee097f",
+        "verified_new_projects": [
+          "president-sleepwalker-scenes-ecrans-autorite-2026",
+          "cinderella-palladium-costume-enseigne-salle-2026",
+          "yaksta-rumours-objets-statut-plantation-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "president-sleepwalker-scenes-ecrans-autorite-2026",
+            "text": "un corps peut devenir beaucoup plus grand que sa présence réelle dans l’espace, simplement parce que son image est diffusée autour des autres."
+          },
+          {
+            "project_id": "cinderella-palladium-costume-enseigne-salle-2026",
+            "text": "Le vêtement devient une enseigne que le public peut reconnaître d’un seul regard."
+          },
+          {
+            "project_id": "yaksta-rumours-objets-statut-plantation-2026",
+            "text": "les mêmes objets peuvent marquer le service, la circulation d’un pouvoir ou la prise de possession du lieu."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-07T19:13:24.207Z",
+        "automated_openings_are_not_editorial_reads": true,
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "brief_unapproved_candidates": 32,
+        "rss_unapproved_candidates": 46,
+        "qualified_new_projects": 3,
+        "accepted": [
+          {
+            "id": "president-sleepwalker-scenes-ecrans-autorite-2026",
+            "url": "https://www.youtube.com/watch?v=OQ_gW611Cp0",
+            "date": "2026-12-07T16:00:05Z",
+            "image": "https://i.ytimg.com/vi/OQ_gW611Cp0/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=OQ_gW611Cp0",
+            "image_credit": "© PRESIDENT / Atlantic Records — vignette originale du clip d’animation réalisé par Tristan Zammit, publiée par PRESIDENT. Image du projet, aucune illustration de substitution créée pour RADAR. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 19,
+            "scores": {
+              "choice": 5,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Seconde lecture des treize planches à intervalle de deux secondes, quatre couvertures officielles comparées. Original animé et équipe créditée : la vignette est un extrait authentique du projet, pas une image inventée par RADAR ni un schéma. Photographie de presse candidate ouverte : simple logo, écartée. La source documente l’intention de récit illustré seulement ; la lecture de l’autorité est explicitement nôtre. Aucun son, raccord exact, mouvement continu, outil d’IA ni technique de dessin manuel attribués. BASE_ANALYSE_DA : Auslander pour corps et médiation, Howard pour relation au public, Block pour échelles et valeurs. Aucun livre entier prétendu consulté de nouveau."
+          },
+          {
+            "id": "cinderella-palladium-costume-enseigne-salle-2026",
+            "url": "https://monstagigz.com/2026/12/06/theatre-review-cinderella-starring-french-and-saunders-at-the-london-palladium/",
+            "date": "2026-12-06T16:51:13Z",
+            "image": "https://monstagigz.com/wp-content/uploads/2026/12/screenshot-2026-12-06-at-10.51.52.png",
+            "image_source_url": "https://monstagigz.com/2026/12/06/theatre-review-cinderella-starring-french-and-saunders-at-the-london-palladium/",
+            "image_credit": "© London Palladium Pantomime — photographie diffusée via son compte Facebook et reproduite avec ce crédit par monstagigz dans la critique du 6 décembre 2026. Photographe non indiqué. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Seconde lecture des trois photos et de la critique, recoupée avec les pages officielles de la production et de distribution. Deux premiers clichés rapprochés du même tableau, troisième vue de salle : ne pas inventer deux moments scéniques ni prétendre avoir vu le spectacle. Les visages ne servent pas à identifier les personnes dans les images. Texte limité aux contours, lettres, matières apparentes et rapports de taille ; aucune marque partenaire, intention commerciale ou technique de projection affirmée. Crédit de courtoisie reproduit tel qu’annoncé, photographe inconnu indiqué. BASE_ANALYSE_DA : Landis pour costume et lisibilité du corps, Howard pour l’enveloppe du public, Block pour formes et hiérarchie. Source nouvelle du 6 décembre et premières représentations du 5 distinguées d’une soirée de presse ultérieure."
+          },
+          {
+            "id": "yaksta-rumours-objets-statut-plantation-2026",
+            "url": "https://www.youtube.com/watch?v=fnG7_ogDvNA",
+            "date": "2026-12-04T23:00:08Z",
+            "image": "https://i.ytimg.com/vi/fnG7_ogDvNA/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=fnG7_ogDvNA",
+            "image_credit": "© Yaksta / Bush Music / Lone Don Entertainment — vignette photographique officielle du clip Rumours, réalisé par Kashwayne The Director et publié par Yaksta. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 18,
+            "scores": {
+              "choice": 5,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Seconde lecture des dix planches à intervalle de deux secondes et quatre couvertures vues. Relecture distingue fiction et reconstitution, lien entre propriété des objets et statut plutôt que simple anachronisme. Directeur confirmé à la fois par article et générique. Aucun siècle exact, lieu de tournage nommé, identité de figurant, dynamique de montage, musique ou feu pratique prétendu vérifié. Couverture hqdefault sobre et photographique retenue ; titre primaire Rumours conservé. BASE_ANALYSE_DA : Barnwell pour objets et situation, Landis/Street pour vêtement et rôle social, Block pour contraste de silhouette. Source du 7 distincte de la publication primaire du 4 décembre à 23 h UTC, encore dans les 72 h."
+          }
+        ],
+        "visual_review": "PRESIDENT : treize planches L3 intervalle deux secondes toutes vues et quatre couvertures officielles comparees. Vignette dessinee originale du film d animation credite, pas de substitution creee pour RADAR. Photo de presse candidate ouverte, simple logo ecarte. Yaksta : dix planches L3 deux secondes toutes vues et quatre couvertures comparees, portrait photographique habille retenu. Cinderella : trois photographies du dossier toutes vues, deux premiers cadrages du meme tableau identifies ; vue de salle distincte. Aucune representation integrale ni ecoute pretendue.",
+        "dates": "President : film du 7 decembre 16:00:05 UTC distinct de l album de septembre. Yaksta : film du 4 decembre 23:00:08 UTC, encore sous 72 h au moment de publier ; article du 7 distingue de la date primaire. Cinderella : critique du 6 a 16:51:13 UTC apres matinee du 6 ; representations a partir du 5 decembre distinctes de la soiree de presse ulterieure.",
+        "theory": "BASE_ANALYSE_DA relue : Auslander pour corps et reproduction a l ecran, Howard pour public et enveloppe de salle, Block pour taille et hierarchie, Barnwell pour objets et situation, Landis/Street pour costume et statut. Aucune nouvelle lecture integrale de la bibliotheque pretendue.",
+        "other_candidates": [
+          {
+            "project": "Timar - Saka Saka",
+            "url": "https://www.youtube.com/watch?v=c8hpLFH-VbU",
+            "status": "excluded_editorial_veto",
+            "score": 13,
+            "scores": {
+              "choice": 3,
+              "effect": 3,
+              "lesson": 2,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": "Piste du matin reprise : sept dernieres planches 7 a 13 vues maintenant, en complement des 0 a 6 deja vues. Noir et blanc, voiture blanche, corps en noir, sol de studio et vues en plongee. Choix de valeur lisible mais enseignement trop generique pour retenir ; pas de hausse du score pour le quota."
+          },
+          {
+            "project": "L2B - Dedans",
+            "url": "https://www.youtube.com/watch?v=iM6PtI2eenA",
+            "status": "excluded_primary_older_than_72h",
+            "evidence": "Source Musicaly ouverte et metadonnees primaires : 4 decembre 17:39:00 UTC. Album plus ancien distingue. Hors fenetre a 19 h UTC le 7, aucune planche analysee."
+          },
+          {
+            "project": "Doko - Rane",
+            "url": "https://www.youtube.com/watch?v=1EALOUGSz_4",
+            "status": "excluded_primary_older_than_72h",
+            "evidence": "Article Rockline du 7 lu et metadonnees primaires : 4 decembre 18:01:23 UTC. Source recente ne rajeunit pas le film ; single du 4 novembre distingue."
+          },
+          {
+            "project": "Blaqbonez - Gods Timing",
+            "url": "https://www.youtube.com/watch?v=JdaOONHphCI",
+            "status": "excluded_primary_older_than_72h",
+            "evidence": "Beatz Nation du 6 ouverte, primaire du 3 decembre 19:59:16 UTC ; pas de nouvelle DA depuis."
+          },
+          {
+            "project": "Darkoo et FOLA - Whiskey",
+            "url": "https://www.youtube.com/watch?v=jOHEzwT8tek",
+            "status": "excluded_primary_older_than_72h",
+            "evidence": "Afrobeats Magazine du 6 ouverte, primaire du 26 novembre 20:00:07 UTC ; reprise de promotion ancienne."
+          },
+          {
+            "project": "FirstKlaz et Olamide - My Dear",
+            "url": "https://www.youtube.com/watch?v=Q79Gq05un3w",
+            "status": "pending_second_reading_and_production_evidence",
+            "evidence": "Piste approfondie pendant attente Chromium : onze planches L3 au pas de deux secondes toutes vues et couverture hqdefault vue (deux artistes assis, photographie sobre). Des silhouettes voilees blanches, une formation rouge sur gradins courbes, telephone entre aplats colores, tissus tendus en couloirs et stores finaux organisent plusieurs relations du couple. Pas de score ni analyse validee. Paysages et formations stylises : procede de fabrication non etabli, aucune attribution a l IA ou a un decor construit. Film du 5 a 11:43:07 UTC, expire pour le flux recent le 8 a 11:43:07 UTC. Rechercher credit de realisation et recoupement de la conception avant toute selection."
+          },
+          {
+            "project": "President photographie de presse",
+            "url": "https://themusicuniverse.com/wp-content/uploads/2026/12/president.jpg",
+            "status": "excluded_cover_not_informative",
+            "evidence": "Image ouverte : simple logo noir sur blanc. Vignette originale du clip d animation retenue, creditee et nature dessinee explicite."
+          },
+          {
+            "project": "Dreadsight - From Below / Enemy Inside - Monster / Defences - What Didnt Kill Us",
+            "status": "excluded_older_primary_release_signals",
+            "evidence": "Articles des 6/7 recoupes avec publications anterieures : signaux Dreadsight des 25 novembre/4 decembre, Enemy Inside premiere 3 decembre, Defences primaire PR 2 decembre. Pas de nouvelle information DA etablie ; pas de rajeunissement sur seule reprise."
+          },
+          {
+            "project": "Christmas Recipe - WITHUS",
+            "status": "excluded_older_primary_release",
+            "evidence": "NONOL du 6 et annonces WITHUS recoupees : projet du 1 decembre, pas nouveau le 6."
+          },
+          {
+            "project": "Finn Wolfhard - Good Morning",
+            "status": "excluded_older_primary_release",
+            "evidence": "Articles Rock Sound et Music Universe du 2 decembre sur le meme film, synthese Socialite Life du 5 ne cree pas de nouveaute."
+          },
+          {
+            "project": "Sienna Spiro - The End of the World",
+            "status": "excluded_duplicate",
+            "evidence": "Deja present dans flux et analyses ; nouveaux articles du 7 non comptes comme nouvelle fiche."
+          },
+          {
+            "project": "Asia Artist Awards jour 2",
+            "url": "https://www.soompi.com/article/1894345wpp/watch-performances-from-2026-asia-artist-awards-day-2",
+            "status": "pending_primary_visual_reading",
+            "evidence": "Dossier du 6 entier lu et liens embarques repertories. Aucune de ces captations visionnee pour cette selection ; ni auteur ni qualite scenographique deduits du seul titre."
+          },
+          {
+            "project": "HipHopDrops",
+            "url": "https://hiphopdrops.com/category/musicvideos/",
+            "status": "source_access_denied",
+            "evidence": "Requete terminal publique HTTP 403, aucun contournement."
+          }
+        ],
+        "historical_incomplete_slots_checked": [
+          {
+            "id": "2026-11-26-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-29-20h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-30-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-02-06h",
+            "stage": "awaiting_editorial_recovery",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-06h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-16h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-04-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-06h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-12h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-16h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-20h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          }
+        ],
+        "historical_recovery_limit": "Retards historiques relus et separes ; seule la piste Timar en attente recente approfondie puis ecartee. Trois nouvelles identites attribuees uniquement au creneau du 7 decembre 20 h. Validation de reprise deja achevee preservee.",
+        "historical_handoffs_reviewed": {
+          "checked_at": "2026-12-07T19:16:43.205Z",
+          "slots": [
+            "2026-11-26-20h",
+            "2026-11-29-20h",
+            "2026-11-30-12h",
+            "2026-12-02-06h",
+            "2026-12-04-20h"
+          ],
+          "result": "Handoffs relus : Kuwata et ILLIT deja publies le 27 matin; KIIRAS hors fenetre. Skepta date du 17 et article du 27, ANOSORA angle insuffisant; Emiway du 28 novembre ne peut etre une nouveaute du 7. Pond et igloobay deja publies le 2 midi/soir; Lear du 4 soir deja publie le 6 a 20 h, non reattribue. Autres pistes du 4 soir necessitent encore preuve primaire et fraicheur actuelle. Creneaux manquants du 3 et du 5 sans candidats propres documentes : restent hors decompte, aucune decision zero inventee."
+        }
+      },
+      "notes": "Trois nouvelles identites en alternance C/S/C pour le seul creneau du 7 decembre 20 h. Publication a 20 h 12, controle public a 20 h 14 Paris. Pages et Chromium au SHA editorial reussis; archive relue directement et empreinte comparee a GitHub, trois captures et flux vus. La serie de reprise deja validee reste inchangee. Quatre creneaux du jour couverts, douze identites uniques ; ponctualite parfaite non etablie.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 47899525048,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4"
+        },
+        "chromium": {
+          "run_id": 47899531088,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-07T19:16:43.205Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 47899531088,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "president-sleepwalker-scenes-ecrans-autorite-2026",
+          "cinderella-palladium-costume-enseigne-salle-2026",
+          "yaksta-rumours-objets-statut-plantation-2026"
+        ],
+        "result": "Trois cartes et decryptages ouverts vus : vignette originale du film d animation PRESIDENT, photographie du tableau de costumes Cinderella et portrait photographique de Yaksta. Trois couvertures chargees, interets DA propres et surlignages lisibles. Le dessin est le visuel original d un clip d animation credite, pas une illustration de remplacement generee par RADAR. Sources et boutons de decryptage presents.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de mise en page sans recouvrement. Vignettes video modestes agrandies et recadrees ; photo du Palladium plus definie. Le mot pouvoir subit une cesure automatique dans le titre Yaksta sur la carte etroite. Aucune modification de l interface pendant la veille."
+      },
+      "resume_plan": {
+        "slot": "2026-12-07-20h",
+        "first_step": "completed",
+        "completed_at": "2026-12-07T19:14:36.087Z"
+      }
     }
   },
   "next_wave_preparation": {
@@ -13467,7 +13856,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-07T15:31:43.752Z",
+  "updated_at": "2026-12-07T19:16:43.205Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -13827,23 +14216,22 @@
       "last_followup_status": "verified_publications_healthy"
     },
     "2026-12-07": {
-      "checked_at": "2026-12-07T15:31:43.752Z",
+      "checked_at": "2026-12-07T19:16:43.205Z",
       "verified_slots": [
         "2026-12-07-06h",
         "2026-12-07-12h",
-        "2026-12-07-16h"
-      ],
-      "verified_new_projects": 9,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+        "2026-12-07-16h",
         "2026-12-07-20h"
       ],
-      "all_four_daily_slots_complete": false,
+      "verified_new_projects": 12,
+      "incomplete_slots": [],
+      "upcoming_slots": [],
+      "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "last_followup_slot": "2026-12-07-16h",
       "last_followup_status": "verified_publications_healthy",
       "resume_priority": null,
-      "notes": "Neuf nouvelles identites uniques verifiees sur les creneaux de 6 h (publication retardee apres declenchement a 9 h 27), midi (controle public a 12 h 12) et 16 h (publication a 16 h 09, controle a 16 h 10 Paris). 20 h reste a venir. Ni collecte ni deploiement de registre ne sont comptes comme nouvelle vague. Les retards historiques restent separes."
+      "notes": "Douze nouvelles identites uniques verifiees sur quatre creneaux : 6 h (publication retardee apres declenchement a 9 h 27), midi (controle public a 12 h 12), 16 h (publication a 16 h 09, controle a 16 h 10) et 20 h (publication a 20 h 12, controle a 20 h 14 Paris). Quatre vagues de trois, chacune en alternance C/S/C. Ce bilan ne valide pas une ponctualite parfaite, et les retards historiques restent separes."
     }
   },
   "public_render_format_recovery": {
