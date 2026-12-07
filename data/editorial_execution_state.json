@@ -2858,6 +2858,46 @@
             "text": "Le brouillage est plus lisible parce que le film conserve des repères simples de performance."
           }
         ]
+      },
+      {
+        "id": "2026-12-07-06h",
+        "slot": "2026-12-07-06h",
+        "status": "public_verified",
+        "projects": [
+          "didi-b-davido-party-salon-groupe-ordonne-2026",
+          "galileo-broadway-architecture-images-savoir-2026",
+          "2chainz-leon-thomas-mirror-reflets-silhouettes-2026"
+        ],
+        "count": 3,
+        "publication_commit": "b9175dc9af34df7a5716e8a8b68f6c3867b84501",
+        "trigger": "delayed_scheduled_editorial",
+        "feed_count": 243,
+        "verified_at": "2026-12-07T08:35:31.675Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47781636149",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47781638436",
+        "artifact_id": 16042327565,
+        "artifact_sha256": "5324e700d6af37ea0d6530bec6a7d5d671ed64561e16973f6d62ac5f0bc0f82d",
+        "proof_head": "b9175dc9af34df7a5716e8a8b68f6c3867b84501",
+        "proof_base": "f9b58f10cbb27cfc0cd255000c4f1765328d559a",
+        "verified_new_projects": [
+          "didi-b-davido-party-salon-groupe-ordonne-2026",
+          "galileo-broadway-architecture-images-savoir-2026",
+          "2chainz-leon-thomas-mirror-reflets-silhouettes-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "didi-b-davido-party-salon-groupe-ordonne-2026",
+            "text": "Le changement de décor est surtout un changement de lisibilité du collectif."
+          },
+          {
+            "project_id": "galileo-broadway-architecture-images-savoir-2026",
+            "text": "Le cadre fixe permet de comparer ce qui change dans les images, au lieu de recommencer la lecture de l’espace à chaque tableau."
+          },
+          {
+            "project_id": "2chainz-leon-thomas-mirror-reflets-silhouettes-2026",
+            "text": "Le décor ajoute des présences en répétant les silhouettes plutôt qu’en ajoutant des interprètes."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -12263,19 +12303,22 @@
     },
     "2026-12-07-06h": {
       "id": "2026-12-07-06h",
-      "status": "incomplete",
-      "stage": "candidate_evidence_pending",
-      "checked_at": "2026-12-07T08:26:12.087Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-07T08:37:06.369Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "timing": {
         "first_observed_by": "radar-da-alerte-de-suivi",
         "followup_trigger_at": "2026-12-07T08:22:17.386Z",
         "slot_paris": "2026-12-07 06:00 Europe/Paris",
-        "editorial_checkpoint_observed": false,
+        "editorial_checkpoint_observed": true,
         "publication_before_slot": false,
-        "delayed": true
+        "delayed": true,
+        "editorial_trigger_at": "2026-12-07T08:27:17.247Z",
+        "editorial_resumed_at": "2026-12-07T08:35:33.131Z",
+        "publication_prepared_at": "2026-12-07T08:34:27.248Z"
       },
       "collection": {
         "wave_id": "local-20261207T082337Z",
@@ -12301,13 +12344,183 @@
         "active_remote_collectors_before_start": 0
       },
       "research_audit": {
-        "status": "not_completed",
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-07T08:35:33.131Z",
         "automated_openings_are_not_editorial_reads": true,
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_parsed": 41,
         "brief_unapproved_candidates": 34,
         "rss_unapproved_candidates": 39,
-        "qualified_new_projects": 0,
-        "editorial_selection_completed": false,
-        "notes": "Rapports de recherche et pistes seulement; aucune analyse nouvelle ni refus editorial exhaustif ne sont revendiques par le suivi."
+        "qualified_new_projects": 3,
+        "editorial_selection_completed": true,
+        "accepted": [
+          {
+            "id": "didi-b-davido-party-salon-groupe-ordonne-2026",
+            "url": "https://www.youtube.com/watch?v=5YsDbyY-UYU",
+            "date": "2026-12-04T19:30:27Z",
+            "image": "https://i.ytimg.com/vi/5YsDbyY-UYU/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=5YsDbyY-UYU",
+            "image_credit": "Didi B / DidiBVEVO — vignette officielle de Party avec Davido. Description : Nouvelle Films; carton du film : GT Shots. Sans licence ouverte présumée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Seconde lecture : ne pas se contenter de célébrer une fête ou une palette. L’analyse compare deux organisations du collectif et montre ce que place et valeur rendent lisible. Repères de BASE_ANALYSE_DA : Block, contraste de profondeur et de densité; Albers, couleur et voisinage; Landis, costume et statut dans le groupe. Aucune lecture des couleurs comme drapeau, aucune prise directe ou synchronisation supposée. Description Nouvelle Films et carton GT Shots consignés sans résoudre une identité non documentée. Veto éditorial passé pour l’articulation précise salon/tableau et la leçon de hiérarchie collective."
+          },
+          {
+            "id": "galileo-broadway-architecture-images-savoir-2026",
+            "url": "https://galileomusical.com/visit/",
+            "date": "2026-12-06",
+            "image": "https://imaging.broadway.com/images/regular-43/w735/144439-12.jpg",
+            "image_source_url": "https://www.broadway.com/buzz/208029/see-raul-esparza-reach-for-the-stars-in-broadways-galileo/",
+            "image_credit": "Matthew Murphy et Evan Zimmerman — Galileo, production Broadway 2026; photographie publiée par Broadway.com, dossier de presse DKC/O&M. Sans licence ouverte présumée.",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Seconde lecture : ne pas déduire une qualité dramaturgique automatique de la projection. Comparaison de trois états documentés : calculs, vitraux, étoiles, avec ossature bleue continue et échelles différentes des corps. Repères de BASE_ANALYSE_DA : Howard, rapport matière/interprète/public; Block, continuité et contraste de structure. Nouveauté : ouverture Broadway le 6 et critique nouvelle; photos connues depuis le 25 novembre indiquées honnêtement. Communiqué primaire du 4 recoupe les crédits. Ni transition, procédé de projection, synchronisation ou réception unanime inventés. Le jugement critique sur le poids des images est attribué, pas repris comme constat de notre présence en salle. Veto passé : fonctionnement du cadre commun et limite d’attention utiles aux spectacles à images."
+          },
+          {
+            "id": "2chainz-leon-thomas-mirror-reflets-silhouettes-2026",
+            "url": "https://www.youtube.com/watch?v=QUbhkpDB2gM",
+            "date": "2026-12-04T15:00:14Z",
+            "image": "https://i.ytimg.com/vi/QUbhkpDB2gM/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=QUbhkpDB2gM",
+            "image_credit": "2 Chainz / Leon Thomas / Million Dollar Habits / EMPIRE — vignette officielle de Mirror sur 2ChainzVEVO. Sans licence ouverte présumée.",
+            "score": 16,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Seconde lecture : angle limité à la distribution des présences par les reflets, à la lisibilité des répétitions et au contraste de valeurs. Pas simple éloge de la couleur jaune ou des miroirs. BASE_ANALYSE_DA : Block, formes et continuité; Albers, figure et voisinage; Prince, fabrication des doubles non attribuée sans preuve. Les séquences sexuelles ne servent pas de couverture; les quatre vignettes officielles ont une alternative sobre du duo. Aucun réalisateur ni technique de capture attribués, pas de rythme, son ou réception live affirmés. Veto passé : le duo recomposé en formation fournit un mécanisme de composition vérifiable et une leçon ciblée."
+          }
+        ],
+        "visual_review": "Party : onze planches L3 intervalle deux secondes toutes vues et quatre couvertures officielles vues; hqdefault sobre montrant artistes en blanc et groupe en jaune retenue. Mirror : neuf planches L3 toutes vues et quatre couvertures officielles vues, hqdefault du duo et de ses reflets retenue sans danseuse denudee. Galileo : six photos du corpus Broadway du 25 novembre toutes vues; communiques primaires du 25 novembre et du 4 decembre lus; critique d ouverture du 6 et page officielle Visit ouvertes. Aucun son, representation entiere ou transition dynamique supposement observe.",
+        "dates": "Party : film 4 decembre 19:30:27 UTC. Mirror : 4 decembre 15:00:14 UTC, malgre article du 5. Galileo : ouverture Broadway le 6, previews depuis le 10 novembre, premiere Berkeley en 2024; nouvelles informations des 4 et 6 decembre, photographies connues depuis le 25 novembre non redatees.",
+        "theory": "BASE_ANALYSE_DA relue : Block pour densite, profondeur et continuite du cadre, Albers pour valeurs et voisinage, Landis pour costume et statut, Howard pour l attention entre dispositif et jeu, Prince pour ne pas inventer la fabrication des effets.",
+        "other_candidates": [
+          {
+            "project": "Meyhem Lauren - CRYSTALS AND FLAKES",
+            "url": "https://www.youtube.com/watch?v=fwKzzEDPt74",
+            "status": "excluded_old_video_at_resume",
+            "evidence": "Metadonnees primaires : 3 decembre 21:00:02 -08:00 = 4 decembre 05:00:02 UTC, plus de 72 h au passage du 7 a 08:30 UTC. Articles des 5 et 6 ne rajeunissent pas le film. Onze planches telechargees non examinees : aucune analyse visuelle complete revendiquee."
+          },
+          {
+            "project": "Sa-Roc - Machine Messiah",
+            "url": "https://www.youtube.com/watch?v=aeD16tdjM0g",
+            "status": "excluded_old_video",
+            "evidence": "Metadonnees officielles Rhymesayers : 2 decembre 07:00:19 -08:00 = 15:00:19 UTC. Source WeUpOnIt du 4 et credits primaires lus, mais nouveau film hors fenetre. Neuf planches telechargees non vues."
+          },
+          {
+            "project": "Cloud Nothings - That s Life",
+            "url": "https://www.youtube.com/watch?v=ZChSO56KD3Y",
+            "status": "excluded_old_video",
+            "evidence": "Metadonnees Pure Noise : 30 novembre 21:00:37 -08:00 = 1er decembre 05:00:37 UTC; article du 6 decembre trompeur pour la fraicheur. Quatorze planches telechargees non vues."
+          },
+          {
+            "project": "Charlotte Wessels - Weeping Madonna / Tropic Gold - Crocodile Tears",
+            "status": "not_selected_old_release_sources",
+            "evidence": "Sources publiques situees respectivement au 3 et au 1er decembre; articles plus tardifs non suffisants pour etablir une nouvelle information DA dans la fenetre. Pas d analyse du film revendiquee."
+          },
+          {
+            "project": "Leila Addams - Take the Pain",
+            "status": "not_selected_new_video_not_established",
+            "evidence": "Article Goddess Metal du 4 decembre indique une sortie de single le 13 novembre; pas de preuve d un nouveau film dans les 72 h au passage."
+          },
+          {
+            "project": "Tyga - Birky / Bubba Sparxxx - Old News / Mehdi Ajimi - Jiti Ma Jiti",
+            "status": "pending_primary_visual_reading",
+            "evidence": "Pistes secondaires reperees, aucune date primaire et lecture visuelle complete etablies ici; aucun score attribue par defaut ni publication."
+          },
+          {
+            "project": "Laylow - The Intense Show",
+            "status": "pending_new_da_evidence_and_visual_reading",
+            "evidence": "Source Sony Music du 4 evoque six chapitres et decors construits pour un direct du 3. Le film et la fraicheur precise du dossier restent a croiser; ne pas assimiler album nouveau et nouvelle performance dans la fenetre."
+          },
+          {
+            "project": "Catalogue et RSS non editoriaux",
+            "status": "excluded_as_wave_fillers",
+            "evidence": "Golf, prix, recrutements, fiches produit LDI, travaux de theatre, annonces de distribution et couvertures d albums ne constituent pas des projets de spectacle ou de clip qualifies. Wind and Soul deja publie, non recycle."
+          }
+        ],
+        "historical_incomplete_slots_checked": [
+          {
+            "id": "2026-11-26-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-29-20h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-30-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-02-06h",
+            "stage": "awaiting_editorial_recovery",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-06h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-16h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-04-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-06h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-12h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-16h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-20h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          }
+        ],
+        "historical_recovery_limit": "Les creneaux historiques incomplets sont conserves distincts. Aucune des trois nouvelles identites du 7 decembre n est egalement attribuee a un rattrapage historique."
       },
       "last_followup": {
         "automation": "radar-da-alerte-de-suivi",
@@ -12347,8 +12560,8 @@
       },
       "resume_plan": {
         "slot": "2026-12-07-06h",
-        "first_step": "candidate_evidence",
-        "next_editorial_pass_paris": "2026-12-07 12:00 Europe/Paris",
+        "first_step": "completed",
+        "next_editorial_pass_paris": null,
         "refresh_collection_if_older_than_minutes": 60,
         "recheck_dates_at_resume": true,
         "deduplicate_against_all_three_editorial_files": true,
@@ -12356,9 +12569,84 @@
         "required_new_projects_max": 7,
         "no_quota_filler": true,
         "require_exact_public_proof": true,
-        "recovery_kept_separate_from_next_scheduled_slot": true
+        "recovery_kept_separate_from_next_scheduled_slot": true,
+        "completed_at": "2026-12-07T08:35:31.675Z"
       },
-      "notes": "Creneau incomplet, et non vague terminee avec decision de zero sujet. Les rapports du matin sont conserves pour reprise editoriale; le suivi ne cree aucune publication et ne valide aucune nouvelle vague."
+      "notes": "Trois nouvelles identites en alternance C/S/C pour le seul creneau du 7 decembre 6 h. Pages et Chromium au SHA editorial reussis; archive relue directement et empreinte comparee a GitHub, trois captures et flux vus. Publication en retard apres declenchement a 9 h 27 Paris; aucune ponctualite pretendue. La serie de reprise deja validee reste inchangee.",
+      "publication": {
+        "id": "2026-12-07-06h",
+        "slot": "2026-12-07-06h",
+        "status": "public_verified",
+        "projects": [
+          "didi-b-davido-party-salon-groupe-ordonne-2026",
+          "galileo-broadway-architecture-images-savoir-2026",
+          "2chainz-leon-thomas-mirror-reflets-silhouettes-2026"
+        ],
+        "count": 3,
+        "publication_commit": "b9175dc9af34df7a5716e8a8b68f6c3867b84501",
+        "trigger": "delayed_scheduled_editorial",
+        "feed_count": 243,
+        "verified_at": "2026-12-07T08:35:31.675Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47781636149",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/47781638436",
+        "artifact_id": 16042327565,
+        "artifact_sha256": "5324e700d6af37ea0d6530bec6a7d5d671ed64561e16973f6d62ac5f0bc0f82d",
+        "proof_head": "b9175dc9af34df7a5716e8a8b68f6c3867b84501",
+        "proof_base": "f9b58f10cbb27cfc0cd255000c4f1765328d559a",
+        "verified_new_projects": [
+          "didi-b-davido-party-salon-groupe-ordonne-2026",
+          "galileo-broadway-architecture-images-savoir-2026",
+          "2chainz-leon-thomas-mirror-reflets-silhouettes-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "didi-b-davido-party-salon-groupe-ordonne-2026",
+            "text": "Le changement de décor est surtout un changement de lisibilité du collectif."
+          },
+          {
+            "project_id": "galileo-broadway-architecture-images-savoir-2026",
+            "text": "Le cadre fixe permet de comparer ce qui change dans les images, au lieu de recommencer la lecture de l’espace à chaque tableau."
+          },
+          {
+            "project_id": "2chainz-leon-thomas-mirror-reflets-silhouettes-2026",
+            "text": "Le décor ajoute des présences en répétant les silhouettes plutôt qu’en ajoutant des interprètes."
+          }
+        ]
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 47781636149,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "b9175dc9af34df7a5716e8a8b68f6c3867b84501"
+        },
+        "chromium": {
+          "run_id": 47781638436,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "b9175dc9af34df7a5716e8a8b68f6c3867b84501"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-07T08:37:06.369Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 47781638436,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "didi-b-davido-party-salon-groupe-ordonne-2026",
+          "galileo-broadway-architecture-images-savoir-2026",
+          "2chainz-leon-thomas-mirror-reflets-silhouettes-2026"
+        ],
+        "result": "Trois cartes et decryptages ouverts vus : tableau blanc/jaune de Party, architecture et ciel etoile de Galileo, duo et reflets de Mirror. Trois images chargees et deux surlignages par analyse, extrait d interet propre a chaque projet.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de mise en page sans recouvrement. Le cadrage automatique coupe une partie du haut des visages sur Party; la vignette originale entiere a ete vue et le contraste des tenues reste visible. Deux couvertures sont agrandies depuis des vignettes modestes. Aucune modification de l interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
@@ -12371,7 +12659,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-07T08:26:12.087Z",
+  "updated_at": "2026-12-07T08:37:06.369Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -12731,12 +13019,12 @@
       "last_followup_status": "verified_publications_healthy"
     },
     "2026-12-07": {
-      "checked_at": "2026-12-07T08:26:12.087Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-07T08:37:06.369Z",
+      "verified_slots": [
         "2026-12-07-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-07-12h",
         "2026-12-07-16h",
@@ -12746,8 +13034,8 @@
       "all_four_daily_slots_on_time": false,
       "last_followup_slot": "2026-12-07-06h",
       "last_followup_status": "editorial_resume_required",
-      "resume_priority": "2026-12-07-06h",
-      "notes": "Le suivi de 6 h 30, declenche a 9 h 22 Paris, constate une collecte initialement perimee et aucune nouvelle vague pour 6 h. Les rapports ont ete rafraichis sans publication; reprendre ce creneau distinctement des suivants."
+      "resume_priority": null,
+      "notes": "Trois nouvelles identites uniques verifiees pour 6 h, publiees apres declenchement retarde a 9 h 27 Paris. Midi, 16 h et 20 h restent a venir. La validation technique anterieure et les rattrapages historiques ne remplacent pas ces prochains creneaux."
     }
   },
   "public_render_format_recovery": {
