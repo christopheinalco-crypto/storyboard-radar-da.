@@ -13843,6 +13843,76 @@
         "slot": "2026-12-07-20h",
         "first_step": "completed",
         "completed_at": "2026-12-07T19:14:36.087Z"
+      },
+      "last_followup": {
+        "automation": "radar-da-alerte-de-suivi",
+        "trigger_at": "2026-12-07T19:25:34.012Z",
+        "checked_at": "2026-12-07T19:26:36.748Z",
+        "slot_paris": "2026-12-07 20:00 Europe/Paris",
+        "followup_due_paris": "2026-12-07 20:30 Europe/Paris",
+        "delay_after_followup_due_minutes": 0,
+        "early_followup": true,
+        "trigger_minutes_before_followup_due": 4.433133333333333,
+        "status": "verified_publication_healthy",
+        "publications_created_by_followup": 0,
+        "regular_wave_count_before": 48,
+        "regular_wave_count_after": 48,
+        "collection_fresh": true,
+        "collection_coherent": true,
+        "collection_ages_minutes": {
+          "coverage": 25,
+          "inspection": 25,
+          "brief": 24,
+          "rss": 24
+        },
+        "collection_execution": "local",
+        "collector_dispatches_by_followup": 0,
+        "source_catalogue_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "rss_sources_parsed": 41,
+        "automated_openings_are_not_full_editorial_reads": true,
+        "publication_commit": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4",
+        "publication_files": [
+          "data/analyses.json",
+          "data/feed.json",
+          "data/published-projects.json"
+        ],
+        "publication_commit_exactly_three_files": true,
+        "publication_runs": [
+          {
+            "id": 47899525048,
+            "status": "completed",
+            "conclusion": "success",
+            "head": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4"
+          },
+          {
+            "id": 47899531088,
+            "status": "completed",
+            "conclusion": "success",
+            "head": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4"
+          }
+        ],
+        "artifact_id": 16096675965,
+        "artifact_sha256": "fed952e35ce0bd164957fe4acaa0df2a60c339b998c24af53d0ad778a20df54b",
+        "artifact_digest_matches_github": true,
+        "verification_json_read_directly_from_zip": true,
+        "verified_new_projects_exact": [
+          "president-sleepwalker-scenes-ecrans-autorite-2026",
+          "cinderella-palladium-costume-enseigne-salle-2026",
+          "yaksta-rumours-objets-statut-plantation-2026"
+        ],
+        "public_feed_count": 252,
+        "current_three_public_files_equal_last_verified_commit": true,
+        "last_verified_publication_slot": "2026-12-07-20h",
+        "last_verified_publication_commit": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4",
+        "latest_observed_pages_commit": "2be73c1e0ee515cfb6bcfac2e73b5b9f8be069eb",
+        "latest_observed_pages_run": 47899870469,
+        "latest_observed_pages_conclusion": null,
+        "latest_observed_pages_is_state_only": true,
+        "latest_pages_not_counted_as_new_wave": true,
+        "user_action_required": false,
+        "notes": "Controle anticipe par le scheduler avant 20 h 30. Les trois fiches de 20 h sont toujours presentes; les trois JSON publics correspondent exactement au commit editorial. Pages et Chromium au meme SHA restent reussis; archive relue directement et empreinte comparee aux metadonnees GitHub. Le deploiement ulterieur du registre ne cree aucune nouvelle fiche. Aucune publication ou nouvelle vague de validation par ce suivi."
       }
     }
   },
@@ -13856,7 +13926,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-07T19:16:43.205Z",
+  "updated_at": "2026-12-07T19:26:36.748Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -14216,7 +14286,7 @@
       "last_followup_status": "verified_publications_healthy"
     },
     "2026-12-07": {
-      "checked_at": "2026-12-07T19:16:43.205Z",
+      "checked_at": "2026-12-07T19:26:36.748Z",
       "verified_slots": [
         "2026-12-07-06h",
         "2026-12-07-12h",
@@ -14228,7 +14298,7 @@
       "upcoming_slots": [],
       "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
-      "last_followup_slot": "2026-12-07-16h",
+      "last_followup_slot": "2026-12-07-20h",
       "last_followup_status": "verified_publications_healthy",
       "resume_priority": null,
       "notes": "Douze nouvelles identites uniques verifiees sur quatre creneaux : 6 h (publication retardee apres declenchement a 9 h 27), midi (controle public a 12 h 12), 16 h (publication a 16 h 09, controle a 16 h 10) et 20 h (publication a 20 h 12, controle a 20 h 14 Paris). Quatre vagues de trois, chacune en alternance C/S/C. Ce bilan ne valide pas une ponctualite parfaite, et les retards historiques restent separes."
