@@ -13914,6 +13914,139 @@
         "user_action_required": false,
         "notes": "Controle anticipe par le scheduler avant 20 h 30. Les trois fiches de 20 h sont toujours presentes; les trois JSON publics correspondent exactement au commit editorial. Pages et Chromium au meme SHA restent reussis; archive relue directement et empreinte comparee aux metadonnees GitHub. Le deploiement ulterieur du registre ne cree aucune nouvelle fiche. Aucune publication ou nouvelle vague de validation par ce suivi."
       }
+    },
+    "2026-12-08-06h": {
+      "id": "2026-12-08-06h",
+      "status": "incomplete",
+      "stage": "editorial_execution_not_recorded",
+      "checked_at": "2026-12-08T08:15:09.938Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "discovered_by_followup": true,
+      "repository_verification": {
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "method": "github_connector",
+        "checked_at": "2026-12-08T08:15:09.938Z"
+      },
+      "collection": {
+        "wave_id": "github-47999802986",
+        "coverage_checked_at": "2026-12-08T06:08:59.606315+00:00",
+        "inspection_updated_at": "2026-12-08T06:09:18.386288+00:00",
+        "brief_prepared_at": "2026-12-08T06:09:29.277275+00:00",
+        "rss_collected_at": "2026-12-08T06:15:55.387122+00:00",
+        "fresh": false,
+        "coherent": true,
+        "ages_minutes": {
+          "coverage": 126,
+          "inspection": 125,
+          "brief": 125,
+          "rss": 119
+        },
+        "sources_attempted": 182,
+        "sources_opened": 161,
+        "source_failures": 21,
+        "rss_sources_attempted": 43,
+        "rss_sources_parsed": 42,
+        "rss_sources_failed": 1,
+        "active_source_collectors": 0,
+        "active_rss_collectors": 0,
+        "queued_collectors": 0,
+        "latest_source_collector": {
+          "id": 47999802986,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-08T06:08:50Z"
+        },
+        "latest_rss_collector": {
+          "id": 48000779416,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-08T06:15:49Z"
+        },
+        "dispatches_by_followup": 0,
+        "note": "Collectes reussies mais rapports vieux de plus d une heure au suivi retarde. Pas de relance ou publication par cette alerte."
+      },
+      "publication": {
+        "id": "2026-12-08-06h",
+        "slot": "2026-12-08-06h",
+        "status": "not_recorded",
+        "count": 0,
+        "projects": [],
+        "publication_commit": null
+      },
+      "candidate_handoff": [
+        {
+          "project": "FirstKlaz et Olamide - My Dear",
+          "url": "https://www.youtube.com/watch?v=Q79Gq05un3w",
+          "primary_published_at": "2026-12-05T11:43:07Z",
+          "freshness_expires_at": "2026-12-08T11:43:07Z",
+          "status": "pending_second_reading_and_production_evidence",
+          "origin_slot": "2026-12-07-20h",
+          "evidence": "Onze planches L3 deux secondes toutes vues au passage precedent et couverture hqdefault vue, deux artistes assis. Formations voilees, gradins courbes, telephone entre aplats, tissus tendus et stores. Procede de fabrication non etabli; aucune attribution IA ou decor physique, aucun score ni fiche approuvee. Credit de realisation et recoupement de la conception a finaliser."
+        },
+        {
+          "project": "Asia Artist Awards jour 2",
+          "url": "https://www.soompi.com/article/1894345wpp/watch-performances-from-2026-asia-artist-awards-day-2",
+          "status": "pending_primary_visual_reading",
+          "origin_slot": "2026-12-07-20h",
+          "evidence": "Dossier du 6 lu et liens embarques repertories, aucune captation analysee; ne pas inferer une DA des titres."
+        }
+      ],
+      "last_followup": {
+        "automation": "radar-da-alerte-de-suivi",
+        "trigger_at": "2026-12-08T08:12:19.627Z",
+        "checked_at": "2026-12-08T08:15:09.938Z",
+        "slot_paris": "2026-12-08 06:00 Europe/Paris",
+        "followup_due_paris": "2026-12-08 06:30 Europe/Paris",
+        "trigger_delay_after_followup_due_minutes": 162.32711666666665,
+        "status": "editorial_execution_missing_reports_stale",
+        "publications_created_by_followup": 0,
+        "regular_wave_count_before": 48,
+        "regular_wave_count_after": 48,
+        "latest_observed_pages_commit": "52790653b3ed708f484b01c42440bbf8ded674b6",
+        "latest_observed_pages_run": 48000896664,
+        "latest_observed_pages_conclusion": "success",
+        "latest_pages_not_counted_as_new_wave": true,
+        "current_three_public_files_equal_last_verified_commit": true,
+        "public_feed_count": 252,
+        "last_verified_publication_slot": "2026-12-07-20h",
+        "last_verified_publication_commit": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4",
+        "previous_publication_exact_runs": [
+          {
+            "id": 47899525048,
+            "status": "completed",
+            "conclusion": "success",
+            "head": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4"
+          },
+          {
+            "id": 47899531088,
+            "status": "completed",
+            "conclusion": "success",
+            "head": "edfc75bf90ebfbdb0940bf2e4218cffbcf5032b4"
+          }
+        ],
+        "previous_artifact_id": 16096675965,
+        "previous_artifact_sha256": "fed952e35ce0bd164957fe4acaa0df2a60c339b998c24af53d0ad778a20df54b",
+        "previous_artifact_digest_matches_github": true,
+        "previous_verification_json_read_directly_from_zip": true,
+        "previous_verified_new_projects_exact": [
+          "president-sleepwalker-scenes-ecrans-autorite-2026",
+          "cinderella-palladium-costume-enseigne-salle-2026",
+          "yaksta-rumours-objets-statut-plantation-2026"
+        ],
+        "previous_proof_not_assigned_to_morning_slot": true,
+        "user_action_required": false,
+        "notes": "Declenchement du suivi de 6 h 30 retarde a 9 h 12 Paris. Aucun enregistrement editorial du matin ni nouvelle identite du 8 retrouve. Depuis edfc75b, seuls registre et rapports ont change; le deploiement Pages de 5279065 ne constitue pas une vague. Derniere preuve originale du 7 a 20 h relue et recoupee, reste affectee au 7. Aucune decision de zero sujet valide, aucune publication par cette alerte."
+      },
+      "resume_plan": {
+        "slot": "2026-12-08-06h",
+        "first_step": "refresh_stale_reports_then_resume_editorial_research",
+        "next": "Verifier a nouveau les collecteurs actifs, rafraichir uniquement les rapports manquants/perimes selon le protocole editorial, reprendre les pistes conservees avant expiration, puis chercher les sujets manquants. Publier uniquement une vague conforme et verifier le SHA editorial exact.",
+        "notification_required": false
+      },
+      "notes": "Creneau de 6 h echu sans execution editoriale retrouvee lors du suivi retarde. Rapports coherents mais perimes; collecteurs precedents reussis, aucun actif. Les douze publications du 7 restent hors decompte du 8. Reprise requise au prochain passage editorial, sans cloture artificielle a zero."
     }
   },
   "next_wave_preparation": {
@@ -13926,7 +14059,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-07T19:26:36.748Z",
+  "updated_at": "2026-12-08T08:15:09.938Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -14302,6 +14435,25 @@
       "last_followup_status": "verified_publications_healthy",
       "resume_priority": null,
       "notes": "Douze nouvelles identites uniques verifiees sur quatre creneaux : 6 h (publication retardee apres declenchement a 9 h 27), midi (controle public a 12 h 12), 16 h (publication a 16 h 09, controle a 16 h 10) et 20 h (publication a 20 h 12, controle a 20 h 14 Paris). Quatre vagues de trois, chacune en alternance C/S/C. Ce bilan ne valide pas une ponctualite parfaite, et les retards historiques restent separes."
+    },
+    "2026-12-08": {
+      "checked_at": "2026-12-08T08:15:09.938Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-08-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-08-12h",
+        "2026-12-08-16h",
+        "2026-12-08-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "last_followup_slot": "2026-12-08-06h",
+      "last_followup_status": "editorial_execution_missing_reports_stale",
+      "resume_priority": "2026-12-08-06h",
+      "notes": "Suivi de 6 h 30 recu a 9 h 12 Paris. Aucune nouvelle fiche du jour identifiee, aucune decision editoriale de zero sujet inventee. Reprendre 6 h avec collecte fraiche avant de compter une vague; ne pas reattribuer les publications du 7."
     }
   },
   "public_render_format_recovery": {
