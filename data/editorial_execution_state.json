@@ -3018,6 +3018,46 @@
             "text": "les mêmes objets peuvent marquer le service, la circulation d’un pouvoir ou la prise de possession du lieu."
           }
         ]
+      },
+      {
+        "id": "2026-12-08-06h",
+        "slot": "2026-12-08-06h",
+        "status": "public_verified",
+        "projects": [
+          "don-toliver-vogue-camion-enceintes-espace-corps-2026",
+          "sung-han-bin-aaa-undead-corps-collectif-cadre-2026",
+          "firstklaz-olamide-my-dear-distance-tissus-stores-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ea904c5f8f6611500866e9599adde39eaec8b72b",
+        "trigger": "scheduled_editorial_delayed_recovery",
+        "feed_count": 255,
+        "verified_at": "2026-12-08T08:25:57.721Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48019371486",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48019372545",
+        "artifact_id": 16148987103,
+        "artifact_sha256": "0938b3d4aaf7ab7ba1232c2660d7d06a23ea43f5f6019aa59a56a76e2765969d",
+        "proof_head": "ea904c5f8f6611500866e9599adde39eaec8b72b",
+        "proof_base": "9497a75a3e983ecbe72054ec08ce866d93861f19",
+        "verified_new_projects": [
+          "don-toliver-vogue-camion-enceintes-espace-corps-2026",
+          "sung-han-bin-aaa-undead-corps-collectif-cadre-2026",
+          "firstklaz-olamide-my-dear-distance-tissus-stores-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "don-toliver-vogue-camion-enceintes-espace-corps-2026",
+            "text": "Le véhicule impose un monde tout en offrant les signes d’une scène sonore."
+          },
+          {
+            "project_id": "sung-han-bin-aaa-undead-corps-collectif-cadre-2026",
+            "text": "Le groupe devient une matière qui règle la place laissée à l’interprète."
+          },
+          {
+            "project_id": "firstklaz-olamide-my-dear-distance-tissus-stores-2026",
+            "text": "La distance prend des formes que l’on peut voir et traverser du regard."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -13917,12 +13957,12 @@
     },
     "2026-12-08-06h": {
       "id": "2026-12-08-06h",
-      "status": "incomplete",
-      "stage": "editorial_execution_not_recorded",
-      "checked_at": "2026-12-08T08:15:09.938Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-08T08:27:59.825Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "discovered_by_followup": true,
       "repository_verification": {
         "full_name": "christopheinalco-crypto/storyboard-radar-da.",
@@ -13931,50 +13971,69 @@
         "checked_at": "2026-12-08T08:15:09.938Z"
       },
       "collection": {
-        "wave_id": "github-47999802986",
-        "coverage_checked_at": "2026-12-08T06:08:59.606315+00:00",
-        "inspection_updated_at": "2026-12-08T06:09:18.386288+00:00",
-        "brief_prepared_at": "2026-12-08T06:09:29.277275+00:00",
-        "rss_collected_at": "2026-12-08T06:15:55.387122+00:00",
-        "fresh": false,
+        "wave_id": "local-20261208T081738Z",
+        "coverage_checked_at": "2026-12-08T08:17:39.062065+00:00",
+        "inspection_updated_at": "2026-12-08T08:17:54.650891+00:00",
+        "brief_prepared_at": "2026-12-08T08:18:03.211129+00:00",
+        "rss_collected_at": "2026-12-08T08:18:03.336389+00:00",
+        "fresh": true,
         "coherent": true,
-        "ages_minutes": {
-          "coverage": 126,
-          "inspection": 125,
-          "brief": 125,
-          "rss": 119
-        },
         "sources_attempted": 182,
-        "sources_opened": 161,
-        "source_failures": 21,
-        "rss_sources_attempted": 43,
-        "rss_sources_parsed": 42,
-        "rss_sources_failed": 1,
-        "active_source_collectors": 0,
-        "active_rss_collectors": 0,
-        "queued_collectors": 0,
-        "latest_source_collector": {
-          "id": 47999802986,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-08T06:08:50Z"
-        },
-        "latest_rss_collector": {
-          "id": 48000779416,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-08T06:15:49Z"
-        },
-        "dispatches_by_followup": 0,
-        "note": "Collectes reussies mais rapports vieux de plus d une heure au suivi retarde. Pas de relance ou publication par cette alerte."
+        "sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "9497a75a3e983ecbe72054ec08ce866d93861f19",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale": true,
+        "note": "Reprise du 6 h apres suivi retarde. Rapports perimes, aucun collecteur actif; deux anciens Pages queued sans effet sur la collecte. Connecteur sans dispatch. Extraction d identifiants refusee precedemment non retentee; repli public local execute avec succes."
       },
       "publication": {
         "id": "2026-12-08-06h",
         "slot": "2026-12-08-06h",
-        "status": "not_recorded",
-        "count": 0,
-        "projects": [],
-        "publication_commit": null
+        "status": "public_verified",
+        "projects": [
+          "don-toliver-vogue-camion-enceintes-espace-corps-2026",
+          "sung-han-bin-aaa-undead-corps-collectif-cadre-2026",
+          "firstklaz-olamide-my-dear-distance-tissus-stores-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ea904c5f8f6611500866e9599adde39eaec8b72b",
+        "trigger": "scheduled_editorial_delayed_recovery",
+        "feed_count": 255,
+        "verified_at": "2026-12-08T08:25:57.721Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48019371486",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48019372545",
+        "artifact_id": 16148987103,
+        "artifact_sha256": "0938b3d4aaf7ab7ba1232c2660d7d06a23ea43f5f6019aa59a56a76e2765969d",
+        "proof_head": "ea904c5f8f6611500866e9599adde39eaec8b72b",
+        "proof_base": "9497a75a3e983ecbe72054ec08ce866d93861f19",
+        "verified_new_projects": [
+          "don-toliver-vogue-camion-enceintes-espace-corps-2026",
+          "sung-han-bin-aaa-undead-corps-collectif-cadre-2026",
+          "firstklaz-olamide-my-dear-distance-tissus-stores-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "don-toliver-vogue-camion-enceintes-espace-corps-2026",
+            "text": "Le véhicule impose un monde tout en offrant les signes d’une scène sonore."
+          },
+          {
+            "project_id": "sung-han-bin-aaa-undead-corps-collectif-cadre-2026",
+            "text": "Le groupe devient une matière qui règle la place laissée à l’interprète."
+          },
+          {
+            "project_id": "firstklaz-olamide-my-dear-distance-tissus-stores-2026",
+            "text": "La distance prend des formes que l’on peut voir et traverser du regard."
+          }
+        ]
       },
       "candidate_handoff": [
         {
@@ -13982,16 +14041,23 @@
           "url": "https://www.youtube.com/watch?v=Q79Gq05un3w",
           "primary_published_at": "2026-12-05T11:43:07Z",
           "freshness_expires_at": "2026-12-08T11:43:07Z",
-          "status": "pending_second_reading_and_production_evidence",
+          "status": "published_in_this_slot",
           "origin_slot": "2026-12-07-20h",
-          "evidence": "Onze planches L3 deux secondes toutes vues au passage precedent et couverture hqdefault vue, deux artistes assis. Formations voilees, gradins courbes, telephone entre aplats, tissus tendus et stores. Procede de fabrication non etabli; aucune attribution IA ou decor physique, aucun score ni fiche approuvee. Credit de realisation et recoupement de la conception a finaliser."
+          "evidence": "Onze planches L3 deux secondes toutes vues au passage precedent et couverture hqdefault vue, deux artistes assis. Formations voilees, gradins courbes, telephone entre aplats, tissus tendus et stores. Procede de fabrication non etabli; aucune attribution IA ou decor physique, aucun score ni fiche approuvee. Credit de realisation et recoupement de la conception a finaliser.",
+          "published_slot": "2026-12-08-06h",
+          "project_id": "firstklaz-olamide-my-dear-distance-tissus-stores-2026",
+          "publication_commit": "ea904c5f8f6611500866e9599adde39eaec8b72b"
         },
         {
           "project": "Asia Artist Awards jour 2",
           "url": "https://www.soompi.com/article/1894345wpp/watch-performances-from-2026-asia-artist-awards-day-2",
-          "status": "pending_primary_visual_reading",
+          "status": "partly_resolved_sung_han_bin_published",
           "origin_slot": "2026-12-07-20h",
-          "evidence": "Dossier du 6 lu et liens embarques repertories, aucune captation analysee; ne pas inferer une DA des titres."
+          "evidence": "Dossier du 6 lu et liens embarques repertories, aucune captation analysee; ne pas inferer une DA des titres.",
+          "published_slot": "2026-12-08-06h",
+          "project_id": "sung-han-bin-aaa-undead-corps-collectif-cadre-2026",
+          "publication_commit": "ea904c5f8f6611500866e9599adde39eaec8b72b",
+          "note": "Seule la prestation Sung Han Bin est retenue et comptee; autres captations sans analyse approuvee."
         }
       ],
       "last_followup": {
@@ -14042,11 +14108,199 @@
       },
       "resume_plan": {
         "slot": "2026-12-08-06h",
-        "first_step": "refresh_stale_reports_then_resume_editorial_research",
-        "next": "Verifier a nouveau les collecteurs actifs, rafraichir uniquement les rapports manquants/perimes selon le protocole editorial, reprendre les pistes conservees avant expiration, puis chercher les sujets manquants. Publier uniquement une vague conforme et verifier le SHA editorial exact.",
-        "notification_required": false
+        "first_step": "completed",
+        "completed_at": "2026-12-08T08:25:57.721Z"
       },
-      "notes": "Creneau de 6 h echu sans execution editoriale retrouvee lors du suivi retarde. Rapports coherents mais perimes; collecteurs precedents reussis, aucun actif. Les douze publications du 7 restent hors decompte du 8. Reprise requise au prochain passage editorial, sans cloture artificielle a zero."
+      "notes": "Reprise du seul creneau du 8 decembre 6 h apres declenchement retarde a 9 h 16 Paris. Trois nouvelles identites C/S/C publiees a 9 h 24, controle public a 9 h 25. Pages et Chromium au SHA editorial exact reussis; archive relue directement et empreinte comparee a GitHub, trois captures et flux vus. La serie de reprise deja validee reste inchangee. Ponctualite de 6 h non respectee.",
+      "timing": {
+        "editorial_trigger_at": "2026-12-08T08:16:19.615Z",
+        "slot_paris": "2026-12-08 06:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-08T08:24:57.683Z",
+        "publication_before_slot": false,
+        "early_preparation": false,
+        "delayed_trigger": true
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-08T08:25:53.573Z",
+        "automated_openings_are_not_editorial_reads": true,
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "brief_unapproved_candidates": 34,
+        "rss_unapproved_candidates": 45,
+        "qualified_new_projects": 3,
+        "accepted": [
+          {
+            "id": "don-toliver-vogue-camion-enceintes-espace-corps-2026",
+            "url": "https://www.youtube.com/watch?v=1QVc2oudTYU",
+            "date": "2026-12-07T21:00:11Z",
+            "image": "https://i.ytimg.com/vi/1QVc2oudTYU/hq2.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=1QVc2oudTYU",
+            "image_credit": "© Don Toliver / Atlantic Records — photogramme officiel de VOGUE, film de Jordan Hemingway, publié sur la chaîne Don Toliver. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Seconde lecture des treize planches de deux secondes et comparaison des quatre couvertures officielles. Portrait hq2 couvert au col blanc retenu ; hq3 en tenue courte écarté pour la couverture, hqdefault montrant une explosion non retenu, aucune fabrication du feu attribuée. Pitchfork intégral recoupe réalisateur et présence, sans citation ni réécriture extensive. Le véhicule est décrit par son apparence et ses haut-parleurs visibles ; aucun modèle, fonction militaire réelle ou intention politique inventés. BASE_ANALYSE_DA : Barnwell pour volume et situation, Block pour valeurs et rapport figure/fond. Nouveau film du 7 décembre, distinct de la captation Forum et de SNL, donc aucune réattribution du même projet ni reprise de leur angle de groupe blanc."
+          },
+          {
+            "id": "sung-han-bin-aaa-undead-corps-collectif-cadre-2026",
+            "url": "https://www.youtube.com/watch?v=7dl5Dm4B5bs",
+            "date": "2026-12-06T11:03:52Z",
+            "image": "https://i.ytimg.com/vi/7dl5Dm4B5bs/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=7dl5Dm4B5bs",
+            "image_credit": "© ASIA ARTIST AWARDS / STARNEWS — vignette photographique officielle de la prestation UNDEAD de Sung Han Bin aux AAA 2026. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Quatorze planches L3 de deux secondes toutes vues, quatre couvertures officielles comparées ; tenue rouge et corps habillés, hqdefault retenue. Lecture limitée aux formations, niveaux, contours et cadres observables, sans prétendre une écoute ni une dynamique continue. Aucun chorégraphe, auteur de décor ou intention de résurrection attribués. Soompi recoupe la date, le lieu et l’identité de la prestation, la source primaire est celle de l’organisateur. BASE_ANALYSE_DA : Howard pour relation entre groupe, espace et public, Block pour forme/valeur, Auslander pour distinguer captation et vue de stade. L’angle ne se réduit pas au contraste rouge/noir : deux configurations du vide et des mains sont vérifiées."
+          },
+          {
+            "id": "firstklaz-olamide-my-dear-distance-tissus-stores-2026",
+            "url": "https://www.youtube.com/watch?v=Q79Gq05un3w",
+            "date": "2026-12-05T11:43:07Z",
+            "image": "https://i.ytimg.com/vi/Q79Gq05un3w/hq2.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=Q79Gq05un3w",
+            "image_credit": "© 2026 FirstKlaz / UpNorth — photogramme officiel de My Dear publié sur la chaîne Firstklaz. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Onze planches L3 au pas de deux secondes toutes vues au passage du 7 soir, puis états du téléphone, tissus et store revus pour la relecture du 8. Quatre couvertures vues ; hq2 portrait habillé au téléphone retenu, hq1 paysage stylisé et hq3 non nécessaires écartés. Le procédé des paysages et des formations n’est pas établi : aucune IA, construction réelle ou trucage attribués, analyse centrée sur des relations visibles. Crédits de réalisation repérés dans un index social public, mais lecture directe de PicMany HTTP 403 ; pas de contournement et pas d’attribution sur cette seule base. Beatz Nation intégral recoupe l’identité et les scènes, Ghanamotion antérieure déjà lue. BASE_ANALYSE_DA : Barnwell pour objets/seuils et situation, Block pour continuité au travers des contrastes. Aucun rythme musical ou raccord dynamique déduit des images fixes. Date primaire vérifiée, fenêtre de 72 h respectée."
+          }
+        ],
+        "visual_review": "VOGUE : treize planches L3 au pas de deux secondes toutes vues et quatre couvertures officielles comparees; portrait hq2 couvert au col blanc retenu, pas de vue d explosion ni tenue courte en couverture. Sung Han Bin : quatorze planches L3 deux secondes toutes vues et quatre couvertures comparees; costume rouge et groupe noir, hqdefault retenue. FirstKlaz : onze planches de deux secondes toutes vues au passage precedent, six planches 2,3,5,6,9,10 revues maintenant pour telephone/tissus/stores, quatre couvertures vues; hq2 photographie au telephone retenue. Aucune ecoute ou representation integrale pretendue.",
+        "dates": "VOGUE film nouveau du 7 a 21:00:11 UTC distinct du visualizer, SNL et Forum. Sung Han Bin prestation AAA du 6, primaire a 11:03:52 UTC. FirstKlaz du 5 a 11:43:07 UTC, publication avant expiration le 8 a 11:43:07 UTC. Pas de reattribution d une source recente a un film ancien.",
+        "theory": "BASE_ANALYSE_DA relue : Barnwell pour objets, volumes et seuils ; Block pour formes et continuite ; Howard pour groupe, espace et public ; Auslander pour captation et stade. Aucun livre entier pretendu relu.",
+        "other_candidates": [
+          {
+            "project": "FirstKlaz - credits de realisation par index social",
+            "url": "https://picmany.com/firstklaz",
+            "status": "source_access_denied_attribution_not_used",
+            "evidence": "Extrait de recherche publique mentionne des handles de realisation ; requete directe HTTP 403. Aucun contournement ni attribution depuis cet extrait. Sources du projet primaire et Beatz Nation suffisent a verifier identite, date et relations visuelles, sans inventer fabrication ou directeur."
+          },
+          {
+            "project": "Chaeryeong / NMIXX aux AAA",
+            "status": "pending_primary_visual_reading",
+            "evidence": "Metadonnees oEmbed consultees et chaine officielle ASIA ARTIST AWARDS confirmee; captations non inspectees. Sung Han Bin seul approfondi avec toutes ses planches et retenu."
+          }
+        ],
+        "historical_incomplete_slots_checked": [
+          {
+            "id": "2026-11-26-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-29-20h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-30-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-02-06h",
+            "stage": "awaiting_editorial_recovery",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-06h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-16h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-04-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-06h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-12h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-16h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-20h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          }
+        ],
+        "historical_recovery_limit": "Reprise des handoffs FirstKlaz et AAA issus du 7 soir/alerte du 8. Pistes historiques relues precedemment : Kuwata, ILLIT, Pond, igloobay et Lear deja publies restent exclus; Skepta/Emiway anciens et ANOSORA sans angle nouveau ne sont pas rajeunis. Trois nouvelles identites attribuees uniquement au 8 a 6 h."
+      },
+      "resolved_after_followup_at": "2026-12-08T08:27:59.825Z",
+      "publication_verification": {
+        "pages": {
+          "run_id": 48019371486,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "ea904c5f8f6611500866e9599adde39eaec8b72b"
+        },
+        "chromium": {
+          "run_id": 48019372545,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "ea904c5f8f6611500866e9599adde39eaec8b72b"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-08T08:27:59.825Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48019372545,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "don-toliver-vogue-camion-enceintes-espace-corps-2026",
+          "sung-han-bin-aaa-undead-corps-collectif-cadre-2026",
+          "firstklaz-olamide-my-dear-distance-tissus-stores-2026"
+        ],
+        "result": "Trois cartes et decryptages ouverts vus : portrait photographique au col blanc de VOGUE, photographie de prestation rouge/noir Sung Han Bin, portrait photographique au telephone de My Dear. Trois couvertures chargees, interets DA propres et surlignages lisibles. Sources et boutons de decryptage presents. Aucun schema ni image de substitution.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de mise en page sans recouvrement. Vignettes video modestes agrandies et recadrees : portrait VOGUE tronque en haut, titre FirstKlaz avec cesure automatique sur carte etroite. Aucune modification de l interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
@@ -14059,7 +14313,7 @@
     "completed_at": "2026-11-27T11:06:22.211Z",
     "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
   },
-  "updated_at": "2026-12-08T08:15:09.938Z",
+  "updated_at": "2026-12-08T08:27:59.825Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -14437,12 +14691,12 @@
       "notes": "Douze nouvelles identites uniques verifiees sur quatre creneaux : 6 h (publication retardee apres declenchement a 9 h 27), midi (controle public a 12 h 12), 16 h (publication a 16 h 09, controle a 16 h 10) et 20 h (publication a 20 h 12, controle a 20 h 14 Paris). Quatre vagues de trois, chacune en alternance C/S/C. Ce bilan ne valide pas une ponctualite parfaite, et les retards historiques restent separes."
     },
     "2026-12-08": {
-      "checked_at": "2026-12-08T08:15:09.938Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-08T08:27:59.825Z",
+      "verified_slots": [
         "2026-12-08-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-08-12h",
         "2026-12-08-16h",
@@ -14452,8 +14706,9 @@
       "all_four_daily_slots_on_time": false,
       "last_followup_slot": "2026-12-08-06h",
       "last_followup_status": "editorial_execution_missing_reports_stale",
-      "resume_priority": "2026-12-08-06h",
-      "notes": "Suivi de 6 h 30 recu a 9 h 12 Paris. Aucune nouvelle fiche du jour identifiee, aucune decision editoriale de zero sujet inventee. Reprendre 6 h avec collecte fraiche avant de compter une vague; ne pas reattribuer les publications du 7."
+      "resume_priority": null,
+      "notes": "Trois nouvelles identites uniques verifiees pour 6 h, publication retardee a 9 h 24 Paris apres reception du passage editorial a 9 h 16. Controle public a 9 h 25. Le manque repere par l alerte de 9 h 12 est resolu par ce passage editorial, sans fausse execution de 6 h ni reattribution du 7. Midi, 16 h et 20 h restent a venir.",
+      "last_followup_issue_resolved_at": "2026-12-08T08:27:59.825Z"
     }
   },
   "public_render_format_recovery": {
