@@ -3138,6 +3138,46 @@
             "text": "L’impossible prend appui sur des objets et des rôles que l’on reconnaît."
           }
         ]
+      },
+      {
+        "id": "2026-12-08-20h",
+        "slot": "2026-12-08-20h",
+        "status": "public_verified",
+        "projects": [
+          "phuwin-love-me-back-ecrans-signal-rencontre-2026",
+          "beautiful-noise-tour-deux-ages-espace-partage-2026",
+          "lacuna-mirai-croquis-ciel-fabrique-image-2026"
+        ],
+        "count": 3,
+        "publication_commit": "1d726e4679b274b3ec9f6360193bd49bb7b8cf5c",
+        "trigger": "scheduled_editorial",
+        "feed_count": 264,
+        "verified_at": "2026-12-08T19:12:10.770Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48139036025",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48139037368",
+        "artifact_id": 16204191014,
+        "artifact_sha256": "36cdf89de0d15d633e9797832df9dd798e3d4996bcc7099214a74e0c1a023847",
+        "proof_head": "1d726e4679b274b3ec9f6360193bd49bb7b8cf5c",
+        "proof_base": "5171360cf41a96c7cfdc0e0e2d44d7439cbac0a3",
+        "verified_new_projects": [
+          "phuwin-love-me-back-ecrans-signal-rencontre-2026",
+          "beautiful-noise-tour-deux-ages-espace-partage-2026",
+          "lacuna-mirai-croquis-ciel-fabrique-image-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "phuwin-love-me-back-ecrans-signal-rencontre-2026",
+            "text": "Le récit avance quand les mêmes écrans changent de fonction."
+          },
+          {
+            "project_id": "beautiful-noise-tour-deux-ages-espace-partage-2026",
+            "text": "Le souvenir peut occuper la scène sans faire disparaître celui qui le traverse."
+          },
+          {
+            "project_id": "lacuna-mirai-croquis-ciel-fabrique-image-2026",
+            "text": "Les moyens de fabriquer l’image deviennent une partie de l’image elle-même."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -15061,27 +15101,331 @@
         "publishes_new_cards": false,
         "resume_required": false
       }
+    },
+    "2026-12-08-20h": {
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-08T19:14:01.617Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-08T19:03:30.869Z",
+        "slot_paris": "2026-12-08 20:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-08T19:11:00.277Z",
+        "publication_before_slot": false,
+        "early_preparation": false,
+        "delayed_trigger": false
+      },
+      "collection": {
+        "wave_id": "local-20261208T190409Z",
+        "coverage_checked_at": "2026-12-08T19:04:09.731530+00:00",
+        "inspection_updated_at": "2026-12-08T19:04:25.672539+00:00",
+        "brief_prepared_at": "2026-12-08T19:04:33.241237+00:00",
+        "rss_collected_at": "2026-12-08T19:04:33.361293+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "5171360cf41a96c7cfdc0e0e2d44d7439cbac0a3",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale": true,
+        "note": "Rapports de 16 h périmés et aucun collecteur actif au début; repli public local autorisé exécuté, 182 sources tentées, 163 ouvertes. Aucun accès aux identifiants ni nouvelle tentative après refus antérieur."
+      },
+      "publication": {
+        "id": "2026-12-08-20h",
+        "slot": "2026-12-08-20h",
+        "status": "public_verified",
+        "projects": [
+          "phuwin-love-me-back-ecrans-signal-rencontre-2026",
+          "beautiful-noise-tour-deux-ages-espace-partage-2026",
+          "lacuna-mirai-croquis-ciel-fabrique-image-2026"
+        ],
+        "count": 3,
+        "publication_commit": "1d726e4679b274b3ec9f6360193bd49bb7b8cf5c",
+        "trigger": "scheduled_editorial",
+        "feed_count": 264,
+        "verified_at": "2026-12-08T19:12:10.770Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48139036025",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48139037368",
+        "artifact_id": 16204191014,
+        "artifact_sha256": "36cdf89de0d15d633e9797832df9dd798e3d4996bcc7099214a74e0c1a023847",
+        "proof_head": "1d726e4679b274b3ec9f6360193bd49bb7b8cf5c",
+        "proof_base": "5171360cf41a96c7cfdc0e0e2d44d7439cbac0a3",
+        "verified_new_projects": [
+          "phuwin-love-me-back-ecrans-signal-rencontre-2026",
+          "beautiful-noise-tour-deux-ages-espace-partage-2026",
+          "lacuna-mirai-croquis-ciel-fabrique-image-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "phuwin-love-me-back-ecrans-signal-rencontre-2026",
+            "text": "Le récit avance quand les mêmes écrans changent de fonction."
+          },
+          {
+            "project_id": "beautiful-noise-tour-deux-ages-espace-partage-2026",
+            "text": "Le souvenir peut occuper la scène sans faire disparaître celui qui le traverse."
+          },
+          {
+            "project_id": "lacuna-mirai-croquis-ciel-fabrique-image-2026",
+            "text": "Les moyens de fabriquer l’image deviennent une partie de l’image elle-même."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-08T19:12:48.655Z",
+        "automated_openings_are_not_editorial_reads": true,
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "brief_unapproved_candidates": 35,
+        "rss_unapproved_candidates": 57,
+        "qualified_new_projects": 3,
+        "accepted": [
+          {
+            "id": "phuwin-love-me-back-ecrans-signal-rencontre-2026",
+            "url": "https://www.youtube.com/watch?v=e4y-58KJ1pg",
+            "date": "2026-12-08T11:00:07Z",
+            "image": "https://i.ytimg.com/vi/e4y-58KJ1pg/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=e4y-58KJ1pg",
+            "image_credit": "© 2026 RISER MUSIC / GMMTV — PHUWIN, vignette officielle du film Love Me Back publiée par RISER MUSIC. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Douze planches de deux secondes toutes vues et quatre couvertures comparées. Vignette hqdefault officielle en costume et téléviseurs retenue. Film complet du 8 distinct du teaser du 7. Le calendrier secondaire ne vaut pas preuve de contenu ; ses illustrations stock explicitement signalées sont exclues. Aucune intention d’équipe, identité d’androïde, technologie de tournage, réalisation nominative ou synchronisation musicale inventée. BASE_ANALYSE_DA : Barnwell/Affron pour l’objet qui change de fonction, Block pour continuité au travers du contraste. Description primaire musicale lue, paroles non reproduites."
+          },
+          {
+            "id": "beautiful-noise-tour-deux-ages-espace-partage-2026",
+            "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-the-Relaunched-North-American-Tour-of-A-BEAUTIFUL-NOISE-20261208",
+            "date": "2026-12-08T13:00:24Z",
+            "image": "https://cloudimages2.broadwayworld.com/upload13/2475913/18-l-r-jesse-labelle-as-neil-diamond-then-stuart-metcalf-as-neil-diamond-now-and-danie-steel-as-doctor-in-a-beautiful-noise-the-neil-diamond-musical-photo-credit-jeremy-daniel.jpg",
+            "image_source_url": "https://www.broadwayworld.com/article/Photos-First-Look-at-the-Relaunched-North-American-Tour-of-A-BEAUTIFUL-NOISE-20261208",
+            "image_credit": "Photographie © Jeremy Daniel — Jesse Labelle, Stuart Metcalf et Danie Steel dans la tournée nord-américaine de A Beautiful Noise, NETworks Presentations ; galerie BroadwayWorld du 8 décembre 2026. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Dix photos distinctes examinées sur les vingt de la galerie : 1,3,5,6,8,11,13,15,17,18. Photo 18 entièrement habillée retenue pour son lien exact avec l’angle. Galerie nouvelle du 8, relance du 3 novembre explicitement distinguée; aucune création ou scénographie entièrement nouvelle inventée. Rôles recoupés sur le site officiel actuel. Équipe indiquée par BroadwayWorld : David Rockwell décor, Emilio Sosa costumes, Kevin Adams lumière; ne pas attribuer une décision individuelle à partir des seuls crédits. BASE_ANALYSE_DA : Howard pour positions et point de vue, Affron pour fonction dramatique d’un repère, Block pour profondeur. Aucun changement à vue, timing du numéro ou continuité non observée prétendu."
+          },
+          {
+            "id": "lacuna-mirai-croquis-ciel-fabrique-image-2026",
+            "url": "https://www.youtube.com/watch?v=Bu7rpF8XRKU",
+            "date": "2026-12-07T03:00:09Z",
+            "image": "https://i.ytimg.com/vi/Bu7rpF8XRKU/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=Bu7rpF8XRKU",
+            "image_credit": "© 2026 Lacuna / MPMG MUSIC — vignette officielle du film Mirai réalisé par NOKO, publiée par Lacuna. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Quinze planches de deux secondes toutes vues; quatre couvertures officielles comparées. hqdefault photographie des personnages avec outils retenue, aucune illustration générée ou schéma substitué. Description primaire attribue le film à NOKO. NONOL et URICELEB intégraux recoupent la sortie; aucun livre, film ou clip ancien rajeuni. BASE_ANALYSE_DA : Barnwell/Affron pour passage dessin/espace et objet narratif, Howard pour relations entre figure et entourage, Block pour continuité des formes. Le récit final reste ouvert; aucune mort, funérailles, matériau exact du fond ou méthode VFX inventés. Le grain et la caméra dans le film ne prouvent pas le support utilisé pour filmer l’ensemble."
+          }
+        ],
+        "visual_review": "PHUWIN : douze planches L3 au pas de deux secondes toutes vues et quatre couvertures comparées. Lacuna : quinze planches de deux secondes toutes vues et quatre couvertures comparées. A Beautiful Noise : vingt photographies répertoriées, dix seulement réellement vues (1,3,5,6,8,11,13,15,17,18); photo 18 en tenues couvertes retenue. Aucun film écouté ou spectacle vu en entier prétendu.",
+        "theory": "BASE_ANALYSE_DA relue : Barnwell/Affron pour objets et fonctions narratives, Block pour continuité au travers du contraste, Howard pour figure, entourage et coexistence des temps. Aucun ouvrage complet prétendu lu.",
+        "other_candidates": [
+          {
+            "project": "Defne / RINAL — Perevez",
+            "url": "https://vimeo.com/1252011011",
+            "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
+            "status": "older_film_new_making_dossier_visuals_pending",
+            "pending": "Promonews du 8 intégralement lu : tresses qui retiennent la danseuse, sous-sol et entrepôt, choix 16 mm 500T/50D, réalisation Nadzeya Mikhalchenkava. Vimeo oEmbed 200 : Dark Emu Productions, 151 s, upload 2026-12-02 07:19:43. Film ancien; aucun photogramme vu. Évaluer seulement comme nouvel apport documentaire, sans rajeunir la sortie."
+          },
+          {
+            "project": "Cherry Bomb — Oxymoronic",
+            "publisher": "https://www.bighassle.com/cherry-bomb",
+            "status": "pending_primary_video_date_and_visuals",
+            "pending": "Liste officielle des communiqués Big Hassle ouverte, annonce du clip le 7 repérée. Film complet et date primaire non contrôlés, aucune image vue; ne pas confondre audio de novembre et nouveau film."
+          },
+          {
+            "project": "DC3 — Remember Me (A Minute)",
+            "url": "https://www.youtube.com/watch?v=q-KDHCXYXgI",
+            "publisher": "https://www.promonews.tv/videos/2026/12/08/dc3-remember-me-minute-lou-escobar/97202",
+            "status": "older_video_new_dossier_not_selected",
+            "evidence": "Promonews du 8 intégralement lu : Lou Escobar, Londres et messages. Film primaire DC3 du 19 novembre à 19:30:09 UTC, 187 s, métadonnées et compte lus. Aucune image vue; pas de sélection à partir des adjectifs du compte rendu."
+          },
+          {
+            "project": "Michela Marino Lerman — Lincoln Center",
+            "url": "https://dancemagazine.com/michela-marino-lerman/",
+            "status": "source_access_denied",
+            "evidence": "HTTP 403 à la lecture directe; aucun contournement ni attribution depuis l’extrait."
+          },
+          {
+            "project": "Dolly / Disney / NOS / Olivia",
+            "status": "handoffs_preserved_no_qualified_new_show",
+            "evidence": "Handoffs de 16 h relus : Dolly seulement saluts et discours, Disney reportage sans angle établi, NOS date de production non recoupée, Olivia film du 30 novembre. Aucun sujet utilisé pour remplir une deuxième place de spectacle ni faire passer trois à cinq sans preuves suffisantes."
+          }
+        ],
+        "historical_incomplete_slots_checked": [
+          {
+            "id": "2026-11-26-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-29-20h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-30-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-02-06h",
+            "stage": "awaiting_editorial_recovery",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-06h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-16h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-04-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-06h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-12h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-16h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-20h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          }
+        ],
+        "historical_recovery_limit": "Créneaux incomplets et pistes anciennes relus : pas de nouvelle publication de Kuwata/ILLIT/Pond/igloobay/Lear déjà publiés ailleurs, ni rajeunissement de Skepta ou Emiway; ANOSORA reste sans angle assez spécifique. Trois nouvelles identités attribuées uniquement au 8 à 20 h. Lacunes historiques séparées."
+      },
+      "candidate_handoff": [
+        {
+          "project": "Defne / RINAL — Perevez",
+          "url": "https://vimeo.com/1252011011",
+          "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
+          "status": "older_film_new_making_dossier_visuals_pending",
+          "pending": "Promonews du 8 intégralement lu : tresses qui retiennent la danseuse, sous-sol et entrepôt, choix 16 mm 500T/50D, réalisation Nadzeya Mikhalchenkava. Vimeo oEmbed 200 : Dark Emu Productions, 151 s, upload 2026-12-02 07:19:43. Film ancien; aucun photogramme vu. Évaluer seulement comme nouvel apport documentaire, sans rajeunir la sortie."
+        },
+        {
+          "project": "Cherry Bomb — Oxymoronic",
+          "publisher": "https://www.bighassle.com/cherry-bomb",
+          "status": "pending_primary_video_date_and_visuals",
+          "pending": "Liste officielle des communiqués Big Hassle ouverte, annonce du clip le 7 repérée. Film complet et date primaire non contrôlés, aucune image vue; ne pas confondre audio de novembre et nouveau film."
+        }
+      ],
+      "resume_plan": {
+        "slot": "2026-12-08-20h",
+        "first_step": "completed",
+        "completed_at": "2026-12-08T19:12:10.770Z"
+      },
+      "notes": "Trois nouvelles fiches C/S/C écrites ensemble à 20 h 11 Paris pour le créneau de 20 h. Pages et Chromium au SHA éditorial exact réussis, contrôle public à 20 h 12. Archive relue directement et empreinte comparée à GitHub; trois cartes ouvertes et flux vus. Aucune relance ni republication. Ancienne série de validation conservée, aucun décompte des rattrapages historiques.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 48139036025,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "1d726e4679b274b3ec9f6360193bd49bb7b8cf5c"
+        },
+        "chromium": {
+          "run_id": 48139037368,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "1d726e4679b274b3ec9f6360193bd49bb7b8cf5c"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-08T19:14:01.617Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48139037368,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "phuwin-love-me-back-ecrans-signal-rencontre-2026",
+          "beautiful-noise-tour-deux-ages-espace-partage-2026",
+          "lacuna-mirai-croquis-ciel-fabrique-image-2026"
+        ],
+        "result": "Trois cartes et décryptages ouverts vus : PHUWIN en costume parmi les téléviseurs, photo Jeremy Daniel des deux Neil dans A Beautiful Noise, photographie des figures masquées avec caméra et projecteurs dans Mirai. Trois couvertures chargées, trois intérêts DA distincts et surlignages lisibles. Sources et boutons de décryptage présents; aucun schéma ou substitut généré. Le recadrage de PHUWIN coupe le haut du visage dans la carte large tout en laissant visibles les écrans de l’angle étudié.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-08-20h",
-    "checked_at": "2026-12-08T15:11:05.178Z",
+    "slot": "2026-12-09-06h",
+    "checked_at": "2026-12-08T19:12:48.655Z",
     "status": "candidates_handed_off",
     "candidate_handoff": [
       {
-        "project": "Dolly Broadway — premières saluts du 7",
-        "status": "article_read_visuals_pending",
-        "pending": "Article du 8 lu intégralement : premiers saluts après le preview du 7 et discours de Katie Rose Clarke. Vidéo intégrée Instagram, aucune image ou captation inspectée; pas d’analyse scénographique depuis ce seul récit. Ne pas recycler Nashville 2025.",
-        "url": "https://www.broadwayworld.com/article/Video-DOLLY-A-TRUE-ORIGINAL-MUSICAL-Takes-First-Bows-Pays-Tribute-to-Dolly-Parton-on-Broadway-20261208"
+        "project": "Defne / RINAL — Perevez",
+        "url": "https://vimeo.com/1252011011",
+        "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
+        "status": "older_film_new_making_dossier_visuals_pending",
+        "pending": "Promonews du 8 intégralement lu : tresses qui retiennent la danseuse, sous-sol et entrepôt, choix 16 mm 500T/50D, réalisation Nadzeya Mikhalchenkava. Vimeo oEmbed 200 : Dark Emu Productions, 151 s, upload 2026-12-02 07:19:43. Film ancien; aucun photogramme vu. Évaluer seulement comme nouvel apport documentaire, sans rajeunir la sortie."
       },
       {
-        "project": "Olivia Lynn / Disney / NOS",
-        "status": "pending_deeper_evidence",
-        "pending": "Reprendre les pistes documentées dans research_audit, sans compter film ancien comme sortie ni déduire une DA depuis une annonce."
+        "project": "Cherry Bomb — Oxymoronic",
+        "publisher": "https://www.bighassle.com/cherry-bomb",
+        "status": "pending_primary_video_date_and_visuals",
+        "pending": "Liste officielle des communiqués Big Hassle ouverte, annonce du clip le 7 repérée. Film complet et date primaire non contrôlés, aucune image vue; ne pas confondre audio de novembre et nouveau film."
       }
-    ]
+    ],
+    "notes": "Reprendre les nouvelles sorties après collecte fraîche, dédoublonner et contrôler les dates. Les pistes de films anciens ne deviennent pas des sorties nouvelles."
   },
-  "updated_at": "2026-12-08T15:34:05.582Z",
+  "updated_at": "2026-12-08T19:14:01.617Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -15459,23 +15803,22 @@
       "notes": "Douze nouvelles identites uniques verifiees sur quatre creneaux : 6 h (publication retardee apres declenchement a 9 h 27), midi (controle public a 12 h 12), 16 h (publication a 16 h 09, controle a 16 h 10) et 20 h (publication a 20 h 12, controle a 20 h 14 Paris). Quatre vagues de trois, chacune en alternance C/S/C. Ce bilan ne valide pas une ponctualite parfaite, et les retards historiques restent separes."
     },
     "2026-12-08": {
-      "checked_at": "2026-12-08T15:34:05.582Z",
+      "checked_at": "2026-12-08T19:14:01.617Z",
       "verified_slots": [
         "2026-12-08-06h",
         "2026-12-08-12h",
-        "2026-12-08-16h"
-      ],
-      "verified_new_projects": 9,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+        "2026-12-08-16h",
         "2026-12-08-20h"
       ],
-      "all_four_daily_slots_complete": false,
+      "verified_new_projects": 12,
+      "incomplete_slots": [],
+      "upcoming_slots": [],
+      "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "last_followup_slot": "2026-12-08-16h",
       "last_followup_status": "verified_publications_healthy",
       "resume_priority": null,
-      "notes": "Neuf nouvelles identités uniques vérifiées : 6 h repris à 9 h 24 Paris après déclenchement retardé, midi publié à 12 h 08 et contrôlé à 12 h 09, 16 h publié à 16 h 10 et contrôlé à 16 h 14. Le créneau de 20 h reste à venir. Les trois vagues du jour ne remplacent aucun créneau historique; pas de nouvelle annonce de la validation de reprise déjà acquise.",
+      "notes": "Douze nouvelles identités uniques vérifiées sur les quatre créneaux du 8 décembre : 6 h repris à 9 h 24 Paris après déclenchement retardé, midi publié à 12 h 08 et contrôlé à 12 h 09, 16 h publié à 16 h 10 et contrôlé à 16 h 14, 20 h publié à 20 h 11 et contrôlé à 20 h 12. Quatre vagues de trois en C/S/C; la ponctualité parfaite n’est pas validée et les créneaux historiques incomplets restent séparés. Pas de nouvelle annonce de l’ancienne validation de reprise.",
       "last_followup_issue_resolved_at": "2026-12-08T08:27:59.825Z"
     }
   },
