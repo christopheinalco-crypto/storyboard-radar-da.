@@ -3098,6 +3098,46 @@
             "text": "Le lieu conserve son cadre, mais son contenu raconte ce qui a changé."
           }
         ]
+      },
+      {
+        "id": "2026-12-08-16h",
+        "slot": "2026-12-08-16h",
+        "status": "public_verified",
+        "projects": [
+          "maluma-grupo-niche-loco-volver-portrait-transmission-2026",
+          "divine-flamingos-salon-archive-costume-2026",
+          "loco-jebal-gaja-cuisine-rue-objets-2026"
+        ],
+        "count": 3,
+        "publication_commit": "85d1f1c72b13bb5b53697bb623da01578015cef2",
+        "trigger": "scheduled_editorial",
+        "feed_count": 261,
+        "verified_at": "2026-12-08T15:14:33.533Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48090190239",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48090192057",
+        "artifact_id": 16181248329,
+        "artifact_sha256": "cf3c6578cdb5622850868d254bef3722ca260484b03480149cd2490fd0baac9f",
+        "proof_head": "85d1f1c72b13bb5b53697bb623da01578015cef2",
+        "proof_base": "18f0f0de1e7536f75e6333fbbf83c8f5d791d90f",
+        "verified_new_projects": [
+          "maluma-grupo-niche-loco-volver-portrait-transmission-2026",
+          "divine-flamingos-salon-archive-costume-2026",
+          "loco-jebal-gaja-cuisine-rue-objets-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "maluma-grupo-niche-loco-volver-portrait-transmission-2026",
+            "text": "L’image accrochée fait de l’hommage une relation entre les présents et l’absent."
+          },
+          {
+            "project_id": "divine-flamingos-salon-archive-costume-2026",
+            "text": "Le salon reste une adresse, même lorsque le fond devient une image de carrière."
+          },
+          {
+            "project_id": "loco-jebal-gaja-cuisine-rue-objets-2026",
+            "text": "L’impossible prend appui sur des objets et des rôles que l’on reconnaît."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -14606,14 +14646,24 @@
         {
           "project": "Maluma / Grupo Niche — Loco x Volver versión salsa",
           "url": "https://www.youtube.com/watch?v=_W8164oJJiA",
-          "status": "visual_reading_complete_analysis_to_write",
-          "pending": "Huit planches et quatre couvertures vues; lire EFE et rédiger axe transmission, portrait/repas/lumières; dédoublonner à nouveau au 16 h."
+          "status": "published_in_later_slot",
+          "pending": "Publié et vérifié au créneau de 16 h; ne pas republier ni compter à midi.",
+          "published_slot": "2026-12-08-16h",
+          "project_id": "maluma-grupo-niche-loco-volver-portrait-transmission-2026",
+          "publication_commit": "85d1f1c72b13bb5b53697bb623da01578015cef2",
+          "public_render_verified": true,
+          "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48090192057"
         },
         {
           "project": "Loco — 제발 가자",
           "url": "https://www.youtube.com/watch?v=kC7pqgZ9yn0",
-          "status": "pending_complete_visual_reading",
-          "pending": "Film officiel sorti à 9 h UTC le 8; douze planches disponibles dans Temp, seule 5 vue."
+          "status": "published_in_later_slot",
+          "pending": "Publié et vérifié au créneau de 16 h; ne pas republier ni compter à midi.",
+          "published_slot": "2026-12-08-16h",
+          "project_id": "loco-jebal-gaja-cuisine-rue-objets-2026",
+          "publication_commit": "85d1f1c72b13bb5b53697bb623da01578015cef2",
+          "public_render_verified": true,
+          "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48090192057"
         }
       ],
       "resume_plan": {
@@ -14685,29 +14735,325 @@
         "publishes_new_cards": false,
         "resume_required": false
       }
+    },
+    "2026-12-08-16h": {
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-08T15:16:24.690Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-08T15:02:55.269Z",
+        "slot_paris": "2026-12-08 16:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-08T15:09:58.214Z",
+        "publication_before_slot": false,
+        "early_preparation": false,
+        "delayed_trigger": false
+      },
+      "collection": {
+        "wave_id": "local-20261208T150359Z",
+        "coverage_checked_at": "2026-12-08T15:03:59.423111+00:00",
+        "inspection_updated_at": "2026-12-08T15:04:15.550713+00:00",
+        "brief_prepared_at": "2026-12-08T15:04:22.972495+00:00",
+        "rss_collected_at": "2026-12-08T15:04:23.075448+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "18f0f0de1e7536f75e6333fbbf83c8f5d791d90f",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale": true,
+        "note": "Rapports de midi périmés et aucun collecteur actif au début; repli public local autorisé exécuté, 182 sources tentées, 164 ouvertes. Aucun accès aux identifiants ni nouvelle tentative après refus antérieur."
+      },
+      "publication": {
+        "id": "2026-12-08-16h",
+        "slot": "2026-12-08-16h",
+        "status": "public_verified",
+        "projects": [
+          "maluma-grupo-niche-loco-volver-portrait-transmission-2026",
+          "divine-flamingos-salon-archive-costume-2026",
+          "loco-jebal-gaja-cuisine-rue-objets-2026"
+        ],
+        "count": 3,
+        "publication_commit": "85d1f1c72b13bb5b53697bb623da01578015cef2",
+        "trigger": "scheduled_editorial",
+        "feed_count": 261,
+        "verified_at": "2026-12-08T15:14:33.533Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48090190239",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48090192057",
+        "artifact_id": 16181248329,
+        "artifact_sha256": "cf3c6578cdb5622850868d254bef3722ca260484b03480149cd2490fd0baac9f",
+        "proof_head": "85d1f1c72b13bb5b53697bb623da01578015cef2",
+        "proof_base": "18f0f0de1e7536f75e6333fbbf83c8f5d791d90f",
+        "verified_new_projects": [
+          "maluma-grupo-niche-loco-volver-portrait-transmission-2026",
+          "divine-flamingos-salon-archive-costume-2026",
+          "loco-jebal-gaja-cuisine-rue-objets-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "maluma-grupo-niche-loco-volver-portrait-transmission-2026",
+            "text": "L’image accrochée fait de l’hommage une relation entre les présents et l’absent."
+          },
+          {
+            "project_id": "divine-flamingos-salon-archive-costume-2026",
+            "text": "Le salon reste une adresse, même lorsque le fond devient une image de carrière."
+          },
+          {
+            "project_id": "loco-jebal-gaja-cuisine-rue-objets-2026",
+            "text": "L’impossible prend appui sur des objets et des rôles que l’on reconnaît."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-08T15:11:05.178Z",
+        "automated_openings_are_not_editorial_reads": true,
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "brief_unapproved_candidates": 34,
+        "rss_unapproved_candidates": 54,
+        "qualified_new_projects": 3,
+        "accepted": [
+          {
+            "id": "maluma-grupo-niche-loco-volver-portrait-transmission-2026",
+            "url": "https://www.youtube.com/watch?v=_W8164oJJiA",
+            "date": "2026-12-08T00:00:33Z",
+            "image": "https://i.ytimg.com/vi/_W8164oJJiA/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=_W8164oJJiA",
+            "image_credit": "© 2026 PARIS LG LTD / Sony Music Entertainment US Latin — Maluma et Grupo Niche, vignette officielle de Loco x Volver, version salsa, chaîne MalumaVEVO. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Reprise du handoff de midi : huit planches de cinq secondes toutes vues et quatre couvertures officielles comparées alors, planches 1 et 6 revues maintenant pour portrait et bougies. Vignette hqdefault groupe habillé retenue. Film de la nouvelle version salsa du 8 UTC, sans republication de la version originale. EFE intégral recoupe identité, réalisation et contexte. BASE_ANALYSE_DA : Barnwell/Affron pour l’objet qui organise une situation, Howard pour les rapports entre les corps dans l’espace. Ni montage musical, ni lumière réellement produite par chaque bougie, ni réception du quartier inventés."
+          },
+          {
+            "id": "divine-flamingos-salon-archive-costume-2026",
+            "url": "https://www.broadwayworld.com/off-broadway/article/Photos-First-Look-at-Eureka-OHara-in-DIVINE-BEYOND-THE-FLAMINGOS-Off-Broadway-20261207",
+            "date": "2026-12-07T21:57:58Z",
+            "image": "https://cloudimages2.broadwayworld.com/upload13/2475836/3-eureka-ohara-in-divine-beyond-the-flamingos-photo-by-jeremy-daniel.jpg",
+            "image_source_url": "https://www.broadwayworld.com/off-broadway/article/Photos-First-Look-at-Eureka-OHara-in-DIVINE-BEYOND-THE-FLAMINGOS-Off-Broadway-20261207",
+            "image_credit": "Photographie © Jeremy Daniel — Eureka O’Hara dans Divine: Beyond The Flamingos!, triangle productions!, galerie de production publiée par BroadwayWorld le 7 décembre 2026. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Dix photos de production toutes vues, provenance BroadwayWorld et crédit Jeremy Daniel contrôlés. Photo 3 habillée et horizontale retenue pour la carte ; minirobe et justaucorps écartés de la couverture. Galerie du 7 nouvelle et substantielle, spectacle en previews depuis le 3 : aucune fausse première annoncée le 7 ou déjà jouée le 8 au soir. Article FromBroadway lu pour les crédits; domaine officiel essayé mais échec réseau, pas de contournement. BASE_ANALYSE_DA : Howard pour relation entre lieu et récit, Affron pour décor à fonction narrative, Landis pour rôle lisible par silhouette. La comparaison porte sur les photos ; aucun changement à vue, timing, mouvement d’écran ou procédé scénique inventé."
+          },
+          {
+            "id": "loco-jebal-gaja-cuisine-rue-objets-2026",
+            "url": "https://www.youtube.com/watch?v=kC7pqgZ9yn0",
+            "date": "2026-12-08T09:00:15Z",
+            "image": "https://i.ytimg.com/vi/kC7pqgZ9yn0/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=kC7pqgZ9yn0",
+            "image_credit": "© 2026 Loco / duover — photogramme officiel de 제발 가자, publié sur la chaîne Loco. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Douze planches L3 au pas de deux secondes toutes vues : planche 5 déjà examinée à midi, les onze autres maintenant. Quatre couvertures officielles vues; portrait hqdefault des deux personnages en cuisine retenu. Primary date et compte artiste contrôlés; Thinkstory intégral recoupe Japon et sortie mais ne documente que le teaser. BASE_ANALYSE_DA : Barnwell pour objets et situation, Block pour continuité au travers du contraste. Aucune méthode de fabrication des flammes ou de lévitation, aucune intention du réalisateur ni synchronisation sonore attribuée. Angle précis cuisine/rue et personnage, au-delà d’une appréciation de gags ou de couleurs."
+          }
+        ],
+        "visual_review": "Maluma : huit planches de cinq secondes toutes vues au midi, deux clés 1 et 6 revues ici; quatre couvertures officielles comparées à midi. Loco : douze planches de deux secondes toutes vues, quatre couvertures comparées. Divine : dix photographies de Jeremy Daniel toutes vues, photo 3 habillée et horizontale retenue. Aucune écoute ni représentation intégrale prétendue.",
+        "theory": "BASE_ANALYSE_DA relue : Barnwell/Affron pour objets et fonction narrative du décor, Landis pour silhouette et rôle, Howard pour situation et mémoire, Block pour continuité au travers du contraste. Aucun ouvrage complet prétendu lu.",
+        "other_candidates": [
+          {
+            "project": "Romeo + Juliet in Concert / Andre Beekmans",
+            "url": "https://trackspotlight.com/andre-beekmans-and-the-art-of-light-shape-the-visual-production-of-romeo-juliet-in-concert/",
+            "status": "pending_project_visual_and_specific_da_evidence",
+            "evidence": "Dossier PR du 8 intégralement lu : timecode et respect film/musiciens, création australienne annoncée septembre. Pas de deux états visuels authentiques contrôlés pour démontrer l’effet; pas de publication sur le seul mot timecode."
+          },
+          {
+            "project": "Divine — site officiel",
+            "url": "https://divineoffbroadway.com/",
+            "status": "network_failed",
+            "evidence": "Échec fetch réseau et accès web indisponible; aucun contournement. Galerie éditoriale de dix photos vérifiée et recoupée avec FromBroadway; provenance et crédit suffisants pour les observations publiées."
+          },
+          {
+            "project": "Olivia Lynn — Sleepless Nights",
+            "url": "https://www.youtube.com/watch?v=8bsTzc-hXwk",
+            "status": "older_film_new_dossier_requires_assessment",
+            "evidence": "Promonews du 8 lu intégralement, film primaire du 30 novembre à 16:06:32 UTC : ancien malgré dossier neuf. Douze planches récupérées mais aucune vue. Téléphone rouge et crédits de fabrication constituent une piste documentaire à examiner, pas une sortie nouvelle approuvée."
+          },
+          {
+            "project": "Disney — Holiday magic au New Amsterdam",
+            "url": "https://www.youtube.com/watch?v=F1x-A-PDLBw",
+            "status": "pending_specific_da_evidence",
+            "evidence": "BroadwayWorld du 8 intégral lu et reportage GMA primaire du 8 à 00:18:17 UTC contrôlé. Dix planches récupérées mais pas encore vues; aucune analyse de spectacle depuis l’annonce caritative."
+          },
+          {
+            "project": "NOS / Fisheye — studio modulable",
+            "url": "https://www.avinteractive.com/territories-news/europe/moving-led-column-and-screens-make-tv-studio-flexible-08-12-2026/",
+            "status": "pending_primary_date_and_visuals",
+            "evidence": "Dossier AV du 8 intégral lu : colonne LED mobile, écrans repositionnables, génie technique partagé. Fisheye a aussi un ancien studio NOS décrit dans un PDF daté 2014 : ne pas confondre productions ni dater la création depuis le seul article. Aucun visuel examiné."
+          }
+        ],
+        "historical_incomplete_slots_checked": [
+          {
+            "id": "2026-11-26-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-29-20h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-30-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-02-06h",
+            "stage": "awaiting_editorial_recovery",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-06h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-16h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-04-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-06h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-12h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-16h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-20h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          }
+        ],
+        "historical_recovery_limit": "Reprise effective des deux handoffs de midi, Maluma et Loco, attribués au seul créneau de 16 h. Anciennes pistes déjà publiées ailleurs ou sans angle spécifique restent exclues; les anciennes lacunes ne sont pas comblées artificiellement. Trois retenus : aucun second spectacle avec preuves assez précises pour étendre la vague à cinq."
+      },
+      "candidate_handoff": [
+        {
+          "project": "Dolly Broadway — premières saluts du 7",
+          "status": "article_read_visuals_pending",
+          "pending": "Article du 8 lu intégralement : premiers saluts après le preview du 7 et discours de Katie Rose Clarke. Vidéo intégrée Instagram, aucune image ou captation inspectée; pas d’analyse scénographique depuis ce seul récit. Ne pas recycler Nashville 2025.",
+          "url": "https://www.broadwayworld.com/article/Video-DOLLY-A-TRUE-ORIGINAL-MUSICAL-Takes-First-Bows-Pays-Tribute-to-Dolly-Parton-on-Broadway-20261208"
+        },
+        {
+          "project": "Olivia Lynn / Disney / NOS",
+          "status": "pending_deeper_evidence",
+          "pending": "Reprendre les pistes documentées dans research_audit, sans compter film ancien comme sortie ni déduire une DA depuis une annonce."
+        }
+      ],
+      "resume_plan": {
+        "slot": "2026-12-08-16h",
+        "first_step": "completed",
+        "completed_at": "2026-12-08T15:14:33.533Z"
+      },
+      "notes": "Trois nouvelles fiches C/S/C écrites ensemble à 16 h 10 Paris pour le créneau de 16 h. Pages et Chromium au SHA éditorial exact réussis, contrôle public à 16 h 14. Archive relue directement et empreinte comparée à GitHub; trois cartes ouvertes et flux vus. La préparation Chromium a pris quatre minutes, puis contrôle réussi sans relance ni republication. Ancienne série de validation conservée, aucun décompte des rattrapages historiques.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 48090190239,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "85d1f1c72b13bb5b53697bb623da01578015cef2"
+        },
+        "chromium": {
+          "run_id": 48090192057,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "85d1f1c72b13bb5b53697bb623da01578015cef2"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-08T15:16:24.690Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48090192057,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "maluma-grupo-niche-loco-volver-portrait-transmission-2026",
+          "divine-flamingos-salon-archive-costume-2026",
+          "loco-jebal-gaja-cuisine-rue-objets-2026"
+        ],
+        "result": "Trois nouvelles cartes et décryptages ouverts vus : groupe Maluma/Grupo Niche sous guirlandes, photo de production Jeremy Daniel du salon Divine, duo habillé en cuisine pour Loco. Images chargées, trois intérêts DA distincts et surlignages lisibles. Sources et boutons de décryptage présents; aucun schéma ni substitut généré. La photo Divine montre bien le salon et le costume mais son recadrage coupe le haut du visage.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-08-16h",
-    "checked_at": "2026-12-08T11:09:24.906Z",
+    "slot": "2026-12-08-20h",
+    "checked_at": "2026-12-08T15:11:05.178Z",
     "status": "candidates_handed_off",
     "candidate_handoff": [
       {
-        "project": "Maluma / Grupo Niche — Loco x Volver versión salsa",
-        "url": "https://www.youtube.com/watch?v=_W8164oJJiA",
-        "status": "visual_reading_complete_analysis_to_write",
-        "pending": "Huit planches et quatre couvertures vues; lire EFE et rédiger axe transmission, portrait/repas/lumières; dédoublonner à nouveau au 16 h."
+        "project": "Dolly Broadway — premières saluts du 7",
+        "status": "article_read_visuals_pending",
+        "pending": "Article du 8 lu intégralement : premiers saluts après le preview du 7 et discours de Katie Rose Clarke. Vidéo intégrée Instagram, aucune image ou captation inspectée; pas d’analyse scénographique depuis ce seul récit. Ne pas recycler Nashville 2025.",
+        "url": "https://www.broadwayworld.com/article/Video-DOLLY-A-TRUE-ORIGINAL-MUSICAL-Takes-First-Bows-Pays-Tribute-to-Dolly-Parton-on-Broadway-20261208"
       },
       {
-        "project": "Loco — 제발 가자",
-        "url": "https://www.youtube.com/watch?v=kC7pqgZ9yn0",
-        "status": "pending_complete_visual_reading",
-        "pending": "Film officiel sorti à 9 h UTC le 8; douze planches disponibles dans Temp, seule 5 vue."
+        "project": "Olivia Lynn / Disney / NOS",
+        "status": "pending_deeper_evidence",
+        "pending": "Reprendre les pistes documentées dans research_audit, sans compter film ancien comme sortie ni déduire une DA depuis une annonce."
       }
-    ],
-    "notes": "Reprendre les recherches à 16 h, aucune fiche comptée avant publication et preuve publique."
+    ]
   },
-  "updated_at": "2026-12-08T11:31:47.379Z",
+  "updated_at": "2026-12-08T15:16:24.690Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -15085,15 +15431,15 @@
       "notes": "Douze nouvelles identites uniques verifiees sur quatre creneaux : 6 h (publication retardee apres declenchement a 9 h 27), midi (controle public a 12 h 12), 16 h (publication a 16 h 09, controle a 16 h 10) et 20 h (publication a 20 h 12, controle a 20 h 14 Paris). Quatre vagues de trois, chacune en alternance C/S/C. Ce bilan ne valide pas une ponctualite parfaite, et les retards historiques restent separes."
     },
     "2026-12-08": {
-      "checked_at": "2026-12-08T11:31:47.379Z",
+      "checked_at": "2026-12-08T15:16:24.690Z",
       "verified_slots": [
         "2026-12-08-06h",
-        "2026-12-08-12h"
+        "2026-12-08-12h",
+        "2026-12-08-16h"
       ],
-      "verified_new_projects": 6,
+      "verified_new_projects": 9,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-08-16h",
         "2026-12-08-20h"
       ],
       "all_four_daily_slots_complete": false,
@@ -15101,7 +15447,7 @@
       "last_followup_slot": "2026-12-08-12h",
       "last_followup_status": "verified_publications_healthy",
       "resume_priority": null,
-      "notes": "Six nouvelles identités uniques vérifiées : 6 h repris à 9 h 24 Paris après déclenchement retardé, et midi publié à 12 h 08, contrôle public à 12 h 09. 16 h et 20 h restent à venir. Les trois fiches de midi ne remplacent aucun créneau historique.",
+      "notes": "Neuf nouvelles identités uniques vérifiées : 6 h repris à 9 h 24 Paris après déclenchement retardé, midi publié à 12 h 08 et contrôlé à 12 h 09, 16 h publié à 16 h 10 et contrôlé à 16 h 14. Le créneau de 20 h reste à venir. Les trois vagues du jour ne remplacent aucun créneau historique; pas de nouvelle annonce de la validation de reprise déjà acquise.",
       "last_followup_issue_resolved_at": "2026-12-08T08:27:59.825Z"
     }
   },
