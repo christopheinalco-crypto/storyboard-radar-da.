@@ -1,3 +1,7 @@
+## Fonds de références visuelles — instruction utilisateur du 8 décembre 2026
+
+Pour enrichir le fonds pédagogique et les références de DA, chercher largement des visuels authentiques de projets 2024, 2025 et 2026. Les spectacles classiques de renom peuvent être antérieurs. Recouper plusieurs vues utiles (plateau, costume, décor, point de vue du public, captation) quand disponibles, conserver la date réelle, la production, la source et le crédit, puis contrôler la lisibilité et le chargement. Exclure les schémas générés et les images de substitution. Une référence historique doit être présentée comme telle ; cette ouverture du corpus ne transforme pas un ancien projet en sortie récente pour la veille quotidienne.
+
 ## Fondements validés de la veille RADAR DA — 15 novembre 2026
 
 Ces règles s'appliquent aux veilles programmées, aux rattrapages et aux essais. Elles priment sur les anciennes consignes de cadence, de volume, d'alternance et de visuels conservées ci-dessous.

@@ -3058,6 +3058,46 @@
             "text": "La distance prend des formes que l’on peut voir et traverser du regard."
           }
         ]
+      },
+      {
+        "id": "2026-12-08-12h",
+        "slot": "2026-12-08-12h",
+        "status": "public_verified",
+        "projects": [
+          "chuu-christmas-tree-decor-porte-costume-2026",
+          "nmixx-aaa-sol-grille-point-vue-2026",
+          "lee-mujin-pastel-masque-piece-memoire-2026"
+        ],
+        "count": 3,
+        "publication_commit": "397bcaa278a38c5b8bbb01098012134cd202bfd3",
+        "trigger": "scheduled_editorial_early_preparation",
+        "feed_count": 258,
+        "verified_at": "2026-12-08T11:09:22.555Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48046759272",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48046760365",
+        "artifact_id": 16161966416,
+        "artifact_sha256": "c58aaf0257b2b99bd32182db9983e7f2b3ffeec687a3b7e4c65e2ba59042be67",
+        "proof_head": "397bcaa278a38c5b8bbb01098012134cd202bfd3",
+        "proof_base": "d2100857b6d6afb3fd383a91c5d4586aa030238e",
+        "verified_new_projects": [
+          "chuu-christmas-tree-decor-porte-costume-2026",
+          "nmixx-aaa-sol-grille-point-vue-2026",
+          "lee-mujin-pastel-masque-piece-memoire-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "chuu-christmas-tree-decor-porte-costume-2026",
+            "text": "Le décor se prolonge sur les silhouettes et leur donne une appartenance commune."
+          },
+          {
+            "project_id": "nmixx-aaa-sol-grille-point-vue-2026",
+            "text": "Le point de vue fait passer le groupe de la présence individuelle au dessin collectif."
+          },
+          {
+            "project_id": "lee-mujin-pastel-masque-piece-memoire-2026",
+            "text": "Le lieu conserve son cadre, mais son contenu raconte ce qui a changé."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -14301,19 +14341,345 @@
         "result": "Trois cartes et decryptages ouverts vus : portrait photographique au col blanc de VOGUE, photographie de prestation rouge/noir Sung Han Bin, portrait photographique au telephone de My Dear. Trois couvertures chargees, interets DA propres et surlignages lisibles. Sources et boutons de decryptage presents. Aucun schema ni image de substitution.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de mise en page sans recouvrement. Vignettes video modestes agrandies et recadrees : portrait VOGUE tronque en haut, titre FirstKlaz avec cesure automatique sur carte etroite. Aucune modification de l interface pendant la veille."
       }
+    },
+    "2026-12-08-12h": {
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-08T11:11:05.068Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-08T10:56:21.679Z",
+        "slot_paris": "2026-12-08 12:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-08T11:07:54.613Z",
+        "publication_before_slot": false,
+        "early_preparation": true,
+        "delayed_trigger": false
+      },
+      "collection": {
+        "wave_id": "local-20261208T110027Z",
+        "coverage_checked_at": "2026-12-08T11:00:27.875076+00:00",
+        "inspection_updated_at": "2026-12-08T11:00:43.289967+00:00",
+        "brief_prepared_at": "2026-12-08T11:00:51.162920+00:00",
+        "rss_collected_at": "2026-12-08T11:00:51.285454+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "d2100857b6d6afb3fd383a91c5d4586aa030238e",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale": true,
+        "note": "Aucun collecteur actif au début; rapports de 8 h 17 périmés. Repli public local autorisé exécuté, 182 sources tentées, 164 ouvertes. Connecteur sans dispatch; extraction d’identifiants précédemment refusée non retentée."
+      },
+      "publication": {
+        "id": "2026-12-08-12h",
+        "slot": "2026-12-08-12h",
+        "status": "public_verified",
+        "projects": [
+          "chuu-christmas-tree-decor-porte-costume-2026",
+          "nmixx-aaa-sol-grille-point-vue-2026",
+          "lee-mujin-pastel-masque-piece-memoire-2026"
+        ],
+        "count": 3,
+        "publication_commit": "397bcaa278a38c5b8bbb01098012134cd202bfd3",
+        "trigger": "scheduled_editorial_early_preparation",
+        "feed_count": 258,
+        "verified_at": "2026-12-08T11:09:22.555Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48046759272",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48046760365",
+        "artifact_id": 16161966416,
+        "artifact_sha256": "c58aaf0257b2b99bd32182db9983e7f2b3ffeec687a3b7e4c65e2ba59042be67",
+        "proof_head": "397bcaa278a38c5b8bbb01098012134cd202bfd3",
+        "proof_base": "d2100857b6d6afb3fd383a91c5d4586aa030238e",
+        "verified_new_projects": [
+          "chuu-christmas-tree-decor-porte-costume-2026",
+          "nmixx-aaa-sol-grille-point-vue-2026",
+          "lee-mujin-pastel-masque-piece-memoire-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "chuu-christmas-tree-decor-porte-costume-2026",
+            "text": "Le décor se prolonge sur les silhouettes et leur donne une appartenance commune."
+          },
+          {
+            "project_id": "nmixx-aaa-sol-grille-point-vue-2026",
+            "text": "Le point de vue fait passer le groupe de la présence individuelle au dessin collectif."
+          },
+          {
+            "project_id": "lee-mujin-pastel-masque-piece-memoire-2026",
+            "text": "Le lieu conserve son cadre, mais son contenu raconte ce qui a changé."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-08T11:09:24.906Z",
+        "automated_openings_are_not_editorial_reads": true,
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "brief_unapproved_candidates": 34,
+        "rss_unapproved_candidates": 45,
+        "qualified_new_projects": 3,
+        "accepted": [
+          {
+            "id": "chuu-christmas-tree-decor-porte-costume-2026",
+            "url": "https://www.youtube.com/watch?v=piM25o0qx74",
+            "date": "2026-12-08T09:00:09Z",
+            "image": "https://i.ytimg.com/vi/piM25o0qx74/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=piM25o0qx74",
+            "image_credit": "© 2026 CHUU / Chu Entertainment — vignette officielle du film Christmas Tree, diffusion 1theK. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Douze planches de deux secondes toutes vues et quatre couvertures officielles comparées. Vignette hqdefault collective retenue, portrait au vêtement taché écarté de la couverture. Lecture croisée de Barnwell (habillage du décor) et Landis (silhouette et appartenance), BASE_ANALYSE_DA. Aucune fabrication matérielle ou numérique, réalisation nominative, synchronisation musicale ou intention d’équipe inventée. L’annonce recoupe seulement la sortie et le cadre de cadeau aux fans. Les liens entre motifs reposent sur les images du film."
+          },
+          {
+            "id": "nmixx-aaa-sol-grille-point-vue-2026",
+            "url": "https://www.youtube.com/watch?v=JWEWWWf_ZlI",
+            "date": "2026-12-06T18:17:35Z",
+            "image": "https://i.ytimg.com/vi/JWEWWWf_ZlI/hq1.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=JWEWWWf_ZlI",
+            "image_credit": "© 2026 Asia Artist Awards / Starnews — photogramme de la captation officielle de NMIXX au Kaohsiung National Stadium. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 16,
+            "scores": {
+              "choice": 3,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Onze planches L3 de cinq secondes toutes vues, quatre couvertures comparées. hq1 en portrait à manches longues retenu ; aucune vue plus dénudée en couverture. Repères de grille relus dans les planches 0,4,5,6. BASE_ANALYSE_DA : Auslander pour distinguer scène, écrans dans le stade et captation, Block pour espace et contraste. Aucun procédé technique, nom de scénographe, synchronisation musicale ou réaction des spectateurs inventés. Leçon spécifique à la grille et à la perspective ; veto sur une analyse limitée au blanc/rose. 16/20, fraîcheur à deux car prestation du 6 et non création du jour."
+          },
+          {
+            "id": "lee-mujin-pastel-masque-piece-memoire-2026",
+            "url": "https://www.youtube.com/watch?v=PlR9kLLr0IA",
+            "date": "2026-12-08T09:00:05Z",
+            "image": "https://i.ytimg.com/vi/PlR9kLLr0IA/hq2.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=PlR9kLLr0IA",
+            "image_credit": "© 2026 LEE MU JIN / QuestionNote — photogramme officiel de Pastel publié par LEE MU JIN. Tous droits réservés ; aucune licence ouverte attribuée.",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Douze planches L3 de deux secondes toutes vues et quatre couvertures comparées. hq2 masque photographié retenu ; aucune illustration fabriquée en substitution. Film complet trouvé directement dans les vidéos de la chaîne officielle, distinct des deux teasers du 4 décembre. Lecture intégrale de Rolling Stone Korea et description primaire recoupées pour sortie et thème. BASE_ANALYSE_DA : Barnwell pour habillage/objets, Affron pour fonction narrative du décor, Landis pour masque et visage. Les deux états de la pièce et le masque sont observés ; le procédé de fabrication des séquences animées n’est pas attribué et aucun rythme sonore n’est déduit des planches."
+          }
+        ],
+        "visual_review": "CHUU et Pastel : douze planches L3 au pas de deux secondes chacune, toutes vues; NMIXX onze planches au pas de cinq secondes toutes vues. Quatre couvertures de chaque film comparées. Vignette collective CHUU, portrait NMIXX à manches longues, masque de lapin photographié Pastel. Aucune écoute ou captation intégrale prétendue.",
+        "theory": "BASE_ANALYSE_DA relue : Barnwell/Affron pour objets et états d’un espace, Landis pour motifs portés et visage, Block/Auslander pour plateau, perspective et captation. Aucun chapitre ou livre intégral prétendu lu.",
+        "other_candidates": [
+          {
+            "project": "Maluma / Grupo Niche — Loco x Volver versión salsa",
+            "url": "https://www.youtube.com/watch?v=_W8164oJJiA",
+            "status": "visual_reading_complete_next_slot_candidate",
+            "date": "2026-12-08T00:00:33Z",
+            "evidence": "Huit planches au pas de cinq secondes toutes vues, quatre couvertures officielles comparées. EFE du 8 lu intégralement en HTTPS 200; Padox confirmé par crédit de fin et reportage. Adultes/enfant autour du tambour, repas sous portrait de Jairo Varela, velas : matière vérifiée à reprendre au prochain créneau sans recycler ni compter maintenant. La vague ne s’étend pas à cinq sans deuxième spectacle suffisamment étayé.",
+            "publisher": "https://efe.com/cultura/2026-12-08/maluma-grupo-niche-colaboracion-loco-x-volver/",
+            "image": "https://i.ytimg.com/vi/_W8164oJJiA/hqdefault.jpg",
+            "image_viewed": true
+          },
+          {
+            "project": "Loco — 제발 가자",
+            "url": "https://www.youtube.com/watch?v=kC7pqgZ9yn0",
+            "status": "pending_complete_visual_reading",
+            "date": "2026-12-08T09:00:15Z",
+            "evidence": "Film complet trouvé dans les vidéos de la chaîne officielle; métadonnées et description lues. Douze planches récupérées mais seule la 5 vue; aucune analyse validée. Thinkstory lu par recherche pour tournage au Japon, ne vaut pas lecture du film."
+          },
+          {
+            "project": "Junggigo — Misty",
+            "url": "https://www.youtube.com/watch?v=NlFaL6ChrN8",
+            "status": "pending_deeper_da_angle",
+            "date": "2026-12-08T09:00:26Z",
+            "evidence": "Titre primaire Live Clip, et non MV fiction. Quinze planches récupérées; seules 0 et 5 vues. Groupe devant velours rouge et végétation; insuffisant pour une analyse DA de qualité, aucune sélection sur la seule palette."
+          },
+          {
+            "project": "Chaeryeong — AAA Lovesick",
+            "url": "https://www.youtube.com/watch?v=C6h4ZZHN-rw",
+            "status": "requires_deeper_da_angle",
+            "evidence": "Quinze planches récupérées, seules 0,1,2,4,8,12 examinées. Terrasses du début et groupe ensuite visibles; aucune leçon assez étayée approuvée. Pas de remplissage pour atteindre cinq."
+          },
+          {
+            "project": "TWS — AAA",
+            "url": "https://www.youtube.com/watch?v=XBXRfh2wzzM",
+            "status": "requires_deeper_da_angle",
+            "evidence": "Dix planches récupérées; 0,3,6,9 vues. Uniformes puis tenues noir/blanc : piste costume possible, mais effet propre au projet encore insuffisamment démontré."
+          },
+          {
+            "project": "Yuna — AAA",
+            "url": "https://www.youtube.com/watch?v=BVHep05V2XE",
+            "status": "not_primary_source",
+            "evidence": "Vidéo indexée par Soompi mais chaîne de fans selon oEmbed, pas organisateur. Seules planches 0 et 4 vues; aucune sélection ni provenance officielle inventée."
+          },
+          {
+            "project": "Dolly Broadway",
+            "status": "pending_new_production_visuals",
+            "evidence": "Playbill, Broadway.com et Broadway News ouverts; début des previews le 7 et ouverture le 19 janvier confirmés. Aucune nouvelle photo Broadway inspectée; pas de recyclage du montage Nashville 2025 comme nouveau spectacle."
+          }
+        ],
+        "historical_incomplete_slots_checked": [
+          {
+            "id": "2026-11-26-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-29-20h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-30-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-02-06h",
+            "stage": "awaiting_editorial_recovery",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-06h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-16h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-04-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-06h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-12h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-16h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-20h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          }
+        ],
+        "historical_recovery_limit": "Handoffs relus : Kuwata, ILLIT déjà publiés ailleurs; KIIRAS hors fraîcheur; Skepta ancien, ANOSORA et Emiway sans angle assez spécifique. Aucun projet ancien n’est requalifié en nouvelle sortie pour combler les créneaux manqués."
+      },
+      "candidate_handoff": [
+        {
+          "project": "Maluma / Grupo Niche — Loco x Volver versión salsa",
+          "url": "https://www.youtube.com/watch?v=_W8164oJJiA",
+          "status": "visual_reading_complete_analysis_to_write",
+          "pending": "Huit planches et quatre couvertures vues; lire EFE et rédiger axe transmission, portrait/repas/lumières; dédoublonner à nouveau au 16 h."
+        },
+        {
+          "project": "Loco — 제발 가자",
+          "url": "https://www.youtube.com/watch?v=kC7pqgZ9yn0",
+          "status": "pending_complete_visual_reading",
+          "pending": "Film officiel sorti à 9 h UTC le 8; douze planches disponibles dans Temp, seule 5 vue."
+        }
+      ],
+      "resume_plan": {
+        "slot": "2026-12-08-12h",
+        "first_step": "completed",
+        "completed_at": "2026-12-08T11:09:22.555Z"
+      },
+      "notes": "Préparation du créneau imminent commencée après déclenchement à 11 h 56 Paris; aucune publication avant midi. Trois identités C/S/C écrites ensemble à 12 h 08 et contrôlées publiquement à 12 h 09. Pages et Chromium au SHA éditorial exact réussis; archive relue directement et empreinte comparée à GitHub, trois captures et flux vus. La série de reprise déjà validée reste inchangée. Le retard historique du 6 h n’est pas effacé.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 48046759272,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "397bcaa278a38c5b8bbb01098012134cd202bfd3"
+        },
+        "chromium": {
+          "run_id": 48046760365,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "397bcaa278a38c5b8bbb01098012134cd202bfd3"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-08T11:11:05.068Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48046760365,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "chuu-christmas-tree-decor-porte-costume-2026",
+          "nmixx-aaa-sol-grille-point-vue-2026",
+          "lee-mujin-pastel-masque-piece-memoire-2026"
+        ],
+        "result": "Trois cartes et décryptages ouverts vus : tableau collectif photographique de CHUU, portrait NMIXX à manches longues, masque de lapin photographié dans Pastel. Trois couvertures chargées, intérêts DA propres et surlignages lisibles. Sources et boutons de décryptage présents. Aucun schéma ni image générée de substitution.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-11-27-12h",
-    "checked_at": "2026-11-27T11:03:36.698Z",
-    "status": "published_public_verified",
-    "trigger_at": "2026-11-27T10:55:47.475Z",
-    "publication_commit": "161e0df8d2d4b210d347fee72de2a3a6367b016b",
-    "notes": "Préparation commencée avant midi, publication après midi seulement ; aucune vague supplémentaire comptée pour 6 h.",
-    "completed_at": "2026-11-27T11:06:22.211Z",
-    "public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/45987290613"
+    "slot": "2026-12-08-16h",
+    "checked_at": "2026-12-08T11:09:24.906Z",
+    "status": "candidates_handed_off",
+    "candidate_handoff": [
+      {
+        "project": "Maluma / Grupo Niche — Loco x Volver versión salsa",
+        "url": "https://www.youtube.com/watch?v=_W8164oJJiA",
+        "status": "visual_reading_complete_analysis_to_write",
+        "pending": "Huit planches et quatre couvertures vues; lire EFE et rédiger axe transmission, portrait/repas/lumières; dédoublonner à nouveau au 16 h."
+      },
+      {
+        "project": "Loco — 제발 가자",
+        "url": "https://www.youtube.com/watch?v=kC7pqgZ9yn0",
+        "status": "pending_complete_visual_reading",
+        "pending": "Film officiel sorti à 9 h UTC le 8; douze planches disponibles dans Temp, seule 5 vue."
+      }
+    ],
+    "notes": "Reprendre les recherches à 16 h, aucune fiche comptée avant publication et preuve publique."
   },
-  "updated_at": "2026-12-08T08:27:59.825Z",
+  "updated_at": "2026-12-08T11:11:05.068Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -14691,14 +15057,14 @@
       "notes": "Douze nouvelles identites uniques verifiees sur quatre creneaux : 6 h (publication retardee apres declenchement a 9 h 27), midi (controle public a 12 h 12), 16 h (publication a 16 h 09, controle a 16 h 10) et 20 h (publication a 20 h 12, controle a 20 h 14 Paris). Quatre vagues de trois, chacune en alternance C/S/C. Ce bilan ne valide pas une ponctualite parfaite, et les retards historiques restent separes."
     },
     "2026-12-08": {
-      "checked_at": "2026-12-08T08:27:59.825Z",
+      "checked_at": "2026-12-08T11:11:05.068Z",
       "verified_slots": [
-        "2026-12-08-06h"
+        "2026-12-08-06h",
+        "2026-12-08-12h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 6,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-08-12h",
         "2026-12-08-16h",
         "2026-12-08-20h"
       ],
@@ -14707,7 +15073,7 @@
       "last_followup_slot": "2026-12-08-06h",
       "last_followup_status": "editorial_execution_missing_reports_stale",
       "resume_priority": null,
-      "notes": "Trois nouvelles identites uniques verifiees pour 6 h, publication retardee a 9 h 24 Paris apres reception du passage editorial a 9 h 16. Controle public a 9 h 25. Le manque repere par l alerte de 9 h 12 est resolu par ce passage editorial, sans fausse execution de 6 h ni reattribution du 7. Midi, 16 h et 20 h restent a venir.",
+      "notes": "Six nouvelles identités uniques vérifiées : 6 h repris à 9 h 24 Paris après déclenchement retardé, et midi publié à 12 h 08, contrôle public à 12 h 09. 16 h et 20 h restent à venir. Les trois fiches de midi ne remplacent aucun créneau historique.",
       "last_followup_issue_resolved_at": "2026-12-08T08:27:59.825Z"
     }
   },
@@ -14970,5 +15336,23 @@
       "2026-12-03-16h"
     ],
     "result": "Créneaux incomplets et pistes déjà consignées relus. Avery repris avec couverture originale sobre puis publié à midi. Les anciennes pistes Anna Lapwood / tripleS / ANOSORA nécessitent de nouvelles preuves et une fraîcheur établie ; aucune réattribution des huit identités du jour aux retards historiques. Les clips igloobay et Pond déjà publiés restent exclus de la reprise du 2 décembre matin."
+  },
+  "visual_reference_policy": {
+    "updated_at": "2026-12-08T11:11:05.068Z",
+    "source": "Instruction utilisateur : nombreux visuels Internet 2024, 2025, 2026 ; spectacles classiques renommés plus anciens autorisés comme références.",
+    "recent_reference_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "renowned_classic_shows_allow_older": true,
+    "authentic_project_visuals": true,
+    "generated_substitutes_allowed": false,
+    "requirements": [
+      "Conserver la date réelle du projet et de la production illustrée",
+      "Vérifier lien direct, provenance, crédit, lisibilité et correspondance au projet",
+      "Utiliser plusieurs points de vue utiles à l’analyse quand disponibles",
+      "Les références anciennes restent identifiées comme telles et ne sont jamais rajeunies pour le décompte des vagues récentes"
+    ]
   }
 }
