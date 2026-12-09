@@ -3230,6 +3230,46 @@
             "text": "Le miroir donne un vis-à-vis au conflit sans lui inventer un autre corps."
           }
         ]
+      },
+      {
+        "id": "2026-12-09-16h",
+        "slot": "2026-12-09-16h",
+        "status": "public_verified",
+        "projects": [
+          "furui-riho-okaeri-cassette-boite-souvenir-2026",
+          "imitation-life-costume-place-regard-delilah-2026",
+          "naoto-koiwazurai-pov-place-partenaire-2026"
+        ],
+        "count": 3,
+        "publication_commit": "4c87552be3ac819efa127120b824d9e9df59731e",
+        "trigger": "delayed_scheduled_editorial_recovery",
+        "feed_count": 272,
+        "verified_at": "2026-12-09T18:02:49.924Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48368821130",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48368822190",
+        "artifact_id": 16316611171,
+        "artifact_sha256": "d854fce01b9c3f15f752e7b6d5a6f5b23cbe23f74dbac8f7c6f3d0d4dfe06b5f",
+        "proof_head": "4c87552be3ac819efa127120b824d9e9df59731e",
+        "proof_base": "1865a9966ee709c620b890144aa114ea4cd33536",
+        "verified_new_projects": [
+          "furui-riho-okaeri-cassette-boite-souvenir-2026",
+          "imitation-life-costume-place-regard-delilah-2026",
+          "naoto-koiwazurai-pov-place-partenaire-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "furui-riho-okaeri-cassette-boite-souvenir-2026",
+            "text": "Un accessoire relie le monde regardé au lieu où sa trace est conservée."
+          },
+          {
+            "project_id": "imitation-life-costume-place-regard-delilah-2026",
+            "text": "Le vêtement change de portée quand le groupe change la manière d’exposer le personnage."
+          },
+          {
+            "project_id": "naoto-koiwazurai-pov-place-partenaire-2026",
+            "text": "Le décor laisse une place au personnage absent du cadre, puis les gestes viennent l’occuper."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -15926,18 +15966,20 @@
       "notes": "Aucun commit éditorial ni identité du registre pour ce créneau au contrôle retardé. Ce constat ne signifie pas zéro sujet pertinent : la passe éditoriale n’est pas consignée. Le déploiement technique de 18 h 47 Paris ne modifie aucun des trois JSON éditoriaux; il ne compte pas comme nouvelle vague. RSS du matin périmé, couverture/inspection/brief frais. Cette alerte ne publie et ne déclenche aucune fiche."
     },
     "2026-12-09-16h": {
-      "status": "incomplete",
-      "stage": "editorial_pass_missing",
-      "checked_at": "2026-12-09T17:51:47.922Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-09T18:04:15.623Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "collection": {
         "wave_id": "github-48365855372",
         "coverage_checked_at": "2026-12-09T17:47:13.356608+00:00",
         "inspection_updated_at": "2026-12-09T17:47:31.548447+00:00",
         "brief_prepared_at": "2026-12-09T17:47:46.250202+00:00",
-        "rss_collected_at": "2026-12-09T05:04:39.785908+00:00",
+        "rss_collected_at": "2026-12-09T17:53:17.066025+00:00",
+        "fresh": true,
+        "coherent": true,
         "sources_attempted": 182,
         "sources_opened": 160,
         "source_failures": 22,
@@ -15946,28 +15988,26 @@
         "rss_attempted": 43,
         "rss_parsed": 42,
         "rss_failed": 1,
-        "coverage_fresh": true,
-        "inspection_fresh": true,
-        "brief_fresh": true,
-        "rss_fresh": false,
-        "coherent": true,
-        "fresh": false,
-        "latest_source_collector_run": 48365855372,
-        "latest_source_collector_conclusion": "success",
-        "active_collectors": [],
+        "source_execution": "github",
+        "source_collector_run": 48365855372,
+        "source_collection_commit": "767d81b91c0fdbbaf770bea39c74d3eae4634396",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py --rss",
+        "rss_collection_commit": "1865a9966ee709c620b890144aa114ea4cd33536",
+        "credential_access": false,
         "workflow_dispatches": 0,
-        "credential_access": false
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "rss"
+        ],
+        "note": "Couverture, inspection et brief frais du collecteur distant conservés. Aucun collecteur actif au début; seul RSS périmé repris par repli local autorisé. 182 sources tentées, 160 ouvertes, 42 flux sur 43. Pas d’accès aux identifiants ni de nouvelle tentative après refus antérieur."
       },
       "resume_plan": {
         "slot": "2026-12-09-16h",
-        "first_step": "refresh_missing_rss_then_resume_editorial_selection",
-        "collector": "radar-collect.yml",
-        "no_duplicate_collector_dispatch": true,
-        "publish_only_in_editorial_pass": true,
-        "reuse_candidate_handoff_from": "2026-12-09-12h",
-        "notification_required": false
+        "first_step": "completed",
+        "completed_at": "2026-12-09T18:02:49.924Z"
       },
-      "notes": "Aucun commit éditorial ni identité du registre pour ce créneau au contrôle retardé. Ce constat ne signifie pas zéro sujet pertinent : la passe éditoriale n’est pas consignée. Le déploiement technique de 18 h 47 Paris ne modifie aucun des trois JSON éditoriaux; il ne compte pas comme nouvelle vague. RSS du matin périmé, couverture/inspection/brief frais. Cette alerte ne publie et ne déclenche aucune fiche.",
+      "notes": "Reprise du créneau de 16 h après déclenchement à 18 h 52 Paris. Trois nouvelles fiches C/S/C écrites dans un commit éditorial unique; Pages et Chromium au SHA exact réussis, contrôle à 19 h 02 Paris. verification.json relu directement dans le ZIP, empreinte comparée à GitHub, trois cartes et flux vus. Aucune attribution à midi ou 20 h; ancienne validation de trois vagues conservée.",
       "latest_followup": {
         "checked_at": "2026-12-09T17:51:47.922Z",
         "slot": "2026-12-09-16h",
@@ -16016,12 +16056,318 @@
         "resume_required": true,
         "publishes_new_cards": false,
         "user_action_required": false
+      },
+      "timing": {
+        "editorial_trigger_at": "2026-12-09T17:52:36.885Z",
+        "slot_paris": "2026-12-09 16:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-09T18:01:03.847Z",
+        "publication_before_slot": false,
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "note": "Déclenchement éditorial à 18 h 52 Paris; reprise du créneau échu de 16 h, aucune attribution à midi ou 20 h."
+      },
+      "publication": {
+        "id": "2026-12-09-16h",
+        "slot": "2026-12-09-16h",
+        "status": "public_verified",
+        "projects": [
+          "furui-riho-okaeri-cassette-boite-souvenir-2026",
+          "imitation-life-costume-place-regard-delilah-2026",
+          "naoto-koiwazurai-pov-place-partenaire-2026"
+        ],
+        "count": 3,
+        "publication_commit": "4c87552be3ac819efa127120b824d9e9df59731e",
+        "trigger": "delayed_scheduled_editorial_recovery",
+        "feed_count": 272,
+        "verified_at": "2026-12-09T18:02:49.924Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48368821130",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48368822190",
+        "artifact_id": 16316611171,
+        "artifact_sha256": "d854fce01b9c3f15f752e7b6d5a6f5b23cbe23f74dbac8f7c6f3d0d4dfe06b5f",
+        "proof_head": "4c87552be3ac819efa127120b824d9e9df59731e",
+        "proof_base": "1865a9966ee709c620b890144aa114ea4cd33536",
+        "verified_new_projects": [
+          "furui-riho-okaeri-cassette-boite-souvenir-2026",
+          "imitation-life-costume-place-regard-delilah-2026",
+          "naoto-koiwazurai-pov-place-partenaire-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "furui-riho-okaeri-cassette-boite-souvenir-2026",
+            "text": "Un accessoire relie le monde regardé au lieu où sa trace est conservée."
+          },
+          {
+            "project_id": "imitation-life-costume-place-regard-delilah-2026",
+            "text": "Le vêtement change de portée quand le groupe change la manière d’exposer le personnage."
+          },
+          {
+            "project_id": "naoto-koiwazurai-pov-place-partenaire-2026",
+            "text": "Le décor laisse une place au personnage absent du cadre, puis les gestes viennent l’occuper."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-09T18:02:53.547Z",
+        "automated_openings_are_not_editorial_reads": true,
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 160,
+        "source_failures": 22,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "brief_unapproved_candidates": 35,
+        "rss_unapproved_candidates": 57,
+        "qualified_new_projects": 3,
+        "accepted": [
+          {
+            "id": "furui-riho-okaeri-cassette-boite-souvenir-2026",
+            "url": "https://www.youtube.com/watch?v=J6Gjmq-ItKc",
+            "date": "2026-12-09T12:00:10Z",
+            "image": "https://i.ytimg.com/vi/J6Gjmq-ItKc/hqdefault.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=J6Gjmq-ItKc",
+            "image_credit": "© 2026 Furui Riho / LOA MUSIC / PONY CANYON — vignette officielle photographique de Okaeri, réalisé par Shun Takeda, production VIXI. Tous droits réservés; aucune licence ouverte attribuée.",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Seize planches de deux secondes toutes vues, quatre couvertures comparées; hqdefault photographique avec boule à neige retenue. Film du 9 distinct du single du 2. Source primaire label et crédits film recoupés; ne pas attribuer une parenté, décès ou autobiographie non documentée. BASE_ANALYSE_DA : Affron/Barnwell pour accessoire porteur d’un rapport entre lieux, Block pour maintien des repères. Aucun support de tournage, effet pratique de neige, raccord musical ou fonctionnement sonore de cassette déduit des images."
+          },
+          {
+            "id": "imitation-life-costume-place-regard-delilah-2026",
+            "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Adrienne-Warren-More-in-IMITATION-OF-LIFE-20261209",
+            "date": "2026-12-09T14:22:03Z",
+            "image": "https://cloudimages2.broadwayworld.com/upload13/2476287/22-imitation-of-life-nbt-the-shed-production-photos-2026-hr-final-credit-marc-j-franklin.jpg",
+            "image_source_url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Adrienne-Warren-More-in-IMITATION-OF-LIFE-20261209",
+            "image_credit": "Photographie © Marc J. Franklin — Scarlett London Diviney et Adrienne Warren dans Imitation of Life, National Black Theatre / The Shed; galerie BroadwayWorld du 9 décembre 2026. Tous droits réservés; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Sept photos originales vues en pleine définition et sept miniatures exclues; photographie 22 couvrante avec banc et deux figures retenue. La galerie du 9 est une nouvelle preuve visuelle de DA, pas une création inventée le 9. NBT primaire lu, Hudson Yards recoupe le récit mais date de début divergente; aucune ouverture précise affirmée. The Shed renvoie une file Queue-it, aucun contournement. Crédits de conception des costumes non attribués faute de source primaire intégralement accessible sur ce point. BASE_ANALYSE_DA : Landis/Street pour vêtement en situation et Howard pour relation entre figure, groupe et spectateur. Aucune chronologie, causalité psychologique, matière textile exacte ou appréciation musicale prétendue."
+          },
+          {
+            "id": "naoto-koiwazurai-pov-place-partenaire-2026",
+            "url": "https://www.youtube.com/watch?v=PvPmSXnUkbw",
+            "date": "2026-12-09T12:00:09Z",
+            "image": "https://i.ytimg.com/vi/PvPmSXnUkbw/hq1.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=PvPmSXnUkbw",
+            "image_credit": "© 2026 Naoto Inti Raymi / Universal Music Japan — photogramme miniature hq1 du film officiel Koiwazurai, réalisé par tatsuaki. Tous droits réservés; aucune licence ouverte attribuée.",
+            "score": 16,
+            "scores": {
+              "choice": 3,
+              "effect": 3,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Douze planches de deux secondes toutes vues, quatre couvertures comparées, hq1 photographique dans le tram retenue. Date primaire du 9 et identité NOZOMI/tatsuaki recoupées; film complet distinct des shorts du 3. BASE_ANALYSE_DA : Howard pour position du spectateur et Bordwell pour articulation espace devant la caméra/cadrage. Le point de vue courant ne suffit pas à lui seul : le choix documenté repose sur trois placements précis, mobilier et mains. Note mesurée 16; aucune prouesse de raccord temporel, plan-séquence, synchronisation ou caméra technique déduite des seules planches."
+          }
+        ],
+        "visual_review": "Furui Riho : seize planches L3 au pas de deux secondes toutes vues. Naoto : douze planches de deux secondes toutes vues. Quatre couvertures vidéo comparées pour chacun. Imitation of Life : sept photographies Marc J. Franklin toutes vues, miniatures en double et promotion d’un autre spectacle exclues. Aucune écoute ou captation intégrale prétendue.",
+        "theory": "BASE_ANALYSE_DA relue : Affron/Barnwell pour traces et lieux, Howard pour position du regard, Street/Landis pour costume en situation. Aucun ouvrage complet prétendu lu.",
+        "other_candidates": [
+          {
+            "project": "Defne / RINAL — Perevez",
+            "url": "https://vimeo.com/1252011011",
+            "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
+            "status": "older_film_new_making_dossier_visuals_pending",
+            "pending": "Piste du matin relue : film du 2, making du 8. Aucun photogramme examiné; pas de nouvelle sortie inventée. Il faudrait établir ce que le nouveau dossier révèle et vérifier les images."
+          },
+          {
+            "project": "Qujila Yolu No Machi — 元恋人の亡霊",
+            "url": "https://www.youtube.com/watch?v=F6UtenqIGG8",
+            "publisher": "https://popscene.jp/news/062484",
+            "status": "scheduled_future_video",
+            "pending": "Article du 9 lu : chanson du 9, film annoncé le 10 à 21 h JST. Aucune image vue; ne pas publier avant disponibilité réelle et analyse."
+          },
+          {
+            "project": "Tara MacLean — No Man’s Land",
+            "url": "https://www.youtube.com/watch?v=t8i6AqfZ4ZE",
+            "status": "outside_fresh_window",
+            "evidence": "Piste du matin reprise, FEMMUSIC du 8 relu intégralement, film primaire du 24 novembre à 04:00:09 UTC. Crédits Nathan Sizemore lus; treize planches téléchargées mais aucune vue. Pas de sortie nouvelle ni d’analyse à partir du compte rendu."
+          },
+          {
+            "project": "Lianne La Havas — At Last I Am Free",
+            "url": "https://www.youtube.com/watch?v=8PeDHhpfZVQ",
+            "status": "audio_only_and_older",
+            "evidence": "FEMMUSIC du 8 relu, vidéo primaire explicitement official audio du 4 décembre à 09:06:46 UTC. Aucun clip analysable établi et aucune planche vue; non retenu."
+          },
+          {
+            "project": "Yard Act — Live From Zucco",
+            "url": "https://www.youtube.com/watch?v=kJANzuAv9Tw",
+            "status": "same_project_older_and_no_substantial_new_da",
+            "evidence": "Promonews du 9 intégralement lu, film du 5 à 17:00:06 UTC, hors 72 h; même live Zucco déjà publié pour Tall Tales. Sept planches téléchargées mais aucune vue; pas de seconde fiche à partir d’un nouveau titre du même dispositif."
+          },
+          {
+            "project": "Max Swan — Paid To Lose (Double Take)",
+            "url": "https://www.youtube.com/watch?v=rw6uNfIeNk4",
+            "status": "same_project_older_and_no_substantial_new_da",
+            "evidence": "Promonews du 9 intégralement lu et description primaire, film du 20 novembre à 15:12:26 UTC. Paid To Lose déjà au registre; angle reflet décrit mais aucun photogramme vu, pas de republication."
+          },
+          {
+            "project": "Phia Ménard — matières et renoncements",
+            "url": "https://www.revue-as.fr/2026/12/09/phia-menard-matieres-et-renoncements/",
+            "status": "podcast_not_listened_no_new_project_evidence",
+            "evidence": "Présentation intégralement lue, matières plastique/carton/glace et écoconception. Podcast non écouté et aucune nouvelle production illustrée vérifiée; ne pas fabriquer un compte rendu de paroles non entendues."
+          },
+          {
+            "project": "PUN x NONT TANONT — HPNY",
+            "url": "https://www.youtube.com/watch?v=XhXaq50ZHFg",
+            "status": "requires_deeper_da_angle",
+            "evidence": "Film primaire du 9 à 11:00:07 UTC, 200 s; douze planches téléchargées, seulement 0 et 5 réellement vues. Toit-terrasse, groupe et duo clairs mais simple différence de costumes et cadrages insuffisante. Ne pas publier pour fabriquer une deuxième place de spectacle."
+          },
+          {
+            "project": "Imitation of Life — site The Shed",
+            "url": "https://theshed.org/program/475-imitation-of-life",
+            "status": "queue_not_accessed",
+            "evidence": "Réponse Queue-it, pas de contenu de production lu ni contournement. NBT primaire 200 et Hudson Yards 200 effectivement lus. Débuts divergents 24/21 novembre; la nouveauté retenue est la galerie du 9, non une nouvelle création à cette date."
+          }
+        ],
+        "historical_incomplete_slots_checked": [
+          {
+            "id": "2026-11-26-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-29-20h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-30-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-02-06h",
+            "stage": "awaiting_editorial_recovery",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-06h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-16h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-04-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-06h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-12h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-16h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-20h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-09-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          }
+        ],
+        "historical_recovery_limit": "Midi du 9 reste séparé : deux pistes reprises révèlent film ancien et audio seul, Perevez exige encore des visuels et un nouvel apport de DA. Les trois nouveautés sont attribuées uniquement à 16 h. Reprises plus anciennes relues : pas de doublons Kuwata/ILLIT/Pond/igloobay/Lear déjà publiés ailleurs, ni rajeunissement de KIIRAS/Skepta/Emiway ou invention d’angle ANOSORA."
+      },
+      "candidate_handoff": [
+        {
+          "project": "Defne / RINAL — Perevez",
+          "url": "https://vimeo.com/1252011011",
+          "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
+          "status": "older_film_new_making_dossier_visuals_pending",
+          "pending": "Piste du matin relue : film du 2, making du 8. Aucun photogramme examiné; pas de nouvelle sortie inventée. Il faudrait établir ce que le nouveau dossier révèle et vérifier les images."
+        },
+        {
+          "project": "Qujila Yolu No Machi — 元恋人の亡霊",
+          "url": "https://www.youtube.com/watch?v=F6UtenqIGG8",
+          "publisher": "https://popscene.jp/news/062484",
+          "status": "scheduled_future_video",
+          "pending": "Article du 9 lu : chanson du 9, film annoncé le 10 à 21 h JST. Aucune image vue; ne pas publier avant disponibilité réelle et analyse."
+        }
+      ],
+      "publication_verification": {
+        "pages": {
+          "run_id": 48368821130,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "4c87552be3ac819efa127120b824d9e9df59731e"
+        },
+        "chromium": {
+          "run_id": 48368822190,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "4c87552be3ac819efa127120b824d9e9df59731e"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-09T18:04:15.623Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48368822190,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "furui-riho-okaeri-cassette-boite-souvenir-2026",
+          "imitation-life-costume-place-regard-delilah-2026",
+          "naoto-koiwazurai-pov-place-partenaire-2026"
+        ],
+        "result": "Trois cartes et décryptages ouverts vus : boule à neige photographique officielle Okaeri, Delilah et Young Peola sur le banc de la production Imitation of Life, NOZOMI dans le tram du film de Naoto. Trois visuels authentiques chargés; trois intérêts DA distincts et surlignages lisibles; boutons Source et Décryptage présents. Aucun schéma ni substitut généré. Recadrages imparfaits : partie basse de la boule à neige coupée, haut des cheveux de Delilah tronqué; le visage, les costumes et le banc restent visibles. La vignette Naoto conserve des marges noires d’origine.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      },
+      "followup_resolution": {
+        "resolved_at": "2026-12-09T18:04:16.543Z",
+        "status": "public_verified_after_editorial_recovery",
+        "previous_issue": "editorial_execution_missing_rss_stale",
+        "publication_commit": "4c87552be3ac819efa127120b824d9e9df59731e",
+        "exact_verified_projects": [
+          "furui-riho-okaeri-cassette-boite-souvenir-2026",
+          "imitation-life-costume-place-regard-delilah-2026",
+          "naoto-koiwazurai-pov-place-partenaire-2026"
+        ],
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48368822190"
       }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-09-12h",
-    "checked_at": "2026-12-09T05:13:52.969Z",
+    "slot": "2026-12-09-20h",
+    "checked_at": "2026-12-09T18:02:53.547Z",
     "status": "candidates_handed_off",
     "candidate_handoff": [
       {
@@ -16029,25 +16375,19 @@
         "url": "https://vimeo.com/1252011011",
         "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
         "status": "older_film_new_making_dossier_visuals_pending",
-        "pending": "Promonews du 8 intégralement lu : tresses qui retiennent la danseuse, sous-sol et entrepôt, choix 16 mm 500T/50D, réalisation Nadzeya Mikhalchenkava. Vimeo oEmbed 200 : Dark Emu Productions, 151 s, upload 2026-12-02 07:19:43. Film ancien; aucun photogramme vu. Évaluer seulement comme nouvel apport documentaire, sans rajeunir la sortie."
+        "pending": "Piste du matin relue : film du 2, making du 8. Aucun photogramme examiné; pas de nouvelle sortie inventée. Il faudrait établir ce que le nouveau dossier révèle et vérifier les images."
       },
       {
-        "project": "Tara MacLean — No Man’s Land",
-        "url": "https://www.youtube.com/watch?v=t8i6AqfZ4ZE",
-        "publisher": "https://femmusic.com/2026/12/08/tara-maclean-no-mans-land/",
-        "status": "pending_primary_video_date_and_visuals",
-        "pending": "Article du 8 ouvert en entier, film repéré. Page vidéo primaire, date, visuels et angle DA restent à contrôler; pas de publication à partir du compte rendu."
-      },
-      {
-        "project": "Lianne La Havas — At Last I Am Free",
-        "publisher": "https://femmusic.com/2026/12/08/lianne-la-havas-at-last-i-am-free/",
-        "status": "pending_primary_project_and_visuals",
-        "pending": "Article du 8 ouvert; sortie musicale ne prouve pas un clip. Date primaire et œuvre visuelle restent à contrôler."
+        "project": "Qujila Yolu No Machi — 元恋人の亡霊",
+        "url": "https://www.youtube.com/watch?v=F6UtenqIGG8",
+        "publisher": "https://popscene.jp/news/062484",
+        "status": "scheduled_future_video",
+        "pending": "Article du 9 lu : chanson du 9, film annoncé le 10 à 21 h JST. Aucune image vue; ne pas publier avant disponibilité réelle et analyse."
       }
     ],
-    "notes": "Reprendre les dates primaires et les visuels; aucune vieille sortie rajeunie. Cherry Bomb, transmis le 8 au soir, est désormais publié une seule fois à 6 h."
+    "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-09T17:51:47.922Z",
+  "updated_at": "2026-12-09T18:04:16.543Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -16444,24 +16784,25 @@
       "last_followup_issue_resolved_at": "2026-12-08T08:27:59.825Z"
     },
     "2026-12-09": {
-      "checked_at": "2026-12-09T17:51:47.922Z",
+      "checked_at": "2026-12-09T18:04:15.623Z",
       "verified_slots": [
-        "2026-12-09-06h"
-      ],
-      "verified_new_projects": 5,
-      "incomplete_slots": [
-        "2026-12-09-12h",
+        "2026-12-09-06h",
         "2026-12-09-16h"
+      ],
+      "verified_new_projects": 8,
+      "incomplete_slots": [
+        "2026-12-09-12h"
       ],
       "upcoming_slots": [
         "2026-12-09-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-09-16h",
-      "notes": "Cinq nouveautés de 6 h restent vérifiées. Au contrôle retardé de 18 h 50 Paris, midi et 16 h n’ont ni commit éditorial ni nouvelle identité : repris séparément, hors décompte. Le déploiement de la collecte de 18 h 47 ne constitue pas une vague. RSS à rafraîchir lors de la reprise éditoriale; 20 h à venir.",
+      "resume_priority": "2026-12-09-12h",
+      "notes": "Huit nouvelles identités uniques vérifiées le 9 : cinq à 6 h et trois pour 16 h repris à 19 h 02 Paris. Midi reste incomplet; les pistes reprises révèlent film ancien et audio seul, Perevez exige encore des visuels et un nouvel apport de DA. 20 h reste à venir. Aucune validation de ponctualité parfaite ou journée complète.",
       "last_followup_slot": "2026-12-09-16h",
-      "last_followup_status": "editorial_execution_missing_rss_stale"
+      "last_followup_status": "resolved_by_editorial_recovery",
+      "last_followup_issue_resolved_at": "2026-12-09T18:04:16.543Z"
     }
   },
   "public_render_format_recovery": {
@@ -16745,12 +17086,14 @@
   "followup_recovery": {
     "checked_at": "2026-12-09T17:51:47.922Z",
     "slot": "2026-12-09-16h",
-    "priority": "2026-12-09-16h",
+    "priority": "2026-12-09-12h",
     "other_incomplete_slots": [
       "2026-12-09-12h"
     ],
-    "next_action": "refresh_missing_rss_then_resume_same_editorial_slot",
+    "next_action": "keep_noon_recovery_separate_and_prepare_20h_editorial",
     "publications_during_alert": 0,
-    "notification_required": false
+    "notification_required": false,
+    "status": "16h_resolved_noon_still_incomplete",
+    "resolved_at": "2026-12-09T18:04:16.543Z"
   }
 }
