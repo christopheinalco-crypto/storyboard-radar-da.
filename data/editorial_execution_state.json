@@ -3270,6 +3270,52 @@
             "text": "Le décor laisse une place au personnage absent du cadre, puis les gestes viennent l’occuper."
           }
         ]
+      },
+      {
+        "id": "2026-12-09-20h",
+        "slot": "2026-12-09-20h",
+        "status": "public_verified",
+        "projects": [
+          "johanna-warren-current-eau-matiere-foret-2026",
+          "bausa-tournado-trois-pods-geometrie-salle-2026",
+          "iruvar-terre-brique-espace-couple-2026",
+          "christmas-carol-gulfshore-lumiere-profondeur-2026"
+        ],
+        "count": 4,
+        "publication_commit": "0f1b9a721d24434653e6a935ad6505fc19f1cf04",
+        "trigger": "scheduled_editorial",
+        "feed_count": 276,
+        "verified_at": "2026-12-09T19:18:53.311Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48384149713",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48384151584",
+        "artifact_id": 16326246373,
+        "artifact_sha256": "641b9530302d23aa2fe2f4e3fb745537c4aa4b01be26c480f16d7550b6fe28d4",
+        "proof_head": "0f1b9a721d24434653e6a935ad6505fc19f1cf04",
+        "proof_base": "7917645a7f4bbaced69526b91c01bad4af79b61b",
+        "verified_new_projects": [
+          "johanna-warren-current-eau-matiere-foret-2026",
+          "bausa-tournado-trois-pods-geometrie-salle-2026",
+          "iruvar-terre-brique-espace-couple-2026",
+          "christmas-carol-gulfshore-lumiere-profondeur-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "johanna-warren-current-eau-matiere-foret-2026",
+            "text": "Une matière commune permet au monde de changer d’échelle sans perdre son identité."
+          },
+          {
+            "project_id": "bausa-tournado-trois-pods-geometrie-salle-2026",
+            "text": "Une implantation stable peut porter plusieurs échelles de lumière sans perdre sa forme d’ensemble."
+          },
+          {
+            "project_id": "iruvar-terre-brique-espace-couple-2026",
+            "text": "Un même lieu raconte des relations différentes selon les passages qu’il ouvre ou les séparations qu’il impose."
+          },
+          {
+            "project_id": "christmas-carol-gulfshore-lumiere-profondeur-2026",
+            "text": "Éclairer les couches d’un décor comme des surfaces distinctes lui donne plusieurs distances de lecture."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -16363,6 +16409,338 @@
         ],
         "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48368822190"
       }
+    },
+    "2026-12-09-20h": {
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-09T19:20:21.591Z",
+      "published_count": 4,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-09T19:03:38.389Z",
+        "slot_paris": "2026-12-09 20:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-09T19:16:43.543Z",
+        "publication_before_slot": false,
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "note": "Déclenchement à 20 h 03 Paris; créneau courant 20 h, séparé du rattrapage de midi."
+      },
+      "collection": {
+        "wave_id": "local-20261209T190423Z",
+        "coverage_checked_at": "2026-12-09T19:04:24.031535+00:00",
+        "inspection_updated_at": "2026-12-09T19:04:45.419887+00:00",
+        "brief_prepared_at": "2026-12-09T19:04:52.733410+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "image_candidates": 102,
+        "brief_unapproved": 35,
+        "source_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "source_collection_commit": "2e267d53d365e12b54cc6c47a0579db418ec430f",
+        "rss_execution": "github_existing_fresh_report",
+        "rss_collection_commit": "7917645a7f4bbaced69526b91c01bad4af79b61b",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources"
+        ],
+        "note": "Seuls couverture/inspection/brief périmés repris localement. RSS distant déjà frais conservé. Pas de second déclenchement et aucun accès aux identifiants. Ouvertures automatiques distinctes des lectures éditoriales et des images examinées.",
+        "rss_collected_at": "2026-12-09T18:25:31.252025+00:00",
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_report": "data/collection_report.json"
+      },
+      "publication": {
+        "id": "2026-12-09-20h",
+        "slot": "2026-12-09-20h",
+        "status": "public_verified",
+        "projects": [
+          "johanna-warren-current-eau-matiere-foret-2026",
+          "bausa-tournado-trois-pods-geometrie-salle-2026",
+          "iruvar-terre-brique-espace-couple-2026",
+          "christmas-carol-gulfshore-lumiere-profondeur-2026"
+        ],
+        "count": 4,
+        "publication_commit": "0f1b9a721d24434653e6a935ad6505fc19f1cf04",
+        "trigger": "scheduled_editorial",
+        "feed_count": 276,
+        "verified_at": "2026-12-09T19:18:53.311Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48384149713",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48384151584",
+        "artifact_id": 16326246373,
+        "artifact_sha256": "641b9530302d23aa2fe2f4e3fb745537c4aa4b01be26c480f16d7550b6fe28d4",
+        "proof_head": "0f1b9a721d24434653e6a935ad6505fc19f1cf04",
+        "proof_base": "7917645a7f4bbaced69526b91c01bad4af79b61b",
+        "verified_new_projects": [
+          "johanna-warren-current-eau-matiere-foret-2026",
+          "bausa-tournado-trois-pods-geometrie-salle-2026",
+          "iruvar-terre-brique-espace-couple-2026",
+          "christmas-carol-gulfshore-lumiere-profondeur-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "johanna-warren-current-eau-matiere-foret-2026",
+            "text": "Une matière commune permet au monde de changer d’échelle sans perdre son identité."
+          },
+          {
+            "project_id": "bausa-tournado-trois-pods-geometrie-salle-2026",
+            "text": "Une implantation stable peut porter plusieurs échelles de lumière sans perdre sa forme d’ensemble."
+          },
+          {
+            "project_id": "iruvar-terre-brique-espace-couple-2026",
+            "text": "Un même lieu raconte des relations différentes selon les passages qu’il ouvre ou les séparations qu’il impose."
+          },
+          {
+            "project_id": "christmas-carol-gulfshore-lumiere-profondeur-2026",
+            "text": "Éclairer les couches d’un décor comme des surfaces distinctes lui donne plusieurs distances de lecture."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-09T19:19:02.092Z",
+        "selection": "Quatre fiches C/S/C/S : deux clips du 8 et deux nouveaux dossiers de conception des 7 et 8 sur productions plus anciennes. Aucun recyclage présenté comme une sortie du jour.",
+        "visuals": "Iruvar : quinze planches de deux secondes toutes vues et quatre couvertures comparées. The Current : sept planches toutes vues et quatre couvertures comparées. Bausa : cinq photos uniques vues entre galerie GLP et LSi; photo 5 avec artiste habillé choisie. Christmas Carol : trois photos officielles vues, photo de troupe primaire retenue. Quatre URLs de couverture HTTP 200 JPEG; pas de licence ouverte inventée. Aucune écoute ou captation continue intégrale prétendue.",
+        "theory": "BASE_ANALYSE_DA et barème relus. Barnwell/Affron pour matière et contraintes spatiales, Block pour maintien de repères et contraste, Howard pour architecture et place du public, Palmer pour profondeur et conduite du regard. Extraits et base existante utilisés; aucun ouvrage complet supplémentaire prétendu lu.",
+        "other_candidates": [
+          {
+            "project": "RAGER — Somehow It’ll Be Alright",
+            "url": "https://www.youtube.com/watch?v=A5TrfPEOYrU",
+            "status": "requires_deeper_da_angle",
+            "evidence": "Film officiel du 8 à 18:00:01 UTC, 295 s; dix-sept planches téléchargées, seulement 0,5,10,15 vues. Portraits, lit rose et rideau plissé ne démontrent pas encore un angle dépassant palette et mise en beauté. Non retenu pour fabriquer une cinquième fiche."
+          },
+          {
+            "project": "Kara — Doll Snuff Bait",
+            "url": "https://www.youtube.com/watch?v=7i3dnnH0Btk",
+            "status": "audio_only_and_older",
+            "evidence": "Page Topic du 3 décembre, audio et non clip; douze planches téléchargées mais aucune examinée. Piste FEMMUSIC plus récente ne rajeunit pas le film."
+          },
+          {
+            "project": "Odie Leigh — Corner Store",
+            "url": "https://www.youtube.com/watch?v=xWcwRAlW32w",
+            "status": "older_release_primary_visuals_unreviewed",
+            "evidence": "Article FEMMUSIC du 7 intégralement lu, annonce de sortie le vendredi 4. Aucune observation visuelle ni nouveauté DA établie."
+          },
+          {
+            "project": "Knifeplay — Joy",
+            "url": "https://www.youtube.com/watch?v=rsHXkEAqH7M",
+            "status": "primary_date_and_visuals_pending",
+            "evidence": "Article FEMMUSIC du 7 seulement partiellement lu; date primaire et images non vérifiées. Aucune analyse publiée."
+          },
+          {
+            "project": "Downstater — See You In The Darkness",
+            "status": "primary_date_and_visuals_pending",
+            "evidence": "Article du 8 ouvert mais pas de date primaire ni de photogrammes contrôlés."
+          },
+          {
+            "project": "Dynazty — Red Herring",
+            "url": "https://www.youtube.com/watch?v=sx0eRi7HyUY",
+            "status": "primary_date_and_visuals_pending",
+            "evidence": "Article du 8 lu, date du film et visuels non vérifiés; non retenu."
+          },
+          {
+            "project": "Billy Elliot — tournée britannique",
+            "url": "https://www.etcconnect.com/About/News/Billy-Elliot-The-Musical-chooses-ETC-s-new-Source-Four-Anthem.aspx",
+            "status": "requires_stronger_visual_da_evidence",
+            "evidence": "Témoignage primaire ETC du 8 et reprise LSi du 9 lus, mais pas de preuve photographique comparée permettant de dépasser l’article matériel. Ne pas déduire une amélioration des carnations d’images non vues."
+          },
+          {
+            "project": "Xue Zhiqian — King of Beasts à Wuxi",
+            "url": "https://www.fineart-light.com/project/detail/4667",
+            "status": "identity_and_full_da_review_pending",
+            "evidence": "Annonce fournisseur récente mais spectacle de novembre; identité de tournée déjà présente dans les archives, dédoublonnage sémantique et nouvelle information DA non établis. Non publié."
+          }
+        ],
+        "historical_recovery_limit": "Midi du 9 reste incomplet; ses pistes relues à 16 h sont conservées et ne sont pas couvertes par les quatre nouveautés attribuées à 20 h. Perevez attend encore un examen du film et Qujila une sortie annoncée pour le 10. Anciennes vagues et validation historique non requalifiées.",
+        "prepush_gate": {
+          "first_validation": "rejected_before_push",
+          "reason": "Deux notes evidence égales à 4 dépassaient le maximum 3 du contrôle existant.",
+          "resolution": "Notes abaissées à 3, total spectacles 16. Commit local non publié amendé; validate-radar et validate-publication origin/main HEAD puis garde-fou pre-push réussis. Aucun changement de règle ni de seuil."
+        },
+        "historical_incomplete_slots_checked": [
+          {
+            "id": "2026-11-18-06h",
+            "stage": "editorial_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-18-12h",
+            "stage": "editorial_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-18-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-19-12h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-19-16h",
+            "stage": "collection_refresh_required",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-21-12h",
+            "stage": "editorial_review_pending",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-22-12h",
+            "stage": "editorial_recovery_required",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-23-12h",
+            "stage": "editorial_review_pending",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-24-20h",
+            "stage": "source_collection_dispatch_failed",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-25-20h",
+            "stage": "editorial_review_pending",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-26-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-29-20h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-30-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-02-06h",
+            "stage": "awaiting_editorial_recovery",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-06h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-16h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-04-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-06h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-12h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-16h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-20h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-09-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          }
+        ]
+      },
+      "candidate_handoff": [
+        {
+          "project": "Defne / RINAL — Perevez",
+          "url": "https://vimeo.com/1252011011",
+          "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
+          "status": "older_film_new_making_dossier_visuals_pending",
+          "pending": "Piste du matin relue : film du 2, making du 8. Aucun photogramme examiné; pas de nouvelle sortie inventée. Il faudrait établir ce que le nouveau dossier révèle et vérifier les images."
+        },
+        {
+          "project": "Qujila Yolu No Machi — 元恋人の亡霊",
+          "url": "https://www.youtube.com/watch?v=F6UtenqIGG8",
+          "publisher": "https://popscene.jp/news/062484",
+          "status": "scheduled_future_video",
+          "pending": "Article du 9 lu : chanson du 9, film annoncé le 10 à 21 h JST. Aucune image vue; ne pas publier avant disponibilité réelle et analyse."
+        }
+      ],
+      "resume_plan": {
+        "slot": "2026-12-09-20h",
+        "first_step": "completed",
+        "completed_at": "2026-12-09T19:18:53.311Z"
+      },
+      "notes": "Quatre nouvelles fiches C/S/C/S publiées pour 20 h après rafraîchissement local des seuls rapports source périmés. Pages et Chromium au SHA éditorial exact réussis, contrôle à 20 h 18 Paris. verification.json relu directement dans le ZIP; empreinte comparée à GitHub, quatre cartes ouvertes et flux vus. Aucune attribution à midi, aucune nouvelle validation historique revendiquée.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 48384149713,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "0f1b9a721d24434653e6a935ad6505fc19f1cf04"
+        },
+        "chromium": {
+          "run_id": 48384151584,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "0f1b9a721d24434653e6a935ad6505fc19f1cf04"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-09T19:20:21.591Z",
+        "screenshots_viewed": 4,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48384151584,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "johanna-warren-current-eau-matiere-foret-2026",
+          "bausa-tournado-trois-pods-geometrie-salle-2026",
+          "iruvar-terre-brique-espace-couple-2026",
+          "christmas-carol-gulfshore-lumiere-profondeur-2026"
+        ],
+        "result": "Quatre cartes et décryptages ouverts examinés : grenouille du véritable décor animé de The Current, Bausa habillé devant trois pods et écran, affiche photographique officielle Iruvar, troupe et ville scénique du Gulfshore Playhouse. Quatre images chargées et intérêts DA distincts issus des analyses, surlignages lisibles, boutons Source et Décryptage présents. Aucun schéma ni substitut généré. Recadrages limités : yeux de la grenouille coupés en haut, mais visage et eau irisée reconnaissables; toits de Christmas Carol légèrement coupés au bord supérieur mais troupe, fenêtres et plans du décor visibles; vignettes officielles basse définition agrandies. Bandeau fixe recouvrant une partie des captures longues, limitation conservée honnêtement.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
@@ -16387,7 +16765,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-09T18:04:16.543Z",
+  "updated_at": "2026-12-09T19:20:50.936Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -16784,22 +17162,21 @@
       "last_followup_issue_resolved_at": "2026-12-08T08:27:59.825Z"
     },
     "2026-12-09": {
-      "checked_at": "2026-12-09T18:04:15.623Z",
+      "checked_at": "2026-12-09T19:20:21.591Z",
       "verified_slots": [
         "2026-12-09-06h",
-        "2026-12-09-16h"
+        "2026-12-09-16h",
+        "2026-12-09-20h"
       ],
-      "verified_new_projects": 8,
+      "verified_new_projects": 12,
       "incomplete_slots": [
         "2026-12-09-12h"
       ],
-      "upcoming_slots": [
-        "2026-12-09-20h"
-      ],
+      "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": "2026-12-09-12h",
-      "notes": "Huit nouvelles identités uniques vérifiées le 9 : cinq à 6 h et trois pour 16 h repris à 19 h 02 Paris. Midi reste incomplet; les pistes reprises révèlent film ancien et audio seul, Perevez exige encore des visuels et un nouvel apport de DA. 20 h reste à venir. Aucune validation de ponctualité parfaite ou journée complète.",
+      "notes": "Trois créneaux vérifiés le 9 : 6 h (5), 16 h repris à 18 h 52 (3), 20 h déclenché à 20 h 03 (4), soit douze nouvelles identités uniques. Midi reste incomplet; aucune attribution rétroactive ni affirmation de ponctualité des quatre horaires. Validation historique de trois vagues déjà complète conservée.",
       "last_followup_slot": "2026-12-09-16h",
       "last_followup_status": "resolved_by_editorial_recovery",
       "last_followup_issue_resolved_at": "2026-12-09T18:04:16.543Z"
@@ -17084,16 +17461,19 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-09T17:51:47.922Z",
-    "slot": "2026-12-09-16h",
+    "checked_at": "2026-12-09T19:20:50.936Z",
+    "slot": "2026-12-09-20h",
     "priority": "2026-12-09-12h",
     "other_incomplete_slots": [
       "2026-12-09-12h"
     ],
-    "next_action": "keep_noon_recovery_separate_and_prepare_20h_editorial",
+    "next_action": "resume_noon_candidates_separately_and_continue_next_regular_6h_wave",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "16h_resolved_noon_still_incomplete",
-    "resolved_at": "2026-12-09T18:04:16.543Z"
+    "resolved_at": "2026-12-09T18:04:16.543Z",
+    "last_verified_publication_commit": "0f1b9a721d24434653e6a935ad6505fc19f1cf04",
+    "last_verified_publication_count": 4,
+    "note": "20 h terminé avec preuve exacte. Midi reste distinct et incomplet; aucune intervention utilisateur nécessaire. La validation initiale déjà complète reste inchangée."
   }
 }
