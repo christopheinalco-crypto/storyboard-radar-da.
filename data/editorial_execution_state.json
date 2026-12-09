@@ -15880,6 +15880,143 @@
         "publishes_new_cards": false,
         "resume_required": false
       }
+    },
+    "2026-12-09-12h": {
+      "status": "incomplete",
+      "stage": "editorial_pass_missing",
+      "checked_at": "2026-12-09T17:51:47.922Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "collection": {
+        "wave_id": "github-48365855372",
+        "coverage_checked_at": "2026-12-09T17:47:13.356608+00:00",
+        "inspection_updated_at": "2026-12-09T17:47:31.548447+00:00",
+        "brief_prepared_at": "2026-12-09T17:47:46.250202+00:00",
+        "rss_collected_at": "2026-12-09T05:04:39.785908+00:00",
+        "sources_attempted": 182,
+        "sources_opened": 160,
+        "source_failures": 22,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "coverage_fresh": true,
+        "inspection_fresh": true,
+        "brief_fresh": true,
+        "rss_fresh": false,
+        "coherent": true,
+        "fresh": false,
+        "latest_source_collector_run": 48365855372,
+        "latest_source_collector_conclusion": "success",
+        "active_collectors": [],
+        "workflow_dispatches": 0,
+        "credential_access": false
+      },
+      "resume_plan": {
+        "slot": "2026-12-09-12h",
+        "first_step": "refresh_missing_rss_then_resume_editorial_selection",
+        "collector": "radar-collect.yml",
+        "no_duplicate_collector_dispatch": true,
+        "publish_only_in_editorial_pass": true,
+        "reuse_candidate_handoff_from": "2026-12-09-12h",
+        "notification_required": false
+      },
+      "notes": "Aucun commit éditorial ni identité du registre pour ce créneau au contrôle retardé. Ce constat ne signifie pas zéro sujet pertinent : la passe éditoriale n’est pas consignée. Le déploiement technique de 18 h 47 Paris ne modifie aucun des trois JSON éditoriaux; il ne compte pas comme nouvelle vague. RSS du matin périmé, couverture/inspection/brief frais. Cette alerte ne publie et ne déclenche aucune fiche."
+    },
+    "2026-12-09-16h": {
+      "status": "incomplete",
+      "stage": "editorial_pass_missing",
+      "checked_at": "2026-12-09T17:51:47.922Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "collection": {
+        "wave_id": "github-48365855372",
+        "coverage_checked_at": "2026-12-09T17:47:13.356608+00:00",
+        "inspection_updated_at": "2026-12-09T17:47:31.548447+00:00",
+        "brief_prepared_at": "2026-12-09T17:47:46.250202+00:00",
+        "rss_collected_at": "2026-12-09T05:04:39.785908+00:00",
+        "sources_attempted": 182,
+        "sources_opened": 160,
+        "source_failures": 22,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "coverage_fresh": true,
+        "inspection_fresh": true,
+        "brief_fresh": true,
+        "rss_fresh": false,
+        "coherent": true,
+        "fresh": false,
+        "latest_source_collector_run": 48365855372,
+        "latest_source_collector_conclusion": "success",
+        "active_collectors": [],
+        "workflow_dispatches": 0,
+        "credential_access": false
+      },
+      "resume_plan": {
+        "slot": "2026-12-09-16h",
+        "first_step": "refresh_missing_rss_then_resume_editorial_selection",
+        "collector": "radar-collect.yml",
+        "no_duplicate_collector_dispatch": true,
+        "publish_only_in_editorial_pass": true,
+        "reuse_candidate_handoff_from": "2026-12-09-12h",
+        "notification_required": false
+      },
+      "notes": "Aucun commit éditorial ni identité du registre pour ce créneau au contrôle retardé. Ce constat ne signifie pas zéro sujet pertinent : la passe éditoriale n’est pas consignée. Le déploiement technique de 18 h 47 Paris ne modifie aucun des trois JSON éditoriaux; il ne compte pas comme nouvelle vague. RSS du matin périmé, couverture/inspection/brief frais. Cette alerte ne publie et ne déclenche aucune fiche.",
+      "latest_followup": {
+        "checked_at": "2026-12-09T17:51:47.922Z",
+        "slot": "2026-12-09-16h",
+        "status": "editorial_execution_missing_rss_stale",
+        "trigger_at": "2026-12-09T17:49:37.047Z",
+        "delayed_followup": true,
+        "published_count_for_slot": 0,
+        "new_projects_for_slot": [],
+        "slot_has_editorial_commit": false,
+        "collection": {
+          "wave_id": "github-48365855372",
+          "coverage_checked_at": "2026-12-09T17:47:13.356608+00:00",
+          "inspection_updated_at": "2026-12-09T17:47:31.548447+00:00",
+          "brief_prepared_at": "2026-12-09T17:47:46.250202+00:00",
+          "rss_collected_at": "2026-12-09T05:04:39.785908+00:00",
+          "sources_attempted": 182,
+          "sources_opened": 160,
+          "source_failures": 22,
+          "inspections_attempted": 160,
+          "inspections_opened": 158,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "coverage_fresh": true,
+          "inspection_fresh": true,
+          "brief_fresh": true,
+          "rss_fresh": false,
+          "coherent": true,
+          "fresh": false,
+          "latest_source_collector_run": 48365855372,
+          "latest_source_collector_conclusion": "success",
+          "active_collectors": [],
+          "workflow_dispatches": 0,
+          "credential_access": false
+        },
+        "last_verified_publication_slot": "2026-12-09-06h",
+        "last_verified_publication_commit": "e1d7748345f92e50609e0f8343fbf358b930e5c3",
+        "last_verified_publication_count": 5,
+        "last_publication_exact_artifact_rechecked": true,
+        "last_publication_artifact_digest_matches_github": true,
+        "public_three_json_equal_last_verified_commit": true,
+        "technical_pages_run": 48366007261,
+        "technical_pages_head": "767d81b91c0fdbbaf770bea39c74d3eae4634396",
+        "technical_deployment_has_new_editorial_files": false,
+        "generic_render_not_counted": true,
+        "resume_required": true,
+        "publishes_new_cards": false,
+        "user_action_required": false
+      }
     }
   },
   "next_wave_preparation": {
@@ -15910,7 +16047,7 @@
     ],
     "notes": "Reprendre les dates primaires et les visuels; aucune vieille sortie rajeunie. Cherry Bomb, transmis le 8 au soir, est désormais publié une seule fois à 6 h."
   },
-  "updated_at": "2026-12-09T05:31:03.002Z",
+  "updated_at": "2026-12-09T17:51:47.922Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -16307,23 +16444,24 @@
       "last_followup_issue_resolved_at": "2026-12-08T08:27:59.825Z"
     },
     "2026-12-09": {
-      "checked_at": "2026-12-09T05:31:03.002Z",
+      "checked_at": "2026-12-09T17:51:47.922Z",
       "verified_slots": [
         "2026-12-09-06h"
       ],
       "verified_new_projects": 5,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+      "incomplete_slots": [
         "2026-12-09-12h",
-        "2026-12-09-16h",
+        "2026-12-09-16h"
+      ],
+      "upcoming_slots": [
         "2026-12-09-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": null,
-      "notes": "Une vague de cinq nouveautés uniques vérifiée le 9 à 6 h 14 Paris, trois clips et deux spectacles en alternance. Midi, 16 h et 20 h restent à venir; aucune validation de journée complète ou ponctualité parfaite. Douze créneaux historiques incomplets restent séparés de cette publication.",
-      "last_followup_slot": "2026-12-09-06h",
-      "last_followup_status": "verified_publications_healthy"
+      "resume_priority": "2026-12-09-16h",
+      "notes": "Cinq nouveautés de 6 h restent vérifiées. Au contrôle retardé de 18 h 50 Paris, midi et 16 h n’ont ni commit éditorial ni nouvelle identité : repris séparément, hors décompte. Le déploiement de la collecte de 18 h 47 ne constitue pas une vague. RSS à rafraîchir lors de la reprise éditoriale; 20 h à venir.",
+      "last_followup_slot": "2026-12-09-16h",
+      "last_followup_status": "editorial_execution_missing_rss_stale"
     }
   },
   "public_render_format_recovery": {
@@ -16603,5 +16741,16 @@
       "Utiliser plusieurs points de vue utiles à l’analyse quand disponibles",
       "Les références anciennes restent identifiées comme telles et ne sont jamais rajeunies pour le décompte des vagues récentes"
     ]
+  },
+  "followup_recovery": {
+    "checked_at": "2026-12-09T17:51:47.922Z",
+    "slot": "2026-12-09-16h",
+    "priority": "2026-12-09-16h",
+    "other_incomplete_slots": [
+      "2026-12-09-12h"
+    ],
+    "next_action": "refresh_missing_rss_then_resume_same_editorial_slot",
+    "publications_during_alert": 0,
+    "notification_required": false
   }
 }
