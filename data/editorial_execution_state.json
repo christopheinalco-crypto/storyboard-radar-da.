@@ -3178,6 +3178,58 @@
             "text": "Les moyens de fabriquer l’image deviennent une partie de l’image elle-même."
           }
         ]
+      },
+      {
+        "id": "2026-12-09-06h",
+        "slot": "2026-12-09-06h",
+        "status": "public_verified",
+        "projects": [
+          "maples-pet-dinosaur-ice-cream-truck-commerce-resistance-2026",
+          "andra-vestire-wembley-image-paysage-visage-2026",
+          "isla-rose-strip-out-demon-distance-costume-2026",
+          "little-mermaid-tuts-houston-costume-geste-animal-2026",
+          "cherry-bomb-oxymoronic-ring-miroir-costume-2026"
+        ],
+        "count": 5,
+        "publication_commit": "e1d7748345f92e50609e0f8343fbf358b930e5c3",
+        "trigger": "scheduled_editorial",
+        "feed_count": 269,
+        "verified_at": "2026-12-09T05:14:01.403Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48234279869",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48234281605",
+        "artifact_id": 16251820843,
+        "artifact_sha256": "143da82f366e4573b1a5ba516383b8be75347d91282097f3fc332bf520c55158",
+        "proof_head": "e1d7748345f92e50609e0f8343fbf358b930e5c3",
+        "proof_base": "3cec02a01486c27a0a8177b21a684747e8428dde",
+        "verified_new_projects": [
+          "maples-pet-dinosaur-ice-cream-truck-commerce-resistance-2026",
+          "andra-vestire-wembley-image-paysage-visage-2026",
+          "isla-rose-strip-out-demon-distance-costume-2026",
+          "little-mermaid-tuts-houston-costume-geste-animal-2026",
+          "cherry-bomb-oxymoronic-ring-miroir-costume-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "maples-pet-dinosaur-ice-cream-truck-commerce-resistance-2026",
+            "text": "Le décor gagne une action nouvelle sans abandonner son identité de départ."
+          },
+          {
+            "project_id": "andra-vestire-wembley-image-paysage-visage-2026",
+            "text": "Le gros plan ajoute une proximité sans remplacer la vue du plateau."
+          },
+          {
+            "project_id": "isla-rose-strip-out-demon-distance-costume-2026",
+            "text": "Le conflit change parce que les corps se rapprochent et doivent occuper le même espace."
+          },
+          {
+            "project_id": "little-mermaid-tuts-houston-costume-geste-animal-2026",
+            "text": "Le costume fait reconnaître la créature à l’endroit où l’interprète peut lui donner un geste."
+          },
+          {
+            "project_id": "cherry-bomb-oxymoronic-ring-miroir-costume-2026",
+            "text": "Le miroir donne un vis-à-vis au conflit sans lui inventer un autre corps."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -15430,11 +15482,379 @@
         "publishes_new_cards": false,
         "resume_required": false
       }
+    },
+    "2026-12-09-06h": {
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-09T05:15:37.067Z",
+      "published_count": 5,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-09T05:03:33.088Z",
+        "slot_paris": "2026-12-09 06:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-09T05:12:30.121Z",
+        "publication_before_slot": false,
+        "early_preparation": false,
+        "delayed_trigger": false
+      },
+      "collection": {
+        "wave_id": "local-20261209T050416Z",
+        "coverage_checked_at": "2026-12-09T05:04:16.366468+00:00",
+        "inspection_updated_at": "2026-12-09T05:04:32.296865+00:00",
+        "brief_prepared_at": "2026-12-09T05:04:39.655456+00:00",
+        "rss_collected_at": "2026-12-09T05:04:39.785908+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 161,
+        "source_failures": 21,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "3cec02a01486c27a0a8177b21a684747e8428dde",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale": true,
+        "note": "Rapports de la veille au soir périmés et aucun collecteur actif au début; repli local public autorisé, 182 sources tentées et 161 ouvertes, 42 flux sur 43. Pas d’accès aux identifiants ni de répétition du refus antérieur."
+      },
+      "publication": {
+        "id": "2026-12-09-06h",
+        "slot": "2026-12-09-06h",
+        "status": "public_verified",
+        "projects": [
+          "maples-pet-dinosaur-ice-cream-truck-commerce-resistance-2026",
+          "andra-vestire-wembley-image-paysage-visage-2026",
+          "isla-rose-strip-out-demon-distance-costume-2026",
+          "little-mermaid-tuts-houston-costume-geste-animal-2026",
+          "cherry-bomb-oxymoronic-ring-miroir-costume-2026"
+        ],
+        "count": 5,
+        "publication_commit": "e1d7748345f92e50609e0f8343fbf358b930e5c3",
+        "trigger": "scheduled_editorial",
+        "feed_count": 269,
+        "verified_at": "2026-12-09T05:14:01.403Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48234279869",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48234281605",
+        "artifact_id": 16251820843,
+        "artifact_sha256": "143da82f366e4573b1a5ba516383b8be75347d91282097f3fc332bf520c55158",
+        "proof_head": "e1d7748345f92e50609e0f8343fbf358b930e5c3",
+        "proof_base": "3cec02a01486c27a0a8177b21a684747e8428dde",
+        "verified_new_projects": [
+          "maples-pet-dinosaur-ice-cream-truck-commerce-resistance-2026",
+          "andra-vestire-wembley-image-paysage-visage-2026",
+          "isla-rose-strip-out-demon-distance-costume-2026",
+          "little-mermaid-tuts-houston-costume-geste-animal-2026",
+          "cherry-bomb-oxymoronic-ring-miroir-costume-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "maples-pet-dinosaur-ice-cream-truck-commerce-resistance-2026",
+            "text": "Le décor gagne une action nouvelle sans abandonner son identité de départ."
+          },
+          {
+            "project_id": "andra-vestire-wembley-image-paysage-visage-2026",
+            "text": "Le gros plan ajoute une proximité sans remplacer la vue du plateau."
+          },
+          {
+            "project_id": "isla-rose-strip-out-demon-distance-costume-2026",
+            "text": "Le conflit change parce que les corps se rapprochent et doivent occuper le même espace."
+          },
+          {
+            "project_id": "little-mermaid-tuts-houston-costume-geste-animal-2026",
+            "text": "Le costume fait reconnaître la créature à l’endroit où l’interprète peut lui donner un geste."
+          },
+          {
+            "project_id": "cherry-bomb-oxymoronic-ring-miroir-costume-2026",
+            "text": "Le miroir donne un vis-à-vis au conflit sans lui inventer un autre corps."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-09T05:13:52.969Z",
+        "automated_openings_are_not_editorial_reads": true,
+        "catalogue_attempted": 182,
+        "automated_sources_opened": 161,
+        "source_failures": 21,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "brief_unapproved_candidates": 34,
+        "rss_unapproved_candidates": 56,
+        "qualified_new_projects": 5,
+        "accepted": [
+          {
+            "id": "maples-pet-dinosaur-ice-cream-truck-commerce-resistance-2026",
+            "url": "https://www.youtube.com/watch?v=E3u6_kTDNkk",
+            "date": "2026-12-08T09:00:08Z",
+            "image": "https://i.ytimg.com/vi/E3u6_kTDNkk/hq1.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=E3u6_kTDNkk",
+            "image_credit": "© 2026 Maple’s Pet Dinosaur — photogramme miniature hq1 du film officiel Ice Cream Truck publié sur la chaîne de l’artiste. Tous droits réservés; aucune licence ouverte attribuée.",
+            "score": 18,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Quinze planches de deux secondes toutes vues et quatre couvertures comparées. hqdefault est un montage promotionnel : hq1 photographique, tenue couvrante et panneau visibles, retenu. BASE_ANALYSE_DA : Affron/Barnwell pour changement de fonction du décor et Block pour stabilité des repères. Aucun mode de fabrication de l’effet, violence réelle, intention d’équipe ou synchronisation musicale inventés. Le dialogue est visible sous-titré, aucune parole musicale reproduite."
+          },
+          {
+            "id": "andra-vestire-wembley-image-paysage-visage-2026",
+            "url": "https://www.kudosav.com/portfolio/fashion-music/andra-vestire-ovo-arena-wembley",
+            "date": "2026-12-06T19:00:00Z",
+            "image": "https://www.kudosav.com/brand/portfolio/andra-vestire-wembley/andra-vestire-wembley-live-performance-portrait-screens.jpg",
+            "image_source_url": "https://www.kudosav.com/portfolio/fashion-music/andra-vestire-ovo-arena-wembley",
+            "image_credit": "Photographie du concert Andra — VESTIRE du 6 décembre 2026 publiée par Kudos AV. Photographe non nommé sur le dossier consulté. Tous droits réservés; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Neuf photos originales vues; les trois dessins de production ne sont pas utilisés. Couverture de concert réelle avec orchestre et IMAG retenue. Date recoupée auprès de la salle : 6 décembre, et non ancienne édition 2024. Source primaire distingue neuf écrans et sept surfaces de fond; aucune nouveauté datée du 8 inventée. BASE_ANALYSE_DA : Howard pour relation salle/plateau, Auslander pour coexistence de l’image transmise et de la présence. Pas d’évaluation acoustique, de visibilité de chaque siège, de synchronisation ou de chronologie déduite des photos."
+          },
+          {
+            "id": "isla-rose-strip-out-demon-distance-costume-2026",
+            "url": "https://www.youtube.com/watch?v=yZjY1bA6VnE",
+            "date": "2026-12-07T00:00:09Z",
+            "image": "https://i.ytimg.com/vi/yZjY1bA6VnE/hq3.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=yZjY1bA6VnE",
+            "image_credit": "© 2026 Isla Rose / Ligatura Films — photogramme miniature hq3 du film officiel Strip Out Every Part of Me, réalisé par George Bushaway; DA Samantha Hobart. Tous droits réservés; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Quinze planches de deux secondes toutes vues et quatre couvertures comparées. hq3 retenue : tenue claire couvrante, décor orange lié à l’angle, aucune illustration substituée. Métadonnées donnent publication UTC le 7, malgré affichage local californien le 6; ni single d’octobre ni article du 8 ne deviennent la date du film. BASE_ANALYSE_DA : Landis/Street pour relations entre costumes, Howard/Affron pour place entre corps et fonction du lieu. Ne pas attribuer Patient X à Isla Rose, créditée guérisseuse. Aucun rituel culturel, procédé de fabrication du masque, type de tente, synchronisation ou guérison réelle inventés."
+          },
+          {
+            "id": "little-mermaid-tuts-houston-costume-geste-animal-2026",
+            "url": "https://www.youtube.com/watch?v=rGzBjeXBgx8",
+            "date": "2026-12-08T17:59:22Z",
+            "image": "https://i.ytimg.com/vi/rGzBjeXBgx8/hq3.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=rGzBjeXBgx8",
+            "image_credit": "© 2026 Theatre Under The Stars, Houston — photogramme miniature hq3 de la bande-annonce officielle de Disney’s The Little Mermaid au Hobby Center. Tous droits réservés; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 3,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "second_reading": "Cinq planches d’une seconde toutes vues; quatre couvertures comparées, hq3 entièrement vêtue avec pinces retenue. Film primaire TUTS Houston et article BWW complet recoupés; ouverture 8 décembre. Fiche du site officiel repérée par recherche mais lecture terminal refusée 403 Sucuri, aucun contournement : crédits costumes non attribués, car résultats secondaires divergents. TUTS Vancouver juillet-août est exclu. BASE_ANALYSE_DA : Landis/Street pour costume qui permet une action et Foster pour lisibilité du geste. Ne pas affirmer mécanisme caché, liberté de mouvement testée, chorégraphie complète ou efficacité de tous les sièges."
+          },
+          {
+            "id": "cherry-bomb-oxymoronic-ring-miroir-costume-2026",
+            "url": "https://www.youtube.com/watch?v=0f11VcYvozE",
+            "date": "2026-12-07T16:00:03Z",
+            "image": "https://i.ytimg.com/vi/0f11VcYvozE/hq1.jpg",
+            "image_source_url": "https://www.youtube.com/watch?v=0f11VcYvozE",
+            "image_credit": "© 2026 Cherry Bomb — photogramme miniature hq1 du film officiel Oxymoronic publié sur la chaîne de l’artiste. Tous droits réservés; aucune licence ouverte attribuée.",
+            "score": 17,
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "second_reading": "Douze planches de deux secondes toutes vues. hqdefault, hq1/2/3 et deux images Matty Vogel examinés; couverture hq1 en portrait haut retenue pour éviter les cadrages très exposés en tutu. Communiqué primaire intégral lu : intention documentée mais réalisateur TK non attribué. BASE_ANALYSE_DA : Street/Landis pour codes associés sur un costume, Affron pour miroir et fonction dramatique du lieu. Aucun adversaire réel, blessure réelle, méthode de tournage, beat musical ou résolution psychologique inventés."
+          }
+        ],
+        "visual_review": "Maple : quinze planches de deux secondes toutes vues; Isla Rose : quinze planches de deux secondes toutes vues; Cherry Bomb : douze planches de deux secondes toutes vues, deux photos de presse comparées; Little Mermaid Houston : cinq planches d’une seconde toutes vues. Quatre couvertures vidéo comparées pour chaque film. Neuf photos originales Andra toutes vues, aucun schéma de préparation réutilisé. Aucune écoute ou captation intégrale prétendue.",
+        "theory": "BASE_ANALYSE_DA relue : Affron/Barnwell pour fonctions des objets et lieux, Howard/Auslander pour plateau et image transmise, Landis/Street/Foster pour costume et geste. Aucun livre entier prétendu lu.",
+        "other_candidates": [
+          {
+            "project": "Defne / RINAL — Perevez",
+            "url": "https://vimeo.com/1252011011",
+            "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
+            "status": "older_film_new_making_dossier_visuals_pending",
+            "pending": "Promonews du 8 intégralement lu : tresses qui retiennent la danseuse, sous-sol et entrepôt, choix 16 mm 500T/50D, réalisation Nadzeya Mikhalchenkava. Vimeo oEmbed 200 : Dark Emu Productions, 151 s, upload 2026-12-02 07:19:43. Film ancien; aucun photogramme vu. Évaluer seulement comme nouvel apport documentaire, sans rajeunir la sortie."
+          },
+          {
+            "project": "Tara MacLean — No Man’s Land",
+            "url": "https://www.youtube.com/watch?v=t8i6AqfZ4ZE",
+            "publisher": "https://femmusic.com/2026/12/08/tara-maclean-no-mans-land/",
+            "status": "pending_primary_video_date_and_visuals",
+            "pending": "Article du 8 ouvert en entier, film repéré. Page vidéo primaire, date, visuels et angle DA restent à contrôler; pas de publication à partir du compte rendu."
+          },
+          {
+            "project": "Lianne La Havas — At Last I Am Free",
+            "publisher": "https://femmusic.com/2026/12/08/lianne-la-havas-at-last-i-am-free/",
+            "status": "pending_primary_project_and_visuals",
+            "pending": "Article du 8 ouvert; sortie musicale ne prouve pas un clip. Date primaire et œuvre visuelle restent à contrôler."
+          },
+          {
+            "project": "The Jungle Book — National Theatre",
+            "url": "https://www.youtube.com/watch?v=qqFMo9SdATQ",
+            "status": "duplicate_existing_project",
+            "evidence": "Nouveau film officiel du 8, 22 s, trois planches d’une seconde vues. Projet déjà publié sous jungle-book-national-marionnettes-contact-echelle-2026; même relation acteur/animal, aucune seconde fiche."
+          },
+          {
+            "project": "Noga Erez — People",
+            "url": "https://www.youtube.com/watch?v=IM0LSwHTMns",
+            "status": "outside_fresh_window",
+            "evidence": "FEMMUSIC du 7 lu, page officielle et description contrôlées : film du 4 décembre à 14:00:07 UTC, hors 72 h. Aucune planche vue; non retenu."
+          },
+          {
+            "project": "TNL VZN — Nosebleeds / Statik Selektah — Champagne Wishes",
+            "status": "older_release_not_selected",
+            "evidence": "Indices de sorties les 3 et 4 repérés malgré articles datés du 8; pas de nouvelles fiches à partir de ces reprises ni d’images non vues."
+          },
+          {
+            "project": "Little Mermaid — fiche TUTS Houston",
+            "url": "https://www.tuts.org/disneys-the-little-mermaid-2026/",
+            "status": "source_access_denied",
+            "evidence": "Lecture directe 403 Sucuri. Aucun contournement. Crédits costumes non attribués, car résultats secondaires divergents. Film primaire de la compagnie et BWW complet suffisent à identifier la production du 8 au 24 à Houston; Vancouver été exclu."
+          }
+        ],
+        "historical_incomplete_slots_checked": [
+          {
+            "id": "2026-11-26-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-29-20h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-11-30-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-02-06h",
+            "stage": "awaiting_editorial_recovery",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-06h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-12h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-03-16h",
+            "stage": "editorial_pass_missing",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-04-20h",
+            "stage": "candidate_evidence",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-06h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-12h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-16h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          },
+          {
+            "id": "2026-12-05-20h",
+            "stage": "editorial_execution_not_recorded",
+            "published_count": 0
+          }
+        ],
+        "historical_recovery_limit": "Reprises consignées relues : Kuwata, ILLIT, Pond, igloobay et Lear déjà publiés ailleurs, pas de réattribution; KIIRAS, Skepta et Emiway anciens; ANOSORA sans nouvel angle solide et Raul/MINJU sans captation primaire. Les cinq nouveautés du 9 à 6 h ne ferment aucun de ces créneaux historiques."
+      },
+      "candidate_handoff": [
+        {
+          "project": "Defne / RINAL — Perevez",
+          "url": "https://vimeo.com/1252011011",
+          "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
+          "status": "older_film_new_making_dossier_visuals_pending",
+          "pending": "Promonews du 8 intégralement lu : tresses qui retiennent la danseuse, sous-sol et entrepôt, choix 16 mm 500T/50D, réalisation Nadzeya Mikhalchenkava. Vimeo oEmbed 200 : Dark Emu Productions, 151 s, upload 2026-12-02 07:19:43. Film ancien; aucun photogramme vu. Évaluer seulement comme nouvel apport documentaire, sans rajeunir la sortie."
+        },
+        {
+          "project": "Tara MacLean — No Man’s Land",
+          "url": "https://www.youtube.com/watch?v=t8i6AqfZ4ZE",
+          "publisher": "https://femmusic.com/2026/12/08/tara-maclean-no-mans-land/",
+          "status": "pending_primary_video_date_and_visuals",
+          "pending": "Article du 8 ouvert en entier, film repéré. Page vidéo primaire, date, visuels et angle DA restent à contrôler; pas de publication à partir du compte rendu."
+        },
+        {
+          "project": "Lianne La Havas — At Last I Am Free",
+          "publisher": "https://femmusic.com/2026/12/08/lianne-la-havas-at-last-i-am-free/",
+          "status": "pending_primary_project_and_visuals",
+          "pending": "Article du 8 ouvert; sortie musicale ne prouve pas un clip. Date primaire et œuvre visuelle restent à contrôler."
+        }
+      ],
+      "resume_plan": {
+        "slot": "2026-12-09-06h",
+        "first_step": "completed",
+        "completed_at": "2026-12-09T05:14:01.403Z"
+      },
+      "notes": "Cinq nouvelles fiches C/S/C/S/C publiées ensemble pour le créneau de 6 h. Pages et Chromium au SHA éditorial exact réussis, contrôle à 6 h 14 Paris. verification.json relu directement dans le ZIP, empreinte comparée à GitHub, cinq cartes avec décryptage et flux vus. Aucune nouvelle fiche dupliquée pour le contrôle. Ancienne série de trois vagues déjà validée conservée; créneaux historiques séparés.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 48234279869,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e1d7748345f92e50609e0f8343fbf358b930e5c3"
+        },
+        "chromium": {
+          "run_id": 48234281605,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e1d7748345f92e50609e0f8343fbf358b930e5c3"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-09T05:15:37.067Z",
+        "screenshots_viewed": 5,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48234281605,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "maples-pet-dinosaur-ice-cream-truck-commerce-resistance-2026",
+          "andra-vestire-wembley-image-paysage-visage-2026",
+          "isla-rose-strip-out-demon-distance-costume-2026",
+          "little-mermaid-tuts-houston-costume-geste-animal-2026",
+          "cherry-bomb-oxymoronic-ring-miroir-costume-2026"
+        ],
+        "result": "Cinq cartes et décryptages ouverts vus : Maple avec panneau de commandes photographique, Andra et orchestre avec deux images rapprochées latérales, Patient X sous la tente orange d’Isla Rose, Sebastian rouge de Little Mermaid Houston, portrait de Cherry Bomb devant les cordes. Cinq images chargées, cinq intérêts DA distincts et surlignages lisibles; boutons Source et Décryptage présents. Couvertures issues du projet, aucune image générée ou schéma. Les recadrages sont imparfaits : haut du visage de Maple tronqué dans la carte large, extrémités des pinces de Sebastian hors cadre, haut des cheveux de Cherry Bomb coupé. Pas de prétention à des cadrages parfaits.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-09-06h",
-    "checked_at": "2026-12-08T19:12:48.655Z",
+    "slot": "2026-12-09-12h",
+    "checked_at": "2026-12-09T05:13:52.969Z",
     "status": "candidates_handed_off",
     "candidate_handoff": [
       {
@@ -15445,15 +15865,22 @@
         "pending": "Promonews du 8 intégralement lu : tresses qui retiennent la danseuse, sous-sol et entrepôt, choix 16 mm 500T/50D, réalisation Nadzeya Mikhalchenkava. Vimeo oEmbed 200 : Dark Emu Productions, 151 s, upload 2026-12-02 07:19:43. Film ancien; aucun photogramme vu. Évaluer seulement comme nouvel apport documentaire, sans rajeunir la sortie."
       },
       {
-        "project": "Cherry Bomb — Oxymoronic",
-        "publisher": "https://www.bighassle.com/cherry-bomb",
+        "project": "Tara MacLean — No Man’s Land",
+        "url": "https://www.youtube.com/watch?v=t8i6AqfZ4ZE",
+        "publisher": "https://femmusic.com/2026/12/08/tara-maclean-no-mans-land/",
         "status": "pending_primary_video_date_and_visuals",
-        "pending": "Liste officielle des communiqués Big Hassle ouverte, annonce du clip le 7 repérée. Film complet et date primaire non contrôlés, aucune image vue; ne pas confondre audio de novembre et nouveau film."
+        "pending": "Article du 8 ouvert en entier, film repéré. Page vidéo primaire, date, visuels et angle DA restent à contrôler; pas de publication à partir du compte rendu."
+      },
+      {
+        "project": "Lianne La Havas — At Last I Am Free",
+        "publisher": "https://femmusic.com/2026/12/08/lianne-la-havas-at-last-i-am-free/",
+        "status": "pending_primary_project_and_visuals",
+        "pending": "Article du 8 ouvert; sortie musicale ne prouve pas un clip. Date primaire et œuvre visuelle restent à contrôler."
       }
     ],
-    "notes": "Reprendre les nouvelles sorties après collecte fraîche, dédoublonner et contrôler les dates. Les pistes de films anciens ne deviennent pas des sorties nouvelles."
+    "notes": "Reprendre les dates primaires et les visuels; aucune vieille sortie rajeunie. Cherry Bomb, transmis le 8 au soir, est désormais publié une seule fois à 6 h."
   },
-  "updated_at": "2026-12-08T19:30:01.584Z",
+  "updated_at": "2026-12-09T05:15:37.067Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -15848,6 +16275,23 @@
       "resume_priority": null,
       "notes": "Douze nouvelles identités uniques vérifiées sur les quatre créneaux du 8 décembre : 6 h repris à 9 h 24 Paris après déclenchement retardé, midi publié à 12 h 08 et contrôlé à 12 h 09, 16 h publié à 16 h 10 et contrôlé à 16 h 14, 20 h publié à 20 h 11 et contrôlé à 20 h 12. Quatre vagues de trois en C/S/C; la ponctualité parfaite n’est pas validée et les créneaux historiques incomplets restent séparés. Pas de nouvelle annonce de l’ancienne validation de reprise.",
       "last_followup_issue_resolved_at": "2026-12-08T08:27:59.825Z"
+    },
+    "2026-12-09": {
+      "checked_at": "2026-12-09T05:15:37.067Z",
+      "verified_slots": [
+        "2026-12-09-06h"
+      ],
+      "verified_new_projects": 5,
+      "incomplete_slots": [],
+      "upcoming_slots": [
+        "2026-12-09-12h",
+        "2026-12-09-16h",
+        "2026-12-09-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": null,
+      "notes": "Une vague de cinq nouveautés uniques vérifiée le 9 à 6 h 14 Paris, trois clips et deux spectacles en alternance. Midi, 16 h et 20 h restent à venir; aucune validation de journée complète ou ponctualité parfaite. Douze créneaux historiques incomplets restent séparés de cette publication."
     }
   },
   "public_render_format_recovery": {
