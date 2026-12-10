@@ -16796,6 +16796,108 @@
         "user_action_required": false,
         "note": "Quatre publications de 20 h restent vérifiées. Le RSS était frais pendant la préparation et la publication; il a dépassé une heure au suivi. Ce vieillissement ne transforme pas une vague publiée en échec. Aucun collecteur déclenché par cette alerte de contrôle; rafraîchir le groupe RSS avant la prochaine reprise éditoriale si toujours périmé. Midi reste distinct et incomplet."
       }
+    },
+    "2026-12-10-06h": {
+      "status": "incomplete",
+      "stage": "editorial_execution_not_recorded",
+      "checked_at": "2026-12-10T07:12:52.120Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "collection": {
+        "wave_id": "local-20261209T190423Z",
+        "coverage_checked_at": "2026-12-09T19:04:24.031535+00:00",
+        "inspection_updated_at": "2026-12-09T19:04:45.419887+00:00",
+        "brief_prepared_at": "2026-12-09T19:04:52.733410+00:00",
+        "rss_collected_at": "2026-12-09T18:25:31.252025+00:00",
+        "coverage_fresh": false,
+        "inspection_fresh": false,
+        "brief_fresh": false,
+        "rss_fresh": false,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_failures": 19,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "active_collectors": [],
+        "workflow_dispatches": 0,
+        "credential_access": false,
+        "fresh": false
+      },
+      "latest_followup": {
+        "checked_at": "2026-12-10T07:12:52.120Z",
+        "slot": "2026-12-10-06h",
+        "trigger_at": "2026-12-10T07:10:54.650Z",
+        "delayed_followup": true,
+        "status": "editorial_execution_missing_all_collection_groups_stale",
+        "published_count_for_slot": 0,
+        "new_projects_for_slot": [],
+        "slot_has_editorial_commit": false,
+        "collection": {
+          "wave_id": "local-20261209T190423Z",
+          "coverage_checked_at": "2026-12-09T19:04:24.031535+00:00",
+          "inspection_updated_at": "2026-12-09T19:04:45.419887+00:00",
+          "brief_prepared_at": "2026-12-09T19:04:52.733410+00:00",
+          "rss_collected_at": "2026-12-09T18:25:31.252025+00:00",
+          "coverage_fresh": false,
+          "inspection_fresh": false,
+          "brief_fresh": false,
+          "rss_fresh": false,
+          "coherent": true,
+          "sources_attempted": 182,
+          "sources_opened": 163,
+          "source_failures": 19,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "active_collectors": [],
+          "workflow_dispatches": 0,
+          "credential_access": false,
+          "fresh": false
+        },
+        "last_verified_publication_slot": "2026-12-09-20h",
+        "last_verified_publication_commit": "0f1b9a721d24434653e6a935ad6505fc19f1cf04",
+        "last_verified_publication_count": 4,
+        "last_publication_exact_artifact_rechecked": true,
+        "last_publication_artifact_digest_matches_github": true,
+        "last_publication_verified_new_projects_exact": true,
+        "last_publication_verification_json_read_directly_from_zip": true,
+        "public_three_json_equal_last_verified_commit": true,
+        "technical_pages_run": 48387979771,
+        "technical_pages_head": "51cfff45e859282537e2b6b15e9760c02ca32da0",
+        "technical_pages_conclusion": "success",
+        "technical_deployment_has_new_editorial_files": false,
+        "generic_render_not_counted": true,
+        "resume_required": true,
+        "publishes_new_cards": false,
+        "user_action_required": false,
+        "note": "Suivi de 6 h 30 déclenché à 8 h 10 Paris : aucune exécution éditoriale ni publication de 6 h consignée. Les quatre groupes de collecte ont vieilli depuis le 9, aucun collecteur actif; workflows GitHub signalés actifs mais aucune nouvelle exécution nocturne ou matinale trouvée. Cause de l’absence de déclenchement non établie. Le dernier déploiement ne contient que le registre; les quatre fiches vérifiées de la veille ne sont pas attribuées au 10. Alerte de contrôle uniquement, aucune fiche publiée."
+      },
+      "candidate_handoff": [
+        {
+          "project": "Defne / RINAL — Perevez",
+          "url": "https://vimeo.com/1252011011",
+          "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
+          "status": "older_film_new_making_dossier_visuals_pending",
+          "pending": "Piste du matin relue : film du 2, making du 8. Aucun photogramme examiné; pas de nouvelle sortie inventée. Il faudrait établir ce que le nouveau dossier révèle et vérifier les images."
+        },
+        {
+          "project": "Qujila Yolu No Machi — 元恋人の亡霊",
+          "url": "https://www.youtube.com/watch?v=F6UtenqIGG8",
+          "publisher": "https://popscene.jp/news/062484",
+          "status": "scheduled_future_video",
+          "pending": "Article du 9 lu : chanson du 9, film annoncé le 10 à 21 h JST. Aucune image vue; ne pas publier avant disponibilité réelle et analyse."
+        }
+      ],
+      "resume_plan": {
+        "slot": "2026-12-10-06h",
+        "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
+        "next_step": "read_fresh_reports_then_resume_candidate_review_without_republishing_existing_projects",
+        "pending": "Qujila annoncé le 10 à 21 h JST : ne pas considérer disponible au matin. Perevez exige examen des images et apport DA nouveau. Le rattrapage du 9 à midi reste séparé."
+      },
+      "notes": "Suivi de 6 h 30 déclenché à 8 h 10 Paris : aucune exécution éditoriale ni publication de 6 h consignée. Les quatre groupes de collecte ont vieilli depuis le 9, aucun collecteur actif; workflows GitHub signalés actifs mais aucune nouvelle exécution nocturne ou matinale trouvée. Cause de l’absence de déclenchement non établie. Le dernier déploiement ne contient que le registre; les quatre fiches vérifiées de la veille ne sont pas attribuées au 10. Alerte de contrôle uniquement, aucune fiche publiée."
     }
   },
   "next_wave_preparation": {
@@ -16820,7 +16922,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-09T19:36:33.717Z",
+  "updated_at": "2026-12-10T07:12:52.120Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -17235,6 +17337,25 @@
       "last_followup_slot": "2026-12-09-20h",
       "last_followup_status": "public_verified_rss_refresh_due",
       "last_followup_issue_resolved_at": "2026-12-09T18:04:16.543Z"
+    },
+    "2026-12-10": {
+      "checked_at": "2026-12-10T07:12:52.120Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-10-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-10-12h",
+        "2026-12-10-16h",
+        "2026-12-10-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": "2026-12-10-06h",
+      "last_followup_slot": "2026-12-10-06h",
+      "last_followup_status": "editorial_execution_missing_all_collection_groups_stale",
+      "notes": "6 h non terminé et non compté. Dernière publication confirmée : 9 décembre 20 h, quatre fiches; aucune nouvelle fiche du 10. Reprendre 6 h séparément, sans utiliser les anciennes publications pour le solder."
     }
   },
   "public_render_format_recovery": {
@@ -17516,21 +17637,20 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-09T19:36:33.717Z",
-    "slot": "2026-12-09-20h",
-    "priority": "2026-12-09-12h",
+    "checked_at": "2026-12-10T07:12:52.120Z",
+    "slot": "2026-12-10-06h",
+    "priority": "2026-12-10-06h",
     "other_incomplete_slots": [
       "2026-12-09-12h"
     ],
-    "next_action": "refresh_stale_collection_groups_at_next_editorial_pass_then_resume_noon_candidates_separately",
+    "next_action": "refresh_all_stale_collection_groups_at_next_editorial_pass_then_resume_6h",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "16h_resolved_noon_still_incomplete",
-    "resolved_at": "2026-12-09T18:04:16.543Z",
+    "status": "editorial_execution_missing_all_collection_groups_stale",
     "last_verified_publication_commit": "0f1b9a721d24434653e6a935ad6505fc19f1cf04",
     "last_verified_publication_count": 4,
-    "note": "Quatre publications de 20 h restent vérifiées. Le RSS était frais pendant la préparation et la publication; il a dépassé une heure au suivi. Ce vieillissement ne transforme pas une vague publiée en échec. Aucun collecteur déclenché par cette alerte de contrôle; rafraîchir le groupe RSS avant la prochaine reprise éditoriale si toujours périmé. Midi reste distinct et incomplet.",
     "collection_refresh_required": true,
-    "user_action_required": false
+    "user_action_required": false,
+    "note": "Suivi de 6 h 30 déclenché à 8 h 10 Paris : aucune exécution éditoriale ni publication de 6 h consignée. Les quatre groupes de collecte ont vieilli depuis le 9, aucun collecteur actif; workflows GitHub signalés actifs mais aucune nouvelle exécution nocturne ou matinale trouvée. Cause de l’absence de déclenchement non établie. Le dernier déploiement ne contient que le registre; les quatre fiches vérifiées de la veille ne sont pas attribuées au 10. Alerte de contrôle uniquement, aucune fiche publiée."
   }
 }
