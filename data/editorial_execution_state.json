@@ -3316,6 +3316,46 @@
             "text": "Éclairer les couches d’un décor comme des surfaces distinctes lui donne plusieurs distances de lecture."
           }
         ]
+      },
+      {
+        "id": "2026-12-10-06h",
+        "slot": "2026-12-10-06h",
+        "status": "public_verified",
+        "projects": [
+          "hebe-tien-hoarder-tissu-attachement-corps-2026",
+          "billy-elliot-lumiere-individu-front-collectif-2026",
+          "paul-mccartney-chelsea-boots-circulation-mode-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ca75cf6736841e0139b31d2a4d3eb200798a5b6c",
+        "trigger": "delayed_scheduled_editorial_recovery",
+        "feed_count": 279,
+        "verified_at": "2026-12-10T07:22:52.127Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48494990370",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48494993061",
+        "artifact_id": 16376677919,
+        "artifact_sha256": "077d8e829738d43fcaeb6b7d51d0fbd59d6e54ce96ef401f52b772ecfcbc7bf2",
+        "proof_head": "ca75cf6736841e0139b31d2a4d3eb200798a5b6c",
+        "proof_base": "6b39b75a6e620f8cfedab7da25bc03a98d65763a",
+        "verified_new_projects": [
+          "hebe-tien-hoarder-tissu-attachement-corps-2026",
+          "billy-elliot-lumiere-individu-front-collectif-2026",
+          "paul-mccartney-chelsea-boots-circulation-mode-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "hebe-tien-hoarder-tissu-attachement-corps-2026",
+            "text": "Le tissu rend l’attachement visible en conservant une tension entre des corps éloignés."
+          },
+          {
+            "project_id": "billy-elliot-lumiere-individu-front-collectif-2026",
+            "text": "Un corps peut garder la priorité du regard même quand le collectif porte les points les plus lumineux."
+          },
+          {
+            "project_id": "paul-mccartney-chelsea-boots-circulation-mode-2026",
+            "text": "Un phénomène de mode devient tangible quand le décor montre à la fois son image, sa circulation et ses usages."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -16798,33 +16838,54 @@
       }
     },
     "2026-12-10-06h": {
-      "status": "incomplete",
-      "stage": "editorial_execution_not_recorded",
-      "checked_at": "2026-12-10T07:12:52.120Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-10T07:24:00.597Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "collection": {
-        "wave_id": "local-20261209T190423Z",
-        "coverage_checked_at": "2026-12-09T19:04:24.031535+00:00",
-        "inspection_updated_at": "2026-12-09T19:04:45.419887+00:00",
-        "brief_prepared_at": "2026-12-09T19:04:52.733410+00:00",
-        "rss_collected_at": "2026-12-09T18:25:31.252025+00:00",
-        "coverage_fresh": false,
-        "inspection_fresh": false,
-        "brief_fresh": false,
-        "rss_fresh": false,
+        "wave_id": "local-20261210T071427Z",
+        "coverage_checked_at": "2026-12-10T07:14:27.452059+00:00",
+        "inspection_updated_at": "2026-12-10T07:14:43.175638+00:00",
+        "brief_prepared_at": "2026-12-10T07:14:56.441989+00:00",
+        "rss_collected_at": "2026-12-10T07:14:56.569729+00:00",
+        "fresh": true,
         "coherent": true,
         "sources_attempted": 182,
-        "sources_opened": 163,
-        "source_failures": 19,
+        "sources_opened": 165,
+        "source_failures": 17,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "image_candidates": 105,
+        "brief_unapproved": 37,
         "rss_attempted": 43,
-        "rss_parsed": 42,
-        "rss_failed": 1,
-        "active_collectors": [],
-        "workflow_dispatches": 0,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "IDlia Studio",
+            "url": "https://www.idlia.fr/feed",
+            "error": "The read operation timed out"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "2bfb42c6fe2e62ca6de57a42f17269729b8503d7",
         "credential_access": false,
-        "fresh": false
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Connecteur sans workflow_dispatch; refus antérieur d’extraction d’identifiants respecté. Aucun collecteur actif au contrôle préalable. Repli public local autorisé pour les deux groupes périmés seulement; 165 sources ouvertes automatiquement ne sont pas 165 lectures éditoriales."
       },
       "latest_followup": {
         "checked_at": "2026-12-10T07:12:52.120Z",
@@ -16880,24 +16941,168 @@
           "project": "Defne / RINAL — Perevez",
           "url": "https://vimeo.com/1252011011",
           "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
-          "status": "older_film_new_making_dossier_visuals_pending",
-          "pending": "Piste du matin relue : film du 2, making du 8. Aucun photogramme examiné; pas de nouvelle sortie inventée. Il faudrait établir ce que le nouveau dossier révèle et vérifier les images."
+          "status": "making_text_rechecked_visuals_pending",
+          "evidence": "Piste ouverte reprise : Promonews du 8 entièrement relu, danseuse Megumi Kokuba retenue par ses tresses au sous-sol, photographie Nadzeya Mikhalchenkava, 16 mm 500T pour le sous-sol bleu puis 50D pour l’entrepôt. Toujours aucun photogramme du film examiné, donc aucune analyse de son mouvement ou de son émancipation publiée. Nouveau dossier distinct du film primaire daté du 2 lors du contrôle antérieur.",
+          "pending": "Piste ouverte reprise : Promonews du 8 entièrement relu, danseuse Megumi Kokuba retenue par ses tresses au sous-sol, photographie Nadzeya Mikhalchenkava, 16 mm 500T pour le sous-sol bleu puis 50D pour l’entrepôt. Toujours aucun photogramme du film examiné, donc aucune analyse de son mouvement ou de son émancipation publiée. Nouveau dossier distinct du film primaire daté du 2 lors du contrôle antérieur."
         },
         {
           "project": "Qujila Yolu No Machi — 元恋人の亡霊",
           "url": "https://www.youtube.com/watch?v=F6UtenqIGG8",
           "publisher": "https://popscene.jp/news/062484",
           "status": "scheduled_future_video",
-          "pending": "Article du 9 lu : chanson du 9, film annoncé le 10 à 21 h JST. Aucune image vue; ne pas publier avant disponibilité réelle et analyse."
+          "evidence": "Piste de reprise conservée : film annoncé le 10 à 21 h JST, soit midi UTC. Ce passage matinal ne le considère pas disponible avant l’heure et n’en publie aucune image non observée.",
+          "pending": "Piste de reprise conservée : film annoncé le 10 à 21 h JST, soit midi UTC. Ce passage matinal ne le considère pas disponible avant l’heure et n’en publie aucune image non observée."
         }
       ],
       "resume_plan": {
         "slot": "2026-12-10-06h",
-        "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
-        "next_step": "read_fresh_reports_then_resume_candidate_review_without_republishing_existing_projects",
-        "pending": "Qujila annoncé le 10 à 21 h JST : ne pas considérer disponible au matin. Perevez exige examen des images et apport DA nouveau. Le rattrapage du 9 à midi reste séparé."
+        "first_step": "completed",
+        "completed_at": "2026-12-10T07:22:52.127Z"
       },
-      "notes": "Suivi de 6 h 30 déclenché à 8 h 10 Paris : aucune exécution éditoriale ni publication de 6 h consignée. Les quatre groupes de collecte ont vieilli depuis le 9, aucun collecteur actif; workflows GitHub signalés actifs mais aucune nouvelle exécution nocturne ou matinale trouvée. Cause de l’absence de déclenchement non établie. Le dernier déploiement ne contient que le registre; les quatre fiches vérifiées de la veille ne sont pas attribuées au 10. Alerte de contrôle uniquement, aucune fiche publiée."
+      "notes": "Reprise du créneau de 6 h après déclenchement à 8 h 13 Paris. Deux groupes de collecte périmés rafraîchis localement; trois fiches C/S/C dans un commit éditorial unique. Pages et Chromium au SHA exact réussis, contrôle à 8 h 22 Paris. verification.json relu directement dans le ZIP, empreinte comparée à GitHub, trois cartes et flux vus. Aucune attribution à midi ou aux rattrapages historiques; ancienne validation de trois vagues conservée.",
+      "timing": {
+        "editorial_trigger_at": "2026-12-10T07:13:54.793Z",
+        "slot_paris": "2026-12-10 06:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-10T07:21:42.288Z",
+        "publication_before_slot": false,
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "note": "Déclenchement éditorial à 8 h 13 Paris : reprise de 6 h après le constat de manque fait par l’alerte. Aucune attribution à midi."
+      },
+      "publication": {
+        "id": "2026-12-10-06h",
+        "slot": "2026-12-10-06h",
+        "status": "public_verified",
+        "projects": [
+          "hebe-tien-hoarder-tissu-attachement-corps-2026",
+          "billy-elliot-lumiere-individu-front-collectif-2026",
+          "paul-mccartney-chelsea-boots-circulation-mode-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ca75cf6736841e0139b31d2a4d3eb200798a5b6c",
+        "trigger": "delayed_scheduled_editorial_recovery",
+        "feed_count": 279,
+        "verified_at": "2026-12-10T07:22:52.127Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48494990370",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48494993061",
+        "artifact_id": 16376677919,
+        "artifact_sha256": "077d8e829738d43fcaeb6b7d51d0fbd59d6e54ce96ef401f52b772ecfcbc7bf2",
+        "proof_head": "ca75cf6736841e0139b31d2a4d3eb200798a5b6c",
+        "proof_base": "6b39b75a6e620f8cfedab7da25bc03a98d65763a",
+        "verified_new_projects": [
+          "hebe-tien-hoarder-tissu-attachement-corps-2026",
+          "billy-elliot-lumiere-individu-front-collectif-2026",
+          "paul-mccartney-chelsea-boots-circulation-mode-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "hebe-tien-hoarder-tissu-attachement-corps-2026",
+            "text": "Le tissu rend l’attachement visible en conservant une tension entre des corps éloignés."
+          },
+          {
+            "project_id": "billy-elliot-lumiere-individu-front-collectif-2026",
+            "text": "Un corps peut garder la priorité du regard même quand le collectif porte les points les plus lumineux."
+          },
+          {
+            "project_id": "paul-mccartney-chelsea-boots-circulation-mode-2026",
+            "text": "Un phénomène de mode devient tangible quand le décor montre à la fois son image, sa circulation et ses usages."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-10T07:22:41.423Z",
+        "selection": "Trois fiches C/S/C après recherche large : The Hoarder de Hebe Tien et Chelsea Boots de McCartney, films du 9; Billy Elliot, dossier primaire de conception du 8 et photos de production, création non rajeunie.",
+        "visuals": "Hebe : quatorze planches L3 au pas de deux secondes toutes vues et quatre couvertures comparées. Paul : dix planches toutes vues et quatre couvertures comparées. Billy : quatre photographies de production Tristram Kenton examinées, cinquième image de produit exclue. Les trois couvertures sont des JPEG authentiques, vérifiées HTTP 200; pas de licence ouverte attribuée. Aucune écoute ou captation continue intégrale prétendue.",
+        "theory": "BASE_ANALYSE_DA et barème relus : Howard et Foster pour relations spatiales et corporelles, Palmer et Block pour hiérarchie du regard, Barnwell/Affron pour décor et circulation d’un motif, Landis/Street pour vêtement en situation. Aucun ouvrage complet supplémentaire prétendu lu.",
+        "other_candidates": [
+          {
+            "project": "Defne / RINAL — Perevez",
+            "url": "https://vimeo.com/1252011011",
+            "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
+            "status": "making_text_rechecked_visuals_pending",
+            "evidence": "Piste ouverte reprise : Promonews du 8 entièrement relu, danseuse Megumi Kokuba retenue par ses tresses au sous-sol, photographie Nadzeya Mikhalchenkava, 16 mm 500T pour le sous-sol bleu puis 50D pour l’entrepôt. Toujours aucun photogramme du film examiné, donc aucune analyse de son mouvement ou de son émancipation publiée. Nouveau dossier distinct du film primaire daté du 2 lors du contrôle antérieur."
+          },
+          {
+            "project": "Qujila Yolu No Machi — 元恋人の亡霊",
+            "url": "https://www.youtube.com/watch?v=F6UtenqIGG8",
+            "publisher": "https://popscene.jp/news/062484",
+            "status": "scheduled_future_video",
+            "evidence": "Piste de reprise conservée : film annoncé le 10 à 21 h JST, soit midi UTC. Ce passage matinal ne le considère pas disponible avant l’heure et n’en publie aucune image non observée."
+          },
+          {
+            "project": "Puy de Lumières — La Renaissance du Volcan",
+            "url": "https://www.lsionline.com/news/novelty-aura-wakes-up-volcano-for-puy-de-lumieres-festival/",
+            "status": "older_event_new_technical_report_visual_da_not_reviewed",
+            "evidence": "Dossier du 8 intégralement lu : spectacle d’été du 3 juillet au 13 septembre, projection à 230 m, nouveau récit géologique. Aucune galerie ou captation examinée; annonce de projecteurs et récit rapporté insuffisants à eux seuls pour une nouvelle fiche actuelle. Ne pas rajeunir l’événement."
+          },
+          {
+            "project": "Stellar Awards",
+            "url": "https://www.lsionline.com/news/bandit-lites-brings-gospel-music-to-life-at-stellar-awards/",
+            "status": "event_identity_date_and_visuals_pending",
+            "evidence": "Dossier du 7 intégralement lu, Mark Carver/Scott Moore, arrière-plans pour caméra et salle, Lisa Knowles et Brown Sisters. Identité/édition et date de la représentation non établies, aucune image ou captation vue, pas de publication à partir du seul discours fournisseur."
+          },
+          {
+            "project": "Swedish House Mafia — Ullevi",
+            "url": "https://www.glp.de/en/news/news-stories",
+            "status": "older_project_new_interview_not_reviewed",
+            "evidence": "Index primaire GLP ouvert : dossier du 20 novembre et entretien du 4 décembre. Entretien et images pas encore examinés; ne pas transformer la date d’index en nouveau concert."
+          },
+          {
+            "project": "Autres pistes du brief",
+            "status": "mechanical_candidates_unapproved",
+            "evidence": "37 candidats non approuvés relus dans le rapport issu des 182 sources; pages de portfolios sans date, page d’achats produit ETC, podcast Phia non écouté et cas de son Zelig ne constituent pas automatiquement clips ou spectacles publiables."
+          }
+        ],
+        "historical_recovery_limit": "La piste Billy Elliot laissée en attente hier est résolue par un examen réel des quatre photos et un angle figure/groupe précis. Perevez reste sans examen visuel; le midi du 9 et les créneaux historiques sont conservés séparément. Trois nouveautés de ce passage attribuées uniquement à 6 h."
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 48494990370,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "ca75cf6736841e0139b31d2a4d3eb200798a5b6c"
+        },
+        "chromium": {
+          "run_id": 48494993061,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "ca75cf6736841e0139b31d2a4d3eb200798a5b6c"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-10T07:24:00.597Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48494993061,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "hebe-tien-hoarder-tissu-attachement-corps-2026",
+          "billy-elliot-lumiere-individu-front-collectif-2026",
+          "paul-mccartney-chelsea-boots-circulation-mode-2026"
+        ],
+        "result": "Trois cartes et décryptages ouverts examinés : mains du film officiel The Hoarder, jeune danseur en pantalon rouge face aux boucliers dans Billy Elliot, bottine sur une main du véritable clip Chelsea Boots. Trois images authentiques chargées, intérêts DA distincts tirés des analyses et surlignages lisibles; boutons Source et Décryptage présents. Aucun schéma ni substitut généré. Recadrages limités : pied et partie du bas du pantalon de Billy coupés au bord inférieur, mais pose et front des boucliers lisibles; main et botte de McCartney visibles avec marges noires d’origine. Vignettes vidéo de faible définition agrandies. Bandeau fixe recouvrant une partie des captures longues, limitation conservée.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      },
+      "followup_resolution": {
+        "resolved_at": "2026-12-10T07:24:29.027Z",
+        "status": "public_verified_after_editorial_recovery",
+        "previous_issue": "editorial_execution_missing_all_collection_groups_stale",
+        "publication_commit": "ca75cf6736841e0139b31d2a4d3eb200798a5b6c",
+        "exact_verified_projects": [
+          "hebe-tien-hoarder-tissu-attachement-corps-2026",
+          "billy-elliot-lumiere-individu-front-collectif-2026",
+          "paul-mccartney-chelsea-boots-circulation-mode-2026"
+        ],
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48494993061"
+      }
     }
   },
   "next_wave_preparation": {
@@ -16922,7 +17127,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-10T07:12:52.120Z",
+  "updated_at": "2026-12-10T07:24:29.027Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -17339,12 +17544,12 @@
       "last_followup_issue_resolved_at": "2026-12-09T18:04:16.543Z"
     },
     "2026-12-10": {
-      "checked_at": "2026-12-10T07:12:52.120Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-10T07:24:00.597Z",
+      "verified_slots": [
         "2026-12-10-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-10-12h",
         "2026-12-10-16h",
@@ -17352,10 +17557,11 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-10-06h",
+      "resume_priority": null,
       "last_followup_slot": "2026-12-10-06h",
-      "last_followup_status": "editorial_execution_missing_all_collection_groups_stale",
-      "notes": "6 h non terminé et non compté. Dernière publication confirmée : 9 décembre 20 h, quatre fiches; aucune nouvelle fiche du 10. Reprendre 6 h séparément, sans utiliser les anciennes publications pour le solder."
+      "last_followup_status": "resolved_by_editorial_recovery",
+      "notes": "6 h repris après déclenchement à 8 h 13 Paris, trois identités uniques vérifiées à 8 h 22; retard explicite, pas de garantie de ponctualité. Midi, 16 h et 20 h restent à venir. Le midi incomplet du 9 et les rattrapages historiques restent distincts et ne sont pas soldés par ces trois fiches.",
+      "last_followup_issue_resolved_at": "2026-12-10T07:24:29.027Z"
     }
   },
   "public_render_format_recovery": {
@@ -17637,20 +17843,21 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-10T07:12:52.120Z",
+    "checked_at": "2026-12-10T07:24:29.027Z",
     "slot": "2026-12-10-06h",
-    "priority": "2026-12-10-06h",
+    "priority": "2026-12-09-12h",
     "other_incomplete_slots": [
       "2026-12-09-12h"
     ],
-    "next_action": "refresh_all_stale_collection_groups_at_next_editorial_pass_then_resume_6h",
+    "next_action": "keep_historical_noon_recovery_separate_and_prepare_next_noon_editorial",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "editorial_execution_missing_all_collection_groups_stale",
-    "last_verified_publication_commit": "0f1b9a721d24434653e6a935ad6505fc19f1cf04",
-    "last_verified_publication_count": 4,
-    "collection_refresh_required": true,
+    "status": "06h_resolved_previous_noon_still_incomplete",
+    "last_verified_publication_commit": "ca75cf6736841e0139b31d2a4d3eb200798a5b6c",
+    "last_verified_publication_count": 3,
+    "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi de 6 h 30 déclenché à 8 h 10 Paris : aucune exécution éditoriale ni publication de 6 h consignée. Les quatre groupes de collecte ont vieilli depuis le 9, aucun collecteur actif; workflows GitHub signalés actifs mais aucune nouvelle exécution nocturne ou matinale trouvée. Cause de l’absence de déclenchement non établie. Le dernier déploiement ne contient que le registre; les quatre fiches vérifiées de la veille ne sont pas attribuées au 10. Alerte de contrôle uniquement, aucune fiche publiée."
+    "note": "6 h terminé avec preuve exacte des trois nouveautés après reprise des collectes. Midi du 9 reste incomplet; midi du 10 reste à préparer. Déclenchement tardif conservé sans promesse de ponctualité des quatre horaires.",
+    "resolved_at": "2026-12-10T07:24:29.027Z"
   }
 }
