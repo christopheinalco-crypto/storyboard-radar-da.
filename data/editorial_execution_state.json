@@ -18579,7 +18579,7 @@
       "id": "2026-12-11-20h",
       "status": "completed",
       "stage": "public_verified",
-      "checked_at": "2026-12-11T19:13:19.486Z",
+      "checked_at": "2026-12-11T19:32:18.125Z",
       "published_count": 3,
       "public_render_verified": true,
       "resume_required": false,
@@ -18815,6 +18815,65 @@
         ],
         "result": "Les trois cartes sont visibles : portrait couronné de Flavour, Charlie Cox accroupi auprès de la tombe pour The King’s Ransom, Navaan Sandhu au manteau devant la façade. Trois images authentiques et sobres chargées, décryptages ouverts, surlignage ponctuel lisible et intérêt DA conforme aux analyses. La couverture Flavour agrandie recadre le haut de la couronne; le visage reste visible, image complète examinée dans la source. Les vignettes officielles de 480 pixels sont agrandies et moins définies. Le bandeau fixe masque toujours une bande des captures longues; aucune capture parfaite ni changement d’interface revendiqués.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      },
+      "latest_followup": {
+        "checked_at": "2026-12-11T19:32:18.125Z",
+        "slot": "2026-12-11-20h",
+        "trigger_at": "2026-12-11T19:31:42.335Z",
+        "delayed_followup": true,
+        "status": "published_wave_exactly_reverified",
+        "published_count_for_slot": 3,
+        "new_projects_for_slot": [
+          "flavour-igwe-costume-cortege-statut-2026",
+          "kings-ransom-donmar-salon-tombes-2026",
+          "navaan-sandhu-stt-costume-echelle-pouvoir-2026"
+        ],
+        "slot_has_editorial_commit": true,
+        "publication_commit": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd",
+        "publication_commit_exactly_three_editorial_files": true,
+        "registry_matches_wave": true,
+        "collection": {
+          "wave_id": "local-20261211T190009Z",
+          "coverage_checked_at": "2026-12-11T19:00:09.733566+00:00",
+          "inspection_updated_at": "2026-12-11T19:00:25.524258+00:00",
+          "brief_prepared_at": "2026-12-11T19:00:32.897503+00:00",
+          "rss_collected_at": "2026-12-11T19:00:33.032977+00:00",
+          "coverage_fresh": true,
+          "inspection_fresh": true,
+          "brief_fresh": true,
+          "rss_fresh": true,
+          "coherent": true,
+          "sources_attempted": 182,
+          "sources_opened": 163,
+          "source_failures": 19,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "fresh": true,
+          "active_collectors": [],
+          "workflow_dispatches": 0,
+          "credential_access": false
+        },
+        "last_publication_exact_artifact_rechecked": true,
+        "last_publication_artifact_digest_matches_github": true,
+        "last_publication_verified_new_projects_exact": true,
+        "last_publication_verification_json_read_directly_from_zip": true,
+        "public_three_json_equal_last_verified_commit": true,
+        "pages_run": 48855272696,
+        "render_run": 48855274640,
+        "artifact_id": 16559408989,
+        "technical_pages_run": 48855936216,
+        "technical_pages_head": "78c35010190ce9cea3fe0e1fe148ef86f9ab3520",
+        "technical_pages_conclusion": "success",
+        "technical_deployment_files": [
+          "data/editorial_execution_state.json"
+        ],
+        "technical_deployment_has_new_editorial_files": false,
+        "generic_render_not_counted": true,
+        "resume_required": false,
+        "publishes_new_cards": false,
+        "user_action_required": false,
+        "note": "Suivi de 20 h à 20 h 31 Paris : trois fiches de ce créneau exactement revérifiées dans le ZIP Chromium et sur les trois JSON publics. Les quatre rapports sont frais et cohérents, 163 sources ouvertes mécaniquement et 42 RSS exploitables. Dernier déploiement technique de registre distingué du commit des trois JSON éditoriaux. Ce contrôle ne publie aucune fiche et ne crée aucune vague; limites de recadrage et de bandeau déjà enregistrées maintenues."
       }
     }
   },
@@ -18840,7 +18899,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-11T19:13:19.486Z",
+  "updated_at": "2026-12-11T19:32:18.125Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -19278,7 +19337,7 @@
       "elapsed_slots_not_audited_in_this_followup": []
     },
     "2026-12-11": {
-      "checked_at": "2026-12-11T19:13:19.486Z",
+      "checked_at": "2026-12-11T19:32:18.125Z",
       "verified_slots": [
         "2026-12-11-06h",
         "2026-12-11-12h",
@@ -19291,7 +19350,7 @@
       "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "last_followup_slot": "2026-12-11-16h",
+      "last_followup_slot": "2026-12-11-20h",
       "last_followup_status": "published_wave_exactly_reverified",
       "notes": "Les créneaux de 6 h, midi, 16 h et 20 h du 11 décembre sont désormais vérifiés : quatre vagues de trois, douze projets uniques. Préparation de 20 h commencée à 19 h 59, preuve publique à 20 h 11. Journée complète pour le volume et les quatre créneaux, mais pas entièrement ponctuelle : déclenchement de 6 h retardé à 8 h 28 Paris. Anciennes validations de trois vagues déjà acquises inchangées; pas de nouvelle annonce de seuil. Les rattrapages historiques restent distincts.",
       "followup_resolution": {
@@ -19592,23 +19651,23 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-11T15:35:46.464Z",
-    "slot": "2026-12-11-16h",
+    "checked_at": "2026-12-11T19:32:18.125Z",
+    "slot": "2026-12-11-20h",
     "priority": "2026-12-10-12h",
     "other_incomplete_slots": [
       "2026-12-09-12h",
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "reverify_20h_if_needed_then_continue_next_scheduled_slot_keep_historical_recovery_separate",
+    "next_action": "continue_next_scheduled_slot_and_keep_historical_recovery_separate",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "16h_exact_publication_reverified_historical_recovery_pending",
-    "last_verified_publication_commit": "1d13f1ee1e80283e48ef4ce6785c7abc25ad1c71",
+    "status": "20h_exact_publication_reverified_historical_recovery_pending",
+    "last_verified_publication_commit": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi de 16 h à 16 h 34 Paris : trois fiches de ce créneau exactement revérifiées dans le ZIP Chromium et sur les trois JSON publics. Les quatre rapports sont frais et cohérents, 163 sources ouvertes mécaniquement et 42 RSS exploitables. Dernier déploiement technique de registre distingué du commit des trois JSON éditoriaux. Ce contrôle ne publie aucune fiche et ne crée aucune vague; limites de recadrage et de bandeau déjà enregistrées maintenues.",
+    "note": "Suivi de 20 h à 20 h 31 Paris : trois fiches de ce créneau exactement revérifiées dans le ZIP Chromium et sur les trois JSON publics. Les quatre rapports sont frais et cohérents, 163 sources ouvertes mécaniquement et 42 RSS exploitables. Dernier déploiement technique de registre distingué du commit des trois JSON éditoriaux. Ce contrôle ne publie aucune fiche et ne crée aucune vague; limites de recadrage et de bandeau déjà enregistrées maintenues.",
     "resolution": {
       "resolved_at": "2026-12-11T07:42:36.610Z",
       "original_followup_checked_at": "2026-12-11T07:27:55.131Z",
