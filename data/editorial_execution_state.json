@@ -3488,6 +3488,46 @@
             "text": "La couleur sépare les lieux, tandis que la déformation du cadre conserve une même proximité avec les choses."
           }
         ]
+      },
+      {
+        "id": "2026-12-11-16h",
+        "slot": "2026-12-11-16h",
+        "status": "public_verified",
+        "projects": [
+          "triples-aura-dream-drip-etoiles-objets-espace-2026",
+          "oh-mary-krakowski-crinoline-cadre-officiel-2026",
+          "markus-krunegard-tilulilu-echelle-trucage-visible-2026"
+        ],
+        "count": 3,
+        "publication_commit": "1d13f1ee1e80283e48ef4ce6785c7abc25ad1c71",
+        "trigger": "scheduled_editorial_early_preparation_then_due_publication",
+        "feed_count": 293,
+        "verified_at": "2026-12-11T15:04:54.367Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48809210395",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48809214315",
+        "artifact_id": 16536705538,
+        "artifact_sha256": "8801b60f78db863de136bf4fa5ed44d98fd3dcad2519d9ba14b9be005953d953",
+        "proof_head": "1d13f1ee1e80283e48ef4ce6785c7abc25ad1c71",
+        "proof_base": "a16b6f69726bc330b7803b1eb410561367358ae7",
+        "verified_new_projects": [
+          "triples-aura-dream-drip-etoiles-objets-espace-2026",
+          "oh-mary-krakowski-crinoline-cadre-officiel-2026",
+          "markus-krunegard-tilulilu-echelle-trucage-visible-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "triples-aura-dream-drip-etoiles-objets-espace-2026",
+            "text": "Un motif change de portée lorsqu’il passe de ce que les personnages regardent à ce qui les entoure."
+          },
+          {
+            "project_id": "oh-mary-krakowski-crinoline-cadre-officiel-2026",
+            "text": "Le costume donne une ampleur matérielle à ce que le personnage refuse de contenir."
+          },
+          {
+            "project_id": "markus-krunegard-tilulilu-echelle-trucage-visible-2026",
+            "text": "Le décor garde son pouvoir de vertige après que l’on a compris son changement d’échelle."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -18202,6 +18242,239 @@
         "user_action_required": false,
         "note": "Suivi de midi à 12 h 35 Paris : trois fiches de ce créneau exactement revérifiées dans le ZIP Chromium et sur les trois JSON publics. Les quatre rapports sont frais et cohérents, 164 sources ouvertes mécaniquement et 42 RSS exploitables. Dernier déploiement technique de registre distingué du commit des trois JSON éditoriaux. Ce contrôle ne publie aucune fiche et ne crée aucune vague; limites de recadrage et de bandeau déjà enregistrées maintenues."
       }
+    },
+    "2026-12-11-16h": {
+      "id": "2026-12-11-16h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-11T15:06:12.570Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-11T14:56:07.369Z",
+        "slot_paris": "2026-12-11 16:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-11T15:03:39.438Z",
+        "publication_before_slot": false,
+        "early_preparation": true,
+        "delayed_trigger": false,
+        "note": "Préparation à 15 h 56 Paris dans les cinq minutes avant 16 h; collecte et prospection avant l’heure, écriture éditoriale après 16 h. Aucun déplacement de la vague au soir."
+      },
+      "collection": {
+        "wave_id": "local-20261211T145654Z",
+        "coverage_checked_at": "2026-12-11T14:56:54.843410+00:00",
+        "inspection_updated_at": "2026-12-11T14:57:10.638069+00:00",
+        "brief_prepared_at": "2026-12-11T14:57:19.605508+00:00",
+        "rss_collected_at": "2026-12-11T14:57:19.714790+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "image_candidates": 106,
+        "brief_unapproved": 37,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "ac44ea28d11a77c935ca637b8df206b632dbfd0a",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Quatre rapports périmés et aucun collecteur actif au contrôle préalable; connecteur sans workflow_dispatch, refus antérieur d’extraction d’identifiants respecté. Repli public local pour les deux groupes seulement. 163 ouvertures mécaniques ne sont pas 163 lectures éditoriales."
+      },
+      "publication": {
+        "id": "2026-12-11-16h",
+        "slot": "2026-12-11-16h",
+        "status": "public_verified",
+        "projects": [
+          "triples-aura-dream-drip-etoiles-objets-espace-2026",
+          "oh-mary-krakowski-crinoline-cadre-officiel-2026",
+          "markus-krunegard-tilulilu-echelle-trucage-visible-2026"
+        ],
+        "count": 3,
+        "publication_commit": "1d13f1ee1e80283e48ef4ce6785c7abc25ad1c71",
+        "trigger": "scheduled_editorial_early_preparation_then_due_publication",
+        "feed_count": 293,
+        "verified_at": "2026-12-11T15:04:54.367Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48809210395",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48809214315",
+        "artifact_id": 16536705538,
+        "artifact_sha256": "8801b60f78db863de136bf4fa5ed44d98fd3dcad2519d9ba14b9be005953d953",
+        "proof_head": "1d13f1ee1e80283e48ef4ce6785c7abc25ad1c71",
+        "proof_base": "a16b6f69726bc330b7803b1eb410561367358ae7",
+        "verified_new_projects": [
+          "triples-aura-dream-drip-etoiles-objets-espace-2026",
+          "oh-mary-krakowski-crinoline-cadre-officiel-2026",
+          "markus-krunegard-tilulilu-echelle-trucage-visible-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "triples-aura-dream-drip-etoiles-objets-espace-2026",
+            "text": "Un motif change de portée lorsqu’il passe de ce que les personnages regardent à ce qui les entoure."
+          },
+          {
+            "project_id": "oh-mary-krakowski-crinoline-cadre-officiel-2026",
+            "text": "Le costume donne une ampleur matérielle à ce que le personnage refuse de contenir."
+          },
+          {
+            "project_id": "markus-krunegard-tilulilu-echelle-trucage-visible-2026",
+            "text": "Le décor garde son pouvoir de vertige après que l’on a compris son changement d’échelle."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-11T15:04:50.304Z",
+        "selection": "Trois fiches C/S/C après recherche large et brief frais : Dream Drip de tripleS Aura, nouvelle galerie de Jane Krakowski dans Oh Mary, nouveau dossier artisanal de Daniel Eskils pour Tilulilu Lauluja. La date primaire du director’s cut, le 27 novembre, reste explicite; nouvelle révélation de fabrication du 11, pas film faussement daté du 11. Aucun de ces projets dans les trois archives avant publication. Trois retenus sans compléter avec de simples annonces ou des sujets insuffisamment approfondis.",
+        "visuals": "tripleS : quinze planches L3 au pas de deux secondes toutes vues et quatre couvertures comparées; hq2 du bocal retenue. Oh Mary : neuf photographies Manuel Harlan de la série Jane Krakowski toutes vues; série Lolly Adefope trouvée dans les liens secondaires exclue. Markus : quinze planches L3 de deux secondes toutes vues et quatre couvertures comparées; fabrication à la main, maquettes et fond vert effectivement observés. Trois couvertures authentiques et sobres examinées, HTTP 200 vérifié; pas d’image générée de substitution, pas de licence ouverte attribuée. Aucune écoute ni captation continue intégrale revendiquées.",
+        "theory": "BASE_ANALYSE_DA et barème relus : Barnwell pour objets, décor et points d’appui; Block pour échelles, répétition et contraste de valeurs; Landis/Street pour volume du costume et rôle; Howard pour place du corps, Prince pour fonction de l’effet visuel. Aucun nouveau livre intégral prétendu lu.",
+        "other_candidates": [
+          {
+            "project": "HIMEHINA — VAMPY",
+            "url": "https://www.youtube.com/watch?v=fGjMP1YCayQ",
+            "status": "handoff_url_is_teaser_not_full_film",
+            "evidence": "Piste de midi reprise : page primaire et description officielles ouvertes. L’identifiant transmis est MV特報, teaser de 28 secondes publié le 4 décembre à 13:00:32 UTC. Quatre planches de ce teaser téléchargées, non vues. La publication annoncée du 11 ne change pas la nature de cet identifiant. Aucun film complet actuel affirmé indisponible; retrouver son véritable lien au prochain passage. L’animation DemVAMPS kBmhvCPXEMg est distincte et ancienne, non utilisée comme nouveau film."
+          },
+          {
+            "project": "Noga Erez — Call Your Mommy",
+            "url": "https://www.youtube.com/watch?v=1QExC-NTCJU",
+            "publisher": "https://femmusic.com/2026/12/11/noga-erez-call-your-mommy/",
+            "status": "primary_checked_visual_review_partial_not_selected",
+            "evidence": "Article du 11 entier lu; film officiel de 168 secondes du 11 à 05:00:07 UTC, filmé par Ori Rousso. Trois des dix planches vues, indices 0,4,8 : performance en rue, image déformante et texte. Angle DA pas suffisamment approfondi et trop proche du grand angle d’Evidence publié à midi; aucune fiche de remplissage."
+          },
+          {
+            "project": "ROREY — Laughing at myself",
+            "url": "https://www.youtube.com/watch?v=4Sch1tiwMt4",
+            "publisher": "https://femmusic.com/2026/12/10/rorey-laughing-at-myself/",
+            "status": "primary_checked_visual_review_partial_not_selected",
+            "evidence": "Article du 10 entier lu; primaire du 11 à 03:51:22 UTC, 190 secondes, description sans crédits supplémentaires. Cinq des onze planches vues, indices 0,3,6,9,10 : couple, canapé, rapprochement et conflit. Choix de jeu et d’espace encore à établir de façon singulière, aucune interprétation psychologique ou scène non vue publiée."
+          },
+          {
+            "project": "KeepVibesNear — Through 2 Me",
+            "url": "https://www.youtube.com/watch?v=lX25OZctLqc",
+            "publisher": "https://www.promonews.tv/videos/2026/12/11/keepvibesnear-through-2-me-ted-clarke/97232",
+            "status": "older_visualiser_article_read_visuals_pending",
+            "evidence": "Article du 11 et crédits lus via données publiques de la page : cercle de caméscopes et alternance avec prises vintage. Primaire du 12 novembre à 17:00:09 UTC, 201 secondes, pas film du 11. Douze planches téléchargées non vues; ne pas transformer le making en découverte déjà observée. Le dossier contient moins de fabrication nouvelle que celui de Markus, piste conservée."
+          },
+          {
+            "project": "Transit — Marianna Lyra / Markella Manoliadi",
+            "url": "https://www.lsionline.com/news/astera-illuminates-a-sculpture-in-performance-in-athens/",
+            "status": "older_show_recent_report_visual_reference_pending",
+            "evidence": "Dossier du 11 entier lu : lumière Christina Thanasoula portée par les interprètes, absence de rigging au plafond, sculpture assemblée et regard mobile du public. Une authentique photo Spiros Strogilis effectivement vue, sculpture et silhouette éclairant à droite. Dates du 25 octobre au 8 novembre recoupées dans les résultats Elculture et AMNA, non dans une nouvelle création du 11. Hors fenêtre actuelle de trente jours pour l’événement; garder comme piste du fonds pédagogique, sans en remplir la vague récente. Captation, deuxième état et source primaire complète restent à ouvrir."
+          },
+          {
+            "project": "LAUREL — Evanesce (SOS)",
+            "publisher": "https://femmusic.com/2026/12/11/laurel-evanesce-sos/",
+            "status": "music_video_announced_not_yet_verified",
+            "evidence": "Article du 11 entier lu; indique explicitement que le clip arrive prochainement. Liens vers d’autres films antérieurs, aucune image ni vidéo du nouveau film observée. Pas de clip inventé à partir d’un communiqué audio."
+          },
+          {
+            "project": "Autres sources et brief",
+            "status": "mechanical_candidates_unapproved",
+            "evidence": "37 entrées du brief frais dépouillées. Portfolios sans date, pages de services et courts métrages ne deviennent pas automatiquement des clips ou spectacles publiables. Index Promonews, LSi, FEMMUSIC et Best of Theatre ouverts en complément des 182 tentatives automatiques."
+          }
+        ],
+        "historical_recovery_limit": "Les relais de midi Bryan Chase et VAMPY sont conservés sans duplication : VAMPY précisé comme teaser. Perevez reste sous refus visuel constaté à 6 h; pas de contournement. Qujila déjà publié ne solde pas les vieux midis; les créneaux historiques incomplets restent séparés de cette vague de 16 h."
+      },
+      "resume_plan": {
+        "slot": "2026-12-11-16h",
+        "first_step": "completed",
+        "completed_at": "2026-12-11T15:04:54.367Z"
+      },
+      "notes": "Préparation à 15 h 56 Paris, collecte avant l’heure, publication après 16 h dans le bon créneau. Trois nouvelles fiches C/S/C écrites dans les trois JSON ensemble, validations de données et de publication réussies. Pages et Chromium réussis sur le SHA éditorial; verification.json lu directement dans le ZIP, empreinte égale à GitHub, trois identités exactement comparées au flux et au registre. Trois captures de fiches et le flux réellement vus; images chargées et décryptages ouverts. Contrôle public à 16 h 04 Paris. Nouveau dossier de Markus explicitement distingué du director’s cut du 27 novembre. Aucun rattrapage historique soldé par ces fiches.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 48809210395,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "1d13f1ee1e80283e48ef4ce6785c7abc25ad1c71"
+        },
+        "chromium": {
+          "run_id": 48809214315,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "1d13f1ee1e80283e48ef4ce6785c7abc25ad1c71"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-11T15:06:12.570Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48809214315,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "triples-aura-dream-drip-etoiles-objets-espace-2026",
+          "oh-mary-krakowski-crinoline-cadre-officiel-2026",
+          "markus-krunegard-tilulilu-echelle-trucage-visible-2026"
+        ],
+        "result": "Les trois fiches et leur image authentique chargent : visage et bocal de tripleS Aura, crinoline noire de Jane Krakowski dans le décor présidentiel, Markus sur une façade en composition truquée assumée. Décryptages ouverts, surlignage ponctuel lisible et intérêt DA provenant exactement des analyses. Le recadrage réduit le haut et le bas des photographies : sommet de tête de Markus et bras levé de Syrus Lowe partiellement coupés, sans image défectueuse ou substituée. Les vignettes officielles vidéo de 480 pixels sont agrandies et moins définies. Les images complètes utilisées pour les observations restent accessibles dans les sources. Bandeau fixe recouvrant une partie des captures longues; aucune modification de l’interface pendant la veille.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      },
+      "candidate_handoff": [
+        {
+          "project": "HIMEHINA — VAMPY",
+          "url": "https://www.youtube.com/watch?v=fGjMP1YCayQ",
+          "status": "handoff_url_is_teaser_not_full_film",
+          "evidence": "Piste de midi reprise : page primaire et description officielles ouvertes. L’identifiant transmis est MV特報, teaser de 28 secondes publié le 4 décembre à 13:00:32 UTC. Quatre planches de ce teaser téléchargées, non vues. La publication annoncée du 11 ne change pas la nature de cet identifiant. Aucun film complet actuel affirmé indisponible; retrouver son véritable lien au prochain passage. L’animation DemVAMPS kBmhvCPXEMg est distincte et ancienne, non utilisée comme nouveau film."
+        },
+        {
+          "project": "Bryan Chase — BEST WORST",
+          "url": "https://www.youtube.com/watch?v=dVycmSR0m-0",
+          "publisher": "https://iimitv.com/post/bryan-chase-drops-best-worst-video",
+          "status": "primary_date_credits_checked_visual_review_partial_not_selected",
+          "evidence": "Article iimiTV du 10 et description primaire lus : film de Jihwan Oh du 9 à 09:00:32 UTC, 192 secondes. Onze planches téléchargées, six examinées, indices 0,2,4,6,8,10. Intérieur vert/foule/figurine et gros plans : angle singulier non suffisamment approfondi, pas de fiche de remplissage. Piste de 6 h désormais réellement avancée."
+        },
+        {
+          "project": "Noga Erez — Call Your Mommy",
+          "url": "https://www.youtube.com/watch?v=1QExC-NTCJU",
+          "publisher": "https://femmusic.com/2026/12/11/noga-erez-call-your-mommy/",
+          "status": "primary_checked_visual_review_partial_not_selected",
+          "evidence": "Article du 11 entier lu; film officiel de 168 secondes du 11 à 05:00:07 UTC, filmé par Ori Rousso. Trois des dix planches vues, indices 0,4,8 : performance en rue, image déformante et texte. Angle DA pas suffisamment approfondi et trop proche du grand angle d’Evidence publié à midi; aucune fiche de remplissage."
+        },
+        {
+          "project": "ROREY — Laughing at myself",
+          "url": "https://www.youtube.com/watch?v=4Sch1tiwMt4",
+          "publisher": "https://femmusic.com/2026/12/10/rorey-laughing-at-myself/",
+          "status": "primary_checked_visual_review_partial_not_selected",
+          "evidence": "Article du 10 entier lu; primaire du 11 à 03:51:22 UTC, 190 secondes, description sans crédits supplémentaires. Cinq des onze planches vues, indices 0,3,6,9,10 : couple, canapé, rapprochement et conflit. Choix de jeu et d’espace encore à établir de façon singulière, aucune interprétation psychologique ou scène non vue publiée."
+        },
+        {
+          "project": "KeepVibesNear — Through 2 Me",
+          "url": "https://www.youtube.com/watch?v=lX25OZctLqc",
+          "publisher": "https://www.promonews.tv/videos/2026/12/11/keepvibesnear-through-2-me-ted-clarke/97232",
+          "status": "older_visualiser_article_read_visuals_pending",
+          "evidence": "Article du 11 et crédits lus via données publiques de la page : cercle de caméscopes et alternance avec prises vintage. Primaire du 12 novembre à 17:00:09 UTC, 201 secondes, pas film du 11. Douze planches téléchargées non vues; ne pas transformer le making en découverte déjà observée. Le dossier contient moins de fabrication nouvelle que celui de Markus, piste conservée."
+        },
+        {
+          "project": "Transit — Marianna Lyra / Markella Manoliadi",
+          "url": "https://www.lsionline.com/news/astera-illuminates-a-sculpture-in-performance-in-athens/",
+          "status": "older_show_recent_report_visual_reference_pending",
+          "evidence": "Dossier du 11 entier lu : lumière Christina Thanasoula portée par les interprètes, absence de rigging au plafond, sculpture assemblée et regard mobile du public. Une authentique photo Spiros Strogilis effectivement vue, sculpture et silhouette éclairant à droite. Dates du 25 octobre au 8 novembre recoupées dans les résultats Elculture et AMNA, non dans une nouvelle création du 11. Hors fenêtre actuelle de trente jours pour l’événement; garder comme piste du fonds pédagogique, sans en remplir la vague récente. Captation, deuxième état et source primaire complète restent à ouvrir."
+        }
+      ]
     }
   },
   "next_wave_preparation": {
@@ -18226,7 +18499,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-11T11:36:32.160Z",
+  "updated_at": "2026-12-11T15:06:44.805Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -18664,15 +18937,15 @@
       "elapsed_slots_not_audited_in_this_followup": []
     },
     "2026-12-11": {
-      "checked_at": "2026-12-11T11:36:32.160Z",
+      "checked_at": "2026-12-11T15:06:12.570Z",
       "verified_slots": [
         "2026-12-11-06h",
-        "2026-12-11-12h"
+        "2026-12-11-12h",
+        "2026-12-11-16h"
       ],
-      "verified_new_projects": 6,
+      "verified_new_projects": 9,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-11-16h",
         "2026-12-11-20h"
       ],
       "all_four_daily_slots_complete": false,
@@ -18680,7 +18953,7 @@
       "resume_priority": null,
       "last_followup_slot": "2026-12-11-12h",
       "last_followup_status": "published_wave_exactly_reverified",
-      "notes": "6 h et midi vérifiés, six nouvelles identités uniques. La préparation de midi a commencé à 11 h 55, publication à 12 h 03 et preuve publique à 12 h 04. 16 h et 20 h restent à venir; journée complète non déclarée et retard du matin conservé. Les créneaux historiques incomplets restent séparés.",
+      "notes": "6 h, midi et 16 h vérifiés, neuf nouvelles identités uniques. Préparation de 16 h à 15 h 56, écriture à 16 h 03 et preuve publique à 16 h 04. 20 h reste à venir; journée complète non déclarée et retard du matin conservé. Les séries de validation déjà atteintes restent historiques, sans nouvelle annonce de seuil ou remise à zéro. Les créneaux historiques incomplets restent séparés.",
       "followup_resolution": {
         "resolved_at": "2026-12-11T07:42:36.610Z",
         "original_followup_checked_at": "2026-12-11T07:27:55.131Z",
@@ -19013,16 +19286,16 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-11-12h",
-      "publication_commit": "e75878ea4a7dee7fa58c417ab556c4cae11b20da",
+      "slot": "2026-12-11-16h",
+      "publication_commit": "1d13f1ee1e80283e48ef4ce6785c7abc25ad1c71",
       "projects": [
-        "hokka-hate-on-me-portrait-papier-confrontation-2026",
-        "aladdin-floral-pavilion-blanchisserie-costume-2026",
-        "evidence-clearance-grand-angle-studio-rue-2026"
+        "triples-aura-dream-drip-etoiles-objets-espace-2026",
+        "oh-mary-krakowski-crinoline-cadre-officiel-2026",
+        "markus-krunegard-tilulilu-echelle-trucage-visible-2026"
       ],
-      "verified_at": "2026-12-11T11:04:16.228Z",
-      "render_run": 48769462569,
-      "artifact_id": 16513983257
+      "verified_at": "2026-12-11T15:04:54.367Z",
+      "render_run": 48809214315,
+      "artifact_id": 16536705538
     }
   }
 }
