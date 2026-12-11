@@ -3408,6 +3408,46 @@
             "text": "Le fantastique apparaît lorsque le corps change de rapport à l’espace, tandis que son identité visuelle reste stable."
           }
         ]
+      },
+      {
+        "id": "2026-12-11-06h",
+        "slot": "2026-12-11-06h",
+        "status": "public_verified",
+        "projects": [
+          "hudson-stone-world-apart-silhouette-memoire-2026",
+          "little-voice-national-theatre-chambre-exposition-2026",
+          "brimheim-girl-at-door-costume-milieu-2026"
+        ],
+        "count": 3,
+        "publication_commit": "10a7e3b00371662dc57989972244fdd3b0e7077a",
+        "trigger": "delayed_scheduled_editorial_recovery",
+        "feed_count": 287,
+        "verified_at": "2026-12-11T07:40:33.338Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48738130885",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48738131789",
+        "artifact_id": 16498061106,
+        "artifact_sha256": "6ad7a8a88344320733d87c080caa76c7e31cce795cc61c01ed1606e0506ca661",
+        "proof_head": "10a7e3b00371662dc57989972244fdd3b0e7077a",
+        "proof_base": "0636d50adba00aa6fe563bbf219f17dcd8ccf504",
+        "verified_new_projects": [
+          "hudson-stone-world-apart-silhouette-memoire-2026",
+          "little-voice-national-theatre-chambre-exposition-2026",
+          "brimheim-girl-at-door-costume-milieu-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "hudson-stone-world-apart-silhouette-memoire-2026",
+            "text": "La silhouette transforme une émotion intérieure en un espace où l’on peut situer le corps."
+          },
+          {
+            "project_id": "little-voice-national-theatre-chambre-exposition-2026",
+            "text": "La maison rend visible le passage du refuge à l’exposition en gardant l’entourage dans le champ."
+          },
+          {
+            "project_id": "brimheim-girl-at-door-costume-milieu-2026",
+            "text": "Le costume relie la figure au paysage au point précis où son corps prend appui."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -17562,33 +17602,49 @@
       "notes": "Créneau échu du 10 à 16 h ajouté à la file de reprise, sans le déclarer terminé ni lui affecter une nouveauté de 20 h."
     },
     "2026-12-11-06h": {
-      "status": "incomplete",
-      "stage": "editorial_execution_not_recorded",
-      "checked_at": "2026-12-11T07:27:55.131Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-11T07:42:04.872Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "collection": {
-        "wave_id": "github-48707269757",
-        "coverage_checked_at": "2026-12-11T03:38:19.739248+00:00",
-        "inspection_updated_at": "2026-12-11T03:38:37.853270+00:00",
-        "brief_prepared_at": "2026-12-11T03:38:49.339795+00:00",
-        "rss_collected_at": "2026-12-11T03:51:06.739950+00:00",
-        "coverage_fresh": false,
-        "inspection_fresh": false,
-        "brief_fresh": false,
-        "rss_fresh": false,
+        "wave_id": "local-20261211T072845Z",
+        "coverage_checked_at": "2026-12-11T07:28:46.222423+00:00",
+        "inspection_updated_at": "2026-12-11T07:29:02.666121+00:00",
+        "brief_prepared_at": "2026-12-11T07:29:10.641328+00:00",
+        "rss_collected_at": "2026-12-11T07:29:10.836943+00:00",
+        "fresh": true,
         "coherent": true,
         "sources_attempted": 182,
-        "sources_opened": 159,
-        "source_failures": 23,
+        "sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "image_candidates": 107,
+        "brief_unapproved": 37,
         "rss_attempted": 43,
         "rss_parsed": 42,
         "rss_failed": 1,
-        "active_collectors": [],
-        "workflow_dispatches": 0,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "badf5b680e768dfc37fe8a326a56669aef18a0fc",
         "credential_access": false,
-        "fresh": false
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Connecteur sans workflow_dispatch; refus antérieur d’extraction d’identifiants respecté. Aucun collecteur actif au contrôle préalable. Repli public local pour les deux groupes périmés seulement; 164 sources ouvertes mécaniquement ne sont pas 164 lectures éditoriales."
       },
       "latest_followup": {
         "checked_at": "2026-12-11T07:27:55.131Z",
@@ -17645,23 +17701,181 @@
           "project": "Defne / RINAL — Perevez",
           "url": "https://vimeo.com/1252011011",
           "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
-          "status": "making_text_rechecked_visuals_pending",
-          "evidence": "Piste ouverte relue le matin : film du 2, making du 8, 500T/50D, danseuse et tresses. Aucun photogramme examiné, pas d’analyse visuelle fabriquée; reste distincte des cinq nouveautés de 20 h."
+          "status": "visual_access_refused_pending",
+          "evidence": "Piste ouverte reprise : making du 8 et crédits précédemment lus, mais configuration publique player.vimeo.com/video/1252011011/config répond HTTP 403 au présent contrôle. Aucune image du film effectivement examinée, aucun contournement du refus et aucune fiche créée à partir du texte seul."
         },
         {
           "project": "Lorna Shore — live show",
           "url": "https://www.lsionline.com/news/paragon-pulls-the-punches-for-lorna-shores-live-show/",
-          "status": "index_only_full_article_and_visuals_pending",
-          "evidence": "Titre et lien repérés sur l’index LSi du 10; vignette téléchargée parmi les images liées d’un autre article mais non vue. Le dossier et sa date de projet restent à lire, aucune sélection mécanique."
+          "status": "older_summer_event_technical_report_not_selected",
+          "evidence": "Dossier du 10 entièrement lu : Luke Thiel, tournée du 14 juillet au 15 août, carts upstage et contraintes de lumière avant le coucher du soleil. Aucune photographie de production examinée pour un angle DA suffisamment étayé; pas de fiche de matériel ni été présenté comme nouveau concert de décembre."
         }
       ],
       "resume_plan": {
         "slot": "2026-12-11-06h",
-        "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
-        "next_step": "read_fresh_reports_then_resume_candidate_review_without_republishing_existing_projects",
-        "pending": "Perevez exige examen visuel; Lorna Shore exige lecture du dossier et contrôle des images. Qujila est déjà publié à 20 h : ne pas le reprendre comme nouvelle identité."
+        "first_step": "completed",
+        "completed_at": "2026-12-11T07:40:33.338Z"
       },
-      "notes": "Suivi de 6 h 30 déclenché à 8 h 26 Paris : aucune exécution éditoriale ni publication du 11 à 6 h consignée. Les collecteurs ont tourné cette nuit, mais les quatre rapports ont plus d’une heure au contrôle; aucun collecteur actif. Le dernier Pages ne modifie que le rapport RSS. Les cinq fiches du 10 à 20 h sont exactement revérifiées dans le ZIP Chromium et sur le site, sans attribution au 11 à 6 h. Cause du décalage non établie; alerte de contrôle uniquement et reprise éditoriale requise."
+      "notes": "Reprise du créneau de 6 h déclenchée à 8 h 28 Paris : trois fiches C/S/C publiées dans un seul commit, contrôles des données et de la vague réussis. Pages et Chromium réussis sur le SHA éditorial; verification.json lu directement dans le ZIP, empreinte égale à GitHub, trois identités exactement comparées au flux et au registre. Trois captures de fiches et le flux réellement vus; images chargées et décryptages ouverts. Vague vérifiée en retard à 8 h 40 Paris, aucune garantie de ponctualité des quatre horaires.",
+      "timing": {
+        "editorial_trigger_at": "2026-12-11T07:28:27.043Z",
+        "slot_paris": "2026-12-11 06:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-11T07:39:03.630Z",
+        "publication_before_slot": false,
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "note": "Déclenchement éditorial à 8 h 28 Paris : reprise de 6 h après le constat de manque de l’alerte. Aucune attribution à midi."
+      },
+      "publication": {
+        "id": "2026-12-11-06h",
+        "slot": "2026-12-11-06h",
+        "status": "public_verified",
+        "projects": [
+          "hudson-stone-world-apart-silhouette-memoire-2026",
+          "little-voice-national-theatre-chambre-exposition-2026",
+          "brimheim-girl-at-door-costume-milieu-2026"
+        ],
+        "count": 3,
+        "publication_commit": "10a7e3b00371662dc57989972244fdd3b0e7077a",
+        "trigger": "delayed_scheduled_editorial_recovery",
+        "feed_count": 287,
+        "verified_at": "2026-12-11T07:40:33.338Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48738130885",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48738131789",
+        "artifact_id": 16498061106,
+        "artifact_sha256": "6ad7a8a88344320733d87c080caa76c7e31cce795cc61c01ed1606e0506ca661",
+        "proof_head": "10a7e3b00371662dc57989972244fdd3b0e7077a",
+        "proof_base": "0636d50adba00aa6fe563bbf219f17dcd8ccf504",
+        "verified_new_projects": [
+          "hudson-stone-world-apart-silhouette-memoire-2026",
+          "little-voice-national-theatre-chambre-exposition-2026",
+          "brimheim-girl-at-door-costume-milieu-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "hudson-stone-world-apart-silhouette-memoire-2026",
+            "text": "La silhouette transforme une émotion intérieure en un espace où l’on peut situer le corps."
+          },
+          {
+            "project_id": "little-voice-national-theatre-chambre-exposition-2026",
+            "text": "La maison rend visible le passage du refuge à l’exposition en gardant l’entourage dans le champ."
+          },
+          {
+            "project_id": "brimheim-girl-at-door-costume-milieu-2026",
+            "text": "Le costume relie la figure au paysage au point précis où son corps prend appui."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-11T07:40:47.532Z",
+        "selection": "Trois fiches C/S/C après recherche large et dépouillement du brief : world apart de Hudson Stone, nouvelle galerie de Little Voice et Girl at the Door de Brimheim. Trois identités absentes du flux, des analyses et du registre; nouvelles images authentiques. Pas de remplissage à cinq avec des sujets faibles ou de simples annonces.",
+        "visuals": "Hudson : douze planches L3 au pas de deux secondes toutes vues et quatre couvertures comparées. Little Voice : dix photographies originales Sam Taylor vues parmi trente et une, indices 0,1,5,9,12,14,15,20,25,26. Brimheim : treize planches L3 de deux secondes toutes vues, quatre couvertures comparées; portrait hq3 de la coiffe retenu pour la sobriété, couverture montrant le ventre écartée. Les trois couvertures authentiques ont répondu HTTP 200 et été examinées. Pas de licence ouverte attribuée. Aucune écoute ni captation continue intégrale prétendue.",
+        "theory": "BASE_ANALYSE_DA et barème relus : Block pour contraste de valeurs et échelles, Howard/Barnwell pour intérieur et seuil du refuge, Landis/Street pour costume en situation, Albers pour contraste local. Aucun nouvel ouvrage intégral prétendu lu.",
+        "other_candidates": [
+          {
+            "project": "Defne / RINAL — Perevez",
+            "url": "https://vimeo.com/1252011011",
+            "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
+            "status": "visual_access_refused_pending",
+            "evidence": "Piste ouverte reprise : making du 8 et crédits précédemment lus, mais configuration publique player.vimeo.com/video/1252011011/config répond HTTP 403 au présent contrôle. Aucune image du film effectivement examinée, aucun contournement du refus et aucune fiche créée à partir du texte seul."
+          },
+          {
+            "project": "Lorna Shore — live show",
+            "url": "https://www.lsionline.com/news/paragon-pulls-the-punches-for-lorna-shores-live-show/",
+            "status": "older_summer_event_technical_report_not_selected",
+            "evidence": "Dossier du 10 entièrement lu : Luke Thiel, tournée du 14 juillet au 15 août, carts upstage et contraintes de lumière avant le coucher du soleil. Aucune photographie de production examinée pour un angle DA suffisamment étayé; pas de fiche de matériel ni été présenté comme nouveau concert de décembre."
+          },
+          {
+            "project": "Jordan Klassen — Crowning Vision",
+            "url": "https://www.promonews.tv/videos/2026/12/10/jordan-klassen-crowning-vision-jordan-clarke/97230",
+            "status": "generated_visual_content_excluded",
+            "evidence": "Dossier et crédits entièrement lus; fabrication Cinema4D et usage explicite d’IA générative pour personnages et modifications. Écarté conformément à l’exclusion des images générées; aucune image du film examinée ni présentée comme une maquette physique."
+          },
+          {
+            "project": "Alex Wroten — Up On The Housetop",
+            "url": "https://www.promonews.tv/videos/2026/12/10/alex-wroten-housetop-alex-wroten/97237",
+            "status": "older_film_not_selected",
+            "evidence": "Article du 10 et page primaire q3mAKE88kgM lus : film du 27 novembre, 264 secondes, Think Like A Key Music; nouveauté visuelle de fabrication insuffisante. Quinze planches téléchargées mais non vues : aucune analyse visuelle publiée."
+          },
+          {
+            "project": "Montañera — Agüita",
+            "url": "https://www.youtube.com/watch?v=mPEMIOwMdcE",
+            "publisher": "https://femmusic.com/2026/12/10/montanera-aguita/",
+            "status": "official_audio_not_clip",
+            "evidence": "Article du 10 entièrement lu, chaîne officielle Western Vinyl et description du 9 vérifiées : Official Audio, pas film. Huit planches téléchargées non vues; pas de clip inventé à partir du texte sur la musique."
+          },
+          {
+            "project": "Don Toliver — VOGUE",
+            "url": "https://www.youtube.com/watch?v=1QVc2oudTYU",
+            "status": "already_published_semantic_duplicate",
+            "evidence": "Même film et analyse déjà présents dans les archives : Le véhicule devient une scène. Nouvelle entrée de recherche ne crée aucune nouvelle identité."
+          },
+          {
+            "project": "Little Voice — page officielle de production",
+            "url": "https://www.nationaltheatre.org.uk/productions/the-rise-and-fall-of-little-voice/",
+            "status": "inaccessible_403_alternative_primary_opened",
+            "evidence": "HTTP 403 CloudFront conservé; pas de contournement. Communiqué PDF officiel du 19 novembre accessible, dates/crédits/synopsis recoupés pages 1–3; photos distinctes de production BroadwayWorld du 10 effectivement vues."
+          },
+          {
+            "project": "Autres pistes du brief",
+            "status": "mechanical_candidates_unapproved",
+            "evidence": "37 candidats non approuvés dépouillés : portfolios sans date, pages de services, podcast non écouté et annonce de produits exclus de la sélection mécanique. Recherche supplémentaire des clips et spectacles menée, minimum de trois retenu sans remplissage."
+          }
+        ],
+        "historical_recovery_limit": "Les pistes Perevez et Lorna Shore du relais sont reprises et mises à jour honnêtement. Le refus visuel de Perevez reste ouvert. Les midis historiques et 16 h du 10 restent incomplets, séparés de la présente vague. Les trois nouveautés appartiennent uniquement au 11 à 6 h."
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 48738130885,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "10a7e3b00371662dc57989972244fdd3b0e7077a"
+        },
+        "chromium": {
+          "run_id": 48738131789,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "10a7e3b00371662dc57989972244fdd3b0e7077a"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-11T07:42:04.872Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48738131789,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "hudson-stone-world-apart-silhouette-memoire-2026",
+          "little-voice-national-theatre-chambre-exposition-2026",
+          "brimheim-girl-at-door-costume-milieu-2026"
+        ],
+        "result": "Les trois fiches et leur image authentique apparaissent : Hudson Stone en manteau dans le bois; Little Voice et Billy devant la maison ouverte; portrait rapproché de Brimheim à la coiffe brune, sobre et sans ventre visible. Décryptages ouverts, surlignage ponctuel lisible et intérêt DA provenant exactement des analyses. Le recadrage de Little Voice montre surtout le salon et l’escalier, l’étage est en haut de l’image; ne pas prétendre que toute la scénographie tient dans cette vignette. Les portraits vidéo de 480 pixels sont agrandis et moins définis. Bandeau fixe recouvrant une partie des captures longues, notamment le début des analyses, limite maintenue sans changement d’interface pendant la veille.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      },
+      "followup_resolution": {
+        "resolved_at": "2026-12-11T07:42:36.610Z",
+        "original_followup_checked_at": "2026-12-11T07:27:55.131Z",
+        "status": "resolved_by_three_new_publicly_verified_cards",
+        "publication_commit": "10a7e3b00371662dc57989972244fdd3b0e7077a",
+        "projects": [
+          "hudson-stone-world-apart-silhouette-memoire-2026",
+          "little-voice-national-theatre-chambre-exposition-2026",
+          "brimheim-girl-at-door-costume-milieu-2026"
+        ],
+        "verified_at": "2026-12-11T07:40:33.338Z",
+        "render_run": 48738131789,
+        "artifact_id": 16498061106,
+        "preserves_original_missing_observation": true,
+        "user_action_required": false
+      }
     }
   },
   "next_wave_preparation": {
@@ -17686,7 +17900,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-11T07:27:55.131Z",
+  "updated_at": "2026-12-11T07:42:36.610Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -18124,12 +18338,12 @@
       "elapsed_slots_not_audited_in_this_followup": []
     },
     "2026-12-11": {
-      "checked_at": "2026-12-11T07:27:55.131Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-11T07:42:04.872Z",
+      "verified_slots": [
         "2026-12-11-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-11-12h",
         "2026-12-11-16h",
@@ -18137,10 +18351,27 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-11-06h",
+      "resume_priority": null,
       "last_followup_slot": "2026-12-11-06h",
       "last_followup_status": "editorial_execution_missing_all_collection_groups_stale",
-      "notes": "6 h non terminé et non compté. Dernière publication confirmée : 10 décembre 20 h, cinq fiches; aucune fiche attribuée au 11. Les rattrapages de midi et 16 h du 10 restent distincts."
+      "notes": "6 h vérifié avec trois nouveautés, contrôle public à 8 h 40 Paris après déclenchement à 8 h 28. Midi, 16 h et 20 h restent à venir; journée complète non déclarée. Les rattrapages historiques et les créneaux incomplets du 9 et du 10 restent séparés.",
+      "followup_resolution": {
+        "resolved_at": "2026-12-11T07:42:36.610Z",
+        "original_followup_checked_at": "2026-12-11T07:27:55.131Z",
+        "status": "resolved_by_three_new_publicly_verified_cards",
+        "publication_commit": "10a7e3b00371662dc57989972244fdd3b0e7077a",
+        "projects": [
+          "hudson-stone-world-apart-silhouette-memoire-2026",
+          "little-voice-national-theatre-chambre-exposition-2026",
+          "brimheim-girl-at-door-costume-milieu-2026"
+        ],
+        "verified_at": "2026-12-11T07:40:33.338Z",
+        "render_run": 48738131789,
+        "artifact_id": 16498061106,
+        "preserves_original_missing_observation": true,
+        "user_action_required": false
+      },
+      "historical_resume_priority": "2026-12-10-12h"
     }
   },
   "public_render_format_recovery": {
@@ -18422,22 +18653,38 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-11T07:27:55.131Z",
+    "checked_at": "2026-12-11T07:42:36.610Z",
     "slot": "2026-12-11-06h",
-    "priority": "2026-12-11-06h",
+    "priority": "2026-12-10-12h",
     "other_incomplete_slots": [
       "2026-12-09-12h",
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "refresh_all_stale_collection_groups_at_next_editorial_pass_then_resume_6h",
+    "next_action": "continue_regular_noon_editorial_and_keep_historical_recovery_separate",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "editorial_execution_missing_all_collection_groups_stale",
-    "last_verified_publication_commit": "2f43e8b65a4031ceade42cc194b88764b3d1d758",
-    "last_verified_publication_count": 5,
-    "collection_refresh_required": true,
+    "status": "6h_resolved_with_exact_public_proof_other_slots_pending",
+    "last_verified_publication_commit": "10a7e3b00371662dc57989972244fdd3b0e7077a",
+    "last_verified_publication_count": 3,
+    "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi de 6 h 30 déclenché à 8 h 26 Paris : aucune exécution éditoriale ni publication du 11 à 6 h consignée. Les collecteurs ont tourné cette nuit, mais les quatre rapports ont plus d’une heure au contrôle; aucun collecteur actif. Le dernier Pages ne modifie que le rapport RSS. Les cinq fiches du 10 à 20 h sont exactement revérifiées dans le ZIP Chromium et sur le site, sans attribution au 11 à 6 h. Cause du décalage non établie; alerte de contrôle uniquement et reprise éditoriale requise."
+    "note": "L’alerte historique de 8 h 27 a été résolue par une vraie reprise éditoriale de 6 h : trois nouveautés visibles et artefact exact du SHA relu. Les créneaux incomplets du 9 à midi, du 10 à midi et à 16 h restent ouverts séparément. Midi du 11 reste à venir. Aucun appel à l’utilisateur requis.",
+    "resolution": {
+      "resolved_at": "2026-12-11T07:42:36.610Z",
+      "original_followup_checked_at": "2026-12-11T07:27:55.131Z",
+      "status": "resolved_by_three_new_publicly_verified_cards",
+      "publication_commit": "10a7e3b00371662dc57989972244fdd3b0e7077a",
+      "projects": [
+        "hudson-stone-world-apart-silhouette-memoire-2026",
+        "little-voice-national-theatre-chambre-exposition-2026",
+        "brimheim-girl-at-door-costume-milieu-2026"
+      ],
+      "verified_at": "2026-12-11T07:40:33.338Z",
+      "render_run": 48738131789,
+      "artifact_id": 16498061106,
+      "preserves_original_missing_observation": true,
+      "user_action_required": false
+    }
   }
 }
