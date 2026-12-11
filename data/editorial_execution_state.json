@@ -3528,6 +3528,46 @@
             "text": "Le décor garde son pouvoir de vertige après que l’on a compris son changement d’échelle."
           }
         ]
+      },
+      {
+        "id": "2026-12-11-20h",
+        "slot": "2026-12-11-20h",
+        "status": "public_verified",
+        "projects": [
+          "flavour-igwe-costume-cortege-statut-2026",
+          "kings-ransom-donmar-salon-tombes-2026",
+          "navaan-sandhu-stt-costume-echelle-pouvoir-2026"
+        ],
+        "count": 3,
+        "publication_commit": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd",
+        "trigger": "scheduled_editorial_early_preparation_then_due_publication",
+        "feed_count": 296,
+        "verified_at": "2026-12-11T19:11:22.539Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48855272696",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48855274640",
+        "artifact_id": 16559408989,
+        "artifact_sha256": "ccfd6decd0cf7c3e8c8867c923f05df0cadde41e8e03a32503b4aa220de1ff0f",
+        "proof_head": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd",
+        "proof_base": "a3a34b2c8d79139290b2fbb585bb390910f49b9a",
+        "verified_new_projects": [
+          "flavour-igwe-costume-cortege-statut-2026",
+          "kings-ransom-donmar-salon-tombes-2026",
+          "navaan-sandhu-stt-costume-echelle-pouvoir-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "flavour-igwe-costume-cortege-statut-2026",
+            "text": "Le rang passe du vêtement à la composition : chaque univers reconstruit sa place autour du même corps."
+          },
+          {
+            "project_id": "kings-ransom-donmar-salon-tombes-2026",
+            "text": "La célébrité occupe l’enseigne, les anonymes occupent le mur : le décor donne une échelle au culte."
+          },
+          {
+            "project_id": "navaan-sandhu-stt-costume-echelle-pouvoir-2026",
+            "text": "Le costume sert de réglage entre le corps et le décor : il rapproche, amplifie ou remet à taille humaine."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -18534,6 +18574,248 @@
         "user_action_required": false,
         "note": "Suivi de 16 h à 16 h 34 Paris : trois fiches de ce créneau exactement revérifiées dans le ZIP Chromium et sur les trois JSON publics. Les quatre rapports sont frais et cohérents, 163 sources ouvertes mécaniquement et 42 RSS exploitables. Dernier déploiement technique de registre distingué du commit des trois JSON éditoriaux. Ce contrôle ne publie aucune fiche et ne crée aucune vague; limites de recadrage et de bandeau déjà enregistrées maintenues."
       }
+    },
+    "2026-12-11-20h": {
+      "id": "2026-12-11-20h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-11T19:13:19.486Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-11T18:59:11.781Z",
+        "slot_paris": "2026-12-11 20:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-11T19:10:05.470Z",
+        "publication_before_slot": false,
+        "early_preparation": true,
+        "delayed_trigger": false,
+        "note": "Préparation à 19 h 59 Paris, collecte avant et autour de l’heure prévue, publication après 20 h dans ce même créneau."
+      },
+      "collection": {
+        "wave_id": "local-20261211T190009Z",
+        "coverage_checked_at": "2026-12-11T19:00:09.733566+00:00",
+        "inspection_updated_at": "2026-12-11T19:00:25.524258+00:00",
+        "brief_prepared_at": "2026-12-11T19:00:32.897503+00:00",
+        "rss_collected_at": "2026-12-11T19:00:33.032977+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "image_candidates": 104,
+        "brief_unapproved": 36,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "199eaadf712a4aaef2fff5322af34f65b08a450f",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Quatre rapports périmés et aucun collecteur actif au contrôle préalable. Connecteur sans workflow_dispatch; refus antérieur d’extraction d’identifiants respecté. Repli public local pour les deux groupes périmés, puis fraîcheur et cohérence validées. Ouvertures mécaniques distinctes des lectures éditoriales."
+      },
+      "publication": {
+        "id": "2026-12-11-20h",
+        "slot": "2026-12-11-20h",
+        "status": "public_verified",
+        "projects": [
+          "flavour-igwe-costume-cortege-statut-2026",
+          "kings-ransom-donmar-salon-tombes-2026",
+          "navaan-sandhu-stt-costume-echelle-pouvoir-2026"
+        ],
+        "count": 3,
+        "publication_commit": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd",
+        "trigger": "scheduled_editorial_early_preparation_then_due_publication",
+        "feed_count": 296,
+        "verified_at": "2026-12-11T19:11:22.539Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48855272696",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48855274640",
+        "artifact_id": 16559408989,
+        "artifact_sha256": "ccfd6decd0cf7c3e8c8867c923f05df0cadde41e8e03a32503b4aa220de1ff0f",
+        "proof_head": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd",
+        "proof_base": "a3a34b2c8d79139290b2fbb585bb390910f49b9a",
+        "verified_new_projects": [
+          "flavour-igwe-costume-cortege-statut-2026",
+          "kings-ransom-donmar-salon-tombes-2026",
+          "navaan-sandhu-stt-costume-echelle-pouvoir-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "flavour-igwe-costume-cortege-statut-2026",
+            "text": "Le rang passe du vêtement à la composition : chaque univers reconstruit sa place autour du même corps."
+          },
+          {
+            "project_id": "kings-ransom-donmar-salon-tombes-2026",
+            "text": "La célébrité occupe l’enseigne, les anonymes occupent le mur : le décor donne une échelle au culte."
+          },
+          {
+            "project_id": "navaan-sandhu-stt-costume-echelle-pouvoir-2026",
+            "text": "Le costume sert de réglage entre le corps et le décor : il rapproche, amplifie ou remet à taille humaine."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-11T19:11:04.945Z",
+        "selection": "Trois fiches C/S/C récentes après dépouillement des 36 pistes du brief et prospection complémentaire. Igwe publié à 23 h UTC le 10, soit minuit Paris le 11; STT le 11 à 05:41 UTC; nouvelle galerie de représentation du Donmar le 11 pour production commencée le 5. Deux films officiels complets identifiés, trois projets absents du flux, analyses et registre avant publication. Pas de remplissage pour viser cinq.",
+        "visuals": "Flavour : 9 planches L3 au pas de 2 s toutes vues et 4 couvertures comparées; portrait couronné hqdefault sobre retenu. Donmar : 10 images Johan Persson toutes vues, calendrier et plaques WOS-2, Elvis WOS-3, corps et tombe WOS-5 suffixé. STT : 14 planches L3 de 2 s toutes vues et 4 couvertures comparées; manteau à la façade hq2. Trois images officielles ouvertes directement, HTTP 200, crédits enregistrés. Images authentiques, aucune substitution générée; pas de licence ouverte inventée. Aucune écoute ni captation continue intégrale revendiquées.",
+        "theory": "BASE_ANALYSE_DA, EDITORIAL_RUBRIC et PUBLICATION_SCORECARD relus. Block : contraste et échelle; Landis/Street : silhouette en situation; Barnwell/Affron : objets qui changent la lecture d’un lieu; Howard : appuis du corps. Aucun nouvel ouvrage intégral déclaré lu.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=m-w-Dj8ebvk",
+            "status": "opened",
+            "checked_at": "2026-12-11T19:11:04.945Z",
+            "locator": "Film officiel de 154 secondes; publication primaire le 10 décembre à 23:00:08 UTC, soit le 11 à minuit Paris. Description : réalisation TG Omori, culture et royauté igbo. Neuf planches L3 au pas de deux secondes toutes examinées; quatre couvertures comparées."
+          },
+          {
+            "url": "https://rn0nline.com/2026/12/11/flavour-igwe-official-video/",
+            "status": "opened",
+            "checked_at": "2026-12-11T19:11:04.945Z",
+            "locator": "Article du 11 décembre lu : vidéo Igwe de Flavour, extraite de MMUO; lien officiel recoupé avec la chaîne de l’artiste."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/m-w-Dj8ebvk/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-11T19:11:04.945Z",
+            "locator": "Couverture réellement vue et sobre."
+          },
+          {
+            "url": "https://www.donmarwarehouse.com/events/the-kings-ransom/",
+            "status": "opened",
+            "checked_at": "2026-12-11T19:11:04.945Z",
+            "locator": "Page officielle entière lue : synopsis Memphis 1977, créatifs, distribution et galerie Production images by Johan Persson. Dix photographies de cette série toutes ouvertes et vues. Images de répétition du 18 novembre exclues."
+          },
+          {
+            "url": "https://www.bestoftheatre.co.uk/blog/post/first-production-photos-the-kings-ransom-donmar",
+            "status": "opened",
+            "checked_at": "2026-12-11T19:11:04.945Z",
+            "locator": "Article du 11 décembre à 12 h 10 lu en entier : premières photos de représentation Johan Persson, avant-premières depuis le 5 décembre, presse le 16, jusqu’au 6 février 2027."
+          },
+          {
+            "url": "https://donmar-warehouse.transforms.svdcdn.com/production/Productions/The-Kings-Ransom/Production-images/WOS-5_Image-by-Johan-Persson_2026-12-11-124030_mdjb.jpg?w=1165&h=775&q=100&auto=format&fit=crop&dm=1796992830&s=fced838c0833f89216c5fa42a722e63a",
+            "status": "opened",
+            "checked_at": "2026-12-11T19:11:04.945Z",
+            "locator": "Couverture réellement vue et sobre."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=4ZZ5oRgF5qw",
+            "status": "opened",
+            "checked_at": "2026-12-11T19:11:04.945Z",
+            "locator": "Film officiel Navaan Sandhu de 250 secondes, publié le 11 décembre à 05:41:26 UTC. Description entière lue : film Savvy Singh et Arsh Singh, Goat Vision; costume Mandy Bains; 14 planches L3 au pas de 2 s toutes vues, quatre couvertures comparées."
+          },
+          {
+            "url": "https://viralshooter.com/v/4ZZ5oRgF5qw",
+            "status": "opened",
+            "checked_at": "2026-12-11T19:11:04.945Z",
+            "locator": "Fiche du 11 décembre ouverte : titre STT, artistes et durée recoupés avec la page officielle. Classements et chiffres non utilisés comme critères de DA."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/4ZZ5oRgF5qw/hq2.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-11T19:11:04.945Z",
+            "locator": "Couverture réellement vue et sobre."
+          }
+        ],
+        "other_candidates": [
+          {
+            "project": "KeepVibesNear — Through 2 Me",
+            "url": "https://www.promonews.tv/videos/2026/12/11/keepvibesnear-through-2-me-ted-clarke/97232",
+            "status": "visual_review_completed_freshness_not_sufficient",
+            "evidence": "Relais de 16 h repris : corps du dossier du 11 relu; douze planches L3 toutes vues et trois couvertures additionnelles téléchargées non vues. Film primaire du 12 novembre, pas sortie du 11. Cercle de caméscopes et écart plan large/gros plan intéressants, mais article très court ne livre pas assez de fabrication nouvelle pour justifier une nouveauté quotidienne. Réserve pédagogique distincte."
+          },
+          {
+            "project": "HIMEHINA — VAMPY",
+            "url": "https://www.youtube.com/@HimeHina/videos",
+            "status": "full_new_video_link_unresolved",
+            "evidence": "Chaîne officielle ouverte : premier résultat affiché MV特報 de 29 s, puis LIVE Ver., pas nouveau film complet identifié. L’ancien lien fGjMP1YCayQ reste un teaser du 4, aucun nouveau storyboard du teaser utilisé comme preuve du film du 11. Ne pas déclarer que le film n’existe pas; retrouver son véritable lien."
+          },
+          {
+            "project": "Bryan Chase — BEST WORST",
+            "url": "https://www.youtube.com/watch?v=dVycmSR0m-0",
+            "status": "visual_review_completed_angle_not_selected",
+            "evidence": "Crédits relus; cinq planches manquantes 1/3/5/7/9 désormais vues en plus des six déjà vues à midi : onze sur onze. Trois couvertures ajoutées téléchargées non vues. Party en loft, portrait capuche et objet lumineux; mécanisme DA encore trop peu spécifique après relecture, sujet non publié. Pas de rythme musical ou VFX attribué sans preuve."
+          },
+          {
+            "project": "Sasy — Zakaria",
+            "url": "https://www.youtube.com/watch?v=Yu07sT2aH-c",
+            "status": "primary_checked_visual_review_completed_not_selected",
+            "evidence": "Nouvelle sortie primaire 10 décembre 16:30:09 UTC, 371 s, Radio Javan. Neuf planches à 5 s toutes vues : prologue atelier, fête, costumes et décors de plusieurs époques, cadres de télévision; crédit de réalisation Mojtaba Mantreh lisible au générique. Vignette hqdefault téléchargée non vue, pas quatre couvertures comparées. Références satiriques et situations à préciser, aucune interprétation culturelle approximative publiée. Site Radio Javan HTTP 403, aucun contournement; vidéo publique YouTube identifiée indépendamment par recherche."
+          },
+          {
+            "project": "Noga Erez et ROREY",
+            "status": "existing_partial_reviews_preserved",
+            "evidence": "Pistes de 16 h conservées avec limites déjà consignées. Pas de nouvelle relecture prétendue sur ce passage."
+          },
+          {
+            "project": "Brief frais et index",
+            "status": "mechanical_candidates_unapproved",
+            "evidence": "36 titres dépouillés : courts métrages Wasp/Hindsight/Dead Souls hors sélection musicale et scénique; portfolios sans date, services, programmes généraux et hommage Kevin Godley sans nouveau projet ne deviennent pas des publications. Index Promonews, LSi, FEMMUSIC, TPi, Best of Theatre effectivement ouverts. TPi PCD Forever déjà constaté 24 novembre, non recyclé."
+          },
+          {
+            "project": "The King’s Ransom — lien WhatsOnStage supposé",
+            "status": "soft_404_not_used",
+            "evidence": "Lien testé renvoie HTTP 200 mais page Nothing Found : exclu des preuves. Galerie et crédits trouvés indépendamment sur le Donmar officiel; ni répétitions du 18 novembre ni affiche Edward Fury utilisées à la place des photos Johan Persson."
+          }
+        ],
+        "historical_recovery_limit": "Créneaux incomplets consultés et pistes de midi/16 h reprises. Aucune fiche déjà publiée ailleurs réutilisée pour solder un ancien créneau. Transit hors fraîcheur gardé comme référence; refus visuel Perevez respecté. Rattrapages historiques séparés des quatre créneaux du jour."
+      },
+      "resume_plan": {
+        "slot": "2026-12-11-20h",
+        "first_step": "completed",
+        "completed_at": "2026-12-11T19:11:22.539Z"
+      },
+      "notes": "Préparation à 19 h 59 Paris, collecte des groupes périmés puis publication dans le créneau de 20 h. Trois fiches C/S/C écrites ensemble dans les trois JSON. Contrôles de données, publication et pré-push réussis. Pages et Chromium réussis au SHA éditorial. verification.json réellement lu directement dans le ZIP, empreinte identique à GitHub, head et trois identifiants exactement comparés au flux et au registre. Trois captures de fiches et le flux réellement vus : trois images chargées et trois décryptages ouverts avec intérêt DA et surlignage corrects. Preuve publique à 20 h 11 Paris. Quatre vagues du jour vérifiées, douze nouvelles identités uniques; retard de la vague de 6 h conservé. Aucun ancien rattrapage soldé avec ces fiches.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 48855272696,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd"
+        },
+        "chromium": {
+          "run_id": 48855274640,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-11T19:13:19.486Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48855274640,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "flavour-igwe-costume-cortege-statut-2026",
+          "kings-ransom-donmar-salon-tombes-2026",
+          "navaan-sandhu-stt-costume-echelle-pouvoir-2026"
+        ],
+        "result": "Les trois cartes sont visibles : portrait couronné de Flavour, Charlie Cox accroupi auprès de la tombe pour The King’s Ransom, Navaan Sandhu au manteau devant la façade. Trois images authentiques et sobres chargées, décryptages ouverts, surlignage ponctuel lisible et intérêt DA conforme aux analyses. La couverture Flavour agrandie recadre le haut de la couronne; le visage reste visible, image complète examinée dans la source. Les vignettes officielles de 480 pixels sont agrandies et moins définies. Le bandeau fixe masque toujours une bande des captures longues; aucune capture parfaite ni changement d’interface revendiqués.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
@@ -18558,7 +18840,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-11T15:35:46.464Z",
+  "updated_at": "2026-12-11T19:13:19.486Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -18996,23 +19278,22 @@
       "elapsed_slots_not_audited_in_this_followup": []
     },
     "2026-12-11": {
-      "checked_at": "2026-12-11T15:35:46.464Z",
+      "checked_at": "2026-12-11T19:13:19.486Z",
       "verified_slots": [
         "2026-12-11-06h",
         "2026-12-11-12h",
-        "2026-12-11-16h"
-      ],
-      "verified_new_projects": 9,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+        "2026-12-11-16h",
         "2026-12-11-20h"
       ],
-      "all_four_daily_slots_complete": false,
+      "verified_new_projects": 12,
+      "incomplete_slots": [],
+      "upcoming_slots": [],
+      "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "last_followup_slot": "2026-12-11-16h",
       "last_followup_status": "published_wave_exactly_reverified",
-      "notes": "6 h, midi et 16 h vérifiés, neuf nouvelles identités uniques. Préparation de 16 h à 15 h 56, écriture à 16 h 03 et preuve publique à 16 h 04. 20 h reste à venir; journée complète non déclarée et retard du matin conservé. Les séries de validation déjà atteintes restent historiques, sans nouvelle annonce de seuil ou remise à zéro. Les créneaux historiques incomplets restent séparés.",
+      "notes": "Les créneaux de 6 h, midi, 16 h et 20 h du 11 décembre sont désormais vérifiés : quatre vagues de trois, douze projets uniques. Préparation de 20 h commencée à 19 h 59, preuve publique à 20 h 11. Journée complète pour le volume et les quatre créneaux, mais pas entièrement ponctuelle : déclenchement de 6 h retardé à 8 h 28 Paris. Anciennes validations de trois vagues déjà acquises inchangées; pas de nouvelle annonce de seuil. Les rattrapages historiques restent distincts.",
       "followup_resolution": {
         "resolved_at": "2026-12-11T07:42:36.610Z",
         "original_followup_checked_at": "2026-12-11T07:27:55.131Z",
@@ -19319,7 +19600,7 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "continue_20h_editorial_and_keep_historical_recovery_separate",
+    "next_action": "reverify_20h_if_needed_then_continue_next_scheduled_slot_keep_historical_recovery_separate",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "16h_exact_publication_reverified_historical_recovery_pending",
@@ -19345,16 +19626,16 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-11-16h",
-      "publication_commit": "1d13f1ee1e80283e48ef4ce6785c7abc25ad1c71",
+      "slot": "2026-12-11-20h",
+      "publication_commit": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd",
       "projects": [
-        "triples-aura-dream-drip-etoiles-objets-espace-2026",
-        "oh-mary-krakowski-crinoline-cadre-officiel-2026",
-        "markus-krunegard-tilulilu-echelle-trucage-visible-2026"
+        "flavour-igwe-costume-cortege-statut-2026",
+        "kings-ransom-donmar-salon-tombes-2026",
+        "navaan-sandhu-stt-costume-echelle-pouvoir-2026"
       ],
-      "verified_at": "2026-12-11T15:04:54.367Z",
-      "render_run": 48809214315,
-      "artifact_id": 16536705538
+      "verified_at": "2026-12-11T19:11:22.539Z",
+      "render_run": 48855274640,
+      "artifact_id": 16559408989
     }
   }
 }
