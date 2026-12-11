@@ -18247,7 +18247,7 @@
       "id": "2026-12-11-16h",
       "status": "completed",
       "stage": "public_verified",
-      "checked_at": "2026-12-11T15:06:12.570Z",
+      "checked_at": "2026-12-11T15:35:46.464Z",
       "published_count": 3,
       "public_render_verified": true,
       "resume_required": false,
@@ -18474,7 +18474,66 @@
           "status": "older_show_recent_report_visual_reference_pending",
           "evidence": "Dossier du 11 entier lu : lumière Christina Thanasoula portée par les interprètes, absence de rigging au plafond, sculpture assemblée et regard mobile du public. Une authentique photo Spiros Strogilis effectivement vue, sculpture et silhouette éclairant à droite. Dates du 25 octobre au 8 novembre recoupées dans les résultats Elculture et AMNA, non dans une nouvelle création du 11. Hors fenêtre actuelle de trente jours pour l’événement; garder comme piste du fonds pédagogique, sans en remplir la vague récente. Captation, deuxième état et source primaire complète restent à ouvrir."
         }
-      ]
+      ],
+      "latest_followup": {
+        "checked_at": "2026-12-11T15:35:46.464Z",
+        "slot": "2026-12-11-16h",
+        "trigger_at": "2026-12-11T15:34:38.376Z",
+        "delayed_followup": true,
+        "status": "published_wave_exactly_reverified",
+        "published_count_for_slot": 3,
+        "new_projects_for_slot": [
+          "triples-aura-dream-drip-etoiles-objets-espace-2026",
+          "oh-mary-krakowski-crinoline-cadre-officiel-2026",
+          "markus-krunegard-tilulilu-echelle-trucage-visible-2026"
+        ],
+        "slot_has_editorial_commit": true,
+        "publication_commit": "1d13f1ee1e80283e48ef4ce6785c7abc25ad1c71",
+        "publication_commit_exactly_three_editorial_files": true,
+        "registry_matches_wave": true,
+        "collection": {
+          "wave_id": "local-20261211T145654Z",
+          "coverage_checked_at": "2026-12-11T14:56:54.843410+00:00",
+          "inspection_updated_at": "2026-12-11T14:57:10.638069+00:00",
+          "brief_prepared_at": "2026-12-11T14:57:19.605508+00:00",
+          "rss_collected_at": "2026-12-11T14:57:19.714790+00:00",
+          "coverage_fresh": true,
+          "inspection_fresh": true,
+          "brief_fresh": true,
+          "rss_fresh": true,
+          "coherent": true,
+          "sources_attempted": 182,
+          "sources_opened": 163,
+          "source_failures": 19,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "fresh": true,
+          "active_collectors": [],
+          "workflow_dispatches": 0,
+          "credential_access": false
+        },
+        "last_publication_exact_artifact_rechecked": true,
+        "last_publication_artifact_digest_matches_github": true,
+        "last_publication_verified_new_projects_exact": true,
+        "last_publication_verification_json_read_directly_from_zip": true,
+        "public_three_json_equal_last_verified_commit": true,
+        "pages_run": 48809210395,
+        "render_run": 48809214315,
+        "artifact_id": 16536705538,
+        "technical_pages_run": 48809799572,
+        "technical_pages_head": "65d8b80a91b731a53f69d6fa892a763303b8bb5e",
+        "technical_pages_conclusion": "success",
+        "technical_deployment_files": [
+          "data/editorial_execution_state.json"
+        ],
+        "technical_deployment_has_new_editorial_files": false,
+        "generic_render_not_counted": true,
+        "resume_required": false,
+        "publishes_new_cards": false,
+        "user_action_required": false,
+        "note": "Suivi de 16 h à 16 h 34 Paris : trois fiches de ce créneau exactement revérifiées dans le ZIP Chromium et sur les trois JSON publics. Les quatre rapports sont frais et cohérents, 163 sources ouvertes mécaniquement et 42 RSS exploitables. Dernier déploiement technique de registre distingué du commit des trois JSON éditoriaux. Ce contrôle ne publie aucune fiche et ne crée aucune vague; limites de recadrage et de bandeau déjà enregistrées maintenues."
+      }
     }
   },
   "next_wave_preparation": {
@@ -18499,7 +18558,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-11T15:06:44.805Z",
+  "updated_at": "2026-12-11T15:35:46.464Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -18937,7 +18996,7 @@
       "elapsed_slots_not_audited_in_this_followup": []
     },
     "2026-12-11": {
-      "checked_at": "2026-12-11T15:06:12.570Z",
+      "checked_at": "2026-12-11T15:35:46.464Z",
       "verified_slots": [
         "2026-12-11-06h",
         "2026-12-11-12h",
@@ -18951,7 +19010,7 @@
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "last_followup_slot": "2026-12-11-12h",
+      "last_followup_slot": "2026-12-11-16h",
       "last_followup_status": "published_wave_exactly_reverified",
       "notes": "6 h, midi et 16 h vérifiés, neuf nouvelles identités uniques. Préparation de 16 h à 15 h 56, écriture à 16 h 03 et preuve publique à 16 h 04. 20 h reste à venir; journée complète non déclarée et retard du matin conservé. Les séries de validation déjà atteintes restent historiques, sans nouvelle annonce de seuil ou remise à zéro. Les créneaux historiques incomplets restent séparés.",
       "followup_resolution": {
@@ -19252,23 +19311,23 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-11T11:36:32.160Z",
-    "slot": "2026-12-11-12h",
+    "checked_at": "2026-12-11T15:35:46.464Z",
+    "slot": "2026-12-11-16h",
     "priority": "2026-12-10-12h",
     "other_incomplete_slots": [
       "2026-12-09-12h",
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "continue_16h_editorial_and_keep_historical_recovery_separate",
+    "next_action": "continue_20h_editorial_and_keep_historical_recovery_separate",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "noon_exact_publication_reverified_historical_recovery_pending",
-    "last_verified_publication_commit": "e75878ea4a7dee7fa58c417ab556c4cae11b20da",
+    "status": "16h_exact_publication_reverified_historical_recovery_pending",
+    "last_verified_publication_commit": "1d13f1ee1e80283e48ef4ce6785c7abc25ad1c71",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi de midi à 12 h 35 Paris : trois fiches de ce créneau exactement revérifiées dans le ZIP Chromium et sur les trois JSON publics. Les quatre rapports sont frais et cohérents, 164 sources ouvertes mécaniquement et 42 RSS exploitables. Dernier déploiement technique de registre distingué du commit des trois JSON éditoriaux. Ce contrôle ne publie aucune fiche et ne crée aucune vague; limites de recadrage et de bandeau déjà enregistrées maintenues.",
+    "note": "Suivi de 16 h à 16 h 34 Paris : trois fiches de ce créneau exactement revérifiées dans le ZIP Chromium et sur les trois JSON publics. Les quatre rapports sont frais et cohérents, 163 sources ouvertes mécaniquement et 42 RSS exploitables. Dernier déploiement technique de registre distingué du commit des trois JSON éditoriaux. Ce contrôle ne publie aucune fiche et ne crée aucune vague; limites de recadrage et de bandeau déjà enregistrées maintenues.",
     "resolution": {
       "resolved_at": "2026-12-11T07:42:36.610Z",
       "original_followup_checked_at": "2026-12-11T07:27:55.131Z",
