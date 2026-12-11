@@ -17938,7 +17938,7 @@
       "id": "2026-12-11-12h",
       "status": "completed",
       "stage": "public_verified",
-      "checked_at": "2026-12-11T11:05:53.270Z",
+      "checked_at": "2026-12-11T11:36:32.160Z",
       "published_count": 3,
       "public_render_verified": true,
       "resume_required": false,
@@ -18142,7 +18142,66 @@
           "status": "announcement_only_future_primary_review_required",
           "evidence": "Annonce repérée pour le 11 à 21 h JST, soit 13 h Paris; aucune disponibilité ni image du film vérifiée dans ce passage de midi. Examiner le film complet et ses crédits au prochain créneau si disponible, sans publier un teaser comme le film."
         }
-      ]
+      ],
+      "latest_followup": {
+        "checked_at": "2026-12-11T11:36:32.160Z",
+        "slot": "2026-12-11-12h",
+        "trigger_at": "2026-12-11T11:35:04.505Z",
+        "delayed_followup": true,
+        "status": "published_wave_exactly_reverified",
+        "published_count_for_slot": 3,
+        "new_projects_for_slot": [
+          "hokka-hate-on-me-portrait-papier-confrontation-2026",
+          "aladdin-floral-pavilion-blanchisserie-costume-2026",
+          "evidence-clearance-grand-angle-studio-rue-2026"
+        ],
+        "slot_has_editorial_commit": true,
+        "publication_commit": "e75878ea4a7dee7fa58c417ab556c4cae11b20da",
+        "publication_commit_exactly_three_editorial_files": true,
+        "registry_matches_wave": true,
+        "collection": {
+          "wave_id": "local-20261211T105627Z",
+          "coverage_checked_at": "2026-12-11T10:56:27.786028+00:00",
+          "inspection_updated_at": "2026-12-11T10:56:43.520030+00:00",
+          "brief_prepared_at": "2026-12-11T10:56:51.829262+00:00",
+          "rss_collected_at": "2026-12-11T10:56:51.952646+00:00",
+          "coverage_fresh": true,
+          "inspection_fresh": true,
+          "brief_fresh": true,
+          "rss_fresh": true,
+          "coherent": true,
+          "sources_attempted": 182,
+          "sources_opened": 164,
+          "source_failures": 18,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "fresh": true,
+          "active_collectors": [],
+          "workflow_dispatches": 0,
+          "credential_access": false
+        },
+        "last_publication_exact_artifact_rechecked": true,
+        "last_publication_artifact_digest_matches_github": true,
+        "last_publication_verified_new_projects_exact": true,
+        "last_publication_verification_json_read_directly_from_zip": true,
+        "public_three_json_equal_last_verified_commit": true,
+        "pages_run": 48769461214,
+        "render_run": 48769462569,
+        "artifact_id": 16513983257,
+        "technical_pages_run": 48769942510,
+        "technical_pages_head": "561fde6f925f300d7fd76fa7060af0169894b67b",
+        "technical_pages_conclusion": "success",
+        "technical_deployment_files": [
+          "data/editorial_execution_state.json"
+        ],
+        "technical_deployment_has_new_editorial_files": false,
+        "generic_render_not_counted": true,
+        "resume_required": false,
+        "publishes_new_cards": false,
+        "user_action_required": false,
+        "note": "Suivi de midi à 12 h 35 Paris : trois fiches de ce créneau exactement revérifiées dans le ZIP Chromium et sur les trois JSON publics. Les quatre rapports sont frais et cohérents, 164 sources ouvertes mécaniquement et 42 RSS exploitables. Dernier déploiement technique de registre distingué du commit des trois JSON éditoriaux. Ce contrôle ne publie aucune fiche et ne crée aucune vague; limites de recadrage et de bandeau déjà enregistrées maintenues."
+      }
     }
   },
   "next_wave_preparation": {
@@ -18167,7 +18226,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-11T11:06:24.053Z",
+  "updated_at": "2026-12-11T11:36:32.160Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -18605,7 +18664,7 @@
       "elapsed_slots_not_audited_in_this_followup": []
     },
     "2026-12-11": {
-      "checked_at": "2026-12-11T11:05:53.270Z",
+      "checked_at": "2026-12-11T11:36:32.160Z",
       "verified_slots": [
         "2026-12-11-06h",
         "2026-12-11-12h"
@@ -18619,8 +18678,8 @@
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "last_followup_slot": "2026-12-11-06h",
-      "last_followup_status": "editorial_execution_missing_all_collection_groups_stale",
+      "last_followup_slot": "2026-12-11-12h",
+      "last_followup_status": "published_wave_exactly_reverified",
       "notes": "6 h et midi vérifiés, six nouvelles identités uniques. La préparation de midi a commencé à 11 h 55, publication à 12 h 03 et preuve publique à 12 h 04. 16 h et 20 h restent à venir; journée complète non déclarée et retard du matin conservé. Les créneaux historiques incomplets restent séparés.",
       "followup_resolution": {
         "resolved_at": "2026-12-11T07:42:36.610Z",
@@ -18920,23 +18979,23 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-11T07:42:36.610Z",
-    "slot": "2026-12-11-06h",
+    "checked_at": "2026-12-11T11:36:32.160Z",
+    "slot": "2026-12-11-12h",
     "priority": "2026-12-10-12h",
     "other_incomplete_slots": [
       "2026-12-09-12h",
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "continue_regular_noon_editorial_and_keep_historical_recovery_separate",
+    "next_action": "continue_16h_editorial_and_keep_historical_recovery_separate",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "6h_resolved_with_exact_public_proof_other_slots_pending",
-    "last_verified_publication_commit": "10a7e3b00371662dc57989972244fdd3b0e7077a",
+    "status": "noon_exact_publication_reverified_historical_recovery_pending",
+    "last_verified_publication_commit": "e75878ea4a7dee7fa58c417ab556c4cae11b20da",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "L’alerte historique de 8 h 27 a été résolue par une vraie reprise éditoriale de 6 h : trois nouveautés visibles et artefact exact du SHA relu. Les créneaux incomplets du 9 à midi, du 10 à midi et à 16 h restent ouverts séparément. Midi du 11 reste à venir. Aucun appel à l’utilisateur requis.",
+    "note": "Suivi de midi à 12 h 35 Paris : trois fiches de ce créneau exactement revérifiées dans le ZIP Chromium et sur les trois JSON publics. Les quatre rapports sont frais et cohérents, 164 sources ouvertes mécaniquement et 42 RSS exploitables. Dernier déploiement technique de registre distingué du commit des trois JSON éditoriaux. Ce contrôle ne publie aucune fiche et ne crée aucune vague; limites de recadrage et de bandeau déjà enregistrées maintenues.",
     "resolution": {
       "resolved_at": "2026-12-11T07:42:36.610Z",
       "original_followup_checked_at": "2026-12-11T07:27:55.131Z",
