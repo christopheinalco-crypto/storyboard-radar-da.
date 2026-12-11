@@ -3448,6 +3448,46 @@
             "text": "Le costume relie la figure au paysage au point précis où son corps prend appui."
           }
         ]
+      },
+      {
+        "id": "2026-12-11-12h",
+        "slot": "2026-12-11-12h",
+        "status": "public_verified",
+        "projects": [
+          "hokka-hate-on-me-portrait-papier-confrontation-2026",
+          "aladdin-floral-pavilion-blanchisserie-costume-2026",
+          "evidence-clearance-grand-angle-studio-rue-2026"
+        ],
+        "count": 3,
+        "publication_commit": "e75878ea4a7dee7fa58c417ab556c4cae11b20da",
+        "trigger": "scheduled_editorial_early_preparation_then_due_publication",
+        "feed_count": 290,
+        "verified_at": "2026-12-11T11:04:16.228Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48769461214",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48769462569",
+        "artifact_id": 16513983257,
+        "artifact_sha256": "24e6975988e31a6f6b85a2ca4c0b35c96c65e761a24e1ea1ae29f7fb31d6ff98",
+        "proof_head": "e75878ea4a7dee7fa58c417ab556c4cae11b20da",
+        "proof_base": "7574f522403f2787eed0d0b77e877101681377a2",
+        "verified_new_projects": [
+          "hokka-hate-on-me-portrait-papier-confrontation-2026",
+          "aladdin-floral-pavilion-blanchisserie-costume-2026",
+          "evidence-clearance-grand-angle-studio-rue-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "hokka-hate-on-me-portrait-papier-confrontation-2026",
+            "text": "Le papier donne un poids et une proximité à des images qui pourraient rester de simples messages à l’écran."
+          },
+          {
+            "project_id": "aladdin-floral-pavilion-blanchisserie-costume-2026",
+            "text": "Le costume emporte les signes du lieu et les redistribue à l’échelle du corps."
+          },
+          {
+            "project_id": "evidence-clearance-grand-angle-studio-rue-2026",
+            "text": "La couleur sépare les lieux, tandis que la déformation du cadre conserve une même proximité avec les choses."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -17299,7 +17339,24 @@
         "next_step": "read_fresh_reports_then_resume_candidate_review_without_republishing_existing_projects",
         "pending": "Perevez attend un examen visuel; disponibilité et date effective de Qujila doivent être contrôlées au prochain passage. Les anciens créneaux restent séparés."
       },
-      "notes": "Contrôle du midi du 10 : déclenchement daté du 10 à 15 h 38 Paris, traité dans la nuit du 11. Le créneau reste celui de midi du 10, sans déplacement vers un nouveau jour. Aucune exécution éditoriale ni publication de ce créneau consignée. Tous les rapports ont dépassé une heure; aucun collecteur actif au contrôle. Les workflows de collecte ont encore réussi le matin du 10, mais aucun déclenchement ultérieur trouvé; cause non établie. Le dernier Pages ne modifie que le rapport RSS. Les trois fiches de 6 h restent vérifiées et ne soldent pas midi. Alerte de contrôle uniquement, aucune fiche publiée."
+      "notes": "Contrôle du midi du 10 : déclenchement daté du 10 à 15 h 38 Paris, traité dans la nuit du 11. Le créneau reste celui de midi du 10, sans déplacement vers un nouveau jour. Aucune exécution éditoriale ni publication de ce créneau consignée. Tous les rapports ont dépassé une heure; aucun collecteur actif au contrôle. Les workflows de collecte ont encore réussi le matin du 10, mais aucun déclenchement ultérieur trouvé; cause non établie. Le dernier Pages ne modifie que le rapport RSS. Les trois fiches de 6 h restent vérifiées et ne soldent pas midi. Alerte de contrôle uniquement, aucune fiche publiée.",
+      "recovery_recheck": {
+        "checked_at": "2026-12-11T11:04:29.817Z",
+        "reviewed_from": "2026-12-11-12h",
+        "qujila": {
+          "status": "already_published_in_other_slot",
+          "publication_slot": "2026-12-10-20h",
+          "url": "https://www.youtube.com/watch?v=F6UtenqIGG8",
+          "counts_for_missing_slot": false
+        },
+        "perevez": {
+          "status": "visual_access_refused_pending",
+          "checked_in": "2026-12-11-06h",
+          "public_endpoint_http_status": 403,
+          "no_bypass_attempted": true
+        },
+        "still_requires_own_independent_wave": true
+      }
     },
     "2026-12-10-20h": {
       "status": "completed",
@@ -17876,6 +17933,216 @@
         "preserves_original_missing_observation": true,
         "user_action_required": false
       }
+    },
+    "2026-12-11-12h": {
+      "id": "2026-12-11-12h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-11T11:05:53.270Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-11T10:55:33.958Z",
+        "slot_paris": "2026-12-11 12:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-11T11:03:09.346Z",
+        "publication_before_slot": false,
+        "early_preparation": true,
+        "delayed_trigger": false,
+        "note": "Préparation à 11 h 55 Paris dans les cinq minutes avant midi; collecte et prospection avant l’heure, écriture éditoriale après midi. Publication du bon créneau, aucune attribution au matin ou à 16 h."
+      },
+      "collection": {
+        "wave_id": "local-20261211T105627Z",
+        "coverage_checked_at": "2026-12-11T10:56:27.786028+00:00",
+        "inspection_updated_at": "2026-12-11T10:56:43.520030+00:00",
+        "brief_prepared_at": "2026-12-11T10:56:51.829262+00:00",
+        "rss_collected_at": "2026-12-11T10:56:51.952646+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "image_candidates": 108,
+        "brief_unapproved": 37,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "01889acff750f9a0f775a3eb4b8749d67db7b65c",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Les quatre rapports avaient plus d’une heure; aucun collecteur actif au contrôle préalable. Connecteur sans workflow_dispatch, refus antérieur d’extraction d’identifiants respecté. Repli public local des deux groupes seulement. 164 ouvertures mécaniques ne sont pas 164 lectures éditoriales."
+      },
+      "publication": {
+        "id": "2026-12-11-12h",
+        "slot": "2026-12-11-12h",
+        "status": "public_verified",
+        "projects": [
+          "hokka-hate-on-me-portrait-papier-confrontation-2026",
+          "aladdin-floral-pavilion-blanchisserie-costume-2026",
+          "evidence-clearance-grand-angle-studio-rue-2026"
+        ],
+        "count": 3,
+        "publication_commit": "e75878ea4a7dee7fa58c417ab556c4cae11b20da",
+        "trigger": "scheduled_editorial_early_preparation_then_due_publication",
+        "feed_count": 290,
+        "verified_at": "2026-12-11T11:04:16.228Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48769461214",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48769462569",
+        "artifact_id": 16513983257,
+        "artifact_sha256": "24e6975988e31a6f6b85a2ca4c0b35c96c65e761a24e1ea1ae29f7fb31d6ff98",
+        "proof_head": "e75878ea4a7dee7fa58c417ab556c4cae11b20da",
+        "proof_base": "7574f522403f2787eed0d0b77e877101681377a2",
+        "verified_new_projects": [
+          "hokka-hate-on-me-portrait-papier-confrontation-2026",
+          "aladdin-floral-pavilion-blanchisserie-costume-2026",
+          "evidence-clearance-grand-angle-studio-rue-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "hokka-hate-on-me-portrait-papier-confrontation-2026",
+            "text": "Le papier donne un poids et une proximité à des images qui pourraient rester de simples messages à l’écran."
+          },
+          {
+            "project_id": "aladdin-floral-pavilion-blanchisserie-costume-2026",
+            "text": "Le costume emporte les signes du lieu et les redistribue à l’échelle du corps."
+          },
+          {
+            "project_id": "evidence-clearance-grand-angle-studio-rue-2026",
+            "text": "La couleur sépare les lieux, tandis que la déformation du cadre conserve une même proximité avec les choses."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-11T11:04:29.817Z",
+        "selection": "Trois fiches C/S/C retenues après recherche large et lecture du brief : HOKKA Hate On Me du 10, galerie d’Aladdin du 10 pour la production ouverte le 5, Evidence The Clearance du 9. Identités dédoublonnées contre flux, analyses et registre; pas de remplissage avec article ancien de matériel ou annonce audio.",
+        "visuals": "HOKKA : treize planches L3 au pas de deux secondes toutes vues et quatre couvertures officielles comparées. Aladdin : dix photographies Brian Roberts vues parmi trente, indices 0,3,6,9,12,15,18,21,24,29; couverture 43 de la robe et de la coiffe machine à laver retenue. Evidence : dix planches L3 de deux secondes toutes vues et quatre couvertures comparées. Couvertures authentiques et sobres, HTTP 200 vérifié; pas d’image générée ni de licence ouverte inventée. Aucun visionnage continu intégral ni écoute musicale revendiqués.",
+        "theory": "BASE_ANALYSE_DA et barème relus : Barnwell pour objets manipulés et lieu qui soutient le récit, Howard pour proximité des corps et du regard, Landis/Street pour vêtement et rôle, Block pour changement d’échelle et continuité entre espaces contrastés. Aucun livre intégral supplémentaire prétendu lu.",
+        "other_candidates": [
+          {
+            "project": "Bryan Chase — BEST WORST",
+            "url": "https://www.youtube.com/watch?v=dVycmSR0m-0",
+            "publisher": "https://iimitv.com/post/bryan-chase-drops-best-worst-video",
+            "status": "primary_date_credits_checked_visual_review_partial_not_selected",
+            "evidence": "Article iimiTV du 10 et description primaire lus : film de Jihwan Oh du 9 à 09:00:32 UTC, 192 secondes. Onze planches téléchargées, six examinées, indices 0,2,4,6,8,10. Intérieur vert/foule/figurine et gros plans : angle singulier non suffisamment approfondi, pas de fiche de remplissage. Piste de 6 h désormais réellement avancée."
+          },
+          {
+            "project": "The Pussycat Dolls — PCD FOREVER",
+            "url": "https://www.tpimagazine.com/prg-supports-the-pussycat-dolls-pcd-forever-arena-tour/",
+            "status": "older_report_not_selected",
+            "evidence": "Article entier lu, trois pods dédiés aux interprètes et cinq surfaces vidéo décrits. Métadonnées datePublished et dateModified : 24 novembre, malgré présence sur l’index actuel. Pas de nouvelle information du 11 établie; aucune photographie de production examinée. Ne pas rajeunir le dossier pour remplir la vague."
+          },
+          {
+            "project": "Brooklyn Pacha",
+            "url": "https://www.lsionline.com/news/db-supports-pachas-evolution-into-year-round-destination/",
+            "status": "audio_venue_report_not_show",
+            "evidence": "Dossier du 11 entier lu : lieu ouvert le 6 novembre et système son SL-Series. Les mentions d’installations lumineuses et d’écrans ne suffisent pas à documenter une scénographie ni un show spécifique; aucune fiche de matériel ou de lieu comptée comme spectacle."
+          },
+          {
+            "project": "HOKKA — Kerrang",
+            "url": "https://www.kerrang.com/hokka-kick-off-at-online-trolls-on-new-single-hate-on-me",
+            "status": "inaccessible_403_primary_source_used",
+            "evidence": "HTTP 403 au terminal, aucun contournement. Source primaire Nuclear Blast et description du film officiel accessibles utilisées."
+          },
+          {
+            "project": "Evidence — presse",
+            "url": "https://www.hhheadz.com/2026/12/evidence-clearance-video.html",
+            "status": "opened_credits_verified_in_primary",
+            "evidence": "Article du 10 entièrement lu, note d’assistance IA du média relevée. Les faits de fabrication sont recoupés dans les crédits primaires; observation et analyse viennent des images du film, pas d’une intention inventée par la presse."
+          },
+          {
+            "project": "Yard Act / Max Swan / Paul McCartney",
+            "status": "already_published",
+            "evidence": "Index Promonews ouvert et archives contrôlées : projets déjà présents; aucune nouvelle entrée sur la seule date d’index."
+          },
+          {
+            "project": "Autres pistes du brief",
+            "status": "mechanical_candidates_unapproved",
+            "evidence": "37 entrées du brief frais dépouillées, portfolios sans date, courts métrages, pages commerciales et podcasts non écoutés ne constituent pas automatiquement clips ou spectacles publiables. Recherche extérieure dédiée poursuivie en complément."
+          }
+        ],
+        "historical_recovery_limit": "Perevez demeure sous refus visuel HTTP 403 constaté à 6 h, sans nouvelle tentative pour le contourner. Qujila déjà publié le 10 à 20 h ne solde pas le midi manquant du 10. Les anciens créneaux restent séparés et hors décompte; cette vague appartient uniquement au midi du 11."
+      },
+      "resume_plan": {
+        "slot": "2026-12-11-12h",
+        "first_step": "completed",
+        "completed_at": "2026-12-11T11:04:16.228Z"
+      },
+      "notes": "Préparation de midi commencée à 11 h 55 Paris, collecte avant l’heure, publication après midi dans le bon créneau. Trois nouvelles fiches C/S/C écrites dans les trois JSON ensemble, validations de données et de publication réussies. Pages et Chromium réussis sur le SHA éditorial; verification.json lu directement dans le ZIP, empreinte égale à GitHub, trois identités exactement comparées au flux et au registre. Trois captures de fiches et le flux réellement vus; images chargées et décryptages ouverts. Contrôle public à 12 h 04 Paris. Les reprises historiques restent distinctes.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 48769461214,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e75878ea4a7dee7fa58c417ab556c4cae11b20da"
+        },
+        "chromium": {
+          "run_id": 48769462569,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e75878ea4a7dee7fa58c417ab556c4cae11b20da"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-11T11:05:53.270Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48769462569,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "hokka-hate-on-me-portrait-papier-confrontation-2026",
+          "aladdin-floral-pavilion-blanchisserie-costume-2026",
+          "evidence-clearance-grand-angle-studio-rue-2026"
+        ],
+        "result": "Les trois fiches et leur image authentique chargent : face-à-face de HOKKA avec table et portrait du chanteur, robe orange/verte et tablier de Twankey, Evidence sous l’enseigne à voiture. Décryptages ouverts, surlignage ponctuel lisible, intérêt DA provenant exactement des analyses. Le recadrage de la couverture Aladdin coupe la miniature de machine au sommet de la coiffe; le costume demeure authentique et visible, la photographie complète et les autres états utilisés dans l’analyse sont accessibles dans ses sources. Ne pas prétendre que le mécanisme de coiffe est entièrement visible sur la carte recadrée. Les vignettes officielles vidéo de 480 pixels sont agrandies, donc définition limitée. Bandeau fixe recouvrant une partie des captures longues; aucune modification de l’interface pendant la veille.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille.",
+        "cover_crop_limit": {
+          "project_id": "aladdin-floral-pavilion-blanchisserie-costume-2026",
+          "observed": "Le crop automatique de la carte masque l’objet au sommet de la coiffe; robe et tablier restent visibles. Source complète accessible et effectivement examinée.",
+          "status": "recorded_for_future_interface_review",
+          "image_is_authentic_and_decodes": true,
+          "no_image_substitution": true
+        }
+      },
+      "candidate_handoff": [
+        {
+          "project": "Bryan Chase — BEST WORST",
+          "url": "https://www.youtube.com/watch?v=dVycmSR0m-0",
+          "publisher": "https://iimitv.com/post/bryan-chase-drops-best-worst-video",
+          "status": "primary_date_credits_checked_visual_review_partial_not_selected",
+          "evidence": "Article iimiTV du 10 et description primaire lus : film de Jihwan Oh du 9 à 09:00:32 UTC, 192 secondes. Onze planches téléchargées, six examinées, indices 0,2,4,6,8,10. Intérieur vert/foule/figurine et gros plans : angle singulier non suffisamment approfondi, pas de fiche de remplissage. Piste de 6 h désormais réellement avancée."
+        },
+        {
+          "project": "HIMEHINA — VAMPY",
+          "url": "https://www.youtube.com/watch?v=fGjMP1YCayQ",
+          "status": "announcement_only_future_primary_review_required",
+          "evidence": "Annonce repérée pour le 11 à 21 h JST, soit 13 h Paris; aucune disponibilité ni image du film vérifiée dans ce passage de midi. Examiner le film complet et ses crédits au prochain créneau si disponible, sans publier un teaser comme le film."
+        }
+      ]
     }
   },
   "next_wave_preparation": {
@@ -17900,7 +18167,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-11T07:42:36.610Z",
+  "updated_at": "2026-12-11T11:06:24.053Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -18338,14 +18605,14 @@
       "elapsed_slots_not_audited_in_this_followup": []
     },
     "2026-12-11": {
-      "checked_at": "2026-12-11T07:42:04.872Z",
+      "checked_at": "2026-12-11T11:05:53.270Z",
       "verified_slots": [
-        "2026-12-11-06h"
+        "2026-12-11-06h",
+        "2026-12-11-12h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 6,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-11-12h",
         "2026-12-11-16h",
         "2026-12-11-20h"
       ],
@@ -18354,7 +18621,7 @@
       "resume_priority": null,
       "last_followup_slot": "2026-12-11-06h",
       "last_followup_status": "editorial_execution_missing_all_collection_groups_stale",
-      "notes": "6 h vérifié avec trois nouveautés, contrôle public à 8 h 40 Paris après déclenchement à 8 h 28. Midi, 16 h et 20 h restent à venir; journée complète non déclarée. Les rattrapages historiques et les créneaux incomplets du 9 et du 10 restent séparés.",
+      "notes": "6 h et midi vérifiés, six nouvelles identités uniques. La préparation de midi a commencé à 11 h 55, publication à 12 h 03 et preuve publique à 12 h 04. 16 h et 20 h restent à venir; journée complète non déclarée et retard du matin conservé. Les créneaux historiques incomplets restent séparés.",
       "followup_resolution": {
         "resolved_at": "2026-12-11T07:42:36.610Z",
         "original_followup_checked_at": "2026-12-11T07:27:55.131Z",
@@ -18685,6 +18952,18 @@
       "artifact_id": 16498061106,
       "preserves_original_missing_observation": true,
       "user_action_required": false
+    },
+    "latest_editorial_verified": {
+      "slot": "2026-12-11-12h",
+      "publication_commit": "e75878ea4a7dee7fa58c417ab556c4cae11b20da",
+      "projects": [
+        "hokka-hate-on-me-portrait-papier-confrontation-2026",
+        "aladdin-floral-pavilion-blanchisserie-costume-2026",
+        "evidence-clearance-grand-angle-studio-rue-2026"
+      ],
+      "verified_at": "2026-12-11T11:04:16.228Z",
+      "render_run": 48769462569,
+      "artifact_id": 16513983257
     }
   }
 }
