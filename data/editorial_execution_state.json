@@ -20118,6 +20118,138 @@
         ],
         "result": "Victoria Monét et le chœur apparaissent devant le fond orange, visages non coupés, tenue sobre et formation lisible malgré la vignette officielle agrandie moins définie. 13 Going On 30 : photographie Dahlia Katz du rassemblement et cadres portant les images du groupe clairement visibles. JYT : trois visages et les tenues sont visibles, haut du bonnet et de la casquette recadrés en bordure; yeux, bouches et mentons restent lisibles. Trois décryptages ouverts avec intérêt DA conforme et surlignage ponctuel. Aucun schéma ou visuel généré de substitution. Bandeau fixe recouvrant une bande des captures longues toujours présent; aucune garantie de capture parfaite ou changement d’interface revendiqués.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      },
+      "followup_checks": [
+        {
+          "checked_at": "2026-12-12T15:31:26.317Z",
+          "scheduled_checkin_at": "2026-12-12T15:30:38.065Z",
+          "slot": "2026-12-12-16h",
+          "status": "healthy_exact_publication_verified",
+          "publications_during_alert": 0,
+          "announced_publication_count": 3,
+          "publication_commit": "8e5708fea62582b83412bae66e64b6390d35c2de",
+          "projects": [
+            "victoria-monet-no-love-choeur-visages-proximite-2026",
+            "13-going-30-toronto-cadres-magazine-souvenirs-2026",
+            "jyt-which-one-costumes-metiers-identites-2026"
+          ],
+          "collection": {
+            "fresh": true,
+            "coherent": true,
+            "wave_id": "local-20261212T145811Z",
+            "report_dates": {
+              "coverage": "2026-12-12T14:58:11.598453+00:00",
+              "inspection": "2026-12-12T14:58:27.746769+00:00",
+              "brief": "2026-12-12T14:58:35.474697+00:00",
+              "rss": "2026-12-12T14:58:35.588137+00:00"
+            },
+            "report_age_seconds": {
+              "coverage": 1996,
+              "inspection": 1979,
+              "brief": 1972,
+              "rss": 1972
+            },
+            "sources_attempted": 182,
+            "sources_opened": 163,
+            "source_failures": 19,
+            "rss_attempted": 43,
+            "rss_parsed": 42,
+            "rss_failed": 1,
+            "note": "Collecte publique locale déjà achevée, fraîche au contrôle; ouvertures mécaniques distinctes des lectures. Aucun collecteur relancé par cette alerte."
+          },
+          "verification": {
+            "exactly_three_editorial_files": true,
+            "registry_ids_match": true,
+            "new_feed_ids_match": true,
+            "verification_json_read_directly_from_zip": true,
+            "head_exact": true,
+            "verified_new_projects_exact": true,
+            "verified_cards_exact": true,
+            "generic_render_not_counted": true,
+            "artifact_id": 16622864376,
+            "artifact_sha256": "d020205661f4aa70c087b749c208665b21ed9085057e6c4168749a41c8c53d2e",
+            "artifact_digest_matches_fresh_github": true,
+            "artifact_not_expired": true,
+            "pages_run": 48989587627,
+            "pages_status": "success",
+            "render_run": 48989589206,
+            "render_status": "success",
+            "public_three_json_equal_editorial_commit": true,
+            "original_public_visual_review_at": "2026-12-12T15:12:21.739Z",
+            "new_screenshot_review_during_alert": false
+          },
+          "notification_required": false,
+          "user_action_required": false,
+          "resume_required": false,
+          "next_editorial_slot": "2026-12-12-20h",
+          "historical_priority": "2026-12-10-12h",
+          "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu. Anciens rattrapages séparés; prochaine veille à 20 h."
+        }
+      ],
+      "latest_followup": {
+        "checked_at": "2026-12-12T15:31:26.317Z",
+        "scheduled_checkin_at": "2026-12-12T15:30:38.065Z",
+        "slot": "2026-12-12-16h",
+        "status": "healthy_exact_publication_verified",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "8e5708fea62582b83412bae66e64b6390d35c2de",
+        "projects": [
+          "victoria-monet-no-love-choeur-visages-proximite-2026",
+          "13-going-30-toronto-cadres-magazine-souvenirs-2026",
+          "jyt-which-one-costumes-metiers-identites-2026"
+        ],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "local-20261212T145811Z",
+          "report_dates": {
+            "coverage": "2026-12-12T14:58:11.598453+00:00",
+            "inspection": "2026-12-12T14:58:27.746769+00:00",
+            "brief": "2026-12-12T14:58:35.474697+00:00",
+            "rss": "2026-12-12T14:58:35.588137+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1996,
+            "inspection": 1979,
+            "brief": 1972,
+            "rss": 1972
+          },
+          "sources_attempted": 182,
+          "sources_opened": 163,
+          "source_failures": 19,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "note": "Collecte publique locale déjà achevée, fraîche au contrôle; ouvertures mécaniques distinctes des lectures. Aucun collecteur relancé par cette alerte."
+        },
+        "verification": {
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 16622864376,
+          "artifact_sha256": "d020205661f4aa70c087b749c208665b21ed9085057e6c4168749a41c8c53d2e",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 48989587627,
+          "pages_status": "success",
+          "render_run": 48989589206,
+          "render_status": "success",
+          "public_three_json_equal_editorial_commit": true,
+          "original_public_visual_review_at": "2026-12-12T15:12:21.739Z",
+          "new_screenshot_review_during_alert": false
+        },
+        "notification_required": false,
+        "user_action_required": false,
+        "resume_required": false,
+        "next_editorial_slot": "2026-12-12-20h",
+        "historical_priority": "2026-12-10-12h",
+        "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu. Anciens rattrapages séparés; prochaine veille à 20 h."
       }
     }
   },
@@ -20199,7 +20331,7 @@
     ],
     "notes": "Reprise prioritaire de ces six articles déjà lus pour rechercher 5 à 7 projets solides si la matière le permet. Ne publier ni avant 20 h ni sans contrôle primaire, deux preuves visuelles et couverture sobre. Rafraîchir les rapports à l’heure. Les trois fiches de 16 h ont déjà leur commit et ne seront pas réutilisées. HIMEHINA et Harkels conservent leurs limites; créneaux historiques séparés."
   },
-  "updated_at": "2026-12-12T15:12:59.654Z",
+  "updated_at": "2026-12-12T15:31:26.317Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -20687,7 +20819,7 @@
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-10-12h",
-      "last_followup_slot": "2026-12-12-12h",
+      "last_followup_slot": "2026-12-12-16h",
       "last_followup_status": "healthy_exact_publication_verified",
       "notes": "Créneaux de 6 h, midi et 16 h du 12 décembre vérifiés : trois, quatre puis trois projets, dix identités uniques. Préparation de 16 h commencée à 15 h 57, preuve publique à 16 h 09. Créneau de 20 h encore à venir avec six articles supplémentaires déjà lus, visuels à examiner. Retard du déclenchement de 6 h conservé; journée complète et ponctualité non déclarées. Anciennes validations de trois vagues déjà acquises inchangées, aucune nouvelle annonce de seuil. Les rattrapages historiques restent distincts.",
       "followup_resolution": {
@@ -20707,7 +20839,7 @@
         "preserves_original_missing_observation": true,
         "user_action_required": false
       },
-      "last_followup_checked_at": "2026-12-12T11:31:47.249Z"
+      "last_followup_checked_at": "2026-12-12T15:31:26.317Z"
     }
   },
   "public_render_format_recovery": {
@@ -21007,8 +21139,8 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-12T15:12:59.654Z",
-    "slot": "2026-12-12-12h",
+    "checked_at": "2026-12-12T15:31:26.317Z",
+    "slot": "2026-12-12-16h",
     "priority": "2026-12-10-12h",
     "other_incomplete_slots": [
       "2026-12-09-12h",
@@ -21023,7 +21155,7 @@
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Contrôle de suivi de midi et résolution du retard de 6 h conservés avec leurs observations et leurs preuves. Dernière veille : 16 h préparé à 15 h 57, trois nouvelles fiches C/S/C vérifiées à 16 h 09 Paris. Dix projets uniques sur les trois créneaux du 12; 20 h reste à venir. Six nouveaux articles supplémentaires déjà lus, visuels et primaires à vérifier pour la suite. Aucun rattrapage historique soldé avec ces fiches.",
+    "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu. Anciens rattrapages séparés; prochaine veille à 20 h.",
     "resolution": {
       "resolved_at": "2026-12-12T09:39:47.580Z",
       "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
@@ -21079,41 +21211,47 @@
         "status": "06h_resolved_by_exact_publication_historical_recovery_pending",
         "note": "Résolution de l’absence de 6 h conservée avec son observation et ses preuves. Dernière veille : midi préparé à 11 h 56 et vérifié à 12 h 11 Paris avec quatre nouvelles fiches C/S/C/S. Sept projets uniques vérifiés sur les deux créneaux du 12. Prochain créneau 16 h; reprise historique distincte au 10 décembre midi, sans recycler les fiches courantes.",
         "resolution_preserved": true
+      },
+      {
+        "checked_at": "2026-12-12T15:12:59.654Z",
+        "slot": "2026-12-12-12h",
+        "status": "healthy_exact_publication_verified",
+        "note": "Contrôle de suivi de midi et résolution du retard de 6 h conservés avec leurs observations et leurs preuves. Dernière veille : 16 h préparé à 15 h 57, trois nouvelles fiches C/S/C vérifiées à 16 h 09 Paris. Dix projets uniques sur les trois créneaux du 12; 20 h reste à venir. Six nouveaux articles supplémentaires déjà lus, visuels et primaires à vérifier pour la suite. Aucun rattrapage historique soldé avec ces fiches.",
+        "resolution_preserved": true
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-12T11:31:47.249Z",
-      "scheduled_checkin_at": "2026-12-12T11:30:16.187Z",
-      "slot": "2026-12-12-12h",
+      "checked_at": "2026-12-12T15:31:26.317Z",
+      "scheduled_checkin_at": "2026-12-12T15:30:38.065Z",
+      "slot": "2026-12-12-16h",
       "status": "healthy_exact_publication_verified",
       "publications_during_alert": 0,
-      "announced_publication_count": 4,
-      "publication_commit": "0df5b232d8d35c8e13265c89b876ce06399e6fec",
+      "announced_publication_count": 3,
+      "publication_commit": "8e5708fea62582b83412bae66e64b6390d35c2de",
       "projects": [
-        "flaming-lips-teardrop-couleur-echelle-deuil-2026",
-        "one-day-garrick-reperes-usages-plateau-2026",
-        "delain-forsaken-flame-lampadaires-brume-profondeur-2026",
-        "pinocchio-kahan-grac-ecorce-corps-foret-2026"
+        "victoria-monet-no-love-choeur-visages-proximite-2026",
+        "13-going-30-toronto-cadres-magazine-souvenirs-2026",
+        "jyt-which-one-costumes-metiers-identites-2026"
       ],
       "collection": {
         "fresh": true,
         "coherent": true,
-        "wave_id": "local-20261212T105732Z",
+        "wave_id": "local-20261212T145811Z",
         "report_dates": {
-          "coverage": "2026-12-12T10:57:32.997956+00:00",
-          "inspection": "2026-12-12T10:57:48.995925+00:00",
-          "brief": "2026-12-12T10:57:57.441729+00:00",
-          "rss": "2026-12-12T10:57:57.569568+00:00"
+          "coverage": "2026-12-12T14:58:11.598453+00:00",
+          "inspection": "2026-12-12T14:58:27.746769+00:00",
+          "brief": "2026-12-12T14:58:35.474697+00:00",
+          "rss": "2026-12-12T14:58:35.588137+00:00"
         },
         "report_age_seconds": {
-          "coverage": 2055,
-          "inspection": 2039,
-          "brief": 2031,
-          "rss": 2030
+          "coverage": 1996,
+          "inspection": 1979,
+          "brief": 1972,
+          "rss": 1972
         },
         "sources_attempted": 182,
-        "sources_opened": 165,
-        "source_failures": 17,
+        "sources_opened": 163,
+        "source_failures": 19,
         "rss_attempted": 43,
         "rss_parsed": 42,
         "rss_failed": 1,
@@ -21128,24 +21266,24 @@
         "verified_new_projects_exact": true,
         "verified_cards_exact": true,
         "generic_render_not_counted": true,
-        "artifact_id": 16613766484,
-        "artifact_sha256": "9437fef78170aaf2db88cc022f61342ba383b886644faa201d60c688bd8ccb94",
+        "artifact_id": 16622864376,
+        "artifact_sha256": "d020205661f4aa70c087b749c208665b21ed9085057e6c4168749a41c8c53d2e",
         "artifact_digest_matches_fresh_github": true,
         "artifact_not_expired": true,
-        "pages_run": 48967179523,
+        "pages_run": 48989587627,
         "pages_status": "success",
-        "render_run": 48967180555,
+        "render_run": 48989589206,
         "render_status": "success",
         "public_three_json_equal_editorial_commit": true,
-        "original_public_visual_review_at": "2026-12-12T11:13:27.663Z",
+        "original_public_visual_review_at": "2026-12-12T15:12:21.739Z",
         "new_screenshot_review_during_alert": false
       },
       "notification_required": false,
       "user_action_required": false,
       "resume_required": false,
-      "next_editorial_slot": "2026-12-12-16h",
+      "next_editorial_slot": "2026-12-12-20h",
       "historical_priority": "2026-12-10-12h",
-      "note": "Quatre fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des quatre captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu. Anciens rattrapages séparés; prochaine veille à 16 h."
+      "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu. Anciens rattrapages séparés; prochaine veille à 20 h."
     }
   }
 }
