@@ -18878,33 +18878,49 @@
     },
     "2026-12-12-06h": {
       "id": "2026-12-12-06h",
-      "status": "incomplete",
-      "stage": "editorial_execution_missing",
-      "checked_at": "2026-12-12T08:02:17.164Z",
-      "published_count": 0,
+      "status": "in_progress",
+      "stage": "cover_repair_pending",
+      "checked_at": "2026-12-12T08:11:45.332Z",
+      "published_count": 3,
       "public_render_verified": false,
       "resume_required": true,
       "collection": {
-        "wave_id": "github-48875317337",
-        "coverage_checked_at": "2026-12-11T21:04:07.795523+00:00",
-        "inspection_updated_at": "2026-12-11T21:04:24.847165+00:00",
-        "brief_prepared_at": "2026-12-11T21:04:37.546120+00:00",
-        "rss_collected_at": "2026-12-11T21:24:46.678408+00:00",
-        "coverage_fresh": false,
-        "inspection_fresh": false,
-        "brief_fresh": false,
-        "rss_fresh": false,
+        "wave_id": "local-20261212T080357Z",
+        "coverage_checked_at": "2026-12-12T08:03:57.699231+00:00",
+        "inspection_updated_at": "2026-12-12T08:04:14.392809+00:00",
+        "brief_prepared_at": "2026-12-12T08:04:21.935009+00:00",
+        "rss_collected_at": "2026-12-12T08:04:22.062269+00:00",
+        "fresh": true,
         "coherent": true,
         "sources_attempted": 182,
-        "sources_opened": 159,
-        "source_failures": 23,
+        "sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "image_candidates": 102,
+        "brief_unapproved": 35,
         "rss_attempted": 43,
-        "rss_parsed": 41,
-        "rss_failed": 2,
-        "fresh": false,
-        "active_collectors": [],
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "7739a8b58c6ed71d697ecf77365c85b491af0b61",
+        "credential_access": false,
         "workflow_dispatches": 0,
-        "credential_access": false
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Quatre rapports périmés et aucun collecteur actif au contrôle préalable. Connecteur sans workflow_dispatch; refus antérieur d’extraction d’identifiants respecté. Repli public local pour les deux groupes périmés; fraîcheur/cohérence contrôlées ensuite. 164 ouvertures mécaniques distinctes des lectures éditoriales."
       },
       "latest_followup": {
         "checked_at": "2026-12-12T08:02:17.164Z",
@@ -18965,14 +18981,158 @@
       },
       "resume_plan": {
         "slot": "2026-12-12-06h",
-        "first_step": "refresh_only_stale_collection_groups_after_active_run_check_then_resume_editorial_selection",
-        "stale_groups": [
-          "sources",
-          "rss"
-        ],
-        "last_verified_editorial_commit": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd"
+        "first_step": "inspect_exact_chromium_artifact_and_all_three_cards",
+        "publication_sha": "41862d5ce6431abc9f9efd148f71ccdd4849c702"
       },
-      "notes": "Suivi de 6 h 30 déclenché à 9 h Paris. Créneau échu du 12 décembre à 6 h conservé : aucune exécution éditoriale ni nouvelle fiche enregistrée pour ce créneau, aucune décision documentée de zéro sujet pertinent. Les quatre rapports sont périmés; derniers horodatages du 11 au soir. Dernière publication du 11 à 20 h exactement revérifiée (trois JSON publics, commit des trois fichiers, Pages et Chromium, ZIP et identifiants). Les déploiements de collecte ne sont pas des publications. Cette alerte ne publie ni nouvelle fiche ni vague. Reprise éditoriale nécessaire sur 6 h avec collecte fraîche puis sélection; anciennes pistes et créneaux incomplets conservés séparément."
+      "notes": "Trois fiches écrites ensemble et validations locales passées. La vague ne compte pas avant preuve Chromium exacte et examen de toutes les nouvelles cartes. Observation de l’alerte antérieure conservée dans latest_followup.",
+      "timing": {
+        "editorial_trigger_at": "2026-12-12T08:03:28.447Z",
+        "slot_paris": "2026-12-12 06:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-12T08:10:37.374Z",
+        "publication_before_slot": false,
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "note": "Déclenchement éditorial retardé à 9 h 03 Paris; même créneau de 6 h repris après l’alerte de 9 h, sans déplacer cette publication à midi ni masquer le retard."
+      },
+      "publication": {
+        "id": "2026-12-12-06h",
+        "slot": "2026-12-12-06h",
+        "status": "published_pending_exact_public_proof",
+        "projects": [
+          "mark-lee-dream-paroi-dechirure-espace-2026",
+          "little-night-music-royal-exchange-ornement-regard-2026",
+          "mwmeu-smile-smile-miniature-communaute-2026"
+        ],
+        "count": 3,
+        "publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
+        "trigger": "scheduled_editorial_delayed_trigger_same_slot_recovery",
+        "feed_count": 299,
+        "original_publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
+        "correction_pending": true
+      },
+      "research_audit": {
+        "status": "three_reviewed_projects_public_proof_pending",
+        "checked_at": "2026-12-12T08:11:45.332Z",
+        "selection": "Trois fiches C/S/C après brief frais de 35 candidats, index et recherches complémentaires : nouveau film Dave Meyers de Mark Lee, nouvelle galerie Royal Exchange du 10, MV MW:MEU du 11. Absence des trois identités dans flux, analyses et registre avant publication. Ancienne performance Blue Dragon Film Awards de Mark Lee distincte du nouveau film; mot Windmill seul n’est pas une identité de projet. Pas de remplissage avec annonce audio ou dispositif peu enrichissant.",
+        "visuals": "Mark : 13 planches L3 au pas de 2 s toutes vues et 4 couvertures comparées, hqdefault sur aile retenue. A Little Night Music : 13 photos Ros Kavanagh de représentation toutes vues, couverture ensemble en 1280 px ouverte directement et vue; affiche officielle et deux liens connexes exclus. MW:MEU : 13 planches L3 de 2 s toutes vues et 4 couvertures comparées, portrait collectif hqdefault sobre et couvert retenu. Images authentiques de ces œuvres, crédits enregistrés et accès HTTP 200 contrôlé; aucune illustration de substitution créée pour RADAR. Pas de technique de fabrication ou de licence ouverte inventée, aucune écoute intégrale ni visionnage continu intégral affirmé.",
+        "theory": "AGENTS, PUBLICATION_SCORECARD et BASE_ANALYSE_DA relus : Barnwell/Affron pour seuil et rôle des objets; Prince pour fonction des VFX; Howard pour public et espace en rond; Block pour échelle et repères stables. Aucun nouvel ouvrage intégral déclaré lu.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=NGIt3asVAXk",
+            "status": "opened",
+            "checked_at": "2026-12-12T08:11:45.332Z",
+            "locator": "Film officiel de 230 s publié le 11 décembre à 15:00:10 UTC. Treize planches L3 au pas de 2 s toutes vues, quatre couvertures comparées. Crédits entiers lus : Dave Meyers, DP Scott Cunningham, production design Greg Yaro et Jackson Tyler / Non Fiction LA, VFX Rodeo FX."
+          },
+          {
+            "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261204/ex-nct-member-mark-lee-debuts-as-singer-songwriter",
+            "status": "opened",
+            "checked_at": "2026-12-12T08:11:45.332Z",
+            "locator": "Article du 4 décembre lu en entier : question née d’une conversation avec son manager, album Windmill, vidéo Dave Meyers annoncée pour minuit le 12 en Corée. Date réelle du film ensuite contrôlée sur sa page officielle, 11 décembre 15 h UTC."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/NGIt3asVAXk/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T08:11:45.332Z",
+            "locator": "Couverture réellement vue et sobre."
+          },
+          {
+            "url": "https://www.royalexchange.co.uk/event/a-little-night-music/",
+            "status": "opened",
+            "checked_at": "2026-12-12T08:11:45.332Z",
+            "locator": "Page officielle entière lue : représentation du 5 décembre au 30 janvier 2027, Suède à la fin des années 1930, théâtre en rond, distribution et équipe. L’image de communication officielle n’est pas confondue avec la nouvelle galerie de scène."
+          },
+          {
+            "url": "https://www.whatsonstage.com/news/a-little-night-music-revival-first-look_1739550/",
+            "status": "opened",
+            "checked_at": "2026-12-12T08:11:45.332Z",
+            "locator": "Article et galerie du 10 décembre lus : première série de représentation Ros Kavanagh, mise en scène Selina Cartmell, designer Francis O’Connor, lumière Mark Henderson. Treize images de la production réellement vues; deux images connexes Little Voice et aperçu 100 px écartées."
+          },
+          {
+            "url": "https://www.bestoftheatre.co.uk/blog/post/first-look-michelle-gomez-a-little-night-music-royal-exchange",
+            "locator": "Article du 10 décembre 15 h 09 entier lu, distingue explicitement key art et photos de représentation, dates et créatifs recoupés.",
+            "status": "opened",
+            "checked_at": "2026-12-12T08:11:45.332Z"
+          },
+          {
+            "url": "https://www.whatsonstage.com/wp-content/uploads/sites/3/2026/12/The-cast-of-A-Little-Night-Music-at-the-Royal-Exchange-Theatre_c.Ros-Kavanagh.jpg?w=1280",
+            "status": "opened",
+            "checked_at": "2026-12-12T08:11:45.332Z",
+            "locator": "Couverture réellement vue et sobre."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=giUi3vXM1-A",
+            "status": "opened",
+            "checked_at": "2026-12-12T08:11:45.332Z",
+            "locator": "MV officiel MW:MEU, 227 s, publié le 11 décembre à 09:00:23 UTC, © VRECORD. Treize planches L3 au pas de 2 s toutes vues; quatre couvertures officielles comparées. Crédits individuels de réalisation non fournis dans la description."
+          },
+          {
+            "url": "https://animenewswire.com/news/mwmeu-smile-smile-mv-brings-the-winter-smiles/",
+            "status": "opened",
+            "checked_at": "2026-12-12T08:11:45.332Z",
+            "locator": "Article du 11 décembre entier lu : second single Smile Smile et MV à 18 h KST, cinq membres du groupe virtuel. Vidéo officielle intégrée identifiée puis date, durée et visuels vérifiés directement."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/giUi3vXM1-A/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T08:11:45.332Z",
+            "locator": "Couverture réellement vue et sobre."
+          }
+        ],
+        "other_candidates": [
+          {
+            "project": "Alex Paige Moore — Karma Is A Mirror",
+            "url": "https://www.youtube.com/watch?v=eP9RjKsvrmU",
+            "publisher": "https://femmusic.com/2026/12/11/alex-paige-moore-karma-is-a-mirror/",
+            "status": "visual_review_partial_not_selected",
+            "evidence": "Article entier lu, primaire Official Visualizer du 11 à 02:30:09 UTC, 175 s. Six planches sur dix vues (0,2,4,6,8,9) : portrait avec collages, typographie et déchirures roses; fabrication et crédits non précisés, mécanisme moins convaincant après comparaison avec le nouveau Mark Lee. Pas de technique ni authenticité des fonds présumée, aucune fiche publiée."
+          },
+          {
+            "project": "Donna Lewis — Nothing Ever Changes",
+            "url": "https://www.youtube.com/watch?v=BaVYrAMpcqI",
+            "publisher": "https://femmusic.com/2026/12/11/donna-lewis-nothing-ever-changes/",
+            "status": "primary_checked_visual_review_partial_not_selected",
+            "evidence": "Article entier lu; captation officielle du 11 à 04:59:53 UTC, 304 s. Dan Martland réalisation, Ben Rollins lumière, Bearsville Theater, description complète lue sans citation des paroles. Quatre planches de 5 s sur sept vues (0,2,4,6). Jeu de groupe et lumière violette/bleue observés, mais parti pris DA spécifique insuffisant pour une fiche supplémentaire; pas assimilée à un grand nouveau concert au seul motif de la captation."
+          },
+          {
+            "project": "JADE / Lara Raj — Angel Of My Dreams 222",
+            "url": "https://www.youtube.com/watch?v=Jkas4Zu9Ee8",
+            "publisher": "https://femmusic.com/2026/12/11/jade-ft-lara-raj-angel-of-my-dreams-222/",
+            "status": "official_audio_not_new_music_video",
+            "evidence": "Article entier lu et primaire ouvert : Official Audio publié le 11 à 00:01:39 UTC, 215 s. Treize planches téléchargées non vues. Liens vers anciens films dans description ne prouvent aucun nouveau film pour cette version, sujet non publié."
+          },
+          {
+            "project": "Rokudenashi — Dotted Line",
+            "url": "https://www.youtube.com/watch?v=q_A3lbzngUA",
+            "publisher": "https://rokudenashi-official.com/news/detail/98590",
+            "status": "fresh_primary_visual_review_partial_angle_not_selected",
+            "evidence": "Annonce officielle du 9 et Billboard Japan lus sur le web; primaire du 9 à 12:00:10 UTC, 239 s. Crédits smile illustration, KANON direction, 篠宮≒クラゲ motion/edit, Cyran/SAMA. Huit planches sur quatorze vues (0,2,4,6,8,10,12,13), littoral et mêmes positions variant de nuit à soleil. Dans la fenêtre de 72 h au contrôle, pas nouvelle sortie du 12. Angle temps/couleur trop mince à ce stade, aucune nouvelle fiche."
+          },
+          {
+            "project": "HIMEHINA — VAMPY",
+            "url": "https://www.youtube.com/@HimeHina/videos",
+            "status": "handoff_new_full_video_link_still_unresolved",
+            "evidence": "Chaîne officielle rouverte : premier résultat affiché MV特報 de 29 s, puis version live; aucune nouvelle vidéo complète identifiée. Teaser ancien non compté comme film du 11. Aucune indisponibilité générale du film affirmée, piste conservée."
+          },
+          {
+            "project": "Reprises et autres sources",
+            "status": "historical_and_partial_candidates_preserved",
+            "evidence": "Créneaux incomplets et relais Bryan Chase, Noga Erez, ROREY, KeepVibesNear lus dans l’historique; pas de nouvelle relecture visuelle prétendue sur ces films. KeepVibesNear déjà réservé au pédagogique pour fraîcheur insuffisante; refus public de Perevez respecté. 35 titres du brief frais dépouillés : courts métrages, services et portfolios sans date ne deviennent pas des clips ou spectacles validés. Index Promonews, LSi, FEMMUSIC, Best of Theatre et recherche web effectivement ouverts. Le lien COVER deviné 20261203-01 renvoie 404, non utilisé comme preuve; source VRECORD primaire et Anime Newswire recoupées pour MW:MEU."
+          }
+        ],
+        "historical_recovery_limit": "Le créneau matinal du 12 est repris à partir de l’alerte, sans clôturer les vieux midis ou réutiliser les douze projets vérifiés du 11. Le fonds de références 2024–2026 et spectacles classiques reste distinct des nouveautés du flux."
+      },
+      "original_render_review": {
+        "run_id": 48950832043,
+        "artifact_id": 16606836734,
+        "artifact_sha256": "3153e31369465de5b2b72a9c0e1f0773c8f944105245d9037351d633e161863b",
+        "head": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
+        "base": "67b7a94556061e2b4997951981eb2867fafc923e",
+        "verification_json_read_directly_from_zip": true,
+        "three_project_ids_exact": true,
+        "three_cards_and_flux_seen": true,
+        "technical_result": "success",
+        "visual_result": "Images chargées et décryptages ouverts; visage Mark mal recadré. Vague non comptée avant correction de couverture et nouveau contrôle exact."
+      }
     }
   },
   "next_wave_preparation": {
@@ -18997,7 +19157,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-12T08:02:17.164Z",
+  "updated_at": "2026-12-12T08:14:30.857Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -19725,6 +19885,24 @@
         "previous_source_already_opened": true
       },
       "reason": "Le run Chromium a capturé les trois premières cartes puis échoué au décodage de la photographie Sherlock. Terminal Windows : JPEG 200 ; cause réseau ou encodage dans Chromium non établie. Choix d’un autre visuel de la même production sur une source déjà lue, sans contourner le serveur initial."
+    },
+    "mark-lee-dream-paroi-dechirure-espace-2026": {
+      "original_image": "https://i.ytimg.com/vi/NGIt3asVAXk/hqdefault.jpg",
+      "image_url": "https://i.ytimg.com/vi/NGIt3asVAXk/hq2.jpg",
+      "source_url": "https://www.youtube.com/watch?v=NGIt3asVAXk",
+      "image_source_url": "https://www.youtube.com/watch?v=NGIt3asVAXk",
+      "image_credit": "Image du clip officiel — Mark Lee / Upper Room. Réalisation Dave Meyers; production design Greg Yaro et Jackson Tyler; VFX Rodeo FX.",
+      "image_alt": "Mark Lee en bonnet bordeaux et veste grise, de profil dans une forêt, image du clip officiel.",
+      "image_kind": "project",
+      "sha256": "36754dda5323d095ee005e4f8917993df7e90b16dfb8296f20f4b806bb524de0",
+      "checked_at": "2026-12-12T08:14:30.857Z",
+      "authentic": true,
+      "visual_review": {
+        "method": "Quatre couvertures officielles comparées. Le premier rendu public coupe le haut du visage dans hqdefault sur l’aile. hq2, portrait en forêt du même film, place le visage plus bas; image directement ouverte et vue, à revérifier dans les captures publiques.",
+        "source_credit_checked": true,
+        "previous_source_already_opened": true
+      },
+      "reason": "Rendu Chromium techniquement réussi, mais couverture principale mal recadrée : haut du visage et bonnet coupés. Correction esthétique nécessaire avant décompte de la vague, sans changer l’analyse ni créer de nouvelle fiche."
     }
   },
   "historical_recovery_review": {
