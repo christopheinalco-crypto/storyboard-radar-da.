@@ -3568,6 +3568,49 @@
             "text": "Le costume sert de réglage entre le corps et le décor : il rapproche, amplifie ou remet à taille humaine."
           }
         ]
+      },
+      {
+        "id": "2026-12-12-06h",
+        "slot": "2026-12-12-06h",
+        "status": "public_verified",
+        "projects": [
+          "mark-lee-dream-paroi-dechirure-espace-2026",
+          "little-night-music-royal-exchange-ornement-regard-2026",
+          "mwmeu-smile-smile-miniature-communaute-2026"
+        ],
+        "count": 3,
+        "publication_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+        "trigger": "scheduled_editorial_delayed_trigger_same_slot_recovery",
+        "feed_count": 299,
+        "original_publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
+        "correction_pending": false,
+        "cover_repair_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+        "verified_at": "2026-12-12T08:15:15.429Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48951174171",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48951175179",
+        "artifact_id": 16606911974,
+        "artifact_sha256": "c2b9a6ab2b7ed1b69bfefac0b4d3ca4e3a4fcb02c526fc93aff37fac38a077bb",
+        "proof_head": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+        "proof_base": "7739a8b58c6ed71d697ecf77365c85b491af0b61",
+        "verified_new_projects": [
+          "mark-lee-dream-paroi-dechirure-espace-2026",
+          "little-night-music-royal-exchange-ornement-regard-2026",
+          "mwmeu-smile-smile-miniature-communaute-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "mark-lee-dream-paroi-dechirure-espace-2026",
+            "text": "La déchirure transforme une possibilité abstraite en seuil à franchir."
+          },
+          {
+            "project_id": "little-night-music-royal-exchange-ornement-regard-2026",
+            "text": "L’ornement définit le salon; le vide entre ses éléments expose les relations."
+          },
+          {
+            "project_id": "mwmeu-smile-smile-miniature-communaute-2026",
+            "text": "Les accessoires de complicité deviennent le public du spectacle."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -18878,12 +18921,12 @@
     },
     "2026-12-12-06h": {
       "id": "2026-12-12-06h",
-      "status": "in_progress",
-      "stage": "cover_repair_pending",
-      "checked_at": "2026-12-12T08:11:45.332Z",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-12T09:39:06.972Z",
       "published_count": 3,
-      "public_render_verified": false,
-      "resume_required": true,
+      "public_render_verified": true,
+      "resume_required": false,
       "collection": {
         "wave_id": "local-20261212T080357Z",
         "coverage_checked_at": "2026-12-12T08:03:57.699231+00:00",
@@ -18981,10 +19024,10 @@
       },
       "resume_plan": {
         "slot": "2026-12-12-06h",
-        "first_step": "inspect_exact_chromium_artifact_and_all_three_cards",
-        "publication_sha": "41862d5ce6431abc9f9efd148f71ccdd4849c702"
+        "first_step": "completed",
+        "completed_at": "2026-12-12T08:15:15.429Z"
       },
-      "notes": "Trois fiches écrites ensemble et validations locales passées. La vague ne compte pas avant preuve Chromium exacte et examen de toutes les nouvelles cartes. Observation de l’alerte antérieure conservée dans latest_followup.",
+      "notes": "Créneau du 12 décembre à 6 h repris après déclenchement retardé à 9 h 03 Paris. Trois JSON éditoriaux réunis dans 41862d5; premier rendu exact réussi mais couverture Mark mal recadrée. Relecture et remplacement authentique enregistrés avant correction feed seule 02b643e, sans nouvelle identité. Résolveur de réparation existant validé; commit original des trois fichiers et réparation contrôlés séparément. Pages/Chromium réussis sur le SHA corrigé, verification.json directement lu dans ZIP d’empreinte identique à GitHub, trois identifiants exactement comparés au flux et au registre. Trois cartes corrigées et flux réellement vus : visage Mark désormais lisible, trois images chargées et trois décryptages ouverts avec intérêt DA et surlignage corrects. Preuve finale à 9 h 15 Paris. Une seule vague comptée, trois nouvelles identités; retard matinal conservé.",
       "timing": {
         "editorial_trigger_at": "2026-12-12T08:03:28.447Z",
         "slot_paris": "2026-12-12 06:00 Europe/Paris",
@@ -18997,21 +19040,48 @@
       "publication": {
         "id": "2026-12-12-06h",
         "slot": "2026-12-12-06h",
-        "status": "published_pending_exact_public_proof",
+        "status": "public_verified",
         "projects": [
           "mark-lee-dream-paroi-dechirure-espace-2026",
           "little-night-music-royal-exchange-ornement-regard-2026",
           "mwmeu-smile-smile-miniature-communaute-2026"
         ],
         "count": 3,
-        "publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
+        "publication_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
         "trigger": "scheduled_editorial_delayed_trigger_same_slot_recovery",
         "feed_count": 299,
         "original_publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
-        "correction_pending": true
+        "correction_pending": false,
+        "cover_repair_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+        "verified_at": "2026-12-12T08:15:15.429Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48951174171",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48951175179",
+        "artifact_id": 16606911974,
+        "artifact_sha256": "c2b9a6ab2b7ed1b69bfefac0b4d3ca4e3a4fcb02c526fc93aff37fac38a077bb",
+        "proof_head": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+        "proof_base": "7739a8b58c6ed71d697ecf77365c85b491af0b61",
+        "verified_new_projects": [
+          "mark-lee-dream-paroi-dechirure-espace-2026",
+          "little-night-music-royal-exchange-ornement-regard-2026",
+          "mwmeu-smile-smile-miniature-communaute-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "mark-lee-dream-paroi-dechirure-espace-2026",
+            "text": "La déchirure transforme une possibilité abstraite en seuil à franchir."
+          },
+          {
+            "project_id": "little-night-music-royal-exchange-ornement-regard-2026",
+            "text": "L’ornement définit le salon; le vide entre ses éléments expose les relations."
+          },
+          {
+            "project_id": "mwmeu-smile-smile-miniature-communaute-2026",
+            "text": "Les accessoires de complicité deviennent le public du spectacle."
+          }
+        ]
       },
       "research_audit": {
-        "status": "three_reviewed_projects_public_proof_pending",
+        "status": "completed_with_exact_public_proof",
         "checked_at": "2026-12-12T08:11:45.332Z",
         "selection": "Trois fiches C/S/C après brief frais de 35 candidats, index et recherches complémentaires : nouveau film Dave Meyers de Mark Lee, nouvelle galerie Royal Exchange du 10, MV MW:MEU du 11. Absence des trois identités dans flux, analyses et registre avant publication. Ancienne performance Blue Dragon Film Awards de Mark Lee distincte du nouveau film; mot Windmill seul n’est pas une identité de projet. Pas de remplissage avec annonce audio ou dispositif peu enrichissant.",
         "visuals": "Mark : 13 planches L3 au pas de 2 s toutes vues et 4 couvertures comparées, hqdefault sur aile retenue. A Little Night Music : 13 photos Ros Kavanagh de représentation toutes vues, couverture ensemble en 1280 px ouverte directement et vue; affiche officielle et deux liens connexes exclus. MW:MEU : 13 planches L3 de 2 s toutes vues et 4 couvertures comparées, portrait collectif hqdefault sobre et couvert retenu. Images authentiques de ces œuvres, crédits enregistrés et accès HTTP 200 contrôlé; aucune illustration de substitution créée pour RADAR. Pas de technique de fabrication ou de licence ouverte inventée, aucune écoute intégrale ni visionnage continu intégral affirmé.",
@@ -19132,6 +19202,63 @@
         "three_cards_and_flux_seen": true,
         "technical_result": "success",
         "visual_result": "Images chargées et décryptages ouverts; visage Mark mal recadré. Vague non comptée avant correction de couverture et nouveau contrôle exact."
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 48951174171,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139"
+        },
+        "chromium": {
+          "run_id": 48951175179,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true,
+        "original_editorial_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
+        "cover_repair_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+        "original_commit_exactly_three_editorial_files": true,
+        "repair_commit_feed_only": true,
+        "existing_cover_repair_resolver_passed": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-12T09:39:06.972Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48951175179,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "mark-lee-dream-paroi-dechirure-espace-2026",
+          "little-night-music-royal-exchange-ornement-regard-2026",
+          "mwmeu-smile-smile-miniature-communaute-2026"
+        ],
+        "result": "Après correction, visage et regard de Mark Lee sont lisibles sur la couverture forestière; celle sur l’aile coupait le visage et n’a pas été retenue pour le décompte. Photo Ros Kavanagh du plateau circulaire chargée avec sol orné et interprètes, groupe et mascottes MW:MEU dans image de l’œuvre animée originale chargés. Décryptages et surlignages ouverts et conformes aux analyses. Haut du bonnet et portions des structures scéniques restent recadrés; aucune image complète prétendue sur la carte. Deux vignettes officielles de 480 px agrandies, définition limitée. Bandeau fixe recouvrant une bande des captures longues, pas d’interface modifiée.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      },
+      "followup_resolution": {
+        "resolved_at": "2026-12-12T09:39:47.580Z",
+        "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
+        "status": "resolved_by_three_new_publicly_verified_cards_after_cover_repair",
+        "original_publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
+        "publication_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+        "projects": [
+          "mark-lee-dream-paroi-dechirure-espace-2026",
+          "little-night-music-royal-exchange-ornement-regard-2026",
+          "mwmeu-smile-smile-miniature-communaute-2026"
+        ],
+        "verified_at": "2026-12-12T08:15:15.429Z",
+        "render_run": 48951175179,
+        "artifact_id": 16606911974,
+        "preserves_original_missing_observation": true,
+        "user_action_required": false
       }
     }
   },
@@ -19157,7 +19284,7 @@
     ],
     "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
   },
-  "updated_at": "2026-12-12T08:14:30.857Z",
+  "updated_at": "2026-12-12T09:39:47.580Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -19630,12 +19757,12 @@
       "historical_resume_priority": "2026-12-10-12h"
     },
     "2026-12-12": {
-      "checked_at": "2026-12-12T08:02:17.164Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-12T09:39:06.972Z",
+      "verified_slots": [
         "2026-12-12-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-12-12h",
         "2026-12-12-16h",
@@ -19643,11 +19770,28 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-12-06h",
+      "resume_priority": null,
       "historical_resume_priority": "2026-12-10-12h",
       "last_followup_slot": "2026-12-12-06h",
       "last_followup_status": "missing_editorial_execution_collection_stale",
-      "notes": "Suivi matinal retardé; 6 h reste incomplet, aucun projet publié ni compté ce jour. La vague du 11 à 20 h ne remplace pas celle du 12 à 6 h."
+      "notes": "Le créneau de 6 h du 12 décembre est désormais vérifié avec trois nouveaux projets, après retard de déclenchement à 9 h 03 Paris et correction de la couverture Mark. Preuve finale à 9 h 15 Paris. Midi, 16 h et 20 h restent à venir; journée complète et ponctualité non déclarées. Anciennes validations de trois vagues maintenues sans nouveau décompte ni annonce. Créneaux historiques incomplets conservés séparément.",
+      "followup_resolution": {
+        "resolved_at": "2026-12-12T09:39:47.580Z",
+        "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
+        "status": "resolved_by_three_new_publicly_verified_cards_after_cover_repair",
+        "original_publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
+        "publication_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+        "projects": [
+          "mark-lee-dream-paroi-dechirure-espace-2026",
+          "little-night-music-royal-exchange-ornement-regard-2026",
+          "mwmeu-smile-smile-miniature-communaute-2026"
+        ],
+        "verified_at": "2026-12-12T08:15:15.429Z",
+        "render_run": 48951175179,
+        "artifact_id": 16606911974,
+        "preserves_original_missing_observation": true,
+        "user_action_required": false
+      }
     }
   },
   "public_render_format_recovery": {
@@ -19947,51 +20091,72 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-12T08:02:17.164Z",
+    "checked_at": "2026-12-12T09:39:47.580Z",
     "slot": "2026-12-12-06h",
-    "priority": "2026-12-12-06h",
+    "priority": "2026-12-10-12h",
     "other_incomplete_slots": [
       "2026-12-09-12h",
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "resume_2026_12_12_06h_editorial_with_fresh_collection_keep_historical_separate",
+    "next_action": "continue_noon_editorial_keep_historical_recovery_separate",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "missing_editorial_execution_collection_stale",
-    "last_verified_publication_commit": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd",
+    "status": "06h_resolved_by_exact_publication_historical_recovery_pending",
+    "last_verified_publication_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
     "last_verified_publication_count": 3,
-    "collection_refresh_required": true,
+    "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi de 6 h 30 déclenché à 9 h Paris. Créneau échu du 12 décembre à 6 h conservé : aucune exécution éditoriale ni nouvelle fiche enregistrée pour ce créneau, aucune décision documentée de zéro sujet pertinent. Les quatre rapports sont périmés; derniers horodatages du 11 au soir. Dernière publication du 11 à 20 h exactement revérifiée (trois JSON publics, commit des trois fichiers, Pages et Chromium, ZIP et identifiants). Les déploiements de collecte ne sont pas des publications. Cette alerte ne publie ni nouvelle fiche ni vague. Reprise éditoriale nécessaire sur 6 h avec collecte fraîche puis sélection; anciennes pistes et créneaux incomplets conservés séparément.",
+    "note": "L’observation de 9 h Paris sur l’absence de vague matinale reste conservée; reprise éditoriale de 9 h 03 résolue par trois nouvelles fiches, puis couverture Mark remplacée après examen du premier rendu. Preuve finale de 9 h 15 au SHA corrigé, trois identités exactes, photos et décryptages vus. Retard du déclenchement conservé, pas nouvelle vague pour la réparation. Rapports rafraîchis et cohérents pendant la reprise. Midi reste à venir; vieux créneaux incomplets séparés.",
     "resolution": {
-      "resolved_at": "2026-12-11T07:42:36.610Z",
-      "original_followup_checked_at": "2026-12-11T07:27:55.131Z",
-      "status": "resolved_by_three_new_publicly_verified_cards",
-      "publication_commit": "10a7e3b00371662dc57989972244fdd3b0e7077a",
+      "resolved_at": "2026-12-12T09:39:47.580Z",
+      "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
+      "status": "resolved_by_three_new_publicly_verified_cards_after_cover_repair",
+      "original_publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
+      "publication_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
       "projects": [
-        "hudson-stone-world-apart-silhouette-memoire-2026",
-        "little-voice-national-theatre-chambre-exposition-2026",
-        "brimheim-girl-at-door-costume-milieu-2026"
+        "mark-lee-dream-paroi-dechirure-espace-2026",
+        "little-night-music-royal-exchange-ornement-regard-2026",
+        "mwmeu-smile-smile-miniature-communaute-2026"
       ],
-      "verified_at": "2026-12-11T07:40:33.338Z",
-      "render_run": 48738131789,
-      "artifact_id": 16498061106,
+      "verified_at": "2026-12-12T08:15:15.429Z",
+      "render_run": 48951175179,
+      "artifact_id": 16606911974,
       "preserves_original_missing_observation": true,
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-11-20h",
-      "publication_commit": "a5dece85a42702f03a6dad7786dcc22cfe5f7fbd",
+      "slot": "2026-12-12-06h",
+      "publication_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+      "original_publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
+      "cover_repair_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
       "projects": [
-        "flavour-igwe-costume-cortege-statut-2026",
-        "kings-ransom-donmar-salon-tombes-2026",
-        "navaan-sandhu-stt-costume-echelle-pouvoir-2026"
+        "mark-lee-dream-paroi-dechirure-espace-2026",
+        "little-night-music-royal-exchange-ornement-regard-2026",
+        "mwmeu-smile-smile-miniature-communaute-2026"
       ],
-      "verified_at": "2026-12-11T19:11:22.539Z",
-      "render_run": 48855274640,
-      "artifact_id": 16559408989
+      "verified_at": "2026-12-12T08:15:15.429Z",
+      "render_run": 48951175179,
+      "artifact_id": 16606911974
     },
-    "historical_priority": "2026-12-10-12h"
+    "historical_priority": "2026-12-10-12h",
+    "resolution_history": [
+      {
+        "resolved_at": "2026-12-11T07:42:36.610Z",
+        "original_followup_checked_at": "2026-12-11T07:27:55.131Z",
+        "status": "resolved_by_three_new_publicly_verified_cards",
+        "publication_commit": "10a7e3b00371662dc57989972244fdd3b0e7077a",
+        "projects": [
+          "hudson-stone-world-apart-silhouette-memoire-2026",
+          "little-voice-national-theatre-chambre-exposition-2026",
+          "brimheim-girl-at-door-costume-milieu-2026"
+        ],
+        "verified_at": "2026-12-11T07:40:33.338Z",
+        "render_run": 48738131789,
+        "artifact_id": 16498061106,
+        "preserves_original_missing_observation": true,
+        "user_action_required": false
+      }
+    ]
   }
 }
