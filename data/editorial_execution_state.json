@@ -3657,6 +3657,46 @@
             "text": "Le costume garde une trace du décor tout en laissant apparaître une personne."
           }
         ]
+      },
+      {
+        "id": "2026-12-12-16h",
+        "slot": "2026-12-12-16h",
+        "status": "public_verified",
+        "projects": [
+          "victoria-monet-no-love-choeur-visages-proximite-2026",
+          "13-going-30-toronto-cadres-magazine-souvenirs-2026",
+          "jyt-which-one-costumes-metiers-identites-2026"
+        ],
+        "count": 3,
+        "publication_commit": "8e5708fea62582b83412bae66e64b6390d35c2de",
+        "trigger": "scheduled_editorial_early_preparation_then_due_publication",
+        "feed_count": 306,
+        "verified_at": "2026-12-12T15:09:47.958Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48989587627",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48989589206",
+        "artifact_id": 16622864376,
+        "artifact_sha256": "d020205661f4aa70c087b749c208665b21ed9085057e6c4168749a41c8c53d2e",
+        "proof_head": "8e5708fea62582b83412bae66e64b6390d35c2de",
+        "proof_base": "5882e5e94d7649b7c97fddef6a9444f789bd63a0",
+        "verified_new_projects": [
+          "victoria-monet-no-love-choeur-visages-proximite-2026",
+          "13-going-30-toronto-cadres-magazine-souvenirs-2026",
+          "jyt-which-one-costumes-metiers-identites-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "victoria-monet-no-love-choeur-visages-proximite-2026",
+            "text": "La lumière révèle les personnes; la distance entre leurs corps révèle leur lien."
+          },
+          {
+            "project_id": "13-going-30-toronto-cadres-magazine-souvenirs-2026",
+            "text": "Le cadre qui présentait une image de réussite devient le support d’une mémoire commune."
+          },
+          {
+            "project_id": "jyt-which-one-costumes-metiers-identites-2026",
+            "text": "Un rôle devient mémorable quand son accessoire donne quelque chose à faire au personnage."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -17497,9 +17537,10 @@
           "project": "Qujila Yolu No Machi — 元恋人の亡霊",
           "url": "https://www.youtube.com/watch?v=F6UtenqIGG8",
           "publisher": "https://popscene.jp/news/062484",
-          "status": "scheduled_future_video",
-          "evidence": "Piste de reprise conservée : film annoncé le 10 à 21 h JST, soit midi UTC. Ce passage matinal ne le considère pas disponible avant l’heure et n’en publie aucune image non observée.",
-          "pending": "Piste de reprise conservée : film annoncé le 10 à 21 h JST, soit midi UTC. Ce passage matinal ne le considère pas disponible avant l’heure et n’en publie aucune image non observée."
+          "status": "published_in_later_slot",
+          "evidence": "Piste de reprise conservée : film annoncé le 10 à 21 h JST, soit midi UTC. Ce passage matinal ne le considère pas disponible avant l’heure et n’en publie aucune image non observée. Mise à jour du 12 à 16 h : publication effective au créneau de 20 h le 10, identité et URL contrôlées dans le flux.",
+          "pending": "Publié une seule fois à 20 h le 10, après disponibilité et examen; ne pas réattribuer au midi incomplet.",
+          "publication_slot": "2026-12-10-20h"
         }
       ],
       "resume_plan": {
@@ -19736,13 +19777,413 @@
         "historical_priority": "2026-12-10-12h",
         "note": "Quatre fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des quatre captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu. Anciens rattrapages séparés; prochaine veille à 16 h."
       }
+    },
+    "2026-12-12-16h": {
+      "id": "2026-12-12-16h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-12T15:12:21.739Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-12T14:57:37.570Z",
+        "slot_paris": "2026-12-12 16:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-12T15:08:32.077Z",
+        "publication_before_slot": false,
+        "early_preparation": true,
+        "delayed_trigger": false,
+        "note": "Préparation à 15 h 57 Paris; collecte et prospection, puis publication après 16 h dans ce même créneau."
+      },
+      "collection": {
+        "wave_id": "local-20261212T145811Z",
+        "coverage_checked_at": "2026-12-12T14:58:11.598453+00:00",
+        "inspection_updated_at": "2026-12-12T14:58:27.746769+00:00",
+        "brief_prepared_at": "2026-12-12T14:58:35.474697+00:00",
+        "rss_collected_at": "2026-12-12T14:58:35.588137+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "image_candidates": 101,
+        "brief_unapproved": 35,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "52b0792c2c4b707f7f2acd61e3813f97b0a4c428",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Quatre rapports périmés et aucun collecteur actif au contrôle préalable. Connecteur sans workflow_dispatch; refus antérieur d’extraction d’identifiants respecté. Repli public local des deux groupes, fraîcheur et cohérence validées avant publication. 163 ouvertures mécaniques sur 182 tentatives ne signifient pas 163 lectures éditoriales."
+      },
+      "publication": {
+        "id": "2026-12-12-16h",
+        "slot": "2026-12-12-16h",
+        "status": "public_verified",
+        "projects": [
+          "victoria-monet-no-love-choeur-visages-proximite-2026",
+          "13-going-30-toronto-cadres-magazine-souvenirs-2026",
+          "jyt-which-one-costumes-metiers-identites-2026"
+        ],
+        "count": 3,
+        "publication_commit": "8e5708fea62582b83412bae66e64b6390d35c2de",
+        "trigger": "scheduled_editorial_early_preparation_then_due_publication",
+        "feed_count": 306,
+        "verified_at": "2026-12-12T15:09:47.958Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48989587627",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48989589206",
+        "artifact_id": 16622864376,
+        "artifact_sha256": "d020205661f4aa70c087b749c208665b21ed9085057e6c4168749a41c8c53d2e",
+        "proof_head": "8e5708fea62582b83412bae66e64b6390d35c2de",
+        "proof_base": "5882e5e94d7649b7c97fddef6a9444f789bd63a0",
+        "verified_new_projects": [
+          "victoria-monet-no-love-choeur-visages-proximite-2026",
+          "13-going-30-toronto-cadres-magazine-souvenirs-2026",
+          "jyt-which-one-costumes-metiers-identites-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "victoria-monet-no-love-choeur-visages-proximite-2026",
+            "text": "La lumière révèle les personnes; la distance entre leurs corps révèle leur lien."
+          },
+          {
+            "project_id": "13-going-30-toronto-cadres-magazine-souvenirs-2026",
+            "text": "Le cadre qui présentait une image de réussite devient le support d’une mémoire commune."
+          },
+          {
+            "project_id": "jyt-which-one-costumes-metiers-identites-2026",
+            "text": "Un rôle devient mémorable quand son accessoire donne quelque chose à faire au personnage."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-12T15:09:58.791Z",
+        "selection": "Trois fiches C/S/C récentes après les 35 titres du brief frais et prospection complémentaire : Victoria Monét et JYT, films officiels du 10; premier nouveau film de Toronto 13 Going On 30 publié le 11, production depuis le 1er après Manchester 2025, dates distinctes conservées. Deux clips avec choix de lumière/corps et costume/objet/action; spectacle avec changement de fonction des cadres. Plusieurs autres pistes sont déjà publiées ou hors fraîcheur. Six articles supplémentaires du RSS sont ouverts pour la prochaine sélection, mais leurs visuels ne sont pas encore examinés : aucune note ni rejet de profondeur inventés pour ces six pistes. Trois fiches validées sur ce passage, recherche de volume supérieur à poursuivre avec les nouvelles preuves.",
+        "visuals": "Victoria Monét : 12 planches L3 au pas de 1 s toutes vues et 4 couvertures comparées, hqdefault ensemble retenue. 13 Going On 30 : 8 planches de 1 s toutes vues et 5 photos Dahlia Katz toutes directement ouvertes en HTTP 200 et vues, photo 0161 retenue. JYT : 12 planches de 2 s toutes vues (dernière noire) et 4 couvertures comparées, hq3 habillée retenue. Trois images authentiques et sobres directement vues, crédits enregistrés. Aucun schéma généré, aucune illustration de substitution ni licence ouverte inventée. Pas de visionnage continu intégral ni d’écoute revendiqués.",
+        "theory": "AGENTS, barème et BASE_ANALYSE_DA relus. Palmer pour apparition de ce qui devient visible; Howard pour distances entre corps; Affron/Barnwell pour fonction du décor et des objets; Landis/Street pour vêtement en situation; Block pour répétition/variation. Base issue d’extraits et synthèses, pas de nouveaux ouvrages intégraux déclarés lus.",
+        "other_candidates": [
+          {
+            "project": "Sherlock Holmes and the Twelve Days of Christmas",
+            "url": "https://www.bestoftheatre.co.uk/blog/post/sherlock-holmes-twelve-days-of-christmas-trailer-alexandra-palace",
+            "status": "duplicate_existing_project",
+            "evidence": "Nouvel article du 11 entier lu, trailer primaire KB5KW3ksIlc du 11 à 12:53:58 UTC, 44 s, description lue et 5 planches téléchargées NON examinées. Galerie de 7 photos identifiée sans téléchargement ni visionnage. Projet déjà publié le 4 : sherlock-christmas-decor-objets-enquete-2026, source primaire sherlockchristmasonstage.com/media/. Nouvelle galerie Jake Hazeldine ne crée pas une nouvelle identité."
+          },
+          {
+            "project": "Galileo Broadway",
+            "url": "https://galileomusical.com/visit/",
+            "status": "duplicate_and_older_opening",
+            "evidence": "Recherche publique recoupe première du 6 et photos du 25 novembre, pas première du 11 depuis un titre de revue de presse en navigation. Déjà publié sous galileo-broadway-architecture-images-savoir-2026. Aucune nouvelle image vue."
+          },
+          {
+            "project": "Saigon — St. Ann’s Warehouse",
+            "url": "https://stannswarehouse.org/show/saigon/",
+            "status": "freshness_not_established_for_new_da",
+            "evidence": "Revue de presse BWW du 11 et primaire officiel entiers lus : étape New York 3–20 décembre, œuvre antérieure, photographies Jean-Louis Fernandez de 2018/19 repérées. Aucune photo ni captation examinée. Article récent sur un spectacle ancien sans nouvelle révélation DA établie; pas de création du 11 fabriquée."
+          },
+          {
+            "project": "Luke Combs, Ariana Grande, Daniel Caesar — dossiers TPi",
+            "status": "older_dossiers_not_recent_news",
+            "evidence": "Les trois textes web effectivement ouverts et entièrement lus, datés du 5 novembre 2026. Dossiers intéressants pour le fonds pédagogique, pas nouvelles sorties du 12. Ariana : nouvelle diffusion Peacock repérée les 11/12, mais nouveau documentaire non vu et accès au contenu non établi; annonce seule ne prouve pas une nouvelle information de DA. Aucune image TPi ou captation vue ici."
+          },
+          {
+            "project": "Transit — Marianna Lyra",
+            "url": "https://www.lsionline.com/news/astera-illuminates-a-sculpture-in-performance-in-athens/",
+            "status": "older_show_new_article_revelation_date_not_proven",
+            "evidence": "Dossier LSi du 11 entièrement lu : fragments du navire assemblés, luminaires portés et réemployés dans la sculpture, contrainte de toiture. Reprise d’une piste déjà tenue comme ancien spectacle. Pas de nouvelle primaire ni photographie vue établissant une information DA nouvellement révélée à moins de 72 h; pas de recyclage du spectacle."
+          },
+          {
+            "project": "HIMEHINA — VAMPY",
+            "url": "https://www.youtube.com/watch?v=s5Utj92EFYM",
+            "status": "welcome_stream_identified_full_music_video_unresolved",
+            "evidence": "Reprise du handoff de midi : vrai programme d’accueil officiel s5Utj92EFYM, page/description entières lues, 4386 s, date 11 décembre 13:24:33 UTC. Le titre courant annonce un MV encore en fabrication; description annonce toujours le 11 à 21 h JST et renvoie seulement au teaser fGjMP1YCayQ et autre animation DemVAMPS IZ1iZswyb-8. Aucun nouveau film musical complet ni photogramme inspecté; on ne conclut pas qu’il n’existe pas et on ne publie pas l’émission comme clip."
+          },
+          {
+            "project": "Harkels Puppetry — Eyre Square",
+            "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
+            "status": "article_re_read_visual_and_performance_date_unverified",
+            "evidence": "Court article du 12 entièrement relu sur ce passage, au-delà d’un premier extrait tronqué qui ne montrait qu’un encart. Aucun lien de captation dans la page récupérée, simple pictogramme de rubrique, aucun visuel de projet vu. Date de performance et fonctionnement sonore restent non établis; conserve sa place en recherche pédagogique."
+          },
+          {
+            "project": "Met — The Magic Flute",
+            "status": "revival_not_new_design",
+            "evidence": "Recherche web lit programme de saison du 11, annonce du 24 novembre et descriptions de deux coulisses primaires du 30 novembre et du 5 décembre. Reprise Julie Taymor, pas création du 11. Aucun de ces films ni photographie examiné ici; pas de nouveauté DA artificielle depuis une date de reprise."
+          },
+          {
+            "project": "JYT — mauvais lien presse",
+            "url": "https://www.youtube.com/watch?v=GYvklxf42e4",
+            "status": "oembed_forbidden_not_used",
+            "evidence": "Page reçue en HTTP 200 puis oEmbed Forbidden; refus respecté sans tentative de contournement. Vrai identifiant officiel dfd7eeivxLE découvert indépendamment avant ce test, titre, chaîne, crédits et date contrôlés, 12 planches réellement vues. Article de presse n’est pas preuve suffisante de l’identité vidéo."
+          },
+          {
+            "project": "Index et rapports frais",
+            "status": "mechanical_candidates_unapproved",
+            "evidence": "Index Promonews, FEMMUSIC, Best of Theatre, LSi, TPi et galerie BWW ouverts; mauvaise adresse BWW /topic/PHOTOS reçue 404, non comptée comme galerie lue. 35 titres du brief et 60 titres RSS dépouillés : matériel, formations, nominations, casting, statistiques, portfolios sans date, courts métrages Wasp/Hindsight/Dead Souls et visites de célébrités exclus. Markus/McCartney/Coheed/Oh Mary/Pinocchio/One Day déjà publiés. Galerie BWW ouverte sans nouvelles cartes extraites, aucune lecture de photos prétendue."
+          }
+        ],
+        "historical_recovery_limit": "Créneaux incomplets consultés : 9 décembre midi, 10 midi et 16 h. Qujila F6UtenqIGG8 du handoff a déjà été publié à 20 h le 10, ne pas réattribuer. Perevez reste sans examen visuel et son refus Vimeo 403 est respecté sans nouvelle tentative; son article du 8 est désormais ancien. Les trois nouvelles fiches de 16 h ne soldent aucun rattrapage historique.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=lvVsoU1j3RE",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z",
+            "locator": "Vidéo officielle VictoriaMonétVEVO, publiée le 10 décembre à 16:00:21 UTC, 106 s. Description entière lue, douze planches L3 au pas de 1 s toutes vues et quatre couvertures comparées. Comparaison des états de lumière et des formations, aucune écoute ou captation continue intégrale prétendue."
+          },
+          {
+            "url": "https://thatgrapejuice.net/2026/12/watch-victoria-monet-unveils-visual-for-no-love-like-yours-interlude/",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z",
+            "locator": "Article du 10 entier lu : nouvelle vidéo de No Love Like Yours (Interlude), registre gospel et mise en avant de la performance. Durée musicale annoncée 1:43 distincte de durée primaire vidéo 106 s. Aucun réalisateur attribué sans crédit primaire."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/lvVsoU1j3RE/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z",
+            "locator": "Couverture authentique réellement vue et sobre."
+          },
+          {
+            "url": "https://www.mirvish.com/shows/13-going-on-30",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z",
+            "locator": "Site Mirvish entier lu : production au Princess of Wales du 1er décembre au 24 janvier, récit Jenna 13/30 ans et cinq photographies de représentation Dahlia Katz toutes ouvertes et vues. Nouveau film officiel Mirvish V941VfQAM6A du 11 à 13:50:43 UTC, 66 s, huit planches de 1 s toutes vues. Site officiel et page de distribution également lus."
+          },
+          {
+            "url": "https://www.broadwayworld.com/article/Video-First-Look-at-Broadway-Aimed-13-GOING-ON-30-THE-MUSICAL-in-Toronto-20261211",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z",
+            "locator": "Article du 11 entier lu après correction du premier extrait limité à une publicité : premières nouvelles images filmées du spectacle de Toronto, V941VfQAM6A, et équipe Andy Fickman, Jennifer Weber, Gabriela Tylesová, George Reeve. Création Manchester 2025 et étape Toronto depuis le 1er décembre distinguées de la nouvelle vidéo du 11."
+          },
+          {
+            "url": "https://www.mirvish.com/de/cache/modules_hero/2685/hr_1800x1200_web-Mirvish13Goingon30-photobyDahliaKatz-0161.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z",
+            "locator": "Couverture authentique réellement vue et sobre."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=V941VfQAM6A",
+            "locator": "Film officiel de 66 s du 11 décembre, huit planches de 1 s vues. Pas le film promotionnel ancien iCiSv36gLKM du 10 février.",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z"
+          },
+          {
+            "url": "https://ourtheatrevoice.com/13-going-on-30-remains-effervescent-and-bubbly/",
+            "locator": "Critique du 9 entièrement lue : crédits Colin Richmond, George Reeve, Howard Hudson et Gabriela Tylesova recoupés; contraste des milieux évoqué. Date de critique conservée, ne sert pas de sortie du 11.",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z"
+          },
+          {
+            "url": "https://www.stage-door.com/3/Reviews/Entries/2026/12/13-going-on-30.html",
+            "locator": "Critique du 8 entièrement lue : réception plus réservée, ensemble de grands cadres, crédit photo ©2026 Dahlia Katz; aucune unanimité critique revendiquée.",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z"
+          },
+          {
+            "url": "https://www.1330musical.com/cast-and-creative",
+            "locator": "Distribution officielle lue; onglet créatif non rendu dans le texte de cette page, crédit décor recoupé par les deux critiques, pas fausse lecture de l’onglet.",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=dfd7eeivxLE",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z",
+            "locator": "Film officiel JYTVEVO du 10 à 21:00:25 UTC, 199 s. Description entière lue et réalisation Ben Winston confirmée. Douze planches L3 de 2 s toutes vues, dont dernière noire; quatre couvertures comparées. Figures de serveur, pompier, coach, cuisinier et sauveteur observées, sans leur attribuer les noms des membres sans preuve."
+          },
+          {
+            "url": "https://www.broadwayworld.com/bwwmusic/article/JYT-Releases-Official-Which-One-Music-Video-Directed-by-Ben-Winston-20261210",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z",
+            "locator": "Article du 10 entier lu : Ben Winston et propos des membres sur les personnages individualisés et la liberté de jeu. Le lien GYvklxf42e4 imprimé par l’article n’est pas utilisé comme preuve du film; oEmbed y renvoie Forbidden. Vrai film officiel JYTVEVO dfd7eeivxLE retrouvé indépendamment et contrôlé."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/dfd7eeivxLE/hq3.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T15:09:58.866Z",
+            "locator": "Couverture authentique réellement vue et sobre."
+          }
+        ],
+        "additional_articles_for_next_selection": [
+          {
+            "project": "Bandit Lites Partners with Nesta Garrick and RAS Visuals for Victoria Monét’s ‘Frequency of Love’ Tour",
+            "url": "https://plsn.com/featured/bandit-lites-partners-with-nesta-garrick-and-ras-visuals-for-victoria-monets-frequency-of-love-tour/",
+            "source_published_at": "2026-12-11T13:46:34+00:00",
+            "status": "article_opened_visuals_pending",
+            "images_not_reviewed": true,
+            "videos": [],
+            "pending": "Dossier de conception du 11 entièrement lu : Nesta Garrick/RAS Visuals et TANCK, références télévision 1960–1970, coordination lumière/vidéo. Ne pas confondre tournée et clip No Love Like Yours déjà publié. Photographies et séquences encore à voir; source primaire et révélation nouvelle à recouper."
+          },
+          {
+            "project": "Photos: First Look at Joshua Henry & Julia Harriman in THE CONVERSATION",
+            "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Joshua-Henry-Julia-Harriman-in-THE-CONVERSATION-20261211",
+            "source_published_at": "2026-12-11T20:41:06+00:00",
+            "status": "article_opened_visuals_pending",
+            "images_not_reviewed": true,
+            "videos": [],
+            "pending": "Nouvelle galerie du 11 entièrement lue, 18 photos Matthew Murphy identifiées sans examen visuel; musical au Astor Place avec Joshua Henry/Julia Harriman, Kenny Leon, ouverture le 8. Vérifier primaire et deux situations de DA."
+          },
+          {
+            "project": "Alex Wroten 'Up On The Housetop' by Alex Wroten",
+            "url": "https://www.promonews.tv/videos/2026/12/10/alex-wroten-housetop-alex-wroten/97237",
+            "source_published_at": "2026-12-10T12:41:47+00:00",
+            "status": "article_opened_visuals_pending",
+            "images_not_reviewed": true,
+            "videos": [
+              "q3mAKE88kgM"
+            ],
+            "pending": "Article du 10 entier lu : Alex Wroten, promo de Noël/B-movie et masques de bébés, crédits acteur et montage Sander Roth. Vidéo/date/photogrammes et couverture encore à vérifier, pas de score depuis le seul texte."
+          },
+          {
+            "project": "Photos: Carla Gugino, Sam Rockwell and More in A VIEW FROM THE BRIDGE",
+            "url": "https://www.broadwayworld.com/article/Photos-Carla-Gugino-Sam-Rockwell-and-More-in-A-VIEW-FROM-THE-BRIDGE-20261211",
+            "source_published_at": "2026-12-11T19:08:31+00:00",
+            "status": "article_opened_visuals_pending",
+            "images_not_reviewed": true,
+            "videos": [],
+            "pending": "Galerie du 11 entière lue, photographie Emilio Madrid. Mise Neil Pepe, décor Scott Pask, costume Sarah Laux, lumière John Torres. Déjà en représentation, première officielle seulement le 13; ne pas prétendre avoir vu une première future. Images non examinées, dispositif à observer."
+          },
+          {
+            "project": "Photos: First Look at Grace McLean in PENELOPE at Classic Stage Company",
+            "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Grace-McLean-in-PENELOPE-at-Classic-Stage-Company-20261211",
+            "source_published_at": "2026-12-11T17:43:35+00:00",
+            "status": "article_opened_visuals_pending",
+            "images_not_reviewed": true,
+            "videos": [],
+            "pending": "Galerie du 11 entière lue : préviews 10, ouverture 11, Grace McLean et cinq musiciens en chœur grec, décor You-Shin Chen, costume Paloma Young, lumière Thom Weaver, photos Marc J. Franklin. Aucune photographie réellement vue, primaire et deux états du dispositif à contrôler."
+          },
+          {
+            "project": "Photos: Talia Suskauer, A.J. Shively and More in MARY POPPINS at The Music Hall",
+            "url": "https://www.broadwayworld.com/article/Photos-Talia-Suskauer-AJ-Shively-and-More-in-MARY-POPPINS-at-The-Music-Hall-20261211",
+            "source_published_at": "2026-12-11T16:22:18+00:00",
+            "status": "article_opened_visuals_pending",
+            "images_not_reviewed": true,
+            "videos": [],
+            "pending": "Galerie du 11 entière lue : production Ogunquit/The Music Hall avec Talia Suskauer/A.J. Shively et photos Gary Ng. Distincte de Paper Mill déjà publié : ne pas éliminer en doublon sur le seul titre. Images non examinées et apport visuel récent à établir."
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-12-16h",
+        "first_step": "completed",
+        "completed_at": "2026-12-12T15:09:47.958Z"
+      },
+      "notes": "Préparation à 15 h 57 Paris; collectes fraîches et cohérentes, puis trois nouvelles fiches C/S/C publiées après 16 h dans un seul commit des trois JSON. Contrôles de données, publication et pré-push passés. Pages et Chromium réussis au SHA éditorial. verification.json réellement lu directement dans le ZIP, empreinte comparée à GitHub, head et les trois identifiants exactement contrôlés contre le flux et le registre. Trois captures de fiches et le flux réellement vus : trois images authentiques chargées, décryptages ouverts, surlignage ponctuel et intérêt DA issus des analyses. Preuve publique à 16 h 09 Paris. Trois créneaux du 12 vérifiés et dix projets uniques; anciennes validations inchangées et rattrapages séparés. Six nouvelles pistes du RSS ont leur article lu mais attendent leurs preuves visuelles pour la prochaine sélection, sans note inventée.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 48989587627,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "8e5708fea62582b83412bae66e64b6390d35c2de"
+        },
+        "chromium": {
+          "run_id": 48989589206,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "8e5708fea62582b83412bae66e64b6390d35c2de"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-12T15:12:21.739Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48989589206,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "victoria-monet-no-love-choeur-visages-proximite-2026",
+          "13-going-30-toronto-cadres-magazine-souvenirs-2026",
+          "jyt-which-one-costumes-metiers-identites-2026"
+        ],
+        "result": "Victoria Monét et le chœur apparaissent devant le fond orange, visages non coupés, tenue sobre et formation lisible malgré la vignette officielle agrandie moins définie. 13 Going On 30 : photographie Dahlia Katz du rassemblement et cadres portant les images du groupe clairement visibles. JYT : trois visages et les tenues sont visibles, haut du bonnet et de la casquette recadrés en bordure; yeux, bouches et mentons restent lisibles. Trois décryptages ouverts avec intérêt DA conforme et surlignage ponctuel. Aucun schéma ou visuel généré de substitution. Bandeau fixe recouvrant une bande des captures longues toujours présent; aucune garantie de capture parfaite ou changement d’interface revendiqués.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-12-16h",
-    "checked_at": "2026-12-12T11:13:58.028Z",
-    "status": "new_collection_and_fresh_projects_required",
+    "slot": "2026-12-12-20h",
+    "checked_at": "2026-12-12T15:12:21.653Z",
+    "status": "articles_opened_visual_evidence_pending",
     "candidate_handoff": [
+      {
+        "project": "Bandit Lites Partners with Nesta Garrick and RAS Visuals for Victoria Monét’s ‘Frequency of Love’ Tour",
+        "url": "https://plsn.com/featured/bandit-lites-partners-with-nesta-garrick-and-ras-visuals-for-victoria-monets-frequency-of-love-tour/",
+        "source_published_at": "2026-12-11T13:46:34+00:00",
+        "status": "article_opened_visuals_pending",
+        "images_not_reviewed": true,
+        "videos": [],
+        "pending": "Dossier de conception du 11 entièrement lu : Nesta Garrick/RAS Visuals et TANCK, références télévision 1960–1970, coordination lumière/vidéo. Ne pas confondre tournée et clip No Love Like Yours déjà publié. Photographies et séquences encore à voir; source primaire et révélation nouvelle à recouper."
+      },
+      {
+        "project": "Photos: First Look at Joshua Henry & Julia Harriman in THE CONVERSATION",
+        "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Joshua-Henry-Julia-Harriman-in-THE-CONVERSATION-20261211",
+        "source_published_at": "2026-12-11T20:41:06+00:00",
+        "status": "article_opened_visuals_pending",
+        "images_not_reviewed": true,
+        "videos": [],
+        "pending": "Nouvelle galerie du 11 entièrement lue, 18 photos Matthew Murphy identifiées sans examen visuel; musical au Astor Place avec Joshua Henry/Julia Harriman, Kenny Leon, ouverture le 8. Vérifier primaire et deux situations de DA."
+      },
+      {
+        "project": "Alex Wroten 'Up On The Housetop' by Alex Wroten",
+        "url": "https://www.promonews.tv/videos/2026/12/10/alex-wroten-housetop-alex-wroten/97237",
+        "source_published_at": "2026-12-10T12:41:47+00:00",
+        "status": "article_opened_visuals_pending",
+        "images_not_reviewed": true,
+        "videos": [
+          "q3mAKE88kgM"
+        ],
+        "pending": "Article du 10 entier lu : Alex Wroten, promo de Noël/B-movie et masques de bébés, crédits acteur et montage Sander Roth. Vidéo/date/photogrammes et couverture encore à vérifier, pas de score depuis le seul texte."
+      },
+      {
+        "project": "Photos: Carla Gugino, Sam Rockwell and More in A VIEW FROM THE BRIDGE",
+        "url": "https://www.broadwayworld.com/article/Photos-Carla-Gugino-Sam-Rockwell-and-More-in-A-VIEW-FROM-THE-BRIDGE-20261211",
+        "source_published_at": "2026-12-11T19:08:31+00:00",
+        "status": "article_opened_visuals_pending",
+        "images_not_reviewed": true,
+        "videos": [],
+        "pending": "Galerie du 11 entière lue, photographie Emilio Madrid. Mise Neil Pepe, décor Scott Pask, costume Sarah Laux, lumière John Torres. Déjà en représentation, première officielle seulement le 13; ne pas prétendre avoir vu une première future. Images non examinées, dispositif à observer."
+      },
+      {
+        "project": "Photos: First Look at Grace McLean in PENELOPE at Classic Stage Company",
+        "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Grace-McLean-in-PENELOPE-at-Classic-Stage-Company-20261211",
+        "source_published_at": "2026-12-11T17:43:35+00:00",
+        "status": "article_opened_visuals_pending",
+        "images_not_reviewed": true,
+        "videos": [],
+        "pending": "Galerie du 11 entière lue : préviews 10, ouverture 11, Grace McLean et cinq musiciens en chœur grec, décor You-Shin Chen, costume Paloma Young, lumière Thom Weaver, photos Marc J. Franklin. Aucune photographie réellement vue, primaire et deux états du dispositif à contrôler."
+      },
+      {
+        "project": "Photos: Talia Suskauer, A.J. Shively and More in MARY POPPINS at The Music Hall",
+        "url": "https://www.broadwayworld.com/article/Photos-Talia-Suskauer-AJ-Shively-and-More-in-MARY-POPPINS-at-The-Music-Hall-20261211",
+        "source_published_at": "2026-12-11T16:22:18+00:00",
+        "status": "article_opened_visuals_pending",
+        "images_not_reviewed": true,
+        "videos": [],
+        "pending": "Galerie du 11 entière lue : production Ogunquit/The Music Hall avec Talia Suskauer/A.J. Shively et photos Gary Ng. Distincte de Paper Mill déjà publié : ne pas éliminer en doublon sur le seul titre. Images non examinées et apport visuel récent à établir."
+      }
+    ],
+    "secondary_handoff": [
       {
         "project": "HIMEHINA — VAMPY",
         "url": "https://www.youtube.com/@HimeHina/videos",
@@ -19756,9 +20197,9 @@
         "pending": "Article entier lu, mais aucune captation ni photographie vue et date non établie. Réserve pédagogique; établir des preuves distinctes avant toute sélection."
       }
     ],
-    "notes": "Quatre projets de midi déjà publiés et exacts, ne pas republier. Clips Flaming Lips et Delain du 9 sortent des 72 h avant le créneau de 16 h : ne pas les dater du 12 ni les recycler. One Day et Pinocchio ont leurs photos authentiques créditées. Réexaminer la matière récente et les anciennes pistes sans abaisser le barème. Fonds 2024–2026 et classiques distinct du flux récent."
+    "notes": "Reprise prioritaire de ces six articles déjà lus pour rechercher 5 à 7 projets solides si la matière le permet. Ne publier ni avant 20 h ni sans contrôle primaire, deux preuves visuelles et couverture sobre. Rafraîchir les rapports à l’heure. Les trois fiches de 16 h ont déjà leur commit et ne seront pas réutilisées. HIMEHINA et Harkels conservent leurs limites; créneaux historiques séparés."
   },
-  "updated_at": "2026-12-12T11:31:47.249Z",
+  "updated_at": "2026-12-12T15:12:59.654Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -20231,15 +20672,15 @@
       "historical_resume_priority": "2026-12-10-12h"
     },
     "2026-12-12": {
-      "checked_at": "2026-12-12T11:13:27.663Z",
+      "checked_at": "2026-12-12T15:12:21.739Z",
       "verified_slots": [
         "2026-12-12-06h",
-        "2026-12-12-12h"
+        "2026-12-12-12h",
+        "2026-12-12-16h"
       ],
-      "verified_new_projects": 7,
+      "verified_new_projects": 10,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-12-16h",
         "2026-12-12-20h"
       ],
       "all_four_daily_slots_complete": false,
@@ -20248,7 +20689,7 @@
       "historical_resume_priority": "2026-12-10-12h",
       "last_followup_slot": "2026-12-12-12h",
       "last_followup_status": "healthy_exact_publication_verified",
-      "notes": "Créneaux de 6 h et midi du 12 décembre vérifiés : trois puis quatre nouvelles fiches, sept identités uniques. Préparation de midi commencée à 11 h 56, preuve publique à 12 h 11. Les créneaux 16 h et 20 h restent à venir. Retard du déclenchement de 6 h conservé, journée complète et ponctualité non déclarées. Anciennes validations de trois vagues déjà acquises inchangées; pas de nouvelle annonce de seuil. Les rattrapages historiques restent distincts.",
+      "notes": "Créneaux de 6 h, midi et 16 h du 12 décembre vérifiés : trois, quatre puis trois projets, dix identités uniques. Préparation de 16 h commencée à 15 h 57, preuve publique à 16 h 09. Créneau de 20 h encore à venir avec six articles supplémentaires déjà lus, visuels à examiner. Retard du déclenchement de 6 h conservé; journée complète et ponctualité non déclarées. Anciennes validations de trois vagues déjà acquises inchangées, aucune nouvelle annonce de seuil. Les rattrapages historiques restent distincts.",
       "followup_resolution": {
         "resolved_at": "2026-12-12T09:39:47.580Z",
         "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
@@ -20566,7 +21007,7 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-12T11:31:47.249Z",
+    "checked_at": "2026-12-12T15:12:59.654Z",
     "slot": "2026-12-12-12h",
     "priority": "2026-12-10-12h",
     "other_incomplete_slots": [
@@ -20574,15 +21015,15 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "prepare_16h_editorial_keep_historical_recovery_separate",
+    "next_action": "prepare_20h_editorial_resume_six_opened_articles_and_verify_visuals",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "healthy_exact_publication_verified",
-    "last_verified_publication_commit": "0df5b232d8d35c8e13265c89b876ce06399e6fec",
-    "last_verified_publication_count": 4,
+    "last_verified_publication_commit": "8e5708fea62582b83412bae66e64b6390d35c2de",
+    "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Quatre fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des quatre captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu. Anciens rattrapages séparés; prochaine veille à 16 h.",
+    "note": "Contrôle de suivi de midi et résolution du retard de 6 h conservés avec leurs observations et leurs preuves. Dernière veille : 16 h préparé à 15 h 57, trois nouvelles fiches C/S/C vérifiées à 16 h 09 Paris. Dix projets uniques sur les trois créneaux du 12; 20 h reste à venir. Six nouveaux articles supplémentaires déjà lus, visuels et primaires à vérifier pour la suite. Aucun rattrapage historique soldé avec ces fiches.",
     "resolution": {
       "resolved_at": "2026-12-12T09:39:47.580Z",
       "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
@@ -20601,17 +21042,16 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-12-12h",
-      "publication_commit": "0df5b232d8d35c8e13265c89b876ce06399e6fec",
+      "slot": "2026-12-12-16h",
+      "publication_commit": "8e5708fea62582b83412bae66e64b6390d35c2de",
       "projects": [
-        "flaming-lips-teardrop-couleur-echelle-deuil-2026",
-        "one-day-garrick-reperes-usages-plateau-2026",
-        "delain-forsaken-flame-lampadaires-brume-profondeur-2026",
-        "pinocchio-kahan-grac-ecorce-corps-foret-2026"
+        "victoria-monet-no-love-choeur-visages-proximite-2026",
+        "13-going-30-toronto-cadres-magazine-souvenirs-2026",
+        "jyt-which-one-costumes-metiers-identites-2026"
       ],
-      "verified_at": "2026-12-12T11:11:50.289Z",
-      "render_run": 48967180555,
-      "artifact_id": 16613766484
+      "verified_at": "2026-12-12T15:09:47.958Z",
+      "render_run": 48989589206,
+      "artifact_id": 16622864376
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
