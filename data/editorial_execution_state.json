@@ -20251,6 +20251,270 @@
         "historical_priority": "2026-12-10-12h",
         "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu. Anciens rattrapages séparés; prochaine veille à 20 h."
       }
+    },
+    "2026-12-12-20h": {
+      "id": "2026-12-12-20h",
+      "status": "in_progress",
+      "stage": "cover_repair_pending",
+      "checked_at": "2026-12-12T19:25:10.187Z",
+      "published_count": 6,
+      "public_render_verified": false,
+      "resume_required": true,
+      "timing": {
+        "editorial_trigger_at": "2026-12-12T19:05:12.982Z",
+        "slot_paris": "2026-12-12 20:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-12T19:23:00.470Z",
+        "publication_before_slot": false,
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "note": "Déclenchement à 20 h 05 Paris, reprise du créneau échu de 20 h, pas report à un autre créneau ni publication anticipée."
+      },
+      "collection": {
+        "wave_id": "local-20261212T190555Z",
+        "coverage_checked_at": "2026-12-12T19:05:55.414481+00:00",
+        "inspection_updated_at": "2026-12-12T19:06:11.708385+00:00",
+        "brief_prepared_at": "2026-12-12T19:06:34.290024+00:00",
+        "rss_collected_at": "2026-12-12T19:06:34.423948+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "image_candidates": 105,
+        "brief_unapproved": 36,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "63fd49bba282391736040da5dc47c0e9f572e846",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Quatre rapports de 14 h 58 UTC périmés et aucun collecteur actif au contrôle préalable. Connecteur sans workflow_dispatch; refus antérieur d’extraction d’identifiants respecté, connexion git existante uniquement pour publication. Repli public local des deux groupes, fraîcheur et cohérence contrôlées avant publication. 163 ouvertures mécaniques sur 182 ne signifient pas 163 lectures éditoriales."
+      },
+      "publication": {
+        "id": "2026-12-12-20h",
+        "slot": "2026-12-12-20h",
+        "status": "published_pending_exact_public_proof",
+        "projects": [
+          "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
+          "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
+          "rorey-laughing-at-myself-canape-etreinte-emprise-2026",
+          "penelope-csc-etoffe-rivage-confession-2026",
+          "chloe-money-christmas-objets-noel-jeu-adulte-2026",
+          "view-from-bridge-lamama-foyer-loi-passerelle-2026"
+        ],
+        "count": 6,
+        "publication_commit": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
+        "trigger": "scheduled_editorial_delayed_trigger_same_due_slot",
+        "feed_count": 312,
+        "original_publication_commit": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
+        "correction_pending": true
+      },
+      "research_audit": {
+        "status": "six_reviewed_projects_public_proof_pending",
+        "checked_at": "2026-12-12T19:25:10.187Z",
+        "selection": "Six fiches nouvelles, ordre C/S/C/S/C/S : dee holt, tournée Victoria Monét, ROREY, Penelope CSC, Chlöe, A View from the Bridge La MaMa. Trois clips officiels des 10/11 et trois nouvelles informations de conception ou galeries scéniques des 10/11. Tour distincte du clip de Victoria Monét déjà publié; première du Bridge le 13 reste future. Dédoublonnage manuel titres/identités et URLs/vidéos dans flux, analyses et registre historique; aucun des six projets n’existait.",
+        "visuals": "dee holt : 11 planches de 2 s toutes vues et 4 couvertures comparées, hq3 retenue. ROREY : 11 planches toutes vues et 4 couvertures, hq2 sans sang retenue. Chlöe : 11 planches toutes vues et 4 couvertures, duo Santa habillé hqdefault retenu. Victoria Monét : 4 photos toutes vues et version HD primaire _40 également vue. Penelope : 6 photos réelles toutes vues, 26 retenue. Bridge : 11 photos réelles toutes vues, 9300 retenue. Images authentiques de ces productions, pas schémas ou images de substitution. Le dessin dans le clip de dee holt appartient au projet original; pas affirmation technique non documentée. Pas écoute ou visionnage continu intégral des films/spectacles prétendus.",
+        "theory": "AGENTS, barème et BASE_ANALYSE_DA relus. Block : différence sélective et répétition; Howard : relations et échelles; Barnwell/Affron : fonctions de la matière, des objets et de l’architecture; Palmer : visibilité et relief; Landis/Street : costume en situation. Synthèses et extraits existants, pas nouvelles lectures intégrales prétendues. Relecture indépendante du score : une leçon propre à chaque mécanisme, Chlöe limitée à 16 pour des signes festifs familiers.",
+        "other_candidates": [
+          {
+            "project": "Noga Erez — Call Your Mommy",
+            "url": "https://www.youtube.com/watch?v=1QExC-NTCJU",
+            "status": "visual_review_complete_angle_not_strong_enough",
+            "evidence": "Film officiel du 11 à 05:00:07 UTC, 168 s, filmé par Ori Rousso; description lue, dix planches de 2 s toutes vues et quatre couvertures comparées. Cercle variable autour du visage et marche dans une rue résidentielle, grand texte jaune, miroir convexe final. Article Northern Transmissions entier lu et communiqué Shorefire lu via recherche web; ces relais ne sont pas trois enquêtes indépendantes. Pas de matériel optique exact, de plan-séquence ou de ville affirmés. Après relecture, angle de cadrage encore trop formel par rapport aux six retenus, triage 13 (3/3/2/3/2), pas publication. Popnable répond 403 au présent passage, refus respecté sans nouveau chemin."
+          },
+          {
+            "project": "Ella Red — Monochrome",
+            "url": "https://www.youtube.com/watch?v=iZFiyrLCWB0",
+            "status": "official_audio_not_verified_music_video",
+            "evidence": "Article FEMMUSIC du 11 entier lu; primaire Ella Red-Topic du 10 à 10:00:08 UTC, 189 s, audio officiel auto-généré, pas clip établi. Onze planches téléchargées NON examinées, aucun film déclaré vu."
+          },
+          {
+            "project": "Alex Wroten — Up On The Housetop",
+            "url": "https://www.youtube.com/watch?v=q3mAKE88kgM",
+            "status": "older_release_no_fresh_substantive_revelation",
+            "evidence": "Piste de 16 h reprise, article Promonews du 10 entier lu; primaire Think Like A Key Music du 27 novembre à 16:11:08 UTC, 264 s. Quinze planches téléchargées NON examinées. Article de sortie court, aucune révélation DA nouvelle et substantielle établie; ne pas transformer sa date récente en nouvelle date de film."
+          },
+          {
+            "project": "The Conversation — Astor Place",
+            "url": "https://www.thepressroomnyc.com/the-conversation",
+            "status": "primary_checked_production_photos_not_yet_viewed",
+            "evidence": "Article BWW du 11 entier lu à 16 h; primaire Press Room entier lu ce passage, ouverture le 7 décembre, corrige le 8 du handoff. Kenny Leon, Derek McLane, Dede Ayite, Adam Honoré, Cody Spencer. Dix-huit vraies photos identifiées; sept téléchargées, AUCUNE vue. Image Galileo de barre latérale exclue. Bouton de billetterie BWW redirigeait vers Shanghai Qiutian, non utilisé; vrai primaire trouvé indépendamment. Aucun score de DA inventé."
+          },
+          {
+            "project": "Mary Poppins — Ogunquit / The Music Hall",
+            "url": "https://www.broadwayworld.com/article/Photos-Talia-Suskauer-AJ-Shively-and-More-in-MARY-POPPINS-at-The-Music-Hall-20261211",
+            "status": "photos_identified_not_yet_viewed",
+            "evidence": "Article entier lu à 16 h. Huit photos de production identifiées, six téléchargées, AUCUNE vue. Image Buena Vista de barre latérale exclue. Deux noms de fichiers portent Emily McNair, les autres Gary Ng : crédit à vérifier pour chaque photo, ne pas appliquer Gary Ng à toute la série. Primaire TheMusicHall.org/MaryPoppins trouvé, non ouvert. Production distincte du Paper Mill déjà publié, pas faux doublon."
+          },
+          {
+            "project": "HIMEHINA — VAMPY / Harkels Puppetry",
+            "status": "previous_limits_preserved_not_reopened_this_pass",
+            "evidence": "Handoff lu, pas nouvelle consultation de ces deux primaires pendant ce passage. Film complet HIMEHINA toujours à identifier, teaser et émission d’accueil non équivalents; Harkels sans photographie ni captation de performance vérifiée. Aucune indisponibilité définitive inventée."
+          },
+          {
+            "project": "Rapports de collecte frais",
+            "status": "full_mechanical_catalogue_and_titles_triaged",
+            "evidence": "182 sources tentées, 163 ouvertures mécaniques, 19 échecs; 6901 liens repérés, shortlist 160 depuis 3000 liens, 157/160 inspections, 105 images candidates non validées automatiquement. Les 36 titres du brief et 55 titres RSS frais ont tous été dépouillés. Joy Woods/Galileo, PAC Christmas et plusieurs projets déjà publiés; produits LED, logiciels, candidatures, magasins, services, formations et longs métrages hors angle spécifique non retenus. Pas 163 lectures éditoriales intégrales revendiquées."
+          },
+          {
+            "project": "Contrôles annexes",
+            "status": "scope_limits_recorded",
+            "evidence": "Bandit /news/ reçu 200 mais page de newsletter, ne compte pas comme index de nouvelles lu. Programme Penelope téléchargé, NON lu et non utilisé comme preuve. Galerie OTRA découverte pour la tournée, pas attribution de son photographe aux photos Bandit. Aucune nouvelle lecture intégrale des 3050 ouvrages du Drive."
+          }
+        ],
+        "historical_recovery_limit": "Créneaux incomplets du 9 décembre midi, 10 midi et 10 à 16 h restent distincts. Qujila déjà publiée le 10 à 20 h, aucune réattribution. Perevez ancien et images non vues, refus Vimeo antérieur respecté sans nouvelle tentative; les nouvelles fiches de ce soir ne soldent pas ces créneaux.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=WeUKDewD5bY",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Film officiel dee holt du 10 à 20:00:07 UTC, 191 s. Description entière lue; onze planches L3 au pas de 2 s toutes examinées, quatre couvertures comparées. Pas d’écoute ni de visionnage continu intégral revendiqués."
+          },
+          {
+            "url": "https://femmusic.com/2026/12/11/dee-holt-makes-me-wonder/",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Article du 11 entièrement lu : nouvel EP makes me wonder, Feels Like Home décrit comme l’amour qui sert d’ancrage; dee holt réalise elle-même les visuels et dessins du projet. Le deuil évoqué concerne une autre chanson, a slow goodbye, pas ce clip."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/WeUKDewD5bY/hq3.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Couverture originale directement ouverte et réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://banditlites.com/2026/12/victoriamonet26/",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Dossier primaire Bandit entier lu, datePublished 10 décembre 22:03:10 UTC. Références aux performances télévisées des années 1960/70, aux Temptations et à la coordination lumière/vidéo/SFX. Tournée déjà en cours, nouvelle révélation documentée de conception; pas création du spectacle le 10."
+          },
+          {
+            "url": "https://plsn.com/featured/bandit-lites-partners-with-nesta-garrick-and-ras-visuals-for-victoria-monets-frequency-of-love-tour/",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Reprise du communiqué Bandit du 11 entièrement lue : propos Nesta Garrick, RAS Visuals et collaboration TANCK. Même communiqué, pas une seconde enquête indépendante. Quatre photographies de tournée toutes ouvertes et vues."
+          },
+          {
+            "url": "https://cdn.banditlites.com/wp-content/uploads/2026/12/VM-LIVE_40-1536x1086.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Couverture originale directement ouverte et réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=4Sch1tiwMt4",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Film officiel ROREY du 11 à 03:51:22 UTC, 190 s. Description entière lue; onze planches L3 de 2 s toutes vues et quatre couvertures comparées. Crédits de chanson non transformés en crédit de réalisation."
+          },
+          {
+            "url": "https://femmusic.com/2026/12/10/rorey-laughing-at-myself/",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Article du 10 entier lu : ROREY relie la chanson à la réaction sarcastique devant un ex qui cherche à la provoquer. Date de l’article distincte du film officiel daté du 11 en UTC. Pas de diagnostic ni de fait de violence réelle déduit de la fiction."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/4Sch1tiwMt4/hq2.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Couverture originale directement ouverte et réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.classicstage.org/penelope/",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Page CSC principale et présentation lues : Grace McLean, Alex Bechtel et Eva Steinmetz; récit de Penelope attendant le retour d’Odysseus. Musiciens présents comme chœur, dates 10 décembre–21 janvier. Crédit photographie Marc J. Franklin recoupé. Programme PDF téléchargé mais non lu, pas utilisé comme preuve."
+          },
+          {
+            "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Grace-McLean-in-PENELOPE-at-Classic-Stage-Company-20261211",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Nouvelle galerie du 11 entièrement lue et six vraies photos de production toutes vues. Décor You-Shin Chen, costumes Paloma Young, lumière Thom Weaver, photographie Marc J. Franklin. Production CSC depuis le 10; œuvre passée par Hudson Valley, Signature, Ancram et Édimbourg auparavant."
+          },
+          {
+            "url": "https://cloudimages2.broadwayworld.com/upload13/2477030/tn-500_26-penelope-csc-production-photos-2026-hr-final-credit-marc-j-franklin.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Couverture originale directement ouverte et réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pNEviRnvZxg",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Film officiel Chlöe du 11 à 17:00:31 UTC, 190 s. Description entière lue : concept/réalisation/montage/chorégraphie Fullout Cortland, image Cole Frasher, direction créative Amaka DSI, assistance production/décor Kara Byrnes, Janeen Alsamsam et Zantino Bustos, aussi Santa. Onze planches L3 de 2 s toutes vues et quatre couvertures comparées."
+          },
+          {
+            "url": "https://soul-addict.com/news/chloe-bailey-le-clip-money-4-christmas-20256",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Article du 12 entièrement lu : nouveau clip MONEY 4 CHRISTMAS publié le 11, distinct de l’EP de Noël sorti le 13 novembre. Désir d’argent et de cadeaux, mise en scène festive. Description primaire utilisée pour les crédits."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/pNEviRnvZxg/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Couverture originale directement ouverte et réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://stupiddope.com/2026/12/chloe-money-4-christmas-official-video-gives-the-holiday-ep-its-centerpiece/",
+            "locator": "Article de sortie entier lu dans les résultats web. La description d’une ouverture sur le tapis est contredite par les premières images du lit; chronologie secondaire non reprise, observation primaire prioritaire.",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z"
+          },
+          {
+            "url": "https://viewfromthebridgeplay.com/",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Site officiel, présentation et crédits lus : mise en scène Neil Pepe, décor Scott Pask, costumes Sarah Laux, lumière John Torres, son Palmer Hefferan. Brooklyn des années 1950, immigration et jalousie au cœur du foyer. Biographies non toutes lues, pas de spectacle entier vu."
+          },
+          {
+            "url": "https://www.broadwayworld.com/article/Photos-Carla-Gugino-Sam-Rockwell-and-More-in-A-VIEW-FROM-THE-BRIDGE-20261211",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Nouvelle galerie de production du 11, article entier lu et onze vraies photos toutes vues. Photographies Emilio Madrid. Avant-premières depuis le 27 novembre, ouverture annoncée le dimanche 13 décembre, donc encore à venir lors de la veille du 12."
+          },
+          {
+            "url": "https://cloudimages2.broadwayworld.com/upload13/2477055/tn-500_carla-gugino-and-sam-rockwell-by-emilio-madrid-9300.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:25:10.187Z",
+            "locator": "Couverture originale directement ouverte et réellement vue, crédit et sobriété contrôlés."
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-12-20h",
+        "first_step": "inspect_exact_chromium_artifact_and_all_six_cards",
+        "publication_sha": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50"
+      },
+      "notes": "Six nouveaux projets publiés ensemble dans les trois JSON. Contrôles de données, publication et pré-push passés. La vague ne compte pas avant preuve publique exacte et examen visuel des six cartes.",
+      "original_render_review": {
+        "run_id": 49015802759,
+        "artifact_id": 16634038160,
+        "artifact_sha256": "48d7b78c2391563e36bda44242934f750bfa8f26c9a6928de9db0f8ac6d79b38",
+        "head": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
+        "base": "a1e6a4c0835e6edec0624d31172a9f65b6ae6fce",
+        "verification_json_read_directly_from_zip": true,
+        "six_project_ids_exact": true,
+        "six_cards_and_flux_seen": true,
+        "technical_result": "success",
+        "visual_result": "Six images chargées et six décryptages ouverts avec surlignage. Couverture Bridge trop sombre dans la partie du mobilier; autre photo originale choisie. Vague non comptée avant correction de couverture et nouveau contrôle exact."
+      }
     }
   },
   "next_wave_preparation": {
@@ -20331,7 +20595,7 @@
     ],
     "notes": "Reprise prioritaire de ces six articles déjà lus pour rechercher 5 à 7 projets solides si la matière le permet. Ne publier ni avant 20 h ni sans contrôle primaire, deux preuves visuelles et couverture sobre. Rafraîchir les rapports à l’heure. Les trois fiches de 16 h ont déjà leur commit et ne seront pas réutilisées. HIMEHINA et Harkels conservent leurs limites; créneaux historiques séparés."
   },
-  "updated_at": "2026-12-12T15:31:26.317Z",
+  "updated_at": "2026-12-12T19:27:12.656Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -21095,6 +21359,24 @@
         "previous_source_already_opened": true
       },
       "reason": "Rendu Chromium techniquement réussi, mais couverture principale mal recadrée : haut du visage et bonnet coupés. Correction esthétique nécessaire avant décompte de la vague, sans changer l’analyse ni créer de nouvelle fiche."
+    },
+    "view-from-bridge-lamama-foyer-loi-passerelle-2026": {
+      "original_image": "https://cloudimages2.broadwayworld.com/upload13/2477055/tn-500_carla-gugino-and-sam-rockwell-by-emilio-madrid-9300.jpg",
+      "image_url": "https://cloudimages2.broadwayworld.com/upload13/2477055/tn-500_alfred-molina-by-emilio-madrid-0588.jpg",
+      "source_url": "https://www.broadwayworld.com/article/Photos-Carla-Gugino-Sam-Rockwell-and-More-in-A-VIEW-FROM-THE-BRIDGE-20261211",
+      "image_source_url": "https://www.broadwayworld.com/article/Photos-Carla-Gugino-Sam-Rockwell-and-More-in-A-VIEW-FROM-THE-BRIDGE-20261211",
+      "image_credit": "Photographie de production : Emilio Madrid / A View from the Bridge à La MaMa, via BroadwayWorld. Décor Scott Pask; costumes Sarah Laux; lumière John Torres; mise en scène Neil Pepe.",
+      "image_alt": "Alfred Molina devant le bureau du juriste, avec le passage de bois au centre et la table familiale à droite, dans A View from the Bridge à La MaMa.",
+      "image_kind": "project",
+      "sha256": "9e3ab5fbf497769479455beeae93d2caae6332b514df249e8b22321e9140215d",
+      "checked_at": "2026-12-12T19:27:12.656Z",
+      "authentic": true,
+      "visual_review": {
+        "method": "Onze photographies de la production examinées; après lecture des six captures publiques et du flux, comparaison supplémentaire directe des photos 9567, 0588 et 9558. La 9300 est chargée mais le mobilier du bas reste trop sombre et son recadrage limite la lecture. La 0588 place un visage éclairé entre bureau, passage et table; couverture à revérifier dans un nouveau contrôle public exact.",
+        "source_credit_checked": true,
+        "previous_source_already_opened": true
+      },
+      "reason": "Améliorer la lisibilité réelle de la carte, au-delà de son succès technique : éclaircir le point d’attention avec une autre photographie originale non retouchée de la même production, sans changer l’analyse ou ajouter de fiche."
     }
   },
   "historical_recovery_review": {
