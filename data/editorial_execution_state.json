@@ -3611,6 +3611,52 @@
             "text": "Les accessoires de complicité deviennent le public du spectacle."
           }
         ]
+      },
+      {
+        "id": "2026-12-12-12h",
+        "slot": "2026-12-12-12h",
+        "status": "public_verified",
+        "projects": [
+          "flaming-lips-teardrop-couleur-echelle-deuil-2026",
+          "one-day-garrick-reperes-usages-plateau-2026",
+          "delain-forsaken-flame-lampadaires-brume-profondeur-2026",
+          "pinocchio-kahan-grac-ecorce-corps-foret-2026"
+        ],
+        "count": 4,
+        "publication_commit": "0df5b232d8d35c8e13265c89b876ce06399e6fec",
+        "trigger": "scheduled_editorial_early_preparation_then_due_publication",
+        "feed_count": 303,
+        "verified_at": "2026-12-12T11:11:50.289Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48967179523",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48967180555",
+        "artifact_id": 16613766484,
+        "artifact_sha256": "9437fef78170aaf2db88cc022f61342ba383b886644faa201d60c688bd8ccb94",
+        "proof_head": "0df5b232d8d35c8e13265c89b876ce06399e6fec",
+        "proof_base": "653335121c04b6f711efd211aff6b30c29127fcb",
+        "verified_new_projects": [
+          "flaming-lips-teardrop-couleur-echelle-deuil-2026",
+          "one-day-garrick-reperes-usages-plateau-2026",
+          "delain-forsaken-flame-lampadaires-brume-profondeur-2026",
+          "pinocchio-kahan-grac-ecorce-corps-foret-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "flaming-lips-teardrop-couleur-echelle-deuil-2026",
+            "text": "Le changement d’échelle donne une présence accueillante à ce qui pourrait sembler inquiétant."
+          },
+          {
+            "project_id": "one-day-garrick-reperes-usages-plateau-2026",
+            "text": "Les signes du lieu changent; un espace commun garde la mémoire des corps."
+          },
+          {
+            "project_id": "delain-forsaken-flame-lampadaires-brume-profondeur-2026",
+            "text": "Un repère net rend l’espace lisible; une limite effacée le rend incertain."
+          },
+          {
+            "project_id": "pinocchio-kahan-grac-ecorce-corps-foret-2026",
+            "text": "Le costume garde une trace du décor tout en laissant apparaître une personne."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -19260,31 +19306,325 @@
         "preserves_original_missing_observation": true,
         "user_action_required": false
       }
+    },
+    "2026-12-12-12h": {
+      "id": "2026-12-12-12h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-12T11:13:27.663Z",
+      "published_count": 4,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-12T10:56:46.142Z",
+        "slot_paris": "2026-12-12 12:00 Europe/Paris",
+        "publication_prepared_at": "2026-12-12T11:10:57.939Z",
+        "publication_before_slot": false,
+        "early_preparation": true,
+        "delayed_trigger": false,
+        "note": "Préparation à 11 h 56 Paris; collecte et prospection, puis publication après midi dans ce même créneau."
+      },
+      "collection": {
+        "wave_id": "local-20261212T105732Z",
+        "coverage_checked_at": "2026-12-12T10:57:32.997956+00:00",
+        "inspection_updated_at": "2026-12-12T10:57:48.995925+00:00",
+        "brief_prepared_at": "2026-12-12T10:57:57.441729+00:00",
+        "rss_collected_at": "2026-12-12T10:57:57.569568+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 165,
+        "source_failures": 17,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "image_candidates": 105,
+        "brief_unapproved": 37,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "191289c259ecdcd875861e65dc3bd151262da80e",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Quatre rapports périmés et aucun collecteur actif au contrôle préalable. Connecteur sans workflow_dispatch; refus antérieur d’extraction d’identifiants respecté. Repli public local des deux groupes, fraîcheur et cohérence validées avant publication. 165 ouvertures mécaniques sur 182 tentatives ne signifient pas 165 lectures éditoriales."
+      },
+      "publication": {
+        "id": "2026-12-12-12h",
+        "slot": "2026-12-12-12h",
+        "status": "public_verified",
+        "projects": [
+          "flaming-lips-teardrop-couleur-echelle-deuil-2026",
+          "one-day-garrick-reperes-usages-plateau-2026",
+          "delain-forsaken-flame-lampadaires-brume-profondeur-2026",
+          "pinocchio-kahan-grac-ecorce-corps-foret-2026"
+        ],
+        "count": 4,
+        "publication_commit": "0df5b232d8d35c8e13265c89b876ce06399e6fec",
+        "trigger": "scheduled_editorial_early_preparation_then_due_publication",
+        "feed_count": 303,
+        "verified_at": "2026-12-12T11:11:50.289Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48967179523",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/48967180555",
+        "artifact_id": 16613766484,
+        "artifact_sha256": "9437fef78170aaf2db88cc022f61342ba383b886644faa201d60c688bd8ccb94",
+        "proof_head": "0df5b232d8d35c8e13265c89b876ce06399e6fec",
+        "proof_base": "653335121c04b6f711efd211aff6b30c29127fcb",
+        "verified_new_projects": [
+          "flaming-lips-teardrop-couleur-echelle-deuil-2026",
+          "one-day-garrick-reperes-usages-plateau-2026",
+          "delain-forsaken-flame-lampadaires-brume-profondeur-2026",
+          "pinocchio-kahan-grac-ecorce-corps-foret-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "flaming-lips-teardrop-couleur-echelle-deuil-2026",
+            "text": "Le changement d’échelle donne une présence accueillante à ce qui pourrait sembler inquiétant."
+          },
+          {
+            "project_id": "one-day-garrick-reperes-usages-plateau-2026",
+            "text": "Les signes du lieu changent; un espace commun garde la mémoire des corps."
+          },
+          {
+            "project_id": "delain-forsaken-flame-lampadaires-brume-profondeur-2026",
+            "text": "Un repère net rend l’espace lisible; une limite effacée le rend incertain."
+          },
+          {
+            "project_id": "pinocchio-kahan-grac-ecorce-corps-foret-2026",
+            "text": "Le costume garde une trace du décor tout en laissant apparaître une personne."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-12T11:12:27.176Z",
+        "selection": "Quatre fiches C/S/C/S : deux clips officiels du 9 encore dans les 72 h à midi, nouvelle bande-annonce et première de One Day le 10, dossier de fabrication Pinocchio le 11 avant étape Rennes le 12. Trente-sept titres du brief frais dépouillés et prospection complémentaire, aucune identité déjà présente dans flux/analyses/registre. Autre Pinocchio du Globe distinct. Les autres pistes échouent à la fraîcheur ou au niveau de preuve; pas de remplissage pour viser cinq.",
+        "visuals": "Flaming Lips : 14 planches L3 de 2 s toutes vues et 4 couvertures comparées. One Day : 8 planches de trailer de 1 s toutes vues, 4 couvertures comparées et 9 photos de représentation sur 17 vues (0,2,4,6,8,10,12,14,16); photo Pamela Raith 108 retenue, de novembre, distincte du trailer frais. Delain : 13 planches L3 de 2 s toutes vues et 4 couvertures comparées. Pinocchio : 16 planches de 2 s toutes vues et 5 photos Fred Margueron toutes vues; 165 retenue. Quatre images authentiques directement ouvertes et vues, HTTP 200, crédits enregistrés. Pas d’écoute ni visionnage continu intégral prétendus; pas de licence ouverte inventée.",
+        "theory": "BASE_ANALYSE_DA, barème et grille relus. Block : taille, contraste et continuité; Prince : fonction du compositing sans technique supposée; Barnwell/Affron : signes du lieu et matière racontante; Landis/Street : traces du personnage dans le costume. Base partielle issue des ouvrages, aucun nouveau livre intégral prétendu lu.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=KVIj4rj4-6I",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Film officiel de 233 s, publié le 9 décembre à 14:00:31 UTC, dans les 72 h au contrôle de midi le 12. Description entière lue, intention de Wayne Coyne et double crédit de réalisation/animation. Quatorze planches L3 au pas de 2 s toutes vues et quatre couvertures comparées."
+          },
+          {
+            "url": "https://www.efeeme.com/every-teardrop-cried-video-de-flaming-lips/",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Court article du 10 décembre entier lu, clip Every Teardrop Cried et album The Teardrop Throbs. Le crédit partiel Wayne Coyne est complété par le primaire officiel : Wayne Coyne ET Blake Studdard."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/KVIj4rj4-6I/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Couverture authentique réellement vue et sobre."
+          },
+          {
+            "url": "https://onedaymusical.com/",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Site, équipe et galerie officiels lus : Jamie Muscato Dexter, Sharon Rose Emma, Max Webster, Rae Smith décors/costumes, Bruno Poet lumière, Lewis den Hertog vidéo. Neuf photos de représentation sur dix-sept vues (indices 0,2,4,6,8,10,12,14,16), photographies de novembre explicitement distinctes de la bande-annonce du 10."
+          },
+          {
+            "url": "https://www.bestoftheatre.co.uk/blog/post/one-day-musical-official-west-end-trailer",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Article du 10 décembre entier lu : bande-annonce officielle publiée le jour de la première presse au Garrick, après avant-premières depuis le 17 novembre. Nouveau film 64 s, primaire du 10 à 14:35:55 UTC, huit planches de 1 s toutes vues."
+          },
+          {
+            "url": "https://onedaymusical.com/wp-content/uploads/2026/11/108_One-Day_Pamela-Raith-Photography.webp",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Couverture authentique réellement vue et sobre."
+          },
+          {
+            "url": "https://onedaymusical.com/cast-and-creatives/",
+            "locator": "Équipe officielle entière lue, crédits exacts Rae Smith/Bruno Poet/Lewis den Hertog.",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=__F6Zl0oyxc",
+            "locator": "Bande-annonce primaire de 64 s publiée le 10; huit planches de 1 s toutes vues. Horloges et textes de promotion non attribués au décor physique.",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z"
+          },
+          {
+            "url": "https://www.bestoftheatre.co.uk/blog/post/one-day-musical-production-photos-garrick",
+            "locator": "Article du 18 novembre consulté sur le web pour recouper crédit Pamela Raith et date antérieure des photos; nouvelle actualité = première/trailer du 10, pas nouvelle galerie du 12.",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=PJn1auZAhvg",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Vidéo officielle Napalm Records de 219 s publiée le 9 à 15:00:30 UTC, dans les 72 h à midi le 12. Description et crédits entiers lus : Mirko Witzki réalisation, Witzki Visions production. Treize planches L3 de 2 s toutes vues, quatre couvertures comparées."
+          },
+          {
+            "url": "https://www.truemetal.it/heavy-metal-news/delain-condiviso-il-nuovo-video-per-forsaken-flame",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Article du 9 décembre à 17 h 32 lu : nouveau clip Forsaken Flame, Fabienne Erni au chant et Johanna Kurkela au violon, album Lyra annoncé pour avril 2027. Crédits primaires complètent Mirko Witzki / Witzki Visions."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/PJn1auZAhvg/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Couverture authentique réellement vue et sobre."
+          },
+          {
+            "url": "https://www.opera-rennes.fr/fr/evenement/pinocchio",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Page officielle Rennes entière lue : opéra Boesmans/Pommerat créé en 2017, nouvelle mise en scène Ambre Kahan, scénographie/costumes Anne-Sophie Grac, masques/marionnettes Louise Digard, lumière Zélie Champeau. Rennes 12/13/16 décembre, premières représentations pas prétendues déjà vues. Cinq photos Fred Margueron toutes vues; nouveau dossier Revue AS qPeIOgf4VP8, 276 s du 11 à 08:00:19 UTC, seize planches de 2 s toutes vues."
+          },
+          {
+            "url": "https://www.revue-as.fr/2026/12/11/las-en-coulisses-il-etait-une-fois-un-morceau-de-bois-avec-anne-sophie-grac/",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Article entier du 11 décembre lu : nouveau dossier de scénographie/costume Anne-Sophie Grac, ateliers Rouen et Opéra-Comique, naissance du pantin à partir d’un buste, tournée Rennes à partir du 12. Adresse vérifiée avec le brief frais et page ouverte."
+          },
+          {
+            "url": "https://www.opera-rennes.fr/sites/default/files/styles/popin_event/public/2026-09/165_PINOCCHIO_%28_FM02691%29_%C2%A9FredMargueron_2026.jpg?itok=GQAOyrZo",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z",
+            "locator": "Couverture authentique réellement vue et sobre."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=qPeIOgf4VP8",
+            "locator": "Dossier Revue AS du 11, description entière lue et seize planches de 2 s vues. Images de fabrication et de production, pas écoute intégrale ni transcription prétendues.",
+            "status": "opened",
+            "checked_at": "2026-12-12T11:12:27.176Z"
+          }
+        ],
+        "other_candidates": [
+          {
+            "project": "HIMEHINA — VAMPY",
+            "url": "https://www.youtube.com/@HimeHina/videos",
+            "status": "full_new_video_unresolved",
+            "evidence": "Chaîne officielle rouverte, résultats de discussion, Blu-ray teaser, quiz, reprise et école d’anglais. Identité du lien fGjMP1YCayQ ambiguë au contrôle actuel; aucun nouveau film complet identifié. Ne pas déclarer que le film n’existe pas et ne pas traiter le teaser comme film complet."
+          },
+          {
+            "project": "KAIA — Posible",
+            "url": "https://www.youtube.com/watch?v=EdctHkZ9wnQ",
+            "status": "outside_freshness",
+            "evidence": "Film primaire du 6 décembre, déjà recherché le 7; reprise dans nouvel article ne crée pas une sortie de moins de 72 h."
+          },
+          {
+            "project": "Just In Time — Whitney Leavitt",
+            "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Whitney-Leavitt-as-Sandra-Dee-in-JUST-IN-TIME-on-Broadway-20261210",
+            "status": "new_cast_gallery_without_new_da_established",
+            "evidence": "Article et liste de 19 images lus; cinq photos de représentation Evan Zimmerman puis soirée Michaelah Reynolds. Aucune image téléchargée ni vue sur ce passage. Nouvelle distribution, spectacle de 2025, aucune révélation de DA suffisamment établie."
+          },
+          {
+            "project": "rosecoloredworld — The Gift of Desperation",
+            "status": "primary_dates_and_images_not_verified",
+            "evidence": "Article FEMMUSIC du 11 ouvert, extraction tronquée au passage des nouvelles vidéos. Cinq liens vidéo identifiés, aucun primaire/date/photogramme examiné; pas de validation éditoriale."
+          },
+          {
+            "project": "Lola Young — Live at the Palladium",
+            "status": "new_album_not_new_show_proven",
+            "evidence": "Article FEMMUSIC entier lu le 11; concert plus tôt en 2026 sans date suffisamment précise et lien vidéo JbcWaGPxS8k trouvé. Ni page primaire ni images examinées ici, pas fausse actualité scénique."
+          },
+          {
+            "project": "Harkels Puppetry — Eyre Square",
+            "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
+            "status": "article_read_visual_and_performance_date_unverified",
+            "evidence": "Court article AS entier lu : violoncelliste miniature, vêtement partagé et dissociation des doigts; auteur lui-même incertain sur playback ou commande. Aucune photo ni captation réellement vue, date de performance non établie. Réserve pédagogique, pas publié."
+          },
+          {
+            "project": "Autres index et brief",
+            "status": "mechanical_candidates_unapproved",
+            "evidence": "Index Promonews, FEMMUSIC, Best of Theatre, LSi et chaîne HIMEHINA effectivement ouverts. 37 titres du brief : Harkels et morceau de bois recherchés, Pinocchio retenu avec vrai making; courts Wasp/Hindsight/Dead Souls, portfolios/services non datés, interview sonore Zelig, hommages et programmes non publiés automatiquement. McCartney/Markus/Coheed déjà présents; Transit ancien; Jordan Klassen IA écarté."
+          },
+          {
+            "project": "KeepVibesNear — Through 2 Me et anciennes pistes",
+            "status": "historical_reviews_preserved",
+            "evidence": "Making récent mais film du 12 novembre et apport nouveau insuffisant déjà consigné. Noga : nouvel article Shore Fire du 11 lu sans nouvelles images. Bryan/ROREY/Sasy restent dans les recherches antérieures, aucun nouveau visionnage prétendu sur ce passage. Perevez Vimeo 403 respecté sans tentative de contournement."
+          }
+        ],
+        "historical_recovery_limit": "Créneaux incomplets et pistes déjà consignées consultés. Aucun ancien rattrapage soldé avec les fiches de midi; anciennes publications et refus conservés."
+      },
+      "resume_plan": {
+        "slot": "2026-12-12-12h",
+        "first_step": "completed",
+        "completed_at": "2026-12-12T11:11:50.289Z"
+      },
+      "notes": "Préparation à 11 h 56 Paris, collecte des deux groupes périmés puis publication de quatre fiches C/S/C/S après midi. Trois JSON éditoriaux dans un seul commit, validations données/publication/pré-push réussies. Pages et Chromium réussis au SHA éditorial. verification.json réellement lu directement dans le ZIP, empreinte identique à GitHub, head et quatre identifiants exactement comparés au flux et au registre. Les quatre captures de fiches et le flux ont été examinés : images authentiques chargées, décryptages ouverts, surlignage ponctuel et intérêt DA issus des analyses. Preuve publique à 12 h 11 Paris. Deux créneaux du jour vérifiés et sept nouveaux projets; aucun ancien rattrapage soldé avec ces fiches.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 48967179523,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "0df5b232d8d35c8e13265c89b876ce06399e6fec"
+        },
+        "chromium": {
+          "run_id": 48967180555,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "0df5b232d8d35c8e13265c89b876ce06399e6fec"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-12T11:13:27.663Z",
+        "screenshots_viewed": 4,
+        "flux_screenshots_viewed": 1,
+        "run_id": 48967180555,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "flaming-lips-teardrop-couleur-echelle-deuil-2026",
+          "one-day-garrick-reperes-usages-plateau-2026",
+          "delain-forsaken-flame-lampadaires-brume-profondeur-2026",
+          "pinocchio-kahan-grac-ecorce-corps-foret-2026"
+        ],
+        "result": "Les quatre cartes et leurs décryptages sont visibles. Flaming Lips : figure fleurie devant la grande enveloppe bleue, visage entier, gouttes graphiques en bordure, image officielle agrandie moins définie. One Day : enseigne Loco Caliente, anneau et ensemble clairement lisibles. Delain : visage entier et lampadaire chaud sur bleu, vignette officielle agrandie. Pinocchio : visage à long nez, mains et sièges visibles; le grand masque situé au-dessus dans la photo originale est hors recadrage de la couverture, sans couper le visage analysé. Images sobres et créditées, aucun schéma ou visuel généré de substitution. Surlignages ponctuels et intérêt DA conformes. Le bandeau fixe recouvre toujours une bande des captures longues; aucune capture parfaite ni changement d’interface revendiqués.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-09-20h",
-    "checked_at": "2026-12-09T18:02:53.547Z",
-    "status": "candidates_handed_off",
+    "slot": "2026-12-12-16h",
+    "checked_at": "2026-12-12T11:13:58.028Z",
+    "status": "new_collection_and_fresh_projects_required",
     "candidate_handoff": [
       {
-        "project": "Defne / RINAL — Perevez",
-        "url": "https://vimeo.com/1252011011",
-        "publisher": "https://www.promonews.tv/videos/2026/12/08/defne-rinal-perevez-nadzeya-mikhalchenkava/97217",
-        "status": "older_film_new_making_dossier_visuals_pending",
-        "pending": "Piste du matin relue : film du 2, making du 8. Aucun photogramme examiné; pas de nouvelle sortie inventée. Il faudrait établir ce que le nouveau dossier révèle et vérifier les images."
+        "project": "HIMEHINA — VAMPY",
+        "url": "https://www.youtube.com/@HimeHina/videos",
+        "status": "full_new_video_unresolved",
+        "pending": "Retrouver un véritable film complet et en vérifier date et images; lien de teaser ambigu, ne pas réutiliser comme preuve du film."
       },
       {
-        "project": "Qujila Yolu No Machi — 元恋人の亡霊",
-        "url": "https://www.youtube.com/watch?v=F6UtenqIGG8",
-        "publisher": "https://popscene.jp/news/062484",
-        "status": "scheduled_future_video",
-        "pending": "Article du 9 lu : chanson du 9, film annoncé le 10 à 21 h JST. Aucune image vue; ne pas publier avant disponibilité réelle et analyse."
+        "project": "Harkels Puppetry — Eyre Square",
+        "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
+        "status": "article_read_visuals_and_performance_date_unverified",
+        "pending": "Article entier lu, mais aucune captation ni photographie vue et date non établie. Réserve pédagogique; établir des preuves distinctes avant toute sélection."
       }
     ],
-    "notes": "Rechercher de nouvelles sorties et scènes après collecte fraîche; Qujila n’est annoncé que pour le 10, les films anciens ne deviennent pas des sorties nouvelles. Les deux clips du 9 et la galerie Imitation of Life sont déjà publiés à 16 h."
+    "notes": "Quatre projets de midi déjà publiés et exacts, ne pas republier. Clips Flaming Lips et Delain du 9 sortent des 72 h avant le créneau de 16 h : ne pas les dater du 12 ni les recycler. One Day et Pinocchio ont leurs photos authentiques créditées. Réexaminer la matière récente et les anciennes pistes sans abaisser le barème. Fonds 2024–2026 et classiques distinct du flux récent."
   },
-  "updated_at": "2026-12-12T09:39:47.580Z",
+  "updated_at": "2026-12-12T11:13:58.028Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -19757,14 +20097,14 @@
       "historical_resume_priority": "2026-12-10-12h"
     },
     "2026-12-12": {
-      "checked_at": "2026-12-12T09:39:06.972Z",
+      "checked_at": "2026-12-12T11:13:27.663Z",
       "verified_slots": [
-        "2026-12-12-06h"
+        "2026-12-12-06h",
+        "2026-12-12-12h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 7,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-12-12h",
         "2026-12-12-16h",
         "2026-12-12-20h"
       ],
@@ -19774,7 +20114,7 @@
       "historical_resume_priority": "2026-12-10-12h",
       "last_followup_slot": "2026-12-12-06h",
       "last_followup_status": "missing_editorial_execution_collection_stale",
-      "notes": "Le créneau de 6 h du 12 décembre est désormais vérifié avec trois nouveaux projets, après retard de déclenchement à 9 h 03 Paris et correction de la couverture Mark. Preuve finale à 9 h 15 Paris. Midi, 16 h et 20 h restent à venir; journée complète et ponctualité non déclarées. Anciennes validations de trois vagues maintenues sans nouveau décompte ni annonce. Créneaux historiques incomplets conservés séparément.",
+      "notes": "Créneaux de 6 h et midi du 12 décembre vérifiés : trois puis quatre nouvelles fiches, sept identités uniques. Préparation de midi commencée à 11 h 56, preuve publique à 12 h 11. Les créneaux 16 h et 20 h restent à venir. Retard du déclenchement de 6 h conservé, journée complète et ponctualité non déclarées. Anciennes validations de trois vagues déjà acquises inchangées; pas de nouvelle annonce de seuil. Les rattrapages historiques restent distincts.",
       "followup_resolution": {
         "resolved_at": "2026-12-12T09:39:47.580Z",
         "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
@@ -20091,7 +20431,7 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-12T09:39:47.580Z",
+    "checked_at": "2026-12-12T11:13:58.028Z",
     "slot": "2026-12-12-06h",
     "priority": "2026-12-10-12h",
     "other_incomplete_slots": [
@@ -20099,15 +20439,15 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "continue_noon_editorial_keep_historical_recovery_separate",
+    "next_action": "prepare_16h_editorial_keep_historical_recovery_separate",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "06h_resolved_by_exact_publication_historical_recovery_pending",
-    "last_verified_publication_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
-    "last_verified_publication_count": 3,
+    "last_verified_publication_commit": "0df5b232d8d35c8e13265c89b876ce06399e6fec",
+    "last_verified_publication_count": 4,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "L’observation de 9 h Paris sur l’absence de vague matinale reste conservée; reprise éditoriale de 9 h 03 résolue par trois nouvelles fiches, puis couverture Mark remplacée après examen du premier rendu. Preuve finale de 9 h 15 au SHA corrigé, trois identités exactes, photos et décryptages vus. Retard du déclenchement conservé, pas nouvelle vague pour la réparation. Rapports rafraîchis et cohérents pendant la reprise. Midi reste à venir; vieux créneaux incomplets séparés.",
+    "note": "Résolution de l’absence de 6 h conservée avec son observation et ses preuves. Dernière veille : midi préparé à 11 h 56 et vérifié à 12 h 11 Paris avec quatre nouvelles fiches C/S/C/S. Sept projets uniques vérifiés sur les deux créneaux du 12. Prochain créneau 16 h; reprise historique distincte au 10 décembre midi, sans recycler les fiches courantes.",
     "resolution": {
       "resolved_at": "2026-12-12T09:39:47.580Z",
       "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
@@ -20126,18 +20466,17 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-12-06h",
-      "publication_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
-      "original_publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
-      "cover_repair_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+      "slot": "2026-12-12-12h",
+      "publication_commit": "0df5b232d8d35c8e13265c89b876ce06399e6fec",
       "projects": [
-        "mark-lee-dream-paroi-dechirure-espace-2026",
-        "little-night-music-royal-exchange-ornement-regard-2026",
-        "mwmeu-smile-smile-miniature-communaute-2026"
+        "flaming-lips-teardrop-couleur-echelle-deuil-2026",
+        "one-day-garrick-reperes-usages-plateau-2026",
+        "delain-forsaken-flame-lampadaires-brume-profondeur-2026",
+        "pinocchio-kahan-grac-ecorce-corps-foret-2026"
       ],
-      "verified_at": "2026-12-12T08:15:15.429Z",
-      "render_run": 48951175179,
-      "artifact_id": 16606911974
+      "verified_at": "2026-12-12T11:11:50.289Z",
+      "render_run": 48967180555,
+      "artifact_id": 16613766484
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
