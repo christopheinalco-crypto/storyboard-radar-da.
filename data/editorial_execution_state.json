@@ -3697,6 +3697,67 @@
             "text": "Un rôle devient mémorable quand son accessoire donne quelque chose à faire au personnage."
           }
         ]
+      },
+      {
+        "id": "2026-12-12-20h",
+        "slot": "2026-12-12-20h",
+        "status": "public_verified",
+        "projects": [
+          "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
+          "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
+          "rorey-laughing-at-myself-canape-etreinte-emprise-2026",
+          "penelope-csc-etoffe-rivage-confession-2026",
+          "chloe-money-christmas-objets-noel-jeu-adulte-2026",
+          "view-from-bridge-lamama-foyer-loi-passerelle-2026"
+        ],
+        "count": 6,
+        "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+        "trigger": "scheduled_editorial_delayed_trigger_same_due_slot",
+        "feed_count": 312,
+        "original_publication_commit": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
+        "correction_pending": false,
+        "cover_repair_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+        "verified_at": "2026-12-12T19:33:28.715Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49016744225",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49016745518",
+        "artifact_id": 16634674129,
+        "artifact_sha256": "5b716a5e60f8a1e02d8504a6a2659a1b4e2c694093c3e4908a072ab68635a3da",
+        "proof_head": "5439606a750b9e98d4dff75f221e9aae396c274e",
+        "proof_base": "63fd49bba282391736040da5dc47c0e9f572e846",
+        "verified_new_projects": [
+          "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
+          "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
+          "rorey-laughing-at-myself-canape-etreinte-emprise-2026",
+          "penelope-csc-etoffe-rivage-confession-2026",
+          "chloe-money-christmas-objets-noel-jeu-adulte-2026",
+          "view-from-bridge-lamama-foyer-loi-passerelle-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
+            "text": "Le visage s’efface, mais le geste continue de dire qui compte pour qui."
+          },
+          {
+            "project_id": "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
+            "text": "Les ampoules cadrent l’artiste; les faisceaux agrandissent l’espace autour d’elle."
+          },
+          {
+            "project_id": "rorey-laughing-at-myself-canape-etreinte-emprise-2026",
+            "text": "La proximité devient inquiétante quand le geste de tenir ne laisse plus de place à l’autre."
+          },
+          {
+            "project_id": "penelope-csc-etoffe-rivage-confession-2026",
+            "text": "Le paysage naît autour de la confidence, dans la matière que le corps partage avec les musiciens."
+          },
+          {
+            "project_id": "chloe-money-christmas-objets-noel-jeu-adulte-2026",
+            "text": "Celui qui distribue les cadeaux devient le complice de celle qui les demande."
+          },
+          {
+            "project_id": "view-from-bridge-lamama-foyer-loi-passerelle-2026",
+            "text": "La maison et la loi ont des places distinctes, sans pouvoir sortir du même champ."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -20254,12 +20315,12 @@
     },
     "2026-12-12-20h": {
       "id": "2026-12-12-20h",
-      "status": "in_progress",
-      "stage": "corrected_public_render_verification",
-      "checked_at": "2026-12-12T19:25:10.187Z",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-12T19:36:01.983Z",
       "published_count": 6,
-      "public_render_verified": false,
-      "resume_required": true,
+      "public_render_verified": true,
+      "resume_required": false,
       "timing": {
         "editorial_trigger_at": "2026-12-12T19:05:12.982Z",
         "slot_paris": "2026-12-12 20:00 Europe/Paris",
@@ -20310,7 +20371,7 @@
       "publication": {
         "id": "2026-12-12-20h",
         "slot": "2026-12-12-20h",
-        "status": "published_pending_exact_public_proof",
+        "status": "public_verified",
         "projects": [
           "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
           "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
@@ -20320,18 +20381,59 @@
           "view-from-bridge-lamama-foyer-loi-passerelle-2026"
         ],
         "count": 6,
-        "publication_commit": "8d725eb1d3bab648a33e77f3ea22e3af00e7eb59",
+        "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
         "trigger": "scheduled_editorial_delayed_trigger_same_due_slot",
         "feed_count": 312,
         "original_publication_commit": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
-        "correction_pending": true,
-        "cover_repair_commit": "8d725eb1d3bab648a33e77f3ea22e3af00e7eb59"
+        "correction_pending": false,
+        "cover_repair_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+        "verified_at": "2026-12-12T19:33:28.715Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49016744225",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49016745518",
+        "artifact_id": 16634674129,
+        "artifact_sha256": "5b716a5e60f8a1e02d8504a6a2659a1b4e2c694093c3e4908a072ab68635a3da",
+        "proof_head": "5439606a750b9e98d4dff75f221e9aae396c274e",
+        "proof_base": "63fd49bba282391736040da5dc47c0e9f572e846",
+        "verified_new_projects": [
+          "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
+          "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
+          "rorey-laughing-at-myself-canape-etreinte-emprise-2026",
+          "penelope-csc-etoffe-rivage-confession-2026",
+          "chloe-money-christmas-objets-noel-jeu-adulte-2026",
+          "view-from-bridge-lamama-foyer-loi-passerelle-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
+            "text": "Le visage s’efface, mais le geste continue de dire qui compte pour qui."
+          },
+          {
+            "project_id": "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
+            "text": "Les ampoules cadrent l’artiste; les faisceaux agrandissent l’espace autour d’elle."
+          },
+          {
+            "project_id": "rorey-laughing-at-myself-canape-etreinte-emprise-2026",
+            "text": "La proximité devient inquiétante quand le geste de tenir ne laisse plus de place à l’autre."
+          },
+          {
+            "project_id": "penelope-csc-etoffe-rivage-confession-2026",
+            "text": "Le paysage naît autour de la confidence, dans la matière que le corps partage avec les musiciens."
+          },
+          {
+            "project_id": "chloe-money-christmas-objets-noel-jeu-adulte-2026",
+            "text": "Celui qui distribue les cadeaux devient le complice de celle qui les demande."
+          },
+          {
+            "project_id": "view-from-bridge-lamama-foyer-loi-passerelle-2026",
+            "text": "La maison et la loi ont des places distinctes, sans pouvoir sortir du même champ."
+          }
+        ]
       },
       "research_audit": {
-        "status": "six_reviewed_projects_public_proof_pending",
+        "status": "completed_with_exact_public_proof",
         "checked_at": "2026-12-12T19:25:10.187Z",
         "selection": "Six fiches nouvelles, ordre C/S/C/S/C/S : dee holt, tournée Victoria Monét, ROREY, Penelope CSC, Chlöe, A View from the Bridge La MaMa. Trois clips officiels des 10/11 et trois nouvelles informations de conception ou galeries scéniques des 10/11. Tour distincte du clip de Victoria Monét déjà publié; première du Bridge le 13 reste future. Dédoublonnage manuel titres/identités et URLs/vidéos dans flux, analyses et registre historique; aucun des six projets n’existait.",
-        "visuals": "dee holt : 11 planches de 2 s toutes vues et 4 couvertures comparées, hq3 retenue. ROREY : 11 planches toutes vues et 4 couvertures, hq2 sans sang retenue. Chlöe : 11 planches toutes vues et 4 couvertures, duo Santa habillé hqdefault retenu. Victoria Monét : 4 photos toutes vues et version HD primaire _40 également vue. Penelope : 6 photos réelles toutes vues, 26 retenue. Bridge : 11 photos réelles toutes vues, 9300 initiale remplacée après premier rendu par 0588, plus lisible; nouvelle preuve publique attendue. Images authentiques de ces productions, pas schémas ou images de substitution. Le dessin dans le clip de dee holt appartient au projet original; pas affirmation technique non documentée. Pas écoute ou visionnage continu intégral des films/spectacles prétendus.",
+        "visuals": "dee holt : 11 planches de 2 s toutes vues et 4 couvertures comparées, hq3 retenue. ROREY : 11 planches toutes vues et 4 couvertures, hq2 sans sang retenue. Chlöe : 11 planches toutes vues et 4 couvertures, duo Santa habillé hqdefault retenu. Victoria Monét : 4 photos toutes vues et version HD primaire _40 également vue. Penelope : 6 photos réelles toutes vues, 26 retenue. Bridge : 11 photos réelles toutes vues, 9300 initiale remplacée après premier rendu par 0588, plus lisible; nouvelle preuve exacte obtenue et six captures de nouveau toutes examinées. Images authentiques de ces productions, pas schémas ou images de substitution. Le dessin dans le clip de dee holt appartient au projet original; pas affirmation technique non documentée. Pas écoute ou visionnage continu intégral des films/spectacles prétendus.",
         "theory": "AGENTS, barème et BASE_ANALYSE_DA relus. Block : différence sélective et répétition; Howard : relations et échelles; Barnwell/Affron : fonctions de la matière, des objets et de l’architecture; Palmer : visibilité et relief; Landis/Street : costume en situation. Synthèses et extraits existants, pas nouvelles lectures intégrales prétendues. Relecture indépendante du score : une leçon propre à chaque mécanisme, Chlöe limitée à 16 pour des signes festifs familiers.",
         "other_candidates": [
           {
@@ -20495,15 +20597,21 @@
             "status": "opened",
             "checked_at": "2026-12-12T19:25:10.187Z",
             "locator": "Couverture originale directement ouverte et réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://cloudimages2.broadwayworld.com/upload13/2477055/tn-500_alfred-molina-by-emilio-madrid-0588.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-12T19:32:26.600Z",
+            "locator": "Photographie originale 0588 directement vue puis réellement contrôlée sur la carte publique corrigée; visage, bureau, passage et table identifiables."
           }
         ]
       },
       "resume_plan": {
         "slot": "2026-12-12-20h",
-        "first_step": "inspect_exact_corrected_artifact_and_all_six_cards",
-        "publication_sha": "8d725eb1d3bab648a33e77f3ea22e3af00e7eb59"
+        "first_step": "completed",
+        "completed_at": "2026-12-12T19:33:28.715Z"
       },
-      "notes": "Six nouveaux projets publiés ensemble dans les trois JSON. Contrôles de données, publication et pré-push passés. La vague ne compte pas avant preuve publique exacte et examen visuel des six cartes.",
+      "notes": "Six nouveaux projets C/S/C/S/C/S publiés ensemble dans les trois JSON. Premier rendu exact réussi, mais photo Bridge trop sombre; photo originale remplacée. Un essai de reprise a effectivement échoué sur une empreinte de recherche différente des octets de l’URL exacte. URL exacte rechargée deux fois et réellement vue, empreinte corrigée sans retirer le contrôle, nouvelle reprise réussie. ZIP relu directement : head 5439606 complet, base 63fd49b, exactement les six identités nouvelles. Six captures corrigées et flux tous réellement examinés, trois JSON publics égaux au commit; une seule vague de six, aucune publication additionnelle pour la réparation.",
       "original_render_review": {
         "run_id": 49015802759,
         "artifact_id": 16634038160,
@@ -20521,74 +20629,160 @@
           "head": "8d725eb1d3bab648a33e77f3ea22e3af00e7eb59",
           "render_run": 49016205977,
           "checked_at": "2026-12-12T19:32:26.600Z",
-          "status": "exact_image_hash_mismatch_observed_locally",
+          "status": "failed_recovered_by_exact_url_byte_review",
           "old_review_sha256": "9e3ab5fbf497769479455beeae93d2caae6332b514df249e8b22321e9140215d",
           "exact_url_sha256": "c298d0b8749de3c87de5f1cd878d82d05992f4d49758f9c87921bb9864a5f658",
-          "note": "Premier essai de couverture encore en cours lors du diagnostic. Image publique et image relue visuellement identiques, hash ancien différent. Référence exacte corrigée pour un nouvel essai du même lot; aucune nouvelle fiche."
+          "note": "Premier essai de couverture encore en cours lors du diagnostic. Image publique et image relue visuellement identiques, hash ancien différent. Référence exacte corrigée pour un nouvel essai du même lot; aucune nouvelle fiche.",
+          "github_conclusion": "failure",
+          "github_logs_verified": true,
+          "github_actual_sha256": "c298d0b8749de3c87de5f1cd878d82d05992f4d49758f9c87921bb9864a5f658",
+          "recovered_by": "5439606a750b9e98d4dff75f221e9aae396c274e"
         }
-      ]
+      ],
+      "subsequent_collection": {
+        "wave_id": "github-49016288677",
+        "run_id": 49016288677,
+        "commit": "ccc9416",
+        "checked_at": "2026-12-12T19:28:14.860884+00:00",
+        "sources_attempted": 182,
+        "sources_opened": 157,
+        "source_failures": 25,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "image_candidates": 103,
+        "brief_unapproved": 35,
+        "all_35_titles_triaged": true,
+        "rss_not_relaunched": true,
+        "note": "Collecte des sources programmée arrivée pendant le contrôle, intégrée par avance rapide sans écraser ses cinq rapports. Distincte de la collecte locale utilisée avant publication (163/182). 35 titres du nouveau brief également lus : pas de nouvelle fiche ajoutée pour cette collecte."
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 49016744225,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "5439606a750b9e98d4dff75f221e9aae396c274e"
+        },
+        "chromium": {
+          "run_id": 49016745518,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "5439606a750b9e98d4dff75f221e9aae396c274e"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true,
+        "original_editorial_commit_exactly_three_files": true,
+        "cover_repair_commit_feed_only": true,
+        "original_publication_commit": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
+        "cover_repair_commit": "5439606a750b9e98d4dff75f221e9aae396c274e"
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-12T19:36:01.983Z",
+        "screenshots_viewed": 6,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49016745518,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
+          "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
+          "rorey-laughing-at-myself-canape-etreinte-emprise-2026",
+          "penelope-csc-etoffe-rivage-confession-2026",
+          "chloe-money-christmas-objets-noel-jeu-adulte-2026",
+          "view-from-bridge-lamama-foyer-loi-passerelle-2026"
+        ],
+        "result": "Les six cartes nouvelles affichent leur visuel authentique, leur titre, l’intérêt DA et le décryptage développé avec surlignage visible. Captures 1 à 6 et flux toutes examinées une nouvelle fois. Bridge : visage d’Alfred Molina, bureau à gauche, axe central et table à droite dans la pénombre sont plus lisibles qu’avec 9300, sans retouche de la photographie. dee holt/ROREY/Chlöe ont des couvertures habillées, sans blessure ni arme en couverture. Photos de scène de tournée et Penelope chargées; détails cohérents avec l’analyse. Définition des vignettes vidéo limitée et bandeau fixe recouvrant une bande des captures longues, limites conservées.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-12-20h",
-    "checked_at": "2026-12-12T15:12:21.653Z",
-    "status": "articles_opened_visual_evidence_pending",
+    "slot": "2026-12-13-06h",
+    "checked_at": "2026-12-12T19:36:04.440Z",
+    "status": "six_evening_publications_verified_remaining_research_carried_forward",
     "candidate_handoff": [
       {
         "project": "Bandit Lites Partners with Nesta Garrick and RAS Visuals for Victoria Monét’s ‘Frequency of Love’ Tour",
         "url": "https://plsn.com/featured/bandit-lites-partners-with-nesta-garrick-and-ras-visuals-for-victoria-monets-frequency-of-love-tour/",
         "source_published_at": "2026-12-11T13:46:34+00:00",
-        "status": "article_opened_visuals_pending",
-        "images_not_reviewed": true,
+        "status": "published_public_verified",
+        "images_not_reviewed": false,
         "videos": [],
-        "pending": "Dossier de conception du 11 entièrement lu : Nesta Garrick/RAS Visuals et TANCK, références télévision 1960–1970, coordination lumière/vidéo. Ne pas confondre tournée et clip No Love Like Yours déjà publié. Photographies et séquences encore à voir; source primaire et révélation nouvelle à recouper."
+        "pending": "Publié et vérifié dans la vague de 20 h, ne pas republier. Date réelle de la production conservée dans son analyse.",
+        "previous_pending": "Dossier de conception du 11 entièrement lu : Nesta Garrick/RAS Visuals et TANCK, références télévision 1960–1970, coordination lumière/vidéo. Ne pas confondre tournée et clip No Love Like Yours déjà publié. Photographies et séquences encore à voir; source primaire et révélation nouvelle à recouper.",
+        "checked_at": "2026-12-12T19:36:04.440Z",
+        "published_slot": "2026-12-12-20h",
+        "project_id": "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
+        "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+        "verified_at": "2026-12-12T19:33:28.715Z"
       },
       {
         "project": "Photos: First Look at Joshua Henry & Julia Harriman in THE CONVERSATION",
         "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Joshua-Henry-Julia-Harriman-in-THE-CONVERSATION-20261211",
         "source_published_at": "2026-12-11T20:41:06+00:00",
-        "status": "article_opened_visuals_pending",
+        "status": "primary_checked_photos_pending",
         "images_not_reviewed": true,
         "videos": [],
-        "pending": "Nouvelle galerie du 11 entièrement lue, 18 photos Matthew Murphy identifiées sans examen visuel; musical au Astor Place avec Joshua Henry/Julia Harriman, Kenny Leon, ouverture le 8. Vérifier primaire et deux situations de DA."
+        "pending": "Primaire Press Room lu : ouverture le 7 décembre, corrige le 8 précédemment transmis. Dix-huit vraies photos identifiées, sept téléchargées, aucune vue. Trouver au moins deux observations précises et une couverture sobre avant toute note.",
+        "previous_pending": "Nouvelle galerie du 11 entièrement lue, 18 photos Matthew Murphy identifiées sans examen visuel; musical au Astor Place avec Joshua Henry/Julia Harriman, Kenny Leon, ouverture le 8. Vérifier primaire et deux situations de DA.",
+        "checked_at": "2026-12-12T19:36:04.440Z"
       },
       {
         "project": "Alex Wroten 'Up On The Housetop' by Alex Wroten",
         "url": "https://www.promonews.tv/videos/2026/12/10/alex-wroten-housetop-alex-wroten/97237",
         "source_published_at": "2026-12-10T12:41:47+00:00",
-        "status": "article_opened_visuals_pending",
+        "status": "outside_fresh_window_no_new_substantive_revelation",
         "images_not_reviewed": true,
         "videos": [
           "q3mAKE88kgM"
         ],
-        "pending": "Article du 10 entier lu : Alex Wroten, promo de Noël/B-movie et masques de bébés, crédits acteur et montage Sander Roth. Vidéo/date/photogrammes et couverture encore à vérifier, pas de score depuis le seul texte."
+        "pending": "Date primaire du film : 27 novembre, article court du 10 ne prouve pas une nouvelle révélation DA. Quinze planches téléchargées non vues. Réserve pédagogique éventuelle, pas nouvelle sortie du 13.",
+        "previous_pending": "Article du 10 entier lu : Alex Wroten, promo de Noël/B-movie et masques de bébés, crédits acteur et montage Sander Roth. Vidéo/date/photogrammes et couverture encore à vérifier, pas de score depuis le seul texte.",
+        "checked_at": "2026-12-12T19:36:04.440Z"
       },
       {
         "project": "Photos: Carla Gugino, Sam Rockwell and More in A VIEW FROM THE BRIDGE",
         "url": "https://www.broadwayworld.com/article/Photos-Carla-Gugino-Sam-Rockwell-and-More-in-A-VIEW-FROM-THE-BRIDGE-20261211",
         "source_published_at": "2026-12-11T19:08:31+00:00",
-        "status": "article_opened_visuals_pending",
-        "images_not_reviewed": true,
+        "status": "published_public_verified",
+        "images_not_reviewed": false,
         "videos": [],
-        "pending": "Galerie du 11 entière lue, photographie Emilio Madrid. Mise Neil Pepe, décor Scott Pask, costume Sarah Laux, lumière John Torres. Déjà en représentation, première officielle seulement le 13; ne pas prétendre avoir vu une première future. Images non examinées, dispositif à observer."
+        "pending": "Publié et vérifié dans la vague de 20 h, ne pas republier. Date réelle de la production conservée dans son analyse.",
+        "previous_pending": "Galerie du 11 entière lue, photographie Emilio Madrid. Mise Neil Pepe, décor Scott Pask, costume Sarah Laux, lumière John Torres. Déjà en représentation, première officielle seulement le 13; ne pas prétendre avoir vu une première future. Images non examinées, dispositif à observer.",
+        "checked_at": "2026-12-12T19:36:04.440Z",
+        "published_slot": "2026-12-12-20h",
+        "project_id": "view-from-bridge-lamama-foyer-loi-passerelle-2026",
+        "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+        "verified_at": "2026-12-12T19:33:28.715Z"
       },
       {
         "project": "Photos: First Look at Grace McLean in PENELOPE at Classic Stage Company",
         "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Grace-McLean-in-PENELOPE-at-Classic-Stage-Company-20261211",
         "source_published_at": "2026-12-11T17:43:35+00:00",
-        "status": "article_opened_visuals_pending",
-        "images_not_reviewed": true,
+        "status": "published_public_verified",
+        "images_not_reviewed": false,
         "videos": [],
-        "pending": "Galerie du 11 entière lue : préviews 10, ouverture 11, Grace McLean et cinq musiciens en chœur grec, décor You-Shin Chen, costume Paloma Young, lumière Thom Weaver, photos Marc J. Franklin. Aucune photographie réellement vue, primaire et deux états du dispositif à contrôler."
+        "pending": "Publié et vérifié dans la vague de 20 h, ne pas republier. Date réelle de la production conservée dans son analyse.",
+        "previous_pending": "Galerie du 11 entière lue : préviews 10, ouverture 11, Grace McLean et cinq musiciens en chœur grec, décor You-Shin Chen, costume Paloma Young, lumière Thom Weaver, photos Marc J. Franklin. Aucune photographie réellement vue, primaire et deux états du dispositif à contrôler.",
+        "checked_at": "2026-12-12T19:36:04.440Z",
+        "published_slot": "2026-12-12-20h",
+        "project_id": "penelope-csc-etoffe-rivage-confession-2026",
+        "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+        "verified_at": "2026-12-12T19:33:28.715Z"
       },
       {
         "project": "Photos: Talia Suskauer, A.J. Shively and More in MARY POPPINS at The Music Hall",
         "url": "https://www.broadwayworld.com/article/Photos-Talia-Suskauer-AJ-Shively-and-More-in-MARY-POPPINS-at-The-Music-Hall-20261211",
         "source_published_at": "2026-12-11T16:22:18+00:00",
-        "status": "article_opened_visuals_pending",
+        "status": "photos_identified_not_yet_viewed",
         "images_not_reviewed": true,
         "videos": [],
-        "pending": "Galerie du 11 entière lue : production Ogunquit/The Music Hall avec Talia Suskauer/A.J. Shively et photos Gary Ng. Distincte de Paper Mill déjà publié : ne pas éliminer en doublon sur le seul titre. Images non examinées et apport visuel récent à établir."
+        "pending": "Huit vraies photos identifiées, six téléchargées, aucune vue. Crédits mixtes Emily McNair / Gary Ng à vérifier par photo. Primaire TheMusicHall.org/MaryPoppins trouvé non ouvert. Distinct de Paper Mill déjà publié.",
+        "previous_pending": "Galerie du 11 entière lue : production Ogunquit/The Music Hall avec Talia Suskauer/A.J. Shively et photos Gary Ng. Distincte de Paper Mill déjà publié : ne pas éliminer en doublon sur le seul titre. Images non examinées et apport visuel récent à établir.",
+        "checked_at": "2026-12-12T19:36:04.440Z"
       }
     ],
     "secondary_handoff": [
@@ -20605,9 +20799,10 @@
         "pending": "Article entier lu, mais aucune captation ni photographie vue et date non établie. Réserve pédagogique; établir des preuves distinctes avant toute sélection."
       }
     ],
-    "notes": "Reprise prioritaire de ces six articles déjà lus pour rechercher 5 à 7 projets solides si la matière le permet. Ne publier ni avant 20 h ni sans contrôle primaire, deux preuves visuelles et couverture sobre. Rafraîchir les rapports à l’heure. Les trois fiches de 16 h ont déjà leur commit et ne seront pas réutilisées. HIMEHINA et Harkels conservent leurs limites; créneaux historiques séparés."
+    "notes": "Vague de 20 h achevée : six fiches C/S/C/S/C/S et correction réelle de couverture Bridge après premier rendu, puis six nouvelles captures toutes vues. Trois projets du handoff publiés, deux galeries restent sans examen visuel, Alex Wroten ancien. Autres pistes et limites conservées dans research_audit du 12 à 20 h. Reprendre la recherche fraîche et les rapports au créneau de 6 h du 13; les rattrapages historiques restent distincts. Aucune nouvelle vague ni notification de seuil créée par une correction de visuel.",
+    "previous_slot": "2026-12-12-20h"
   },
-  "updated_at": "2026-12-12T19:32:26.600Z",
+  "updated_at": "2026-12-12T19:36:04.440Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -21080,24 +21275,23 @@
       "historical_resume_priority": "2026-12-10-12h"
     },
     "2026-12-12": {
-      "checked_at": "2026-12-12T15:12:21.739Z",
+      "checked_at": "2026-12-12T19:36:01.983Z",
       "verified_slots": [
         "2026-12-12-06h",
         "2026-12-12-12h",
-        "2026-12-12-16h"
-      ],
-      "verified_new_projects": 10,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+        "2026-12-12-16h",
         "2026-12-12-20h"
       ],
-      "all_four_daily_slots_complete": false,
+      "verified_new_projects": 16,
+      "incomplete_slots": [],
+      "upcoming_slots": [],
+      "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-10-12h",
       "last_followup_slot": "2026-12-12-16h",
       "last_followup_status": "healthy_exact_publication_verified",
-      "notes": "Créneaux de 6 h, midi et 16 h du 12 décembre vérifiés : trois, quatre puis trois projets, dix identités uniques. Préparation de 16 h commencée à 15 h 57, preuve publique à 16 h 09. Créneau de 20 h encore à venir avec six articles supplémentaires déjà lus, visuels à examiner. Retard du déclenchement de 6 h conservé; journée complète et ponctualité non déclarées. Anciennes validations de trois vagues déjà acquises inchangées, aucune nouvelle annonce de seuil. Les rattrapages historiques restent distincts.",
+      "notes": "Quatre créneaux du 12 décembre vérifiés : 3 à 6 h, 4 à midi, 3 à 16 h, 6 à 20 h, soit seize nouvelles identités uniques. Vague de 20 h déclenchée à 20 h 05, preuve finale à 20 h 33 après correction d’une couverture puis de son empreinte. Une seule vague comptée malgré ces reprises. Retard important de 6 h et déclenchement tardif de 20 h conservés : journée complète, pas ponctualité parfaite. Validations antérieures de trois vagues inchangées, aucune nouvelle notification de seuil. Anciens rattrapages séparés; prochaine veille à 6 h le 13.",
       "followup_resolution": {
         "resolved_at": "2026-12-12T09:39:47.580Z",
         "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
@@ -21397,7 +21591,10 @@
           "local_file": "dec12-20-bridge-1.jpg",
           "note": "Fichier de recherche de 20 h 07; photographie visuellement identique mais octets différents de la couverture exacte contrôlée ensuite."
         }
-      ]
+      ],
+      "resolved_at": "2026-12-12T19:33:28.715Z",
+      "public_render_verified": true,
+      "render_run": 49016745518
     }
   },
   "historical_recovery_review": {
@@ -21450,12 +21647,12 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "prepare_20h_editorial_resume_six_opened_articles_and_verify_visuals",
+    "next_action": "prepare_2026_12_13_06h_resume_remaining_visual_reviews_and_historical_recovery_separately",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "healthy_exact_publication_verified",
-    "last_verified_publication_commit": "8e5708fea62582b83412bae66e64b6390d35c2de",
-    "last_verified_publication_count": 3,
+    "last_verified_publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+    "last_verified_publication_count": 6,
     "collection_refresh_required": false,
     "user_action_required": false,
     "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu. Anciens rattrapages séparés; prochaine veille à 20 h.",
@@ -21477,16 +21674,20 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-12-16h",
-      "publication_commit": "8e5708fea62582b83412bae66e64b6390d35c2de",
+      "slot": "2026-12-12-20h",
+      "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+      "original_publication_commit": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
       "projects": [
-        "victoria-monet-no-love-choeur-visages-proximite-2026",
-        "13-going-30-toronto-cadres-magazine-souvenirs-2026",
-        "jyt-which-one-costumes-metiers-identites-2026"
+        "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
+        "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
+        "rorey-laughing-at-myself-canape-etreinte-emprise-2026",
+        "penelope-csc-etoffe-rivage-confession-2026",
+        "chloe-money-christmas-objets-noel-jeu-adulte-2026",
+        "view-from-bridge-lamama-foyer-loi-passerelle-2026"
       ],
-      "verified_at": "2026-12-12T15:09:47.958Z",
-      "render_run": 48989589206,
-      "artifact_id": 16622864376
+      "verified_at": "2026-12-12T19:33:28.715Z",
+      "render_run": 49016745518,
+      "artifact_id": 16634674129
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -21587,6 +21788,15 @@
       "next_editorial_slot": "2026-12-12-20h",
       "historical_priority": "2026-12-10-12h",
       "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu. Anciens rattrapages séparés; prochaine veille à 20 h."
+    },
+    "last_editorial_update_at": "2026-12-12T19:36:04.440Z"
+  },
+  "next_wave_preparation_history": [
+    {
+      "slot": "2026-12-12-20h",
+      "checked_at": "2026-12-12T15:12:21.653Z",
+      "status": "articles_opened_visual_evidence_pending",
+      "note": "Six articles effectivement lus à 16 h, progrès détaillé conservé dans le handoff suivant; 20 h a maintenant six nouvelles fiches vérifiées."
     }
-  }
+  ]
 }
