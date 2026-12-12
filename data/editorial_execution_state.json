@@ -20255,7 +20255,7 @@
     "2026-12-12-20h": {
       "id": "2026-12-12-20h",
       "status": "in_progress",
-      "stage": "cover_repair_pending",
+      "stage": "corrected_public_render_verification",
       "checked_at": "2026-12-12T19:25:10.187Z",
       "published_count": 6,
       "public_render_verified": false,
@@ -20320,17 +20320,18 @@
           "view-from-bridge-lamama-foyer-loi-passerelle-2026"
         ],
         "count": 6,
-        "publication_commit": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
+        "publication_commit": "8d725eb1d3bab648a33e77f3ea22e3af00e7eb59",
         "trigger": "scheduled_editorial_delayed_trigger_same_due_slot",
         "feed_count": 312,
         "original_publication_commit": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
-        "correction_pending": true
+        "correction_pending": true,
+        "cover_repair_commit": "8d725eb1d3bab648a33e77f3ea22e3af00e7eb59"
       },
       "research_audit": {
         "status": "six_reviewed_projects_public_proof_pending",
         "checked_at": "2026-12-12T19:25:10.187Z",
         "selection": "Six fiches nouvelles, ordre C/S/C/S/C/S : dee holt, tournée Victoria Monét, ROREY, Penelope CSC, Chlöe, A View from the Bridge La MaMa. Trois clips officiels des 10/11 et trois nouvelles informations de conception ou galeries scéniques des 10/11. Tour distincte du clip de Victoria Monét déjà publié; première du Bridge le 13 reste future. Dédoublonnage manuel titres/identités et URLs/vidéos dans flux, analyses et registre historique; aucun des six projets n’existait.",
-        "visuals": "dee holt : 11 planches de 2 s toutes vues et 4 couvertures comparées, hq3 retenue. ROREY : 11 planches toutes vues et 4 couvertures, hq2 sans sang retenue. Chlöe : 11 planches toutes vues et 4 couvertures, duo Santa habillé hqdefault retenu. Victoria Monét : 4 photos toutes vues et version HD primaire _40 également vue. Penelope : 6 photos réelles toutes vues, 26 retenue. Bridge : 11 photos réelles toutes vues, 9300 retenue. Images authentiques de ces productions, pas schémas ou images de substitution. Le dessin dans le clip de dee holt appartient au projet original; pas affirmation technique non documentée. Pas écoute ou visionnage continu intégral des films/spectacles prétendus.",
+        "visuals": "dee holt : 11 planches de 2 s toutes vues et 4 couvertures comparées, hq3 retenue. ROREY : 11 planches toutes vues et 4 couvertures, hq2 sans sang retenue. Chlöe : 11 planches toutes vues et 4 couvertures, duo Santa habillé hqdefault retenu. Victoria Monét : 4 photos toutes vues et version HD primaire _40 également vue. Penelope : 6 photos réelles toutes vues, 26 retenue. Bridge : 11 photos réelles toutes vues, 9300 initiale remplacée après premier rendu par 0588, plus lisible; nouvelle preuve publique attendue. Images authentiques de ces productions, pas schémas ou images de substitution. Le dessin dans le clip de dee holt appartient au projet original; pas affirmation technique non documentée. Pas écoute ou visionnage continu intégral des films/spectacles prétendus.",
         "theory": "AGENTS, barème et BASE_ANALYSE_DA relus. Block : différence sélective et répétition; Howard : relations et échelles; Barnwell/Affron : fonctions de la matière, des objets et de l’architecture; Palmer : visibilité et relief; Landis/Street : costume en situation. Synthèses et extraits existants, pas nouvelles lectures intégrales prétendues. Relecture indépendante du score : une leçon propre à chaque mécanisme, Chlöe limitée à 16 pour des signes festifs familiers.",
         "other_candidates": [
           {
@@ -20499,8 +20500,8 @@
       },
       "resume_plan": {
         "slot": "2026-12-12-20h",
-        "first_step": "inspect_exact_chromium_artifact_and_all_six_cards",
-        "publication_sha": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50"
+        "first_step": "inspect_exact_corrected_artifact_and_all_six_cards",
+        "publication_sha": "8d725eb1d3bab648a33e77f3ea22e3af00e7eb59"
       },
       "notes": "Six nouveaux projets publiés ensemble dans les trois JSON. Contrôles de données, publication et pré-push passés. La vague ne compte pas avant preuve publique exacte et examen visuel des six cartes.",
       "original_render_review": {
@@ -20514,7 +20515,18 @@
         "six_cards_and_flux_seen": true,
         "technical_result": "success",
         "visual_result": "Six images chargées et six décryptages ouverts avec surlignage. Couverture Bridge trop sombre dans la partie du mobilier; autre photo originale choisie. Vague non comptée avant correction de couverture et nouveau contrôle exact."
-      }
+      },
+      "cover_repair_attempts": [
+        {
+          "head": "8d725eb1d3bab648a33e77f3ea22e3af00e7eb59",
+          "render_run": 49016205977,
+          "checked_at": "2026-12-12T19:32:26.600Z",
+          "status": "exact_image_hash_mismatch_observed_locally",
+          "old_review_sha256": "9e3ab5fbf497769479455beeae93d2caae6332b514df249e8b22321e9140215d",
+          "exact_url_sha256": "c298d0b8749de3c87de5f1cd878d82d05992f4d49758f9c87921bb9864a5f658",
+          "note": "Premier essai de couverture encore en cours lors du diagnostic. Image publique et image relue visuellement identiques, hash ancien différent. Référence exacte corrigée pour un nouvel essai du même lot; aucune nouvelle fiche."
+        }
+      ]
     }
   },
   "next_wave_preparation": {
@@ -20595,7 +20607,7 @@
     ],
     "notes": "Reprise prioritaire de ces six articles déjà lus pour rechercher 5 à 7 projets solides si la matière le permet. Ne publier ni avant 20 h ni sans contrôle primaire, deux preuves visuelles et couverture sobre. Rafraîchir les rapports à l’heure. Les trois fiches de 16 h ont déjà leur commit et ne seront pas réutilisées. HIMEHINA et Harkels conservent leurs limites; créneaux historiques séparés."
   },
-  "updated_at": "2026-12-12T19:27:12.656Z",
+  "updated_at": "2026-12-12T19:32:26.600Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -21366,17 +21378,26 @@
       "source_url": "https://www.broadwayworld.com/article/Photos-Carla-Gugino-Sam-Rockwell-and-More-in-A-VIEW-FROM-THE-BRIDGE-20261211",
       "image_source_url": "https://www.broadwayworld.com/article/Photos-Carla-Gugino-Sam-Rockwell-and-More-in-A-VIEW-FROM-THE-BRIDGE-20261211",
       "image_credit": "Photographie de production : Emilio Madrid / A View from the Bridge à La MaMa, via BroadwayWorld. Décor Scott Pask; costumes Sarah Laux; lumière John Torres; mise en scène Neil Pepe.",
-      "image_alt": "Alfred Molina devant le bureau du juriste, avec le passage de bois au centre et la table familiale à droite, dans A View from the Bridge à La MaMa.",
+      "image_alt": "Alfred Molina devant le bureau du juriste, avec le passage de bois au centre et la table familiale dans la pénombre à droite, à La MaMa.",
       "image_kind": "project",
-      "sha256": "9e3ab5fbf497769479455beeae93d2caae6332b514df249e8b22321e9140215d",
-      "checked_at": "2026-12-12T19:27:12.656Z",
+      "sha256": "c298d0b8749de3c87de5f1cd878d82d05992f4d49758f9c87921bb9864a5f658",
+      "checked_at": "2026-12-12T19:32:26.600Z",
       "authentic": true,
       "visual_review": {
-        "method": "Onze photographies de la production examinées; après lecture des six captures publiques et du flux, comparaison supplémentaire directe des photos 9567, 0588 et 9558. La 9300 est chargée mais le mobilier du bas reste trop sombre et son recadrage limite la lecture. La 0588 place un visage éclairé entre bureau, passage et table; couverture à revérifier dans un nouveau contrôle public exact.",
+        "method": "Onze photographies de la production examinées; après lecture des six captures publiques et du flux, comparaison supplémentaire directe des photos 9567, 0588 et 9558. La 9300 est chargée mais le mobilier du bas reste trop sombre et son recadrage limite la lecture. La 0588 place un visage éclairé entre bureau, passage et table; couverture à revérifier dans un nouveau contrôle public exact. Contrôle supplémentaire : URL exacte téléchargée deux fois en HTTP 200, empreintes stables c298d0b8… et image exacte directement vue. Le fichier initial de recherche avait d’autres octets; aucune cause technique précise supposée. Empreinte de référence corrigée sans désactiver son contrôle.",
         "source_credit_checked": true,
-        "previous_source_already_opened": true
+        "previous_source_already_opened": true,
+        "exact_url_bytes_reopened": true
       },
-      "reason": "Améliorer la lisibilité réelle de la carte, au-delà de son succès technique : éclaircir le point d’attention avec une autre photographie originale non retouchée de la même production, sans changer l’analyse ou ajouter de fiche."
+      "reason": "Améliorer la lisibilité réelle de la carte, au-delà de son succès technique : éclaircir le point d’attention avec une autre photographie originale non retouchée de la même production, sans changer l’analyse ou ajouter de fiche.",
+      "previous_byte_reviews": [
+        {
+          "sha256": "9e3ab5fbf497769479455beeae93d2caae6332b514df249e8b22321e9140215d",
+          "checked_at": "2026-12-12T19:27:12.656Z",
+          "local_file": "dec12-20-bridge-1.jpg",
+          "note": "Fichier de recherche de 20 h 07; photographie visuellement identique mais octets différents de la couverture exacte contrôlée ensuite."
+        }
+      ]
     }
   },
   "historical_recovery_review": {
