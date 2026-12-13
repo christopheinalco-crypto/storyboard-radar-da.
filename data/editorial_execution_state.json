@@ -3798,6 +3798,46 @@
             "text": "La personne prend la place dans l’image; les mots peuvent aussitôt la lui reprendre."
           }
         ]
+      },
+      {
+        "id": "2026-12-13-12h",
+        "slot": "2026-12-13-12h",
+        "status": "public_verified",
+        "projects": [
+          "himehina-vampy-gothique-plateau-danse-2026",
+          "mary-poppins-ogunquit-maison-coupe-regards-2026",
+          "bess-atwell-mirror-mannequin-partenaire-projection-2026"
+        ],
+        "count": 3,
+        "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
+        "trigger": "scheduled_editorial_same_due_slot",
+        "feed_count": 318,
+        "verified_at": "2026-12-13T11:10:08.546Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49102159972",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49102161194",
+        "artifact_id": 16671426733,
+        "artifact_sha256": "582187616367016b4cbbdd6fe12de0262fedea3a138a72d0c4ba62f2c00d8380",
+        "proof_head": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
+        "proof_base": "c57ef24ac9dedc975e9914b014688fb5a1cae1e9",
+        "verified_new_projects": [
+          "himehina-vampy-gothique-plateau-danse-2026",
+          "mary-poppins-ogunquit-maison-coupe-regards-2026",
+          "bess-atwell-mirror-mannequin-partenaire-projection-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "himehina-vampy-gothique-plateau-danse-2026",
+            "text": "Un univers devient un spectacle quand ses signes donnent une place lisible aux corps qui le traversent."
+          },
+          {
+            "project_id": "mary-poppins-ogunquit-maison-coupe-regards-2026",
+            "text": "Une maison en coupe peut rendre visibles ceux qui regardent, autant que ceux qui occupent le centre de la scène."
+          },
+          {
+            "project_id": "bess-atwell-mirror-mannequin-partenaire-projection-2026",
+            "text": "Tous les signes de l’intimité peuvent être réunis sans que l’autre devienne un interlocuteur."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -18450,8 +18490,13 @@
         {
           "project": "HIMEHINA — VAMPY",
           "url": "https://www.youtube.com/watch?v=fGjMP1YCayQ",
-          "status": "announcement_only_future_primary_review_required",
-          "evidence": "Annonce repérée pour le 11 à 21 h JST, soit 13 h Paris; aucune disponibilité ni image du film vérifiée dans ce passage de midi. Examiner le film complet et ses crédits au prochain créneau si disponible, sans publier un teaser comme le film."
+          "status": "published_in_later_slot",
+          "evidence": "Annonce repérée pour le 11 à 21 h JST, soit 13 h Paris; aucune disponibilité ni image du film vérifiée dans ce passage de midi. Examiner le film complet et ses crédits au prochain créneau si disponible, sans publier un teaser comme le film.",
+          "published_slot": "2026-12-13-12h",
+          "project_id": "himehina-vampy-gothique-plateau-danse-2026",
+          "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
+          "verified_at": "2026-12-13T11:10:08.546Z",
+          "resolution": "Vrai MV ZwAqe89fhiE du 12 enfin trouvé et treize planches examinées, publié au créneau du 13 midi. Les anciens liens de teaser/émission restent distincts et les anciens créneaux ne sont pas soldés par cette publication."
         }
       ],
       "latest_followup": {
@@ -18708,8 +18753,13 @@
         {
           "project": "HIMEHINA — VAMPY",
           "url": "https://www.youtube.com/watch?v=fGjMP1YCayQ",
-          "status": "handoff_url_is_teaser_not_full_film",
-          "evidence": "Piste de midi reprise : page primaire et description officielles ouvertes. L’identifiant transmis est MV特報, teaser de 28 secondes publié le 4 décembre à 13:00:32 UTC. Quatre planches de ce teaser téléchargées, non vues. La publication annoncée du 11 ne change pas la nature de cet identifiant. Aucun film complet actuel affirmé indisponible; retrouver son véritable lien au prochain passage. L’animation DemVAMPS kBmhvCPXEMg est distincte et ancienne, non utilisée comme nouveau film."
+          "status": "published_in_later_slot",
+          "evidence": "Piste de midi reprise : page primaire et description officielles ouvertes. L’identifiant transmis est MV特報, teaser de 28 secondes publié le 4 décembre à 13:00:32 UTC. Quatre planches de ce teaser téléchargées, non vues. La publication annoncée du 11 ne change pas la nature de cet identifiant. Aucun film complet actuel affirmé indisponible; retrouver son véritable lien au prochain passage. L’animation DemVAMPS kBmhvCPXEMg est distincte et ancienne, non utilisée comme nouveau film.",
+          "published_slot": "2026-12-13-12h",
+          "project_id": "himehina-vampy-gothique-plateau-danse-2026",
+          "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
+          "verified_at": "2026-12-13T11:10:08.546Z",
+          "resolution": "Vrai MV ZwAqe89fhiE du 12 enfin trouvé et treize planches examinées, publié au créneau du 13 midi. Les anciens liens de teaser/émission restent distincts et les anciens créneaux ne sont pas soldés par cette publication."
         },
         {
           "project": "Bryan Chase — BEST WORST",
@@ -21243,12 +21293,260 @@
         "historical_priority": "2026-12-10-12h",
         "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement tardif du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à midi."
       }
+    },
+    "2026-12-13-12h": {
+      "id": "2026-12-13-12h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-13T11:12:15.994Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-13T11:01:14.945Z",
+        "slot_paris": "2026-12-13 12:00 Europe/Paris",
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-13T11:09:27.818Z",
+        "note": "Déclenchement à 12 h 01 Paris, traitement du même créneau de midi. Le retard important du matin n’est pas effacé."
+      },
+      "collection": {
+        "wave_id": "local-20261213T110148Z",
+        "coverage_checked_at": "2026-12-13T11:01:49.068003+00:00",
+        "inspection_updated_at": "2026-12-13T11:02:05.779916+00:00",
+        "brief_prepared_at": "2026-12-13T11:02:16.593667+00:00",
+        "rss_collected_at": "2026-12-13T11:02:16.718420+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 159,
+        "image_candidates": 108,
+        "brief_unapproved": 37,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "07a2100545d209f016bfc6ac4167ab36a7d5c7ce",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Quatre rapports de 8 h 28/29 périmés et aucun collecteur actif au contrôle préalable des dix dernières exécutions. Connecteur sans dispatch; extraction d’identifiants précédemment refusée respectée. Repli public local établi des deux groupes, 163/182 ouvertures mécaniques, 6929 liens, shortlist 160/3000, 159/160 inspections, 108 images candidates non validées automatiquement. 37 titres du brief et 51 titres RSS dépouillés; ouvertures distinctes des lectures intégrales."
+      },
+      "publication": {
+        "id": "2026-12-13-12h",
+        "slot": "2026-12-13-12h",
+        "status": "public_verified",
+        "projects": [
+          "himehina-vampy-gothique-plateau-danse-2026",
+          "mary-poppins-ogunquit-maison-coupe-regards-2026",
+          "bess-atwell-mirror-mannequin-partenaire-projection-2026"
+        ],
+        "count": 3,
+        "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
+        "trigger": "scheduled_editorial_same_due_slot",
+        "feed_count": 318,
+        "verified_at": "2026-12-13T11:10:08.546Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49102159972",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49102161194",
+        "artifact_id": 16671426733,
+        "artifact_sha256": "582187616367016b4cbbdd6fe12de0262fedea3a138a72d0c4ba62f2c00d8380",
+        "proof_head": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
+        "proof_base": "c57ef24ac9dedc975e9914b014688fb5a1cae1e9",
+        "verified_new_projects": [
+          "himehina-vampy-gothique-plateau-danse-2026",
+          "mary-poppins-ogunquit-maison-coupe-regards-2026",
+          "bess-atwell-mirror-mannequin-partenaire-projection-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "himehina-vampy-gothique-plateau-danse-2026",
+            "text": "Un univers devient un spectacle quand ses signes donnent une place lisible aux corps qui le traversent."
+          },
+          {
+            "project_id": "mary-poppins-ogunquit-maison-coupe-regards-2026",
+            "text": "Une maison en coupe peut rendre visibles ceux qui regardent, autant que ceux qui occupent le centre de la scène."
+          },
+          {
+            "project_id": "bess-atwell-mirror-mannequin-partenaire-projection-2026",
+            "text": "Tous les signes de l’intimité peuvent être réunis sans que l’autre devienne un interlocuteur."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-13T11:10:42.801Z",
+        "selection": "Trois fiches C/S/C après recherche étendue : vrai MV HIMEHINA du 12 enfin identifié, production Mary Poppins Ogunquit distincte du Paper Mill et galerie du 11, Bess Atwell film officiel du 11. HIMEHINA : crédits du MV distincts de l’anime; Mary : regard des enfants à approfondir depuis le matin, huit photos désormais vues et primaire retrouvé. Pas quota rempli avec sessions banales ou films anciens.",
+        "visuals": "Treize planches HIMEHINA de 2 s toutes vues et quatre couvertures comparées. Treize planches Bess de 2 s toutes vues et quatre couvertures comparées. Mary : huit vraies photos toutes vues au total, 0–5 ce matin, 6–7 maintenant; crédits mixtes Gary Ng et Emily McNair vérifiés dans les images. HIMEHINA hq2, Bess hqdefault et Mary photo 0 retenus, images habillées authentiques. Pas écoute ni film/spectacle en continu intégral prétendus; pas image de remplacement créée.",
+        "theory": "AGENTS, barème et BASE_ANALYSE_DA relus. Howard : place des corps et observateurs; Barnwell/Affron : fonction dramatique des objets et du décor; Block : hiérarchie et continuité; Palmer : lisibilité des silhouettes; Landis/Street : costume en situation. Synthèses/extraits existants, pas nouvelles lectures intégrales des ouvrages du Drive.",
+        "other_candidates": [
+          {
+            "project": "KeepVibesNear — Through 2 Me",
+            "url": "https://www.youtube.com/watch?v=lX25OZctLqc",
+            "status": "old_film_short_recent_article_not_new_da_revelation",
+            "evidence": "Article Promonews du 11 entier lu et primaire ouvert : film du 12 novembre à 17:00:09 UTC, 201 s, Ted Clarke tournage/montage. Douze planches téléchargées NON examinées. Cercle de caméscopes déjà visible dans film ancien; court article du 11 sans nouvel entretien ni fabrication substantielle ne suffit pas à en faire une sortie actuelle."
+          },
+          {
+            "project": "Donna Lewis — Nothing Ever Changes",
+            "url": "https://www.youtube.com/watch?v=BaVYrAMpcqI",
+            "status": "new_live_film_reviewed_da_angle_not_selected",
+            "evidence": "Article FEMMUSIC du 11 entier lu, primaire officiel du 11 à 04:59:53 UTC, 304 s. Nouvelle captation au Bearsville Theater, date de tournage non affirmée; Dan Martland réalisation, Ben Rollins lumière. Sept planches de 5 s toutes vues : plateau de groupe violet, soliste centrale, instruments en proximité et fondus superposés. Pas mécanisme de scène assez enrichissant retenu au-delà d’une captation classique; aucun synchronisme musical prétendu. Pas exclusion pour son ancien répertoire, mais veto d’analyse encore insuffisante."
+          },
+          {
+            "project": "Jonathan Healey / Zac Brown Band",
+            "url": "https://www.rossvideo.com/blog/prepared-for-the-unexpected-jonathan-healeys-approach-to-live-video/",
+            "status": "date_conflict_and_no_visual_sequence_review",
+            "evidence": "Article entier lu : préparation des combinaisons caméra/écrans et séquences adaptables. Date visible 10 décembre 2026 contredite par JSON-LD datePublished 2025-04-28, dateModified 2026-08-25. Fraîcheur de nouvelle révélation non prouvée. Photos/iframe Wistia repérés, aucun examiné. Intérêt pédagogique possible distinct d’une fiche de sortie."
+          },
+          {
+            "project": "Saint-Saëns — Carnaval immersif",
+            "url": "https://www.lightzoomlumiere.fr/evenement/saint-saens-le-carnaval-des-animaux-immersif-au-pole-pixel/",
+            "status": "older_event_without_new_substantive_revelation",
+            "evidence": "Texte de recherche entier lu : spectacle depuis le 5, article daté du 10, fabrication et parcours déjà évoqués par sources antérieures du 4 et du 26 novembre. Pas nouvelles images ou captation vues ni nouveauté DA établie; ne pas transformer une occurrence du 13 en nouvelle création."
+          },
+          {
+            "project": "Damien Jalet / Heilung Sagas",
+            "status": "web_tool_access_failed_no_primary_visuals_reviewed",
+            "evidence": "Tentatives web sur dancemagazine.com/damien-jalet et article FEMMUSIC Heilung reçues Internal Error, pas HTTP 403 affirmé. Aucun texte entier ni visuel de ces deux pistes examiné à ce passage."
+          },
+          {
+            "project": "MINGYU / Limitless / autres sorties",
+            "status": "freshness_not_established_for_new_selection",
+            "evidence": "Résultats de recherche seulement : MINGYU annoncé le 10 à 18 h KST, soit 9 h UTC, désormais hors 72 h à midi du 13; article du 12 ne change pas cette sortie. Limitless communiqué vers le 10 à 16 h locales, vraie date de vidéo non vérifiée. Pas primaires/images vus et aucun score fabriqué. Ne pas recontacter PicMany qui avait déjà refusé ailleurs."
+          },
+          {
+            "project": "Mary — erreurs et limites recoupées",
+            "status": "resolved_primary_found_mixed_metadata_not_reused",
+            "evidence": "URL TheMusicHall.org/MaryPoppins reçue 404; vraie /marypoppins/ trouvée via recherche. Elle contient des blocs anciens White Christmas ignorés. Ogunquit annonce durée 3 h, Music Hall environ 2 h 30 : divergence non reproduite. Ancienne annonce de casting cite Mike Tracey/Colleen Grady, nouvelle primaire donne Haley Parcher/Brian Simons : pas attribution des costumes entiers sans confirmation, seulement coordination. Photo de couverture Gary Ng confirmée; photos 2 et 7 crédit Emily McNair."
+          }
+        ],
+        "historical_recovery_limit": "9 midi, 10 midi et 10 à 16 h demeurent séparés. Qujila déjà publiée le 10 à 20 h; Perevez reste sans lecture visuelle et son refus Vimeo antérieur n’est pas contourné. HIMEHINA progresse depuis un vrai nouvel identifiant découvert publiquement, pas réattribution aux créneaux historiques. Les fiches de ce midi ne les soldent pas.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=ZwAqe89fhiE",
+            "status": "opened",
+            "checked_at": "2026-12-13T11:10:42.801Z",
+            "locator": "Vrai MV officiel HIMEHINA du 12 à 12:00:06 UTC, 230 s, distinct du teaser et du programme d’accueil. Description entière et crédits Movie lus : ChangSang/D2taiL/mizuya, DA Natsumusi, décors Natsumusi/Nakajima/mizuya, costumes Natsumusi, Studio LaRa. Treize planches L3 au pas de 2 s toutes vues et quatre couvertures comparées. LAM réalise l’anime lié, pas le crédit de ce MV."
+          },
+          {
+            "url": "https://trendtube.adaptivemind.tech/video/ZwAqe89fhiE",
+            "status": "opened",
+            "checked_at": "2026-12-13T11:10:42.801Z",
+            "locator": "Page entière ouverte et lue : identifiant ZwAqe89fhiE, chaîne HIMEHINA et date du 12 recoupés. Agrégateur reprenant YouTube, pas enquête indépendante de fabrication. Sa durée arrondie 3:51 ne remplace pas les 230 s du primaire."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/ZwAqe89fhiE/hq2.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T11:10:42.801Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.ogunquitplayhouse.org/show/mary-poppins/",
+            "status": "opened",
+            "checked_at": "2026-12-13T11:10:42.801Z",
+            "locator": "Page officielle Ogunquit entière lue : 2–20 décembre au Music Hall, Shaun Kerrison, Jeffry Denman, éléments scéniques additionnels David Arsenault, lumière Rich Latta, coordination costumes Brian Simons. Site Music Hall /marypoppins/ lu : préviews 2, ouverture 4; page contient aussi des blocs anciens White Christmas ignorés. URL en majuscules reçue 404, vraie page minuscule trouvée par recherche."
+          },
+          {
+            "url": "https://www.broadwayworld.com/article/Photos-Talia-Suskauer-AJ-Shively-and-More-in-MARY-POPPINS-at-The-Music-Hall-20261211",
+            "status": "opened",
+            "checked_at": "2026-12-13T11:10:42.801Z",
+            "locator": "Nouvelle galerie du 11 entièrement relue et huit vraies photos toutes vues au total : six ce matin, deux nouvelles à midi. Gary Ng sur 0,1,3,4,5,6; Emily McNair sur 2 et 7, crédits confirmés dans les images. Distinct de Paper Mill déjà publié."
+          },
+          {
+            "url": "https://cloudimages2.broadwayworld.com/upload13/2476995/tn-500_2026-marypoppins-ogunquitplayhouse-ajshively-taliasuskauer-ensemble-photogaryng.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T11:10:42.801Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.themusichall.org/marypoppins/",
+            "locator": "Dates 2–20 et ouverture 4 recoupées; blocs anciens White Christmas présents sur la page, non appliqués à Mary Poppins. Différence de durée avec Ogunquit non tranchée et non reproduite.",
+            "status": "opened",
+            "checked_at": "2026-12-13T11:10:42.801Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=1WfiWH7MeFg",
+            "status": "opened",
+            "checked_at": "2026-12-13T11:10:42.801Z",
+            "locator": "MV officiel Bess Atwell du 11 à 00:07:35 UTC, 221 s. Description et crédits lus : Shreya Jha réalisation, Sonder production, Oscar Ferguson image, Grey Hwang décor, Jude Saward montage. Treize planches de 2 s toutes vues et quatre couvertures comparées."
+          },
+          {
+            "url": "https://femmusic.com/2026/12/11/bess-atwell-i-was-a-mirror/",
+            "status": "opened",
+            "checked_at": "2026-12-13T11:10:42.801Z",
+            "locator": "Article du 11 entier lu : colère face à quelqu’un prétendant mieux connaître Bess qu’elle-même et crainte qu’il ait raison. Thème de la chanson documenté; aucune intention précise de réalisation attribuée sans entretien."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/1WfiWH7MeFg/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T11:10:42.801Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-13-12h",
+        "first_step": "completed",
+        "completed_at": "2026-12-13T11:10:08.546Z"
+      },
+      "notes": "Trois nouveaux projets C/S/C publiés dans un seul commit des trois JSON. ZIP lu directement : head c8e2ba1 complet et exactement les trois identités de la vague. Trois captures de cartes et flux tous réellement vus; images chargées et décryptages ouverts avec surlignage visible. Pages et Chromium réussis, trois JSON publics égaux au commit. Une seule vague comptée pour midi; résolution des handoffs HIMEHINA et Mary sans réattribution aux créneaux antérieurs.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 49102159972,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df"
+        },
+        "chromium": {
+          "run_id": 49102161194,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-13T11:12:15.994Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49102161194,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "himehina-vampy-gothique-plateau-danse-2026",
+          "mary-poppins-ogunquit-maison-coupe-regards-2026",
+          "bess-atwell-mirror-mannequin-partenaire-projection-2026"
+        ],
+        "result": "Trois cartes et flux effectivement examinés. HIMEHINA : image du vrai film virtuel original, visage, costume noir et scène aux enseignes visibles; pas schéma généré de remplacement. Mary : photo de cette production avec Gary Ng vérifié, ensemble de danse habillé et visages lisibles; couverture de spectacle, étude de maison étayée par les autres photos de la même galerie. Bess : visage et veste du mannequin lisibles, vêtements sobres. Trois décryptages développés et surlignages présents. Haut de cheveux et gestes au bord de certaines couvertures recadrés, sans couper les yeux/visages principaux; vignettes vidéo agrandies et définition limitée. Bandeau fixe recouvrant une bande des captures longues, limite conservée.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-13-12h",
-    "checked_at": "2026-12-13T08:37:07.368Z",
-    "status": "morning_verified_remaining_candidates_require_deeper_evidence",
+    "slot": "2026-12-13-16h",
+    "checked_at": "2026-12-13T11:12:16.858Z",
+    "status": "noon_verified_remaining_research_carried_forward",
     "candidate_handoff": [
       {
         "project": "Bandit Lites Partners with Nesta Garrick and RAS Visuals for Victoria Monét’s ‘Frequency of Love’ Tour",
@@ -21327,20 +21625,29 @@
         "project": "Photos: Talia Suskauer, A.J. Shively and More in MARY POPPINS at The Music Hall",
         "url": "https://www.broadwayworld.com/article/Photos-Talia-Suskauer-AJ-Shively-and-More-in-MARY-POPPINS-at-The-Music-Hall-20261211",
         "source_published_at": "2026-12-11T16:22:18+00:00",
-        "status": "six_images_seen_specific_da_angle_pending",
+        "status": "published_public_verified",
         "images_not_reviewed": false,
         "videos": [],
-        "pending": "Six photos 0–5 réellement vues sur huit. Crédits mixtes Gary Ng / Emily McNair confirmés sur images; pas de mécanisme assez approfondi pour une fiche. Primaire TheMusicHall.org/MaryPoppins non accessible par outil web. Ne pas traiter la simple variété de costumes comme preuve suffisante.",
+        "pending": "Publié et vérifié à midi après huit photos réellement vues et primaire Ogunquit retrouvé. Angle maison en coupe et distribution des regards; ne pas republier cette production.",
         "previous_pending": "Galerie du 11 entière lue : production Ogunquit/The Music Hall avec Talia Suskauer/A.J. Shively et photos Gary Ng. Distincte de Paper Mill déjà publié : ne pas éliminer en doublon sur le seul titre. Images non examinées et apport visuel récent à établir.",
-        "checked_at": "2026-12-12T19:36:04.440Z"
+        "checked_at": "2026-12-12T19:36:04.440Z",
+        "published_slot": "2026-12-13-12h",
+        "project_id": "mary-poppins-ogunquit-maison-coupe-regards-2026",
+        "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
+        "verified_at": "2026-12-13T11:10:08.546Z"
       }
     ],
     "secondary_handoff": [
       {
         "project": "HIMEHINA — VAMPY",
         "url": "https://www.youtube.com/@HimeHina/videos",
-        "status": "full_new_video_unresolved",
-        "pending": "Retrouver un véritable film complet et en vérifier date et images; lien de teaser ambigu, ne pas réutiliser comme preuve du film."
+        "status": "published_in_later_slot",
+        "pending": "Retrouver un véritable film complet et en vérifier date et images; lien de teaser ambigu, ne pas réutiliser comme preuve du film.",
+        "published_slot": "2026-12-13-12h",
+        "project_id": "himehina-vampy-gothique-plateau-danse-2026",
+        "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
+        "verified_at": "2026-12-13T11:10:08.546Z",
+        "resolution": "Vrai MV ZwAqe89fhiE du 12 enfin trouvé et treize planches examinées, publié au créneau du 13 midi. Les anciens liens de teaser/émission restent distincts et les anciens créneaux ne sont pas soldés par cette publication."
       },
       {
         "project": "Harkels Puppetry — Eyre Square",
@@ -21349,10 +21656,24 @@
         "pending": "Article entier lu, mais aucune captation ni photographie vue et date non établie. Réserve pédagogique; établir des preuves distinctes avant toute sélection."
       }
     ],
-    "notes": "Matin : Cassyette, Conversation et Noga publiés et vérifiés, pas à republier. Mary Poppins avancé visuellement mais angle encore trop familier; autres limites conservées. Alex Paige Moore visualizer : quatre planches seulement vues, pas retenu. LAUREL : clip annoncé à venir. Rechercher une nouvelle matière à midi et rafraîchir les rapports à l’heure. Les rattrapages historiques ne sont pas soldés par ces trois fiches.",
-    "previous_slot": "2026-12-13-06h"
+    "notes": "Midi : HIMEHINA, Mary Poppins Ogunquit et Bess Atwell publiés et vérifiés; leurs identités ne seront pas réutilisées. HIMEHINA vrai MV du 12 distinct du teaser et de l’émission; Mary primaire retrouvé et huit photos vues. Reste Harkels sans preuve visuelle de performance. Donna Lewis : nouveau film live et sept planches vues, angle DA trop conventionnel. KeepVibesNear : film du 12 novembre, pas actualité réinitialisée par article du 11. Ross/Healey : conflit date affichée/JSON-LD à résoudre pour le fonds pédagogique, pas nouvelle sortie prouvée. Rechercher une nouvelle matière à 16 h et rafraîchir les rapports. Rattrapages historiques séparés.",
+    "previous_slot": "2026-12-13-12h",
+    "additional_handoff": [
+      {
+        "project": "Donna Lewis — Nothing Ever Changes",
+        "url": "https://www.youtube.com/watch?v=BaVYrAMpcqI",
+        "status": "seven_sheets_seen_da_angle_insufficient",
+        "pending": "Nouveau film du 11 à 04:59:53 UTC, sept planches de 5 s toutes vues, captation Dan Martland et lumière Ben Rollins. Plateau violet et superpositions de plans; pas mécanisme assez spécifique retenu. Ne pas publier seulement pour compléter un quota."
+      },
+      {
+        "project": "KeepVibesNear — Through 2 Me",
+        "url": "https://www.youtube.com/watch?v=lX25OZctLqc",
+        "status": "older_release_not_new_daily_news",
+        "pending": "Date du film 12 novembre, article du 11 décembre court et sans révélation substantielle; douze planches téléchargées NON vues."
+      }
+    ]
   },
-  "updated_at": "2026-12-13T08:38:46.789Z",
+  "updated_at": "2026-12-13T11:12:16.858Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -21862,14 +22183,14 @@
       "last_followup_checked_at": "2026-12-12T19:39:14.568Z"
     },
     "2026-12-13": {
-      "checked_at": "2026-12-13T08:37:06.602Z",
+      "checked_at": "2026-12-13T11:12:15.994Z",
       "verified_slots": [
-        "2026-12-13-06h"
+        "2026-12-13-06h",
+        "2026-12-13-12h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 6,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-13-12h",
         "2026-12-13-16h",
         "2026-12-13-20h"
       ],
@@ -21877,7 +22198,7 @@
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-10-12h",
-      "notes": "Créneau de 6 h du 13 décembre repris après déclenchement à 9 h 27 Paris et vérifié à 9 h 35 avec trois nouvelles fiches C/S/C. Trois identités uniques. Midi, 16 h et 20 h restent à venir; journée complète et ponctualité non déclarées. Rattrapages historiques distincts, essais antérieurs inchangés, pas nouvelle annonce de seuil.",
+      "notes": "Deux créneaux du 13 décembre vérifiés : 3 à 6 h après déclenchement tardif de 9 h 27, puis 3 à midi après déclenchement de 12 h 01 et preuve publique à 12 h 10. Six identités uniques. 16 h et 20 h restent à venir; journée complète et ponctualité parfaite non déclarées. Rattrapages historiques distincts, essais antérieurs inchangés, pas nouvelle annonce de seuil.",
       "last_followup_checked_at": "2026-12-13T08:38:46.789Z",
       "last_followup_slot": "2026-12-13-06h",
       "last_followup_status": "healthy_exact_publication_verified"
@@ -22218,11 +22539,11 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "prepare_2026_12_13_12h_and_resume_historical_recovery_separately",
+    "next_action": "prepare_2026_12_13_16h_and_resume_historical_recovery_separately",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "healthy_exact_publication_verified",
-    "last_verified_publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
+    "last_verified_publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
@@ -22245,16 +22566,16 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-13-06h",
-      "publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
+      "slot": "2026-12-13-12h",
+      "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
       "projects": [
-        "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
-        "conversation-astor-canape-couple-lumiere-separation-2026",
-        "noga-erez-call-mommy-visage-cadre-texte-2026"
+        "himehina-vampy-gothique-plateau-danse-2026",
+        "mary-poppins-ogunquit-maison-coupe-regards-2026",
+        "bess-atwell-mirror-mannequin-partenaire-projection-2026"
       ],
-      "verified_at": "2026-12-13T08:35:09.542Z",
-      "render_run": 49087749400,
-      "artifact_id": 16665485182
+      "verified_at": "2026-12-13T11:10:08.546Z",
+      "render_run": 49102161194,
+      "artifact_id": 16671426733
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -22494,7 +22815,7 @@
       "historical_priority": "2026-12-10-12h",
       "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement tardif du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à midi."
     },
-    "last_editorial_update_at": "2026-12-13T08:37:07.368Z"
+    "last_editorial_update_at": "2026-12-13T11:12:16.858Z"
   },
   "next_wave_preparation_history": [
     {
