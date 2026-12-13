@@ -3758,6 +3758,46 @@
             "text": "La maison et la loi ont des places distinctes, sans pouvoir sortir du même champ."
           }
         ]
+      },
+      {
+        "id": "2026-12-13-06h",
+        "slot": "2026-12-13-06h",
+        "status": "public_verified",
+        "projects": [
+          "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
+          "conversation-astor-canape-couple-lumiere-separation-2026",
+          "noga-erez-call-mommy-visage-cadre-texte-2026"
+        ],
+        "count": 3,
+        "publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
+        "trigger": "scheduled_editorial_delayed_trigger_same_due_slot",
+        "feed_count": 315,
+        "verified_at": "2026-12-13T08:35:09.542Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49087747888",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49087749400",
+        "artifact_id": 16665485182,
+        "artifact_sha256": "715be7daf49ecc418d13cd4e698b56c5e379005e6119a3706773274959feb0b2",
+        "proof_head": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
+        "proof_base": "45d8d50181cf96129548df9f34083272570544d3",
+        "verified_new_projects": [
+          "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
+          "conversation-astor-canape-couple-lumiere-separation-2026",
+          "noga-erez-call-mommy-visage-cadre-texte-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
+            "text": "La libération devient perceptible quand le corps peut toucher ce qui l’entoure, au lieu de rester contenu dans une ouverture."
+          },
+          {
+            "project_id": "conversation-astor-canape-couple-lumiere-separation-2026",
+            "text": "Un lieu partagé peut rendre la séparation visible, précisément parce qu’il garde les deux personnes ensemble."
+          },
+          {
+            "project_id": "noga-erez-call-mommy-visage-cadre-texte-2026",
+            "text": "La personne prend la place dans l’image; les mots peuvent aussitôt la lui reprendre."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -20841,12 +20881,242 @@
         "historical_priority": "2026-12-10-12h",
         "note": "Six fiches nouvelles réelles, preuve exacte corrigée et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des six captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Quatre créneaux du 12 achevés, seize projets uniques, retards conservés. Anciens rattrapages séparés; prochaine veille à 6 h le 13."
       }
+    },
+    "2026-12-13-06h": {
+      "id": "2026-12-13-06h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-13T08:37:06.602Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-13T08:27:57.813Z",
+        "slot_paris": "2026-12-13 06:00 Europe/Paris",
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-13T08:33:54.723Z",
+        "note": "Déclenchement tardif à 9 h 27 Paris; reprise du créneau échu de 6 h sans réattribution à midi."
+      },
+      "collection": {
+        "wave_id": "local-20261213T082845Z",
+        "coverage_checked_at": "2026-12-13T08:28:45.182044+00:00",
+        "inspection_updated_at": "2026-12-13T08:29:02.297071+00:00",
+        "brief_prepared_at": "2026-12-13T08:29:17.409467+00:00",
+        "rss_collected_at": "2026-12-13T08:29:17.538516+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "image_candidates": 105,
+        "brief_unapproved": 37,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "f08c08fcf52a04ce16a65c5dd575d1cb95cb5ca3",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Rapports de la veille périmés et aucun collecteur actif au contrôle des dernières exécutions. Connecteur sans dispatch; extraction d’identifiants précédemment refusée respectée. Repli public local établi des deux groupes. 182 tentatives, 163 ouvertures mécaniques, 6848 liens, shortlist 160/3000; pas 163 lectures intégrales déclarées. 37 titres du brief et 51 titres RSS dépouillés."
+      },
+      "publication": {
+        "id": "2026-12-13-06h",
+        "slot": "2026-12-13-06h",
+        "status": "public_verified",
+        "projects": [
+          "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
+          "conversation-astor-canape-couple-lumiere-separation-2026",
+          "noga-erez-call-mommy-visage-cadre-texte-2026"
+        ],
+        "count": 3,
+        "publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
+        "trigger": "scheduled_editorial_delayed_trigger_same_due_slot",
+        "feed_count": 315,
+        "verified_at": "2026-12-13T08:35:09.542Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49087747888",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49087749400",
+        "artifact_id": 16665485182,
+        "artifact_sha256": "715be7daf49ecc418d13cd4e698b56c5e379005e6119a3706773274959feb0b2",
+        "proof_head": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
+        "proof_base": "45d8d50181cf96129548df9f34083272570544d3",
+        "verified_new_projects": [
+          "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
+          "conversation-astor-canape-couple-lumiere-separation-2026",
+          "noga-erez-call-mommy-visage-cadre-texte-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
+            "text": "La libération devient perceptible quand le corps peut toucher ce qui l’entoure, au lieu de rester contenu dans une ouverture."
+          },
+          {
+            "project_id": "conversation-astor-canape-couple-lumiere-separation-2026",
+            "text": "Un lieu partagé peut rendre la séparation visible, précisément parce qu’il garde les deux personnes ensemble."
+          },
+          {
+            "project_id": "noga-erez-call-mommy-visage-cadre-texte-2026",
+            "text": "La personne prend la place dans l’image; les mots peuvent aussitôt la lui reprendre."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-13T08:35:01.780Z",
+        "selection": "Trois projets C/S/C après recherche étendue : Cassyette, The Conversation, Noga Erez. Quinze planches Cassyette réellement vues; sept photos Conversation réellement vues sur dix-huit; dix planches Noga vues précédemment et six réexaminées pour nouvel angle visage/texte, note plafonnée à 15. Projets dédoublonnés dans les trois fichiers historiques; Conversation n’est pas Seven Guitars malgré le mot conversation dans son titre.",
+        "visuals": "Cassyette : quinze planches de 2 s toutes vues et quatre couvertures comparées, hq2 visage/dispositif retenue. Conversation : photos 0586,0575,0573,0548,0498,0465,0397 vues, couverture large 0548 retenue. Noga : six planches 0,2,4,6,8,9 revues après les dix de la veille, quatre couvertures déjà comparées et hq2 revue. Aucun visionnage continu intégral ni écoute prétendus. Trois images authentiques sobres, créditées et à confirmer en public. Pas schéma ou image de substitution générée.",
+        "theory": "BASE_ANALYSE_DA relue : Howard corps/espace et relation entre interprètes, Barnwell/Affron fonctions de matière et mobilier, Palmer visibilité, Block taille et point d’attention. Pas nouveaux ouvrages intégraux déclarés lus.",
+        "other_candidates": [
+          {
+            "project": "Alex Paige Moore — Karma Is A Mirror",
+            "url": "https://www.youtube.com/watch?v=eP9RjKsvrmU",
+            "status": "visualizer_partial_review_angle_not_selected",
+            "evidence": "Primaire du 11 à 02:30:09 UTC, 175 s. Dix planches téléchargées, seulement quatre vues 0,3,6,9 : portrait frontal, collages de notes et ciel dans déchirures, typographie. Pas mécanisme suffisamment approfondi, pas note de remplissage. Article FEMMUSIC reçu 200, texte partiellement visible dans sortie tronquée; pas lecture entière revendiquée."
+          },
+          {
+            "project": "LAUREL — Evanesce (SOS)",
+            "url": "https://femmusic.com/2026/12/11/laurel-evanesce-sos/",
+            "status": "video_not_yet_released_in_opened_announcement",
+            "evidence": "Article entier lu, annonce explicitement vidéo à venir. Les trois vidéos des autres titres liées sont anciennes et ne sont pas le nouveau clip. Pas publication depuis le seul single."
+          },
+          {
+            "project": "Mary Poppins — Ogunquit / The Music Hall",
+            "status": "six_photos_seen_specific_da_angle_still_insufficient",
+            "evidence": "Reprise du handoff : six photos 0–5 réellement vues sur huit, pas les images latérales. Costumes rouge/blanc et scène de danse, deux niveaux d’escalier, foyer et enfants sur palier, figure au panier en guenilles. Crédit Gary Ng sur 0,1,3,4,5 et Emily McNair sur 2 confirmé dans images. Primaire TheMusicHall.org/MaryPoppins non accessible par outil web, pas contourné. Choix de costume/décor encore familiers, mécanisme propre à approfondir; pas remplir avec cette galerie malgré sa fraîcheur."
+          },
+          {
+            "project": "HIMEHINA / Harkels / Alex Wroten",
+            "status": "previous_evidence_limits_preserved",
+            "evidence": "Handoff relu sans nouvelle consultation : vrai film complet HIMEHINA à identifier, Harkels sans image de performance vérifiée, Alex Wroten film du 27 novembre hors fraîcheur et court article du 10 insuffisant. Ne pas prétendre avoir examiné leurs nouvelles images."
+          },
+          {
+            "project": "Brief et RSS frais",
+            "status": "titles_triaged_no_automatic_approval",
+            "evidence": "37 titres brief et 51 RSS effectivement dépouillés; portfolios non datés, matériel, logiciels, casting, annonces et statistiques exclus comme nouvelles fiches de DA. Pinocchio, One Day, Galileo, Markus, Monét Tour, Penelope, Bridge, Oh Mary et 13 Going On 30 déjà publiés. Jonathan Healey et Jalet sont des pistes à approfondir, pas spectacles vérifiés depuis leurs seuls titres."
+          }
+        ],
+        "historical_recovery_limit": "9 midi, 10 midi et 10 à 16 h incomplets restent séparés. Qujila déjà publiée le 10 à 20 h; Perevez reste sans lecture visuelle et refus Vimeo antérieur respecté sans nouveau test. Les trois fiches de ce matin ne soldent aucun créneau historique.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=PONrVLSBlYc",
+            "status": "opened",
+            "checked_at": "2026-12-13T08:35:01.780Z",
+            "locator": "Film officiel Cassyette du 10 à 21:00:09 UTC, 253 s. Description et crédits lus : Jake Ringsell, Barbara van Schaik à l’image, Eroll Jark décor/SFX, Matt King stylisme. Quinze planches L3 de 2 s toutes vues, quatre couvertures comparées. Pas visionnage continu intégral ni écoute."
+          },
+          {
+            "url": "https://femmusic.com/2026/12/11/cassyette-metamorphosis/",
+            "status": "opened",
+            "checked_at": "2026-12-13T08:35:01.780Z",
+            "locator": "Article du 11 entier lu : film Jake Ringsell, libération et croissance personnelle documentées par Cassyette. Date du film officiel distincte de l’article."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/PONrVLSBlYc/hq2.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T08:35:01.780Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.thepressroomnyc.com/the-conversation",
+            "status": "opened",
+            "checked_at": "2026-12-13T08:35:01.780Z",
+            "locator": "Présentation primaire entière relue : ouverture 7 décembre, Astor Place, Joshua Henry et Julia Harriman, récit d’un couple après les débuts amoureux. Kenny Leon mise en scène, Derek McLane décor, Dede Ayite costume, Adam Honoré lumière, Cody Spencer son. Nouvelle galerie du 11, pas création du 11."
+          },
+          {
+            "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Joshua-Henry-Julia-Harriman-in-THE-CONVERSATION-20261211",
+            "status": "opened",
+            "checked_at": "2026-12-13T08:35:01.780Z",
+            "locator": "Article du 11 entier relu, premières photos de cette production. Sept photographies effectivement examinées : 0586, 0575, 0573, 0548, 0498, 0465, 0397, parmi dix-huit identifiées. Crédit Matthew Murphy."
+          },
+          {
+            "url": "https://cloudimages2.broadwayworld.com/upload13/2477084/tn-500_0548-julia-harriman-and-joshua-henry-in-the-conversation-directed-by-kenny-leon-cmatthew-murphy..jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T08:35:01.780Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=1QExC-NTCJU",
+            "status": "opened",
+            "checked_at": "2026-12-13T08:35:01.780Z",
+            "locator": "Film officiel Noga Erez du 11 à 05:00:07 UTC, 168 s, page et description relues. Filmed by Ori Rousso; auteurs Noga Erez et Ori Rousso. Dix planches de 2 s toutes vues au passage précédent, six réexaminées ici : 0,2,4,6,8,9. Quatre couvertures comparées auparavant et hq2 revue directement."
+          },
+          {
+            "url": "https://northerntransmissions.com/call-your-mommy-by-noga-erez/",
+            "status": "opened",
+            "checked_at": "2026-12-13T08:35:01.780Z",
+            "locator": "Article entier relu : intégrité personnelle et attentes des autres, nouvel album à venir. Description musicale non présentée comme écoute effectuée; vidéo et paroles primaires contrôlées séparément."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/1QExC-NTCJU/hq2.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T08:35:01.780Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-13-06h",
+        "first_step": "completed",
+        "completed_at": "2026-12-13T08:35:09.542Z"
+      },
+      "notes": "Trois nouveaux projets C/S/C publiés ensemble dans les trois JSON. ZIP de contrôle relu directement : SHA c58bfdc complet et trois identités exactement conformes. Trois captures de cartes et flux réellement vus; images sobres chargées, décryptages ouverts et surlignage visible. Pages et Chromium réussis, trois JSON publics égaux au commit. Une seule vague comptée pour 6 h malgré le déclenchement à 9 h 27.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 49087747888,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "c58bfdcc9cf211437d800ea47cea1292bbda63ba"
+        },
+        "chromium": {
+          "run_id": 49087749400,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "c58bfdcc9cf211437d800ea47cea1292bbda63ba"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-13T08:37:06.602Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49087749400,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
+          "conversation-astor-canape-couple-lumiere-separation-2026",
+          "noga-erez-call-mommy-visage-cadre-texte-2026"
+        ],
+        "result": "Trois captures de cartes et flux tous effectivement vus. Cassyette : visage et ouverture circulaire, aucune tenue dénudée en couverture. Conversation : canapé, couple, montants et rectangle lumineux visibles; haut du cadre recadré sans couper les visages. Noga : personne habillée, cercle, gilet et rue visibles; ombre de la casquette présente dans la source. Trois décryptages développés et surlignages chargés. Vignettes vidéo agrandies de définition limitée; bandeau fixe recouvrant une bande des captures longues, pas garantie de capture parfaite.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-13-06h",
-    "checked_at": "2026-12-12T19:36:04.440Z",
-    "status": "six_evening_publications_verified_remaining_research_carried_forward",
+    "slot": "2026-12-13-12h",
+    "checked_at": "2026-12-13T08:37:07.368Z",
+    "status": "morning_verified_remaining_candidates_require_deeper_evidence",
     "candidate_handoff": [
       {
         "project": "Bandit Lites Partners with Nesta Garrick and RAS Visuals for Victoria Monét’s ‘Frequency of Love’ Tour",
@@ -20867,12 +21137,16 @@
         "project": "Photos: First Look at Joshua Henry & Julia Harriman in THE CONVERSATION",
         "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Joshua-Henry-Julia-Harriman-in-THE-CONVERSATION-20261211",
         "source_published_at": "2026-12-11T20:41:06+00:00",
-        "status": "primary_checked_photos_pending",
-        "images_not_reviewed": true,
+        "status": "published_public_verified",
+        "images_not_reviewed": false,
         "videos": [],
-        "pending": "Primaire Press Room lu : ouverture le 7 décembre, corrige le 8 précédemment transmis. Dix-huit vraies photos identifiées, sept téléchargées, aucune vue. Trouver au moins deux observations précises et une couverture sobre avant toute note.",
+        "pending": "Publié et vérifié le 13 à 6 h; sept photos effectivement vues sur dix-huit, ne pas republier.",
         "previous_pending": "Nouvelle galerie du 11 entièrement lue, 18 photos Matthew Murphy identifiées sans examen visuel; musical au Astor Place avec Joshua Henry/Julia Harriman, Kenny Leon, ouverture le 8. Vérifier primaire et deux situations de DA.",
-        "checked_at": "2026-12-12T19:36:04.440Z"
+        "checked_at": "2026-12-12T19:36:04.440Z",
+        "published_slot": "2026-12-13-06h",
+        "project_id": "conversation-astor-canape-couple-lumiere-separation-2026",
+        "publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
+        "verified_at": "2026-12-13T08:35:09.542Z"
       },
       {
         "project": "Alex Wroten 'Up On The Housetop' by Alex Wroten",
@@ -20921,10 +21195,10 @@
         "project": "Photos: Talia Suskauer, A.J. Shively and More in MARY POPPINS at The Music Hall",
         "url": "https://www.broadwayworld.com/article/Photos-Talia-Suskauer-AJ-Shively-and-More-in-MARY-POPPINS-at-The-Music-Hall-20261211",
         "source_published_at": "2026-12-11T16:22:18+00:00",
-        "status": "photos_identified_not_yet_viewed",
-        "images_not_reviewed": true,
+        "status": "six_images_seen_specific_da_angle_pending",
+        "images_not_reviewed": false,
         "videos": [],
-        "pending": "Huit vraies photos identifiées, six téléchargées, aucune vue. Crédits mixtes Emily McNair / Gary Ng à vérifier par photo. Primaire TheMusicHall.org/MaryPoppins trouvé non ouvert. Distinct de Paper Mill déjà publié.",
+        "pending": "Six photos 0–5 réellement vues sur huit. Crédits mixtes Gary Ng / Emily McNair confirmés sur images; pas de mécanisme assez approfondi pour une fiche. Primaire TheMusicHall.org/MaryPoppins non accessible par outil web. Ne pas traiter la simple variété de costumes comme preuve suffisante.",
         "previous_pending": "Galerie du 11 entière lue : production Ogunquit/The Music Hall avec Talia Suskauer/A.J. Shively et photos Gary Ng. Distincte de Paper Mill déjà publié : ne pas éliminer en doublon sur le seul titre. Images non examinées et apport visuel récent à établir.",
         "checked_at": "2026-12-12T19:36:04.440Z"
       }
@@ -20943,10 +21217,10 @@
         "pending": "Article entier lu, mais aucune captation ni photographie vue et date non établie. Réserve pédagogique; établir des preuves distinctes avant toute sélection."
       }
     ],
-    "notes": "Vague de 20 h achevée : six fiches C/S/C/S/C/S et correction réelle de couverture Bridge après premier rendu, puis six nouvelles captures toutes vues. Trois projets du handoff publiés, deux galeries restent sans examen visuel, Alex Wroten ancien. Autres pistes et limites conservées dans research_audit du 12 à 20 h. Reprendre la recherche fraîche et les rapports au créneau de 6 h du 13; les rattrapages historiques restent distincts. Aucune nouvelle vague ni notification de seuil créée par une correction de visuel.",
-    "previous_slot": "2026-12-12-20h"
+    "notes": "Matin : Cassyette, Conversation et Noga publiés et vérifiés, pas à republier. Mary Poppins avancé visuellement mais angle encore trop familier; autres limites conservées. Alex Paige Moore visualizer : quatre planches seulement vues, pas retenu. LAUREL : clip annoncé à venir. Rechercher une nouvelle matière à midi et rafraîchir les rapports à l’heure. Les rattrapages historiques ne sont pas soldés par ces trois fiches.",
+    "previous_slot": "2026-12-13-06h"
   },
-  "updated_at": "2026-12-12T19:39:14.568Z",
+  "updated_at": "2026-12-13T08:37:07.368Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -21454,6 +21728,24 @@
         "user_action_required": false
       },
       "last_followup_checked_at": "2026-12-12T19:39:14.568Z"
+    },
+    "2026-12-13": {
+      "checked_at": "2026-12-13T08:37:06.602Z",
+      "verified_slots": [
+        "2026-12-13-06h"
+      ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
+      "upcoming_slots": [
+        "2026-12-13-12h",
+        "2026-12-13-16h",
+        "2026-12-13-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": null,
+      "historical_resume_priority": "2026-12-10-12h",
+      "notes": "Créneau de 6 h du 13 décembre repris après déclenchement à 9 h 27 Paris et vérifié à 9 h 35 avec trois nouvelles fiches C/S/C. Trois identités uniques. Midi, 16 h et 20 h restent à venir; journée complète et ponctualité non déclarées. Rattrapages historiques distincts, essais antérieurs inchangés, pas nouvelle annonce de seuil."
     }
   },
   "public_render_format_recovery": {
@@ -21791,12 +22083,12 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "prepare_2026_12_13_06h_resume_remaining_visual_reviews_and_historical_recovery_separately",
+    "next_action": "prepare_2026_12_13_12h_and_resume_historical_recovery_separately",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "healthy_exact_publication_verified",
-    "last_verified_publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
-    "last_verified_publication_count": 6,
+    "last_verified_publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
+    "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
     "note": "Six fiches nouvelles réelles, preuve exacte corrigée et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des six captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Quatre créneaux du 12 achevés, seize projets uniques, retards conservés. Anciens rattrapages séparés; prochaine veille à 6 h le 13.",
@@ -21818,20 +22110,16 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-12-20h",
-      "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
-      "original_publication_commit": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
+      "slot": "2026-12-13-06h",
+      "publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
       "projects": [
-        "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
-        "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
-        "rorey-laughing-at-myself-canape-etreinte-emprise-2026",
-        "penelope-csc-etoffe-rivage-confession-2026",
-        "chloe-money-christmas-objets-noel-jeu-adulte-2026",
-        "view-from-bridge-lamama-foyer-loi-passerelle-2026"
+        "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
+        "conversation-astor-canape-couple-lumiere-separation-2026",
+        "noga-erez-call-mommy-visage-cadre-texte-2026"
       ],
-      "verified_at": "2026-12-12T19:33:28.715Z",
-      "render_run": 49016745518,
-      "artifact_id": 16634674129
+      "verified_at": "2026-12-13T08:35:09.542Z",
+      "render_run": 49087749400,
+      "artifact_id": 16665485182
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -22005,7 +22293,7 @@
       "historical_priority": "2026-12-10-12h",
       "note": "Six fiches nouvelles réelles, preuve exacte corrigée et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des six captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Quatre créneaux du 12 achevés, seize projets uniques, retards conservés. Anciens rattrapages séparés; prochaine veille à 6 h le 13."
     },
-    "last_editorial_update_at": "2026-12-12T19:36:04.440Z"
+    "last_editorial_update_at": "2026-12-13T08:37:07.368Z"
   },
   "next_wave_preparation_history": [
     {
