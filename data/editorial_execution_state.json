@@ -3838,6 +3838,46 @@
             "text": "Tous les signes de l’intimité peuvent être réunis sans que l’autre devienne un interlocuteur."
           }
         ]
+      },
+      {
+        "id": "2026-12-13-16h",
+        "slot": "2026-12-13-16h",
+        "status": "public_verified",
+        "projects": [
+          "warpaint-disco-very-archives-regard-public-2026",
+          "christmas-carol-pac-nyc-croix-portes-public-2026",
+          "badmixy-waiting-for-ailes-distinction-uniforme-2026"
+        ],
+        "count": 3,
+        "publication_commit": "81f9995a7dab1783130a8ad99201b98f56594f4d",
+        "trigger": "scheduled_editorial_same_due_slot",
+        "feed_count": 321,
+        "verified_at": "2026-12-13T15:15:39.565Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49126434800",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49126435689",
+        "artifact_id": 16681042807,
+        "artifact_sha256": "ee5743053451ec2a802cbfe0625a59b43710d11b05a829640f65b1e6917bf88c",
+        "proof_head": "81f9995a7dab1783130a8ad99201b98f56594f4d",
+        "proof_base": "a441f25f5795ec182a8661d89e15a9a1a45043dd",
+        "verified_new_projects": [
+          "warpaint-disco-very-archives-regard-public-2026",
+          "christmas-carol-pac-nyc-croix-portes-public-2026",
+          "badmixy-waiting-for-ailes-distinction-uniforme-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "warpaint-disco-very-archives-regard-public-2026",
+            "text": "l'identité du groupe se construit aussi dans la manière dont il a été regardé"
+          },
+          {
+            "project_id": "christmas-carol-pac-nyc-croix-portes-public-2026",
+            "text": "le lieu se complète dans notre regard, à partir de ce que les acteurs en font"
+          },
+          {
+            "project_id": "badmixy-waiting-for-ailes-distinction-uniforme-2026",
+            "text": "le costume rend visible l'écart entre se sentir unique et partager les mêmes signes d'affection"
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -21677,139 +21717,331 @@
         "historical_priority": "2026-12-10-12h",
         "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement anticipé de cette alerte à 12 h 25 conservé; validation finale à partir de 12 h 30. Retard du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à 16 h."
       }
+    },
+    "2026-12-13-16h": {
+      "id": "2026-12-13-16h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-13T15:16:42.871Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-13T15:03:33.953Z",
+        "slot_paris": "2026-12-13 16:00 Europe/Paris",
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-13T15:14:18.928Z",
+        "note": "Déclenchement à 16 h 03 Paris : même créneau de 16 h, aucune attribution aux anciens rattrapages."
+      },
+      "collection": {
+        "wave_id": "local-20261213T150419Z",
+        "coverage_checked_at": "2026-12-13T15:04:19.883534+00:00",
+        "inspection_updated_at": "2026-12-13T15:04:35.925559+00:00",
+        "brief_prepared_at": "2026-12-13T15:04:45.060576+00:00",
+        "rss_collected_at": "2026-12-13T15:04:45.180998+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "image_candidates": 103,
+        "brief_unapproved": 35,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "077306f65db7698785332070ac3cd160b5322b07",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Rapports de 11 h 01/02 UTC périmés et aucun collecteur actif au contrôle préalable des dix dernières exécutions. Repli public local établi des deux groupes, sans extraction de secret ni nouvelle tentative du dispatch indisponible : 162/182 ouvertures mécaniques, 6833 liens, shortlist 160/3000, 155/160 inspections, 103 images candidates non validées automatiquement. 35 titres du brief et 48 titres RSS lus; pas 182 lectures éditoriales intégrales prétendues."
+      },
+      "publication": {
+        "id": "2026-12-13-16h",
+        "slot": "2026-12-13-16h",
+        "status": "public_verified",
+        "projects": [
+          "warpaint-disco-very-archives-regard-public-2026",
+          "christmas-carol-pac-nyc-croix-portes-public-2026",
+          "badmixy-waiting-for-ailes-distinction-uniforme-2026"
+        ],
+        "count": 3,
+        "publication_commit": "81f9995a7dab1783130a8ad99201b98f56594f4d",
+        "trigger": "scheduled_editorial_same_due_slot",
+        "feed_count": 321,
+        "verified_at": "2026-12-13T15:15:39.565Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49126434800",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49126435689",
+        "artifact_id": 16681042807,
+        "artifact_sha256": "ee5743053451ec2a802cbfe0625a59b43710d11b05a829640f65b1e6917bf88c",
+        "proof_head": "81f9995a7dab1783130a8ad99201b98f56594f4d",
+        "proof_base": "a441f25f5795ec182a8661d89e15a9a1a45043dd",
+        "verified_new_projects": [
+          "warpaint-disco-very-archives-regard-public-2026",
+          "christmas-carol-pac-nyc-croix-portes-public-2026",
+          "badmixy-waiting-for-ailes-distinction-uniforme-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "warpaint-disco-very-archives-regard-public-2026",
+            "text": "l'identité du groupe se construit aussi dans la manière dont il a été regardé"
+          },
+          {
+            "project_id": "christmas-carol-pac-nyc-croix-portes-public-2026",
+            "text": "le lieu se complète dans notre regard, à partir de ce que les acteurs en font"
+          },
+          {
+            "project_id": "badmixy-waiting-for-ailes-distinction-uniforme-2026",
+            "text": "le costume rend visible l'écart entre se sentir unique et partager les mêmes signes d'affection"
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-13T15:15:38.993Z",
+        "selection": "Trois projets C/S/C : nouveau montage officiel d’archives des fans de Warpaint, nouveaux extraits de la reprise PAC NYC avec Andy Karl, vrai nouveau MV BADMIXY du 11. Dates réelles des concerts 2022 et de la reprise du 3 distinctes de la sortie des films du 11; ni ancien concert présenté comme récent ni simple répertoire recyclé. Intérêt DA fondé sur évolution des points de vue, seuils/objets en scène entourée et changement de valeur d’un costume partagé.",
+        "visuals": "Warpaint : seize planches L3 de 2 s toutes vues et quatre couvertures. PAC NYC : quatre planches horizontales et quatre verticales de 1 s toutes vues, quatre couvertures horizontales. BADMIXY : seize planches L3 de 2 s toutes vues et quatre couvertures. Trois hqdefault authentiques retenues : silhouettes roses de scène, rencontre autour du meuble/lanterne, étreinte et visage habillé avec ailes. Pas couverture dénudée, pas image générée de substitution. Planches d’images, pas écoute ni spectacle/film vus en continu prétendus.",
+        "theory": "AGENTS, barème et BASE_ANALYSE_DA relus. Auslander/Block pour les regards médiatisés de Warpaint; Howard/Barnwell/Affron/Palmer pour la croix, le public, la porte et l’attention; Landis/Street/Block pour la distribution du motif des ailes chez BADMIXY. Synthèses/extraits déjà établis, pas nouvelles lectures intégrales des ouvrages du Drive.",
+        "other_candidates": [
+          {
+            "project": "Lola Young — Live at London Palladium",
+            "url": "https://www.youtube.com/watch?v=JbcWaGPxS8k",
+            "status": "old_film_recent_album_not_new_da_revelation",
+            "evidence": "FEMMUSIC du 11 entier lu; primaire officiel ouvert et date 28 novembre à 17:00:08 UTC, 3705 s. 42 planches de 10 s téléchargées NON examinées. Crédits de réalisation/lumière relevés dans début de description, pas film de décembre prétendu."
+          },
+          {
+            "project": "Lauren Rismiller — Damn Blue",
+            "url": "https://www.youtube.com/watch?v=9PkhI06Puv8",
+            "status": "audio_only_not_verified_new_visual_project",
+            "evidence": "Article FEMMUSIC du 11 entier lu; primaire Topic du 10 à 10:04:11 UTC, 229 s, auto-generated audio. Treize planches téléchargées NON vues. Aucune analyse visuelle ni nouveauté DA fabriquée."
+          },
+          {
+            "project": "Heilung — Sagas",
+            "url": "https://www.youtube.com/watch?v=KdjtDBgG1M8",
+            "status": "album_stream_not_new_show",
+            "evidence": "Article FEMMUSIC : outil web Internal Error; lecture HTTP 200 locale mais corps non extrait, donc texte entier NON lu. Primaire officiel Season of Mist du 10 à 15:00:08 UTC, 2441 s, Official Album Stream. 28 planches téléchargées NON vues. Second identifiant 7emeW_28Nag non ouvert, pas nouvelle performance démontrée."
+          },
+          {
+            "project": "American Blonde — Santa Got Stranded Down in Alabama",
+            "url": "https://www.youtube.com/watch?v=xSdCKqkTCPQ",
+            "status": "fresh_animation_not_selected_after_visual_reading",
+            "evidence": "Communiqué The Movie Boards du 13 et primaire officiel du 11 à 03:00:32 UTC, 176 s; crédits Nathan Marken, Zach Sumney, Alexander Milford indiqués dans le texte. Dix planches de 2 s téléchargées, 0–6 réellement vues, 7–9 NON vues. Santa en panne, groupe secours, concert de bar et billard : pas angle jugé assez enrichissant depuis les sept planches; ne pas augmenter la note pour le quota."
+          },
+          {
+            "project": "Beauty and the Beast — Darlington",
+            "url": "https://darlingtonhippodrome.co.uk/whats-on/beauty-and-the-beast/",
+            "status": "new_run_not_production_visuals_verified",
+            "evidence": "Page web officielle lue, ouverture 11 décembre. Terminal reçoit HTTP 403 : aucun contournement. Trailer officiel XZF_6zTUY-0 ouvert, publié 15 octobre, 48 s; six planches téléchargées NON vues et galerie 13 images NON examinée. Une date d’ouverture seule ne suffit pas."
+          },
+          {
+            "project": "Aladdin — Halifax",
+            "url": "https://www.imaginetheatre.co.uk/pantomimes/2026-aladdin-halifax",
+            "status": "listing_only_no_visual_analysis",
+            "evidence": "Page producteur ouverte et texte de présentation lu, 11 décembre–3 janvier. Affiche repérée mais non examinée; pas visite de production ou score depuis l’annonce."
+          },
+          {
+            "project": "SAIGON — St Ann’s Warehouse",
+            "url": "https://www.broadwayworld.com/article/Review-Roundup-SAIGON-Opens-at-St-Anns-Warehouse-20261211",
+            "status": "older_run_roundup_no_visual_revelation_verified",
+            "evidence": "Texte de la revue de presse du 11 lu : dates 3–20 décembre. Photos non vues, aucun nouvel apport de fabrication établi. Pas fiche depuis la seule date du roundup."
+          },
+          {
+            "project": "OH MARY Londres / Markus Krunegård",
+            "status": "already_published",
+            "evidence": "Identités trouvées dans le registre entier : oh-mary-krakowski-crinoline-cadre-officiel-2026 et markus-krunegard-tilulilu-echelle-trucage-visible-2026. Aucune republication sous nouvelle URL."
+          },
+          {
+            "project": "BNYX & Jack Harlow — Motion",
+            "url": "https://www.youtube.com/watch?v=GO0SjUbOtd0",
+            "status": "fresh_film_visuals_not_yet_reviewed",
+            "evidence": "StupidDope ouvert et passages sur le film lus, pas article entier; primaire officiel du 11 à 05:00:33 UTC, 127 s. Description et crédits Alex Edep, mixed media/VHS lus; huit planches téléchargées NON vues. Ne pas conclure de DA depuis texte seul."
+          },
+          {
+            "project": "DK — 채로",
+            "status": "full_mv_not_found",
+            "evidence": "Recherche actualisée : single du 13 confirmé via Melon, liens retrouvés de teasers uniquement; ni vrai MV complet ni images examinées. Pas substitution du teaser."
+          },
+          {
+            "project": "Donna Lewis / KeepVibesNear / Harkels",
+            "status": "prior_handoff_limits_preserved",
+            "evidence": "Limites du registre de midi relues : Donna Lewis nouveau film mais angle de scène conventionnel; KeepVibesNear film du 12 novembre; Harkels date et visuel de spectacle non vérifiés. Pas nouvelles images ou lectures prétendues à ce passage."
+          }
+        ],
+        "access_limits": [
+          {
+            "url": "https://pacnyc.org/whats-on/a-christmas-carol-2026/",
+            "http_status": 403,
+            "action": "Arrêt sur cette page, pas contournement. Chaîne vidéo officielle et source BroadwayWorld indépendantes ouvertes."
+          },
+          {
+            "url": "https://darlingtonhippodrome.co.uk/whats-on/beauty-and-the-beast/",
+            "http_status": 403,
+            "action": "Arrêt de la tentative terminal, pas autre endpoint ni modification de navigateur pour contourner. Recherche sur d’autres projets."
+          }
+        ],
+        "historical_recovery_limit": "9 midi, 10 midi et 10 à 16 h restent séparés et incomplets; Qujila déjà publiée le 10 à 20 h, HIMEHINA publiée le 13 midi. Aucun report de ces identités dans de nouveaux créneaux. Refus Vimeo antérieur Perevez respecté, pas nouvelle lecture visuelle.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=1WYCZAnc7SY",
+            "status": "opened",
+            "checked_at": "2026-12-13T15:15:38.993Z",
+            "locator": "Film officiel complet publié le 11 décembre à 14:59:13 UTC, 276 s; description intégrale : archives des fans, montage Chae Meier et jennylee. Seize planches L3 de 2 s toutes examinées, sans prétendre une écoute ni un visionnage continu."
+          },
+          {
+            "url": "https://femmusic.com/2026/12/11/warpaint-artifact/",
+            "status": "opened",
+            "checked_at": "2026-12-13T15:15:38.993Z",
+            "locator": "Article du 11 décembre lu intégralement : nouveau montage officiel de films et photos envoyés par les fans; album ARTIFACT constitué de concerts de 2022–2024. L'enregistrement de Disco//very vient de Bruxelles en 2022, pas d'un concert de décembre 2026."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/1WYCZAnc7SY/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T15:15:38.993Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=PBfgYE7kqXo",
+            "status": "opened",
+            "checked_at": "2026-12-13T15:15:38.993Z",
+            "locator": "PAC NYC, Scenes from A CHRISTMAS CAROL 2026, 30 s, publié le 11 décembre à 22:33:46 UTC. Description officielle intégrale et quatre planches L3 de 1 s toutes examinées; second montage vertical 8v8TF4sVxMs également ouvert et quatre planches vues, pas seconde production."
+          },
+          {
+            "url": "https://www.broadwayworld.com/article/Video-Watch-Andy-Karl-In-A-CHRISTMAS-CAROL-At-PAC-NYC-20261212",
+            "status": "opened",
+            "checked_at": "2026-12-13T15:15:38.993Z",
+            "locator": "Article du 12 décembre lu intégralement : deux nouveaux extraits de la reprise 2026 à PAC NYC, Andy Karl, mise en scène Matthew Warchus, codirection Thomas Caruso, décor et costumes Rob Howell, lumière Hugh Vanstone. Préviews le 20 novembre, ouverture le 3 décembre, fin le 3 janvier 2027 : ne pas confondre avec la sortie du film le 11."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/PBfgYE7kqXo/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T15:15:38.993Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=8v8TF4sVxMs",
+            "locator": "Second extrait officiel vertical du 11 à 22:22:50 UTC, 30 s, quatre planches vues; mêmes scènes, pas preuve de spectacle continu.",
+            "status": "opened",
+            "checked_at": "2026-12-13T15:15:38.993Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=EIuWl0M-s3I",
+            "status": "opened",
+            "checked_at": "2026-12-13T15:15:38.993Z",
+            "locator": "BADMIXY, Waiting For (Official MV), 278 s, publié le 11 décembre à 11:00:07 UTC. Description sans texte, seize planches L3 de 2 s toutes vues, générique repéré mais pas attribution nominative depuis un crédit illisible; pas écoute ou visionnage continu prétendus."
+          },
+          {
+            "url": "https://freenbeckymedia.com/news/becky-armstrong-appears-in-badmixys-waiting-for-music-video/",
+            "status": "opened",
+            "checked_at": "2026-12-13T15:15:38.993Z",
+            "locator": "Article du 12 décembre lu intégralement : MV du 11, chanson issue de I AM BAD de décembre 2025, Becky Armstrong actrice invitée. Le média traduit un commentaire de BADMIXY reliant couronnes et ailes au sentiment d'être spéciale; commentaire primaire non relu directement, attribution de seconde main explicitée et pas citation reproduite."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/EIuWl0M-s3I/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T15:15:38.993Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-13-16h",
+        "first_step": "completed",
+        "completed_at": "2026-12-13T15:15:39.565Z"
+      },
+      "notes": "Trois nouvelles fiches C/S/C, scores 17/17/18, contrôlées dans l’artefact exact du commit 81f9995. Pages et Chromium réussis, ZIP et digest GitHub identiques, verification.json lu directement dans ZIP, trois identités exactes, trois JSON publics égaux au commit. Trois captures de cartes/décryptages et capture du flux réellement examinées. Aucune nouvelle notification du seuil ancien, rattrapages historiques séparés.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 49126434800,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "81f9995a7dab1783130a8ad99201b98f56594f4d"
+        },
+        "chromium": {
+          "run_id": 49126435689,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "81f9995a7dab1783130a8ad99201b98f56594f4d"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-13T15:16:42.871Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49126435689,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "warpaint-disco-very-archives-regard-public-2026",
+          "christmas-carol-pac-nyc-croix-portes-public-2026",
+          "badmixy-waiting-for-ailes-distinction-uniforme-2026"
+        ],
+        "result": "Warpaint : deux silhouettes et plateau rose chargés; PAC NYC : rencontre autour du meuble et de la lanterne lisible, visages non coupés; BADMIXY : étreinte et visage avec ailes chargés et habillés. Trois décryptages ouverts et surlignages présents, intérêt DA exact relevé par Chromium. Définition modeste des vignettes officielles acceptée. Bandeau fixe recouvrant une bande des captures longues consigné; aucune garantie de capture sans recouvrement.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-13-16h",
-    "checked_at": "2026-12-13T11:12:16.858Z",
-    "status": "noon_verified_remaining_research_carried_forward",
+    "slot": "2026-12-13-20h",
+    "previous_slot": "2026-12-13-16h",
+    "checked_at": "2026-12-13T15:17:27.022Z",
+    "status": "16h_verified_new_research_required",
     "candidate_handoff": [
       {
-        "project": "Bandit Lites Partners with Nesta Garrick and RAS Visuals for Victoria Monét’s ‘Frequency of Love’ Tour",
-        "url": "https://plsn.com/featured/bandit-lites-partners-with-nesta-garrick-and-ras-visuals-for-victoria-monets-frequency-of-love-tour/",
-        "source_published_at": "2026-12-11T13:46:34+00:00",
-        "status": "published_public_verified",
-        "images_not_reviewed": false,
-        "videos": [],
-        "pending": "Publié et vérifié dans la vague de 20 h, ne pas republier. Date réelle de la production conservée dans son analyse.",
-        "previous_pending": "Dossier de conception du 11 entièrement lu : Nesta Garrick/RAS Visuals et TANCK, références télévision 1960–1970, coordination lumière/vidéo. Ne pas confondre tournée et clip No Love Like Yours déjà publié. Photographies et séquences encore à voir; source primaire et révélation nouvelle à recouper.",
-        "checked_at": "2026-12-12T19:36:04.440Z",
-        "published_slot": "2026-12-12-20h",
-        "project_id": "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
-        "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
-        "verified_at": "2026-12-12T19:33:28.715Z"
+        "project": "BNYX & Jack Harlow — Motion",
+        "url": "https://www.youtube.com/watch?v=GO0SjUbOtd0",
+        "status": "fresh_film_visuals_not_reviewed",
+        "pending": "Primaire du 11 à 05:00:33 UTC, 127 s. Huit planches de 2 s téléchargées NON examinées; description/crédits Alex Edep, mixed media et VHS lus. Article StupidDope ouvert et passages film lus, pas texte entier. Examiner plusieurs plans, trouver un vrai mécanisme et couverture sobre avant tout score."
       },
       {
-        "project": "Photos: First Look at Joshua Henry & Julia Harriman in THE CONVERSATION",
-        "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Joshua-Henry-Julia-Harriman-in-THE-CONVERSATION-20261211",
-        "source_published_at": "2026-12-11T20:41:06+00:00",
-        "status": "published_public_verified",
-        "images_not_reviewed": false,
-        "videos": [],
-        "pending": "Publié et vérifié le 13 à 6 h; sept photos effectivement vues sur dix-huit, ne pas republier.",
-        "previous_pending": "Nouvelle galerie du 11 entièrement lue, 18 photos Matthew Murphy identifiées sans examen visuel; musical au Astor Place avec Joshua Henry/Julia Harriman, Kenny Leon, ouverture le 8. Vérifier primaire et deux situations de DA.",
-        "checked_at": "2026-12-12T19:36:04.440Z",
-        "published_slot": "2026-12-13-06h",
-        "project_id": "conversation-astor-canape-couple-lumiere-separation-2026",
-        "publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
-        "verified_at": "2026-12-13T08:35:09.542Z"
+        "project": "American Blonde — Santa Got Stranded Down in Alabama",
+        "url": "https://www.youtube.com/watch?v=xSdCKqkTCPQ",
+        "status": "fresh_visual_project_editorial_veto_current_angle",
+        "pending": "Dix planches téléchargées, 0–6 réellement vues, 7–9 NON vues. Santa en panne, groupe secours, concert de bar et billard : angle encore trop illustratif pour nos secteurs prioritaires. Ne pas publier seulement pour le quota."
       },
       {
-        "project": "Alex Wroten 'Up On The Housetop' by Alex Wroten",
-        "url": "https://www.promonews.tv/videos/2026/12/10/alex-wroten-housetop-alex-wroten/97237",
-        "source_published_at": "2026-12-10T12:41:47+00:00",
-        "status": "outside_fresh_window_no_new_substantive_revelation",
-        "images_not_reviewed": true,
-        "videos": [
-          "q3mAKE88kgM"
-        ],
-        "pending": "Date primaire du film : 27 novembre, article court du 10 ne prouve pas une nouvelle révélation DA. Quinze planches téléchargées non vues. Réserve pédagogique éventuelle, pas nouvelle sortie du 13.",
-        "previous_pending": "Article du 10 entier lu : Alex Wroten, promo de Noël/B-movie et masques de bébés, crédits acteur et montage Sander Roth. Vidéo/date/photogrammes et couverture encore à vérifier, pas de score depuis le seul texte.",
-        "checked_at": "2026-12-12T19:36:04.440Z"
-      },
-      {
-        "project": "Photos: Carla Gugino, Sam Rockwell and More in A VIEW FROM THE BRIDGE",
-        "url": "https://www.broadwayworld.com/article/Photos-Carla-Gugino-Sam-Rockwell-and-More-in-A-VIEW-FROM-THE-BRIDGE-20261211",
-        "source_published_at": "2026-12-11T19:08:31+00:00",
-        "status": "published_public_verified",
-        "images_not_reviewed": false,
-        "videos": [],
-        "pending": "Publié et vérifié dans la vague de 20 h, ne pas republier. Date réelle de la production conservée dans son analyse.",
-        "previous_pending": "Galerie du 11 entière lue, photographie Emilio Madrid. Mise Neil Pepe, décor Scott Pask, costume Sarah Laux, lumière John Torres. Déjà en représentation, première officielle seulement le 13; ne pas prétendre avoir vu une première future. Images non examinées, dispositif à observer.",
-        "checked_at": "2026-12-12T19:36:04.440Z",
-        "published_slot": "2026-12-12-20h",
-        "project_id": "view-from-bridge-lamama-foyer-loi-passerelle-2026",
-        "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
-        "verified_at": "2026-12-12T19:33:28.715Z"
-      },
-      {
-        "project": "Photos: First Look at Grace McLean in PENELOPE at Classic Stage Company",
-        "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Grace-McLean-in-PENELOPE-at-Classic-Stage-Company-20261211",
-        "source_published_at": "2026-12-11T17:43:35+00:00",
-        "status": "published_public_verified",
-        "images_not_reviewed": false,
-        "videos": [],
-        "pending": "Publié et vérifié dans la vague de 20 h, ne pas republier. Date réelle de la production conservée dans son analyse.",
-        "previous_pending": "Galerie du 11 entière lue : préviews 10, ouverture 11, Grace McLean et cinq musiciens en chœur grec, décor You-Shin Chen, costume Paloma Young, lumière Thom Weaver, photos Marc J. Franklin. Aucune photographie réellement vue, primaire et deux états du dispositif à contrôler.",
-        "checked_at": "2026-12-12T19:36:04.440Z",
-        "published_slot": "2026-12-12-20h",
-        "project_id": "penelope-csc-etoffe-rivage-confession-2026",
-        "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
-        "verified_at": "2026-12-12T19:33:28.715Z"
-      },
-      {
-        "project": "Photos: Talia Suskauer, A.J. Shively and More in MARY POPPINS at The Music Hall",
-        "url": "https://www.broadwayworld.com/article/Photos-Talia-Suskauer-AJ-Shively-and-More-in-MARY-POPPINS-at-The-Music-Hall-20261211",
-        "source_published_at": "2026-12-11T16:22:18+00:00",
-        "status": "published_public_verified",
-        "images_not_reviewed": false,
-        "videos": [],
-        "pending": "Publié et vérifié à midi après huit photos réellement vues et primaire Ogunquit retrouvé. Angle maison en coupe et distribution des regards; ne pas republier cette production.",
-        "previous_pending": "Galerie du 11 entière lue : production Ogunquit/The Music Hall avec Talia Suskauer/A.J. Shively et photos Gary Ng. Distincte de Paper Mill déjà publié : ne pas éliminer en doublon sur le seul titre. Images non examinées et apport visuel récent à établir.",
-        "checked_at": "2026-12-12T19:36:04.440Z",
-        "published_slot": "2026-12-13-12h",
-        "project_id": "mary-poppins-ogunquit-maison-coupe-regards-2026",
-        "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
-        "verified_at": "2026-12-13T11:10:08.546Z"
-      }
-    ],
-    "secondary_handoff": [
-      {
-        "project": "HIMEHINA — VAMPY",
-        "url": "https://www.youtube.com/@HimeHina/videos",
-        "status": "published_in_later_slot",
-        "pending": "Retrouver un véritable film complet et en vérifier date et images; lien de teaser ambigu, ne pas réutiliser comme preuve du film.",
-        "published_slot": "2026-12-13-12h",
-        "project_id": "himehina-vampy-gothique-plateau-danse-2026",
-        "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
-        "verified_at": "2026-12-13T11:10:08.546Z",
-        "resolution": "Vrai MV ZwAqe89fhiE du 12 enfin trouvé et treize planches examinées, publié au créneau du 13 midi. Les anciens liens de teaser/émission restent distincts et les anciens créneaux ne sont pas soldés par cette publication."
+        "project": "DK — 채로",
+        "url": "https://www.youtube.com/watch?v=oOXl4XFB_Nk",
+        "status": "teaser_only_full_mv_not_verified",
+        "pending": "Single du 13 confirmé via Melon; ce lien est un teaser du 7, pas un nouveau film. Chercher vrai MV complet sans rebaptiser le teaser."
       },
       {
         "project": "Harkels Puppetry — Eyre Square",
         "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
-        "status": "article_read_visuals_and_performance_date_unverified",
-        "pending": "Article entier lu, mais aucune captation ni photographie vue et date non établie. Réserve pédagogique; établir des preuves distinctes avant toute sélection."
+        "status": "date_and_visual_unverified",
+        "pending": "Article entier lu lors de la veille précédente; pas de photo/captation authentique de la performance ni date réelle vérifiée. Aucune nouvelle lecture visuelle à 16 h."
       }
     ],
-    "notes": "Midi : HIMEHINA, Mary Poppins Ogunquit et Bess Atwell publiés et vérifiés; leurs identités ne seront pas réutilisées. HIMEHINA vrai MV du 12 distinct du teaser et de l’émission; Mary primaire retrouvé et huit photos vues. Reste Harkels sans preuve visuelle de performance. Donna Lewis : nouveau film live et sept planches vues, angle DA trop conventionnel. KeepVibesNear : film du 12 novembre, pas actualité réinitialisée par article du 11. Ross/Healey : conflit date affichée/JSON-LD à résoudre pour le fonds pédagogique, pas nouvelle sortie prouvée. Rechercher une nouvelle matière à 16 h et rafraîchir les rapports. Rattrapages historiques séparés.",
-    "previous_slot": "2026-12-13-12h",
-    "additional_handoff": [
-      {
-        "project": "Donna Lewis — Nothing Ever Changes",
-        "url": "https://www.youtube.com/watch?v=BaVYrAMpcqI",
-        "status": "seven_sheets_seen_da_angle_insufficient",
-        "pending": "Nouveau film du 11 à 04:59:53 UTC, sept planches de 5 s toutes vues, captation Dan Martland et lumière Ben Rollins. Plateau violet et superpositions de plans; pas mécanisme assez spécifique retenu. Ne pas publier seulement pour compléter un quota."
-      },
-      {
-        "project": "KeepVibesNear — Through 2 Me",
-        "url": "https://www.youtube.com/watch?v=lX25OZctLqc",
-        "status": "older_release_not_new_daily_news",
-        "pending": "Date du film 12 novembre, article du 11 décembre court et sans révélation substantielle; douze planches téléchargées NON vues."
-      }
-    ]
+    "published_do_not_repeat": [
+      "warpaint-disco-very-archives-regard-public-2026",
+      "christmas-carol-pac-nyc-croix-portes-public-2026",
+      "badmixy-waiting-for-ailes-distinction-uniforme-2026"
+    ],
+    "notes": "Warpaint, PAC NYC et BADMIXY désormais publiés et vérifiés. Pour 20 h, refaire contrôle de fraîcheur et ouvrir de nouvelles pistes; pas remplissage avec sessions conventionnelles ou anciens films. Lola Young film du 28 novembre, Heilung album stream et Lauren Rismiller audio restent hors nouvelle analyse visuelle. Darlington/pacnyc.org HTTP 403 respectés. Archives pédagogiques 2024–2026 et classiques restent distinctes du flux récent. Rattrapages historiques séparés."
   },
-  "updated_at": "2026-12-13T11:30:20.370Z",
+  "updated_at": "2026-12-13T15:17:27.022Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -22319,22 +22551,22 @@
       "last_followup_checked_at": "2026-12-12T19:39:14.568Z"
     },
     "2026-12-13": {
-      "checked_at": "2026-12-13T11:12:15.994Z",
+      "checked_at": "2026-12-13T15:16:42.871Z",
       "verified_slots": [
         "2026-12-13-06h",
-        "2026-12-13-12h"
+        "2026-12-13-12h",
+        "2026-12-13-16h"
       ],
-      "verified_new_projects": 6,
+      "verified_new_projects": 9,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-13-16h",
         "2026-12-13-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-10-12h",
-      "notes": "Deux créneaux du 13 décembre vérifiés : 3 à 6 h après déclenchement tardif de 9 h 27, puis 3 à midi après déclenchement de 12 h 01 et preuve publique à 12 h 10. Six identités uniques. 16 h et 20 h restent à venir; journée complète et ponctualité parfaite non déclarées. Rattrapages historiques distincts, essais antérieurs inchangés, pas nouvelle annonce de seuil.",
+      "notes": "Trois créneaux du 13 décembre vérifiés, neuf nouvelles identités uniques : 3 à 6 h après déclenchement tardif de 9 h 27, 3 à midi après 12 h 01, 3 à 16 h après 16 h 03 et preuve à 16 h 15. 20 h reste à venir. Journée complète et ponctualité parfaite non déclarées. Rattrapages historiques séparés, essais antérieurs inchangés, pas nouvelle annonce de seuil.",
       "last_followup_checked_at": "2026-12-13T11:30:20.370Z",
       "last_followup_slot": "2026-12-13-12h",
       "last_followup_status": "healthy_exact_publication_verified"
@@ -22675,7 +22907,7 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "prepare_2026_12_13_16h_and_resume_historical_recovery_separately",
+    "next_action": "prepare_2026_12_13_20h_and_resume_historical_recovery_separately",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "healthy_exact_publication_verified",
@@ -22702,16 +22934,18 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-13-12h",
-      "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
+      "slot": "2026-12-13-16h",
+      "publication_commit": "81f9995a7dab1783130a8ad99201b98f56594f4d",
       "projects": [
-        "himehina-vampy-gothique-plateau-danse-2026",
-        "mary-poppins-ogunquit-maison-coupe-regards-2026",
-        "bess-atwell-mirror-mannequin-partenaire-projection-2026"
+        "warpaint-disco-very-archives-regard-public-2026",
+        "christmas-carol-pac-nyc-croix-portes-public-2026",
+        "badmixy-waiting-for-ailes-distinction-uniforme-2026"
       ],
-      "verified_at": "2026-12-13T11:10:08.546Z",
-      "render_run": 49102161194,
-      "artifact_id": 16671426733
+      "verified_at": "2026-12-13T15:15:39.565Z",
+      "render_run": 49126435689,
+      "artifact_id": 16681042807,
+      "publicly_verified_new_projects": 3,
+      "note": "Vague régulière de 16 h, aucune nouvelle exécution de l’alerte de 12 h 30 ni nouvel examen à cette heure prétendus."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -23027,6 +23261,136 @@
       "checked_at": "2026-12-12T15:12:21.653Z",
       "status": "articles_opened_visual_evidence_pending",
       "note": "Six articles effectivement lus à 16 h, progrès détaillé conservé dans le handoff suivant; 20 h a maintenant six nouvelles fiches vérifiées."
+    },
+    {
+      "slot": "2026-12-13-16h",
+      "checked_at": "2026-12-13T11:12:16.858Z",
+      "status": "noon_verified_remaining_research_carried_forward",
+      "candidate_handoff": [
+        {
+          "project": "Bandit Lites Partners with Nesta Garrick and RAS Visuals for Victoria Monét’s ‘Frequency of Love’ Tour",
+          "url": "https://plsn.com/featured/bandit-lites-partners-with-nesta-garrick-and-ras-visuals-for-victoria-monets-frequency-of-love-tour/",
+          "source_published_at": "2026-12-11T13:46:34+00:00",
+          "status": "published_public_verified",
+          "images_not_reviewed": false,
+          "videos": [],
+          "pending": "Publié et vérifié dans la vague de 20 h, ne pas republier. Date réelle de la production conservée dans son analyse.",
+          "previous_pending": "Dossier de conception du 11 entièrement lu : Nesta Garrick/RAS Visuals et TANCK, références télévision 1960–1970, coordination lumière/vidéo. Ne pas confondre tournée et clip No Love Like Yours déjà publié. Photographies et séquences encore à voir; source primaire et révélation nouvelle à recouper.",
+          "checked_at": "2026-12-12T19:36:04.440Z",
+          "published_slot": "2026-12-12-20h",
+          "project_id": "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
+          "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+          "verified_at": "2026-12-12T19:33:28.715Z"
+        },
+        {
+          "project": "Photos: First Look at Joshua Henry & Julia Harriman in THE CONVERSATION",
+          "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Joshua-Henry-Julia-Harriman-in-THE-CONVERSATION-20261211",
+          "source_published_at": "2026-12-11T20:41:06+00:00",
+          "status": "published_public_verified",
+          "images_not_reviewed": false,
+          "videos": [],
+          "pending": "Publié et vérifié le 13 à 6 h; sept photos effectivement vues sur dix-huit, ne pas republier.",
+          "previous_pending": "Nouvelle galerie du 11 entièrement lue, 18 photos Matthew Murphy identifiées sans examen visuel; musical au Astor Place avec Joshua Henry/Julia Harriman, Kenny Leon, ouverture le 8. Vérifier primaire et deux situations de DA.",
+          "checked_at": "2026-12-12T19:36:04.440Z",
+          "published_slot": "2026-12-13-06h",
+          "project_id": "conversation-astor-canape-couple-lumiere-separation-2026",
+          "publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
+          "verified_at": "2026-12-13T08:35:09.542Z"
+        },
+        {
+          "project": "Alex Wroten 'Up On The Housetop' by Alex Wroten",
+          "url": "https://www.promonews.tv/videos/2026/12/10/alex-wroten-housetop-alex-wroten/97237",
+          "source_published_at": "2026-12-10T12:41:47+00:00",
+          "status": "outside_fresh_window_no_new_substantive_revelation",
+          "images_not_reviewed": true,
+          "videos": [
+            "q3mAKE88kgM"
+          ],
+          "pending": "Date primaire du film : 27 novembre, article court du 10 ne prouve pas une nouvelle révélation DA. Quinze planches téléchargées non vues. Réserve pédagogique éventuelle, pas nouvelle sortie du 13.",
+          "previous_pending": "Article du 10 entier lu : Alex Wroten, promo de Noël/B-movie et masques de bébés, crédits acteur et montage Sander Roth. Vidéo/date/photogrammes et couverture encore à vérifier, pas de score depuis le seul texte.",
+          "checked_at": "2026-12-12T19:36:04.440Z"
+        },
+        {
+          "project": "Photos: Carla Gugino, Sam Rockwell and More in A VIEW FROM THE BRIDGE",
+          "url": "https://www.broadwayworld.com/article/Photos-Carla-Gugino-Sam-Rockwell-and-More-in-A-VIEW-FROM-THE-BRIDGE-20261211",
+          "source_published_at": "2026-12-11T19:08:31+00:00",
+          "status": "published_public_verified",
+          "images_not_reviewed": false,
+          "videos": [],
+          "pending": "Publié et vérifié dans la vague de 20 h, ne pas republier. Date réelle de la production conservée dans son analyse.",
+          "previous_pending": "Galerie du 11 entière lue, photographie Emilio Madrid. Mise Neil Pepe, décor Scott Pask, costume Sarah Laux, lumière John Torres. Déjà en représentation, première officielle seulement le 13; ne pas prétendre avoir vu une première future. Images non examinées, dispositif à observer.",
+          "checked_at": "2026-12-12T19:36:04.440Z",
+          "published_slot": "2026-12-12-20h",
+          "project_id": "view-from-bridge-lamama-foyer-loi-passerelle-2026",
+          "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+          "verified_at": "2026-12-12T19:33:28.715Z"
+        },
+        {
+          "project": "Photos: First Look at Grace McLean in PENELOPE at Classic Stage Company",
+          "url": "https://www.broadwayworld.com/article/Photos-First-Look-at-Grace-McLean-in-PENELOPE-at-Classic-Stage-Company-20261211",
+          "source_published_at": "2026-12-11T17:43:35+00:00",
+          "status": "published_public_verified",
+          "images_not_reviewed": false,
+          "videos": [],
+          "pending": "Publié et vérifié dans la vague de 20 h, ne pas republier. Date réelle de la production conservée dans son analyse.",
+          "previous_pending": "Galerie du 11 entière lue : préviews 10, ouverture 11, Grace McLean et cinq musiciens en chœur grec, décor You-Shin Chen, costume Paloma Young, lumière Thom Weaver, photos Marc J. Franklin. Aucune photographie réellement vue, primaire et deux états du dispositif à contrôler.",
+          "checked_at": "2026-12-12T19:36:04.440Z",
+          "published_slot": "2026-12-12-20h",
+          "project_id": "penelope-csc-etoffe-rivage-confession-2026",
+          "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+          "verified_at": "2026-12-12T19:33:28.715Z"
+        },
+        {
+          "project": "Photos: Talia Suskauer, A.J. Shively and More in MARY POPPINS at The Music Hall",
+          "url": "https://www.broadwayworld.com/article/Photos-Talia-Suskauer-AJ-Shively-and-More-in-MARY-POPPINS-at-The-Music-Hall-20261211",
+          "source_published_at": "2026-12-11T16:22:18+00:00",
+          "status": "published_public_verified",
+          "images_not_reviewed": false,
+          "videos": [],
+          "pending": "Publié et vérifié à midi après huit photos réellement vues et primaire Ogunquit retrouvé. Angle maison en coupe et distribution des regards; ne pas republier cette production.",
+          "previous_pending": "Galerie du 11 entière lue : production Ogunquit/The Music Hall avec Talia Suskauer/A.J. Shively et photos Gary Ng. Distincte de Paper Mill déjà publié : ne pas éliminer en doublon sur le seul titre. Images non examinées et apport visuel récent à établir.",
+          "checked_at": "2026-12-12T19:36:04.440Z",
+          "published_slot": "2026-12-13-12h",
+          "project_id": "mary-poppins-ogunquit-maison-coupe-regards-2026",
+          "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
+          "verified_at": "2026-12-13T11:10:08.546Z"
+        }
+      ],
+      "secondary_handoff": [
+        {
+          "project": "HIMEHINA — VAMPY",
+          "url": "https://www.youtube.com/@HimeHina/videos",
+          "status": "published_in_later_slot",
+          "pending": "Retrouver un véritable film complet et en vérifier date et images; lien de teaser ambigu, ne pas réutiliser comme preuve du film.",
+          "published_slot": "2026-12-13-12h",
+          "project_id": "himehina-vampy-gothique-plateau-danse-2026",
+          "publication_commit": "c8e2ba1e81cb3aba9dd98ce1d122421006f0c4df",
+          "verified_at": "2026-12-13T11:10:08.546Z",
+          "resolution": "Vrai MV ZwAqe89fhiE du 12 enfin trouvé et treize planches examinées, publié au créneau du 13 midi. Les anciens liens de teaser/émission restent distincts et les anciens créneaux ne sont pas soldés par cette publication."
+        },
+        {
+          "project": "Harkels Puppetry — Eyre Square",
+          "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
+          "status": "article_read_visuals_and_performance_date_unverified",
+          "pending": "Article entier lu, mais aucune captation ni photographie vue et date non établie. Réserve pédagogique; établir des preuves distinctes avant toute sélection."
+        }
+      ],
+      "notes": "Midi : HIMEHINA, Mary Poppins Ogunquit et Bess Atwell publiés et vérifiés; leurs identités ne seront pas réutilisées. HIMEHINA vrai MV du 12 distinct du teaser et de l’émission; Mary primaire retrouvé et huit photos vues. Reste Harkels sans preuve visuelle de performance. Donna Lewis : nouveau film live et sept planches vues, angle DA trop conventionnel. KeepVibesNear : film du 12 novembre, pas actualité réinitialisée par article du 11. Ross/Healey : conflit date affichée/JSON-LD à résoudre pour le fonds pédagogique, pas nouvelle sortie prouvée. Rechercher une nouvelle matière à 16 h et rafraîchir les rapports. Rattrapages historiques séparés.",
+      "previous_slot": "2026-12-13-12h",
+      "additional_handoff": [
+        {
+          "project": "Donna Lewis — Nothing Ever Changes",
+          "url": "https://www.youtube.com/watch?v=BaVYrAMpcqI",
+          "status": "seven_sheets_seen_da_angle_insufficient",
+          "pending": "Nouveau film du 11 à 04:59:53 UTC, sept planches de 5 s toutes vues, captation Dan Martland et lumière Ben Rollins. Plateau violet et superpositions de plans; pas mécanisme assez spécifique retenu. Ne pas publier seulement pour compléter un quota."
+        },
+        {
+          "project": "KeepVibesNear — Through 2 Me",
+          "url": "https://www.youtube.com/watch?v=lX25OZctLqc",
+          "status": "older_release_not_new_daily_news",
+          "pending": "Date du film 12 novembre, article du 11 décembre court et sans révélation substantielle; douze planches téléchargées NON vues."
+        }
+      ]
     }
   ]
 }
