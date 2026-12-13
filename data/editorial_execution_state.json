@@ -3878,6 +3878,46 @@
             "text": "le costume rend visible l'écart entre se sentir unique et partager les mêmes signes d'affection"
           }
         ]
+      },
+      {
+        "id": "2026-12-13-20h",
+        "slot": "2026-12-13-20h",
+        "status": "public_verified",
+        "projects": [
+          "eetha-joganiya-cercle-public-scene-isolement-2026",
+          "wild-rose-nytw-club-glasgow-reve-country-2026",
+          "reble-zendo-banquet-intrusion-lumiere-2026"
+        ],
+        "count": 3,
+        "publication_commit": "657ad4bfe06a613850482e9a09faff833fdce44b",
+        "trigger": "scheduled_editorial_same_due_slot",
+        "feed_count": 324,
+        "verified_at": "2026-12-13T19:12:11.079Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49151369075",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49151370934",
+        "artifact_id": 16690839667,
+        "artifact_sha256": "afc9f9df0fb964a1cac8017320ebcbe764b8b66d8fc20bbc4abe4efb37bb7d3a",
+        "proof_head": "657ad4bfe06a613850482e9a09faff833fdce44b",
+        "proof_base": "85f476916a77cbff3f8db3e90b18cc98e0bc98be",
+        "verified_new_projects": [
+          "eetha-joganiya-cercle-public-scene-isolement-2026",
+          "wild-rose-nytw-club-glasgow-reve-country-2026",
+          "reble-zendo-banquet-intrusion-lumiere-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "eetha-joganiya-cercle-public-scene-isolement-2026",
+            "text": "être au centre de l'attention ne signifie pas être entourée de soutien"
+          },
+          {
+            "project_id": "wild-rose-nytw-club-glasgow-reve-country-2026",
+            "text": "le décor donne à son désir une adresse locale"
+          },
+          {
+            "project_id": "reble-zendo-banquet-intrusion-lumiere-2026",
+            "text": "le pouvoir tient aussi dans la manière d'occuper l'espace"
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -22137,47 +22177,312 @@
         "historical_priority": "2026-12-10-12h",
         "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement anticipé de cette alerte à 16 h 28 conservé; validation finale à partir de 16 h 30. Retard du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à 20 h."
       }
+    },
+    "2026-12-13-20h": {
+      "id": "2026-12-13-20h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-13T19:13:51.432Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-13T19:00:39.202Z",
+        "slot_paris": "2026-12-13 20:00 Europe/Paris",
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-13T19:09:10.984Z",
+        "note": "Déclenchement à 20 h 00 min 39; traitement du même créneau de 20 h, pas remplacement des rattrapages historiques."
+      },
+      "collection": {
+        "wave_id": "github-49150129341",
+        "coverage_checked_at": "2026-12-13T18:58:16.247625+00:00",
+        "inspection_updated_at": "2026-12-13T18:58:35.226196+00:00",
+        "brief_prepared_at": "2026-12-13T18:58:48.111201+00:00",
+        "rss_collected_at": "2026-12-13T19:01:47.200327+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 158,
+        "source_failures": 24,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "image_candidates": 104,
+        "brief_unapproved": 34,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "github",
+        "source_run": 49150129341,
+        "source_commit": "85f476916a77cbff3f8db3e90b18cc98e0bc98be",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py --rss",
+        "collection_commit": "209e6bcd990be7cd2089eeee403223249529d6ba",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_local_groups": [
+          "sources",
+          "rss"
+        ],
+        "actual_refresh_groups": [
+          "rss"
+        ],
+        "note": "Contrôle initial local : rapports de 15 h 04 périmés. Fetch et dix dernières exécutions : collecteur sources 49150129341 déjà terminé avec succès, pas actif et pas relancé; cinq rapports frais de 18 h 58 intégrés en avance rapide. Seul RSS encore vieux : repli public local établi --rss, sans extraction de secret ni dispatch non disponible. 158/182 ouvertures mécaniques et 24 échecs, 158/160 inspections, 104 images candidates non validées automatiquement, brief 34 titres et RSS 37 titres lus. Pas 182 lectures éditoriales intégrales prétendues."
+      },
+      "publication": {
+        "id": "2026-12-13-20h",
+        "slot": "2026-12-13-20h",
+        "status": "public_verified",
+        "projects": [
+          "eetha-joganiya-cercle-public-scene-isolement-2026",
+          "wild-rose-nytw-club-glasgow-reve-country-2026",
+          "reble-zendo-banquet-intrusion-lumiere-2026"
+        ],
+        "count": 3,
+        "publication_commit": "657ad4bfe06a613850482e9a09faff833fdce44b",
+        "trigger": "scheduled_editorial_same_due_slot",
+        "feed_count": 324,
+        "verified_at": "2026-12-13T19:12:11.079Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49151369075",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49151370934",
+        "artifact_id": 16690839667,
+        "artifact_sha256": "afc9f9df0fb964a1cac8017320ebcbe764b8b66d8fc20bbc4abe4efb37bb7d3a",
+        "proof_head": "657ad4bfe06a613850482e9a09faff833fdce44b",
+        "proof_base": "85f476916a77cbff3f8db3e90b18cc98e0bc98be",
+        "verified_new_projects": [
+          "eetha-joganiya-cercle-public-scene-isolement-2026",
+          "wild-rose-nytw-club-glasgow-reve-country-2026",
+          "reble-zendo-banquet-intrusion-lumiere-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "eetha-joganiya-cercle-public-scene-isolement-2026",
+            "text": "être au centre de l'attention ne signifie pas être entourée de soutien"
+          },
+          {
+            "project_id": "wild-rose-nytw-club-glasgow-reve-country-2026",
+            "text": "le décor donne à son désir une adresse locale"
+          },
+          {
+            "project_id": "reble-zendo-banquet-intrusion-lumiere-2026",
+            "text": "le pouvoir tient aussi dans la manière d'occuper l'espace"
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-13T19:10:38.437Z",
+        "selection": "Trois fiches C/S/C : Joganiya vrai film du 11; Wild Rose nouvelle galerie scénique du 11 distincte de l’ancien clip en club; Zendo nouvel entretien de fabrication du 11, film du 13 novembre explicitement conservé comme ancien. Pas reset de date du film de Reble : vraie révélation sur éclairage suspendu/haute vitesse et conception, recoupée aux images. Choix de géographie du public, club local contenant le rêve américain et banquet transformé par intrusion.",
+        "visuals": "Joganiya : 17 planches L3 de 2 s toutes vues et quatre couvertures comparées. Wild Rose : six photos Jenny Anderson toutes vues, photo 4 de plateau complet choisie; ancien film Country Girl, 15 planches téléchargées mais seulement 0 et 5 réellement vues. Zendo : dix planches L3 de 2 s toutes vues et quatre couvertures comparées. Pas écoute ni film/spectacle vus en continu prétendus. Joganiya portrait officiel habillé, Wild Rose scène/ensemble habillé, Reble vêtue en noir devant flammes; aucun substitut généré.",
+        "theory": "AGENTS, barème et BASE_ANALYSE_DA relus. Howard/Block/Albers/Landis pour Joganiya, Howard/Barnwell/Affron pour Wild Rose, Barnwell/Palmer/Landis pour Reble. Synthèses/extraits déjà établis, pas nouvelles lectures intégrales des ouvrages du Drive.",
+        "other_candidates": [
+          {
+            "project": "BNYX & Jack Harlow — Motion",
+            "url": "https://www.youtube.com/watch?v=GO0SjUbOtd0",
+            "status": "eight_sheets_seen_angle_not_selected",
+            "evidence": "Huit planches L3 de 2 s désormais toutes examinées : DJ booth, club, rue, gros plans, vignettes dans un cadre et variations de texture. Crédits Alex Edep, mixed media et VHS lus à 16 h. Pas mécanisme jugé assez enrichissant depuis cette lecture pour publier une fiche d’ambiance nocturne."
+          },
+          {
+            "project": "Keaton Henson — You (Version)",
+            "url": "https://www.youtube.com/watch?v=9V50ZfUpVQw",
+            "status": "new_portrait_angle_insufficient",
+            "evidence": "Primaire officiel du 11 à 09:35:05 UTC, 286 s, description complète lue : Keaton Henson/Deon van Zyl, DOP Deon van Zyl, gaffer Bo Morgan. 17 planches téléchargées, seulement 0,1,2,3,4,8,12,16 réellement vues. Portrait assis de profil noir et blanc devant rideau, variations de proximité/posture; pas nouvelle mécanique DA assez spécifique retenue. HypeMagazine et GSM web Internal Error, pas HTTP 403 affirmé."
+          },
+          {
+            "project": "Ella Red — Monochrome",
+            "url": "https://www.youtube.com/watch?v=iZFiyrLCWB0",
+            "status": "audio_only_not_new_visual_project",
+            "evidence": "FEMMUSIC du 11 entier lu; primaire Ella Red Topic ouvert du 10 à 10:00:08 UTC, 189 s, auto-generated audio, release musicale le 11. Onze planches téléchargées NON examinées, aucune analyse visuelle inventée."
+          },
+          {
+            "project": "Spring Awakening Studio Seaview",
+            "status": "older_images_future_opening_not_selected",
+            "evidence": "Recherche : galerie du 9 et teaser scénique du 27 novembre, ouverture officielle du 13 encore future à ce passage de 20 h Paris. Aucune photo vue, pas nouvelle création ou première déjà vue prétendue."
+          },
+          {
+            "project": "That Tap Dance Show",
+            "status": "older_gallery_not_new_revelation",
+            "evidence": "Résultats recoupés : galerie scénique du 9, reprise dans article du 10; article du 11 photos d’ouverture deux photos, pas nouvelle révélation DA vérifiée. Aucune image vue ni score fabriqué."
+          },
+          {
+            "project": "Reble — crédits de décoration",
+            "status": "primary_credit_preferred",
+            "evidence": "Article BMVA nomme Chaitra avec un lien @chaitraputtaswamy; description officielle donne Chaithra S. Puthraya @chaithraputhraya. Nom primaire retenu, pas identité fusionnée sans preuve. Anush/@christopherchullan correspond bien au réalisateur Anush Surya Kumar dans le primaire."
+          },
+          {
+            "project": "Wild Rose — limites de date et visuels",
+            "status": "new_gallery_distinct_from_old_club_promo",
+            "evidence": "Primaire NYTW : série 24 novembre–10 janvier, origine mondiale Édimbourg 2025; AOL/EW du 11 annonce ouverture officielle le 14, pas déjà passée. Ancien clip Country Girl du 11 novembre à 18:29:32 UTC : deux planches vues, club au rideau brillant. Les six nouvelles photos montrent un véritable dispositif scénique distinct. Ne pas attribuer une séquence de transformation depuis des photos isolées."
+          },
+          {
+            "project": "American Blonde / DK / Harkels",
+            "status": "prior_handoff_limits_preserved",
+            "evidence": "Registre de 16 h relu : American Blonde sept planches vues sur dix, angle jugé illustratif; DK seulement teaser identifié; Harkels date et photos non établies. Aucun nouveau contrôle de ces visuels prétendu à 20 h."
+          }
+        ],
+        "historical_recovery_limit": "Créneaux incomplets du 9 midi, 10 midi et 10 à 16 h retrouvés et relus : pas reprise par réattribution de Qujila déjà publiée le 10 à 20 h ou HIMEHINA publiée le 13 midi. Perevez demeure sans visuel vu et son refus Vimeo antérieur n’est pas contourné. Ces trois publications de 20 h ne ferment pas les créneaux historiques.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=DPIbVhk-z0c",
+            "status": "opened",
+            "checked_at": "2026-12-13T19:10:38.437Z",
+            "locator": "Film officiel Universal Music India, 294 s, publié le 11 décembre à 05:30:03 UTC. Présentation et crédits vidéo lus : Laxman Utekar réalisation, Tejaswi Shetty chorégraphie Joganiya, Akash Agrawal image, Subrata Chakraborty et Amit Ray décors, Sheetal Iqbal Sharma costumes. Dix-sept planches L3 de 2 s toutes vues, pas écoute ou visionnage continu prétendus."
+          },
+          {
+            "url": "https://socialtrends.app/video/DPIbVhk-z0c/eetha-joganiya-official-video-shraddha-kapoor-ajay-atul-shreya-ghoshal-ajay-g",
+            "status": "opened",
+            "checked_at": "2026-12-13T19:10:38.437Z",
+            "locator": "Page de découverte ouverte : titre, chaîne Universal Music India, date du 11 et description de l'uploader; contrôle effectué ensuite sur la vidéo originale. Ne pas reprendre les métriques fluctuantes ni une date de sortie du long métrage non vérifiée."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/DPIbVhk-z0c/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T19:10:38.437Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.nytw.org/show/wild-rose/",
+            "status": "opened",
+            "checked_at": "2026-12-13T19:10:38.437Z",
+            "locator": "Page de production NYTW ouverte : présentation, dates et crédits créatifs lus, biographies non toutes lues. John Tiffany réalisation scénique, Chloe Lamford décor, Katrina Lindsay costumes, Jessica Hung Han Yun lumière. La première mondiale est celle d'Édimbourg en 2025, cette production est américaine. Ancien film officiel Country Girl du 11 novembre ouvert et deux planches vues : présentation en club avec rideau brillant, distincte des nouveaux visuels du plateau."
+          },
+          {
+            "url": "https://www.aol.com/articles/exclusive-first-look-madeline-brewer-163000000.html",
+            "status": "opened",
+            "checked_at": "2026-12-13T19:10:38.437Z",
+            "locator": "Galerie et entretien Dalton Ross du 11 décembre à 16:30 UTC lus intégralement; six photos de production Jenny Anderson réellement vues. Nouveauté : première galerie scénique new-yorkaise, pas ouverture déjà passée. Ouverture annoncée le 14; la série a commencé le 24 novembre. Pas citations de l'entretien reproduites."
+          },
+          {
+            "url": "https://hermes.media.static.aol.com/media/2026/12/11/f373ba3c-c324-38a9-8792-c5c6ff9b4236/42090075-ecf2-40c1-811f-96b8f93fa14c.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T19:10:38.437Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=u2FrT5gO7u8",
+            "locator": "Ancien FIRST LOOK Country Girl, New York Theatre Workshop, 261 s, 11 novembre 2026 à 18:29:32 UTC. Quinze planches téléchargées, seulement 0 et 5 réellement vues. Promotion filmée en club, pas nouvelle sortie du 11 décembre.",
+            "status": "opened",
+            "checked_at": "2026-12-13T19:10:38.437Z"
+          },
+          {
+            "url": "https://www.berlinmva.com/news/reble-zendo-music-video-of-the-week/",
+            "status": "opened",
+            "checked_at": "2026-12-13T19:10:38.437Z",
+            "locator": "Entretien de fabrication Berlin Music Video Awards du 11 décembre lu intégralement : journée de 18 h, décors/costumes et intention sur l'exploitation artistique; éclairage suspendu et ambiance couvrant les directions de jeu pour les prises à haute vitesse. Date visible du 11, heure précise non établie; ancien clip du 13 novembre conservé comme tel. Dix planches L3 de 2 s toutes vues et quatre couvertures comparées."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gq1sOt6J2GI",
+            "status": "opened",
+            "checked_at": "2026-12-13T19:10:38.437Z",
+            "locator": "Film officiel Reble, 168 s, publié le 13 novembre à 12:30:10 UTC; description et crédits vidéo lus. Director & Editor Anush Surya Kumar, photographie Jay Charola, production designer Chaithra S. Puthraya; masques Anushruti Saha. Le lien du nom de la décoratrice dans le récent article diffère de la description primaire : crédit du film retenu."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/gq1sOt6J2GI/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-13T19:10:38.437Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-13-20h",
+        "first_step": "completed",
+        "completed_at": "2026-12-13T19:12:11.079Z"
+      },
+      "notes": "Trois nouvelles fiches C/S/C, scores 17/17/18, contrôlées dans l’artefact exact du commit 657ad4b. Pages et Chromium réussis, ZIP et digest GitHub identiques, verification.json lu directement dans ZIP, trois identités exactes, trois JSON publics égaux au commit. Trois captures de cartes/décryptages et capture du flux réellement examinées. Quatrième créneau du jour, douze identités; retard du matin conservé. Aucune nouvelle notification du seuil ancien, rattrapages historiques séparés.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 49151369075,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "657ad4bfe06a613850482e9a09faff833fdce44b"
+        },
+        "chromium": {
+          "run_id": 49151370934,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "657ad4bfe06a613850482e9a09faff833fdce44b"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-13T19:13:51.432Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49151370934,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "eetha-joganiya-cercle-public-scene-isolement-2026",
+          "wild-rose-nytw-club-glasgow-reve-country-2026",
+          "reble-zendo-banquet-intrusion-lumiere-2026"
+        ],
+        "result": "Joganiya : portrait officiel habillé et titre lisibles, faible définition agrandie mais aucun visage coupé aux yeux; Wild Rose : photographie du plateau et musiciens chargée, composition du club visible, haut de l’enseigne recadré par la carte; Reble : visage et silhouette noire devant flammes chargés, habillés et lisibles. Trois décryptages ouverts et surlignages présents; intérêt DA exact relevé par Chromium. Bandeau fixe recouvrant une bande des captures longues consigné; aucune garantie de capture sans recouvrement.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues. Vignettes vidéo officielles modestes agrandies pour Joganiya/Reble; Wild Rose photo plus définie avec haut de l’enseigne recadré par object-fit. Pas de garantie de capture sans recouvrement ni changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-13-20h",
-    "previous_slot": "2026-12-13-16h",
-    "checked_at": "2026-12-13T15:17:27.022Z",
-    "status": "16h_verified_new_research_required",
+    "slot": "2026-12-14-06h",
+    "previous_slot": "2026-12-13-20h",
+    "checked_at": "2026-12-13T19:14:31.175Z",
+    "status": "four_daily_slots_verified_fresh_research_required",
     "candidate_handoff": [
-      {
-        "project": "BNYX & Jack Harlow — Motion",
-        "url": "https://www.youtube.com/watch?v=GO0SjUbOtd0",
-        "status": "fresh_film_visuals_not_reviewed",
-        "pending": "Primaire du 11 à 05:00:33 UTC, 127 s. Huit planches de 2 s téléchargées NON examinées; description/crédits Alex Edep, mixed media et VHS lus. Article StupidDope ouvert et passages film lus, pas texte entier. Examiner plusieurs plans, trouver un vrai mécanisme et couverture sobre avant tout score."
-      },
-      {
-        "project": "American Blonde — Santa Got Stranded Down in Alabama",
-        "url": "https://www.youtube.com/watch?v=xSdCKqkTCPQ",
-        "status": "fresh_visual_project_editorial_veto_current_angle",
-        "pending": "Dix planches téléchargées, 0–6 réellement vues, 7–9 NON vues. Santa en panne, groupe secours, concert de bar et billard : angle encore trop illustratif pour nos secteurs prioritaires. Ne pas publier seulement pour le quota."
-      },
       {
         "project": "DK — 채로",
         "url": "https://www.youtube.com/watch?v=oOXl4XFB_Nk",
         "status": "teaser_only_full_mv_not_verified",
-        "pending": "Single du 13 confirmé via Melon; ce lien est un teaser du 7, pas un nouveau film. Chercher vrai MV complet sans rebaptiser le teaser."
+        "pending": "Single du 13 confirmé via Melon lors de la veille précédente; ce lien est un teaser du 7. Chercher vrai film complet et date, sans rebaptiser le teaser. Pas nouveau visuel examiné à 20 h."
       },
       {
         "project": "Harkels Puppetry — Eyre Square",
         "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
         "status": "date_and_visual_unverified",
-        "pending": "Article entier lu lors de la veille précédente; pas de photo/captation authentique de la performance ni date réelle vérifiée. Aucune nouvelle lecture visuelle à 16 h."
+        "pending": "Article entier lu lors de la veille précédente; date réelle et photo/captation authentique de la performance non établies. Aucun nouveau contrôle de ces visuels à 20 h."
+      }
+    ],
+    "not_selected_or_expiring": [
+      {
+        "project": "BNYX & Jack Harlow — Motion",
+        "url": "https://www.youtube.com/watch?v=GO0SjUbOtd0",
+        "status": "eight_sheets_seen_angle_insufficient",
+        "pending": "Huit planches de 2 s toutes vues à 20 h, club/rue, portraits et textures. Angle non retenu. Sortie 11 décembre 05:00:33 UTC : échéance 72 h le 14 à 05:00:33, ne pas recycler au-delà."
+      },
+      {
+        "project": "Keaton Henson — You (Version)",
+        "url": "https://www.youtube.com/watch?v=9V50ZfUpVQw",
+        "status": "portrait_angle_insufficient_eight_of_seventeen_sheets_seen",
+        "pending": "Portrait noir et blanc devant rideau, 8/17 planches vues, pas mécanisme assez spécifique retenu. Sortie 11 décembre 09:35:05 UTC; pas publier pour le quota."
+      },
+      {
+        "project": "American Blonde — Santa Got Stranded Down in Alabama",
+        "url": "https://www.youtube.com/watch?v=xSdCKqkTCPQ",
+        "status": "illustrative_angle_insufficient_expiring_before_next_slot",
+        "pending": "Sept planches sur dix vues à 16 h, aucune nouvelle à 20 h. Sortie 11 décembre 03:00:32 UTC : hors 72 h au prochain créneau du 14 à 6 h. Archive éventuelle distincte du flux."
       }
     ],
     "published_do_not_repeat": [
-      "warpaint-disco-very-archives-regard-public-2026",
-      "christmas-carol-pac-nyc-croix-portes-public-2026",
-      "badmixy-waiting-for-ailes-distinction-uniforme-2026"
+      "eetha-joganiya-cercle-public-scene-isolement-2026",
+      "wild-rose-nytw-club-glasgow-reve-country-2026",
+      "reble-zendo-banquet-intrusion-lumiere-2026"
     ],
-    "notes": "Warpaint, PAC NYC et BADMIXY désormais publiés et vérifiés. Pour 20 h, refaire contrôle de fraîcheur et ouvrir de nouvelles pistes; pas remplissage avec sessions conventionnelles ou anciens films. Lola Young film du 28 novembre, Heilung album stream et Lauren Rismiller audio restent hors nouvelle analyse visuelle. Darlington/pacnyc.org HTTP 403 respectés. Archives pédagogiques 2024–2026 et classiques restent distinctes du flux récent. Rattrapages historiques séparés."
+    "notes": "Les quatre vagues du 13 sont vérifiées : douze nouvelles identités, retard important du matin conservé. Pour le 14 à 6 h, rafraîchir les rapports et rechercher de nouvelles sorties, plutôt que remplir avec les films trop conventionnels. Joganiya nouveau film du 11, Wild Rose nouvelle galerie du 11 sur production déjà en cours, Reble nouvel entretien du 11 sur ancien film du 13 novembre : ne pas les republier sous leurs autres URL. Archives pédagogiques 2024–2026 et classiques distinctes du flux récent; rattrapages historiques séparés. Aucune nouvelle notification du seuil déjà atteint."
   },
-  "updated_at": "2026-12-13T15:30:13.001Z",
+  "updated_at": "2026-12-13T19:14:31.175Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -22687,22 +22992,21 @@
       "last_followup_checked_at": "2026-12-12T19:39:14.568Z"
     },
     "2026-12-13": {
-      "checked_at": "2026-12-13T15:16:42.871Z",
+      "checked_at": "2026-12-13T19:13:51.432Z",
       "verified_slots": [
         "2026-12-13-06h",
         "2026-12-13-12h",
-        "2026-12-13-16h"
-      ],
-      "verified_new_projects": 9,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+        "2026-12-13-16h",
         "2026-12-13-20h"
       ],
-      "all_four_daily_slots_complete": false,
+      "verified_new_projects": 12,
+      "incomplete_slots": [],
+      "upcoming_slots": [],
+      "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-10-12h",
-      "notes": "Trois créneaux du 13 décembre vérifiés, neuf nouvelles identités uniques : 3 à 6 h après déclenchement tardif de 9 h 27, 3 à midi après 12 h 01, 3 à 16 h après 16 h 03 et preuve à 16 h 15. 20 h reste à venir. Journée complète et ponctualité parfaite non déclarées. Rattrapages historiques séparés, essais antérieurs inchangés, pas nouvelle annonce de seuil.",
+      "notes": "Les quatre créneaux du 13 décembre sont vérifiés : 3 à 6 h après déclenchement tardif de 9 h 27, 3 à midi après 12 h 01, 3 à 16 h après 16 h 03, 3 à 20 h après déclenchement 20 h 00 min 39 et preuve publique à 20 h 12. Douze nouvelles identités uniques. Journée complète, ponctualité parfaite non déclarée en raison du retard du matin. Rattrapages historiques séparés, essais antérieurs inchangés, pas nouvelle annonce de seuil.",
       "last_followup_checked_at": "2026-12-13T15:30:13.001Z",
       "last_followup_slot": "2026-12-13-16h",
       "last_followup_status": "healthy_exact_publication_verified"
@@ -23043,7 +23347,7 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "prepare_2026_12_13_20h_and_resume_historical_recovery_separately",
+    "next_action": "prepare_2026_12_14_06h_and_resume_historical_recovery_separately",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "healthy_exact_publication_verified",
@@ -23070,18 +23374,18 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-13-16h",
-      "publication_commit": "81f9995a7dab1783130a8ad99201b98f56594f4d",
+      "slot": "2026-12-13-20h",
+      "publication_commit": "657ad4bfe06a613850482e9a09faff833fdce44b",
       "projects": [
-        "warpaint-disco-very-archives-regard-public-2026",
-        "christmas-carol-pac-nyc-croix-portes-public-2026",
-        "badmixy-waiting-for-ailes-distinction-uniforme-2026"
+        "eetha-joganiya-cercle-public-scene-isolement-2026",
+        "wild-rose-nytw-club-glasgow-reve-country-2026",
+        "reble-zendo-banquet-intrusion-lumiere-2026"
       ],
-      "verified_at": "2026-12-13T15:15:39.565Z",
-      "render_run": 49126435689,
-      "artifact_id": 16681042807,
+      "verified_at": "2026-12-13T19:12:11.079Z",
+      "render_run": 49151370934,
+      "artifact_id": 16690839667,
       "publicly_verified_new_projects": 3,
-      "note": "Vague régulière de 16 h, aucune nouvelle exécution de l’alerte de 12 h 30 ni nouvel examen à cette heure prétendus."
+      "note": "Vague régulière de 20 h, aucune nouvelle exécution des alertes de suivi ni nouvelle publication pendant ces alertes prétendues."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -23595,6 +23899,44 @@
           "pending": "Date du film 12 novembre, article du 11 décembre court et sans révélation substantielle; douze planches téléchargées NON vues."
         }
       ]
+    },
+    {
+      "slot": "2026-12-13-20h",
+      "previous_slot": "2026-12-13-16h",
+      "checked_at": "2026-12-13T15:17:27.022Z",
+      "status": "16h_verified_new_research_required",
+      "candidate_handoff": [
+        {
+          "project": "BNYX & Jack Harlow — Motion",
+          "url": "https://www.youtube.com/watch?v=GO0SjUbOtd0",
+          "status": "fresh_film_visuals_not_reviewed",
+          "pending": "Primaire du 11 à 05:00:33 UTC, 127 s. Huit planches de 2 s téléchargées NON examinées; description/crédits Alex Edep, mixed media et VHS lus. Article StupidDope ouvert et passages film lus, pas texte entier. Examiner plusieurs plans, trouver un vrai mécanisme et couverture sobre avant tout score."
+        },
+        {
+          "project": "American Blonde — Santa Got Stranded Down in Alabama",
+          "url": "https://www.youtube.com/watch?v=xSdCKqkTCPQ",
+          "status": "fresh_visual_project_editorial_veto_current_angle",
+          "pending": "Dix planches téléchargées, 0–6 réellement vues, 7–9 NON vues. Santa en panne, groupe secours, concert de bar et billard : angle encore trop illustratif pour nos secteurs prioritaires. Ne pas publier seulement pour le quota."
+        },
+        {
+          "project": "DK — 채로",
+          "url": "https://www.youtube.com/watch?v=oOXl4XFB_Nk",
+          "status": "teaser_only_full_mv_not_verified",
+          "pending": "Single du 13 confirmé via Melon; ce lien est un teaser du 7, pas un nouveau film. Chercher vrai MV complet sans rebaptiser le teaser."
+        },
+        {
+          "project": "Harkels Puppetry — Eyre Square",
+          "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
+          "status": "date_and_visual_unverified",
+          "pending": "Article entier lu lors de la veille précédente; pas de photo/captation authentique de la performance ni date réelle vérifiée. Aucune nouvelle lecture visuelle à 16 h."
+        }
+      ],
+      "published_do_not_repeat": [
+        "warpaint-disco-very-archives-regard-public-2026",
+        "christmas-carol-pac-nyc-croix-portes-public-2026",
+        "badmixy-waiting-for-ailes-distinction-uniforme-2026"
+      ],
+      "notes": "Warpaint, PAC NYC et BADMIXY désormais publiés et vérifiés. Pour 20 h, refaire contrôle de fraîcheur et ouvrir de nouvelles pistes; pas remplissage avec sessions conventionnelles ou anciens films. Lola Young film du 28 novembre, Heilung album stream et Lauren Rismiller audio restent hors nouvelle analyse visuelle. Darlington/pacnyc.org HTTP 403 respectés. Archives pédagogiques 2024–2026 et classiques restent distinctes du flux récent. Rattrapages historiques séparés."
     }
   ]
 }
