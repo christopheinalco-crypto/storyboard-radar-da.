@@ -21110,6 +21110,138 @@
         ],
         "result": "Trois captures de cartes et flux tous effectivement vus. Cassyette : visage et ouverture circulaire, aucune tenue dénudée en couverture. Conversation : canapé, couple, montants et rectangle lumineux visibles; haut du cadre recadré sans couper les visages. Noga : personne habillée, cercle, gilet et rue visibles; ombre de la casquette présente dans la source. Trois décryptages développés et surlignages chargés. Vignettes vidéo agrandies de définition limitée; bandeau fixe recouvrant une bande des captures longues, pas garantie de capture parfaite.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      },
+      "followup_checks": [
+        {
+          "checked_at": "2026-12-13T08:38:46.789Z",
+          "scheduled_checkin_at": "2026-12-13T08:37:42.102Z",
+          "slot": "2026-12-13-06h",
+          "status": "healthy_exact_publication_verified",
+          "publications_during_alert": 0,
+          "announced_publication_count": 3,
+          "publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
+          "projects": [
+            "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
+            "conversation-astor-canape-couple-lumiere-separation-2026",
+            "noga-erez-call-mommy-visage-cadre-texte-2026"
+          ],
+          "collection": {
+            "fresh": true,
+            "coherent": true,
+            "wave_id": "local-20261213T082845Z",
+            "report_dates": {
+              "coverage": "2026-12-13T08:28:45.182044+00:00",
+              "inspection": "2026-12-13T08:29:02.297071+00:00",
+              "brief": "2026-12-13T08:29:17.409467+00:00",
+              "rss": "2026-12-13T08:29:17.538516+00:00"
+            },
+            "report_age_seconds": {
+              "coverage": 602,
+              "inspection": 584,
+              "brief": 569,
+              "rss": 569
+            },
+            "sources_attempted": 182,
+            "sources_opened": 163,
+            "source_failures": 19,
+            "rss_attempted": 43,
+            "rss_parsed": 42,
+            "rss_failed": 1,
+            "note": "Repli public local des deux groupes achevé avant publication, rapports frais. 163 ouvertures mécaniques distinctes des lectures; aucune collecte relancée par cette alerte."
+          },
+          "verification": {
+            "exactly_three_editorial_files": true,
+            "registry_ids_match": true,
+            "new_feed_ids_match": true,
+            "verification_json_read_directly_from_zip": true,
+            "head_exact": true,
+            "verified_new_projects_exact": true,
+            "verified_cards_exact": true,
+            "generic_render_not_counted": true,
+            "artifact_id": 16665485182,
+            "artifact_sha256": "715be7daf49ecc418d13cd4e698b56c5e379005e6119a3706773274959feb0b2",
+            "artifact_digest_matches_fresh_github": true,
+            "artifact_not_expired": true,
+            "pages_run": 49087747888,
+            "pages_status": "success",
+            "render_run": 49087749400,
+            "render_status": "success",
+            "public_three_json_equal_editorial_commit": true,
+            "original_public_visual_review_at": "2026-12-13T08:37:06.602Z",
+            "new_screenshot_review_during_alert": false
+          },
+          "notification_required": false,
+          "user_action_required": false,
+          "resume_required": false,
+          "next_editorial_slot": "2026-12-13-12h",
+          "historical_priority": "2026-12-10-12h",
+          "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement tardif du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à midi."
+        }
+      ],
+      "latest_followup": {
+        "checked_at": "2026-12-13T08:38:46.789Z",
+        "scheduled_checkin_at": "2026-12-13T08:37:42.102Z",
+        "slot": "2026-12-13-06h",
+        "status": "healthy_exact_publication_verified",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
+        "projects": [
+          "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
+          "conversation-astor-canape-couple-lumiere-separation-2026",
+          "noga-erez-call-mommy-visage-cadre-texte-2026"
+        ],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "local-20261213T082845Z",
+          "report_dates": {
+            "coverage": "2026-12-13T08:28:45.182044+00:00",
+            "inspection": "2026-12-13T08:29:02.297071+00:00",
+            "brief": "2026-12-13T08:29:17.409467+00:00",
+            "rss": "2026-12-13T08:29:17.538516+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 602,
+            "inspection": 584,
+            "brief": 569,
+            "rss": 569
+          },
+          "sources_attempted": 182,
+          "sources_opened": 163,
+          "source_failures": 19,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "note": "Repli public local des deux groupes achevé avant publication, rapports frais. 163 ouvertures mécaniques distinctes des lectures; aucune collecte relancée par cette alerte."
+        },
+        "verification": {
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 16665485182,
+          "artifact_sha256": "715be7daf49ecc418d13cd4e698b56c5e379005e6119a3706773274959feb0b2",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 49087747888,
+          "pages_status": "success",
+          "render_run": 49087749400,
+          "render_status": "success",
+          "public_three_json_equal_editorial_commit": true,
+          "original_public_visual_review_at": "2026-12-13T08:37:06.602Z",
+          "new_screenshot_review_during_alert": false
+        },
+        "notification_required": false,
+        "user_action_required": false,
+        "resume_required": false,
+        "next_editorial_slot": "2026-12-13-12h",
+        "historical_priority": "2026-12-10-12h",
+        "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement tardif du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à midi."
       }
     }
   },
@@ -21220,7 +21352,7 @@
     "notes": "Matin : Cassyette, Conversation et Noga publiés et vérifiés, pas à republier. Mary Poppins avancé visuellement mais angle encore trop familier; autres limites conservées. Alex Paige Moore visualizer : quatre planches seulement vues, pas retenu. LAUREL : clip annoncé à venir. Rechercher une nouvelle matière à midi et rafraîchir les rapports à l’heure. Les rattrapages historiques ne sont pas soldés par ces trois fiches.",
     "previous_slot": "2026-12-13-06h"
   },
-  "updated_at": "2026-12-13T08:37:07.368Z",
+  "updated_at": "2026-12-13T08:38:46.789Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -21745,7 +21877,10 @@
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-10-12h",
-      "notes": "Créneau de 6 h du 13 décembre repris après déclenchement à 9 h 27 Paris et vérifié à 9 h 35 avec trois nouvelles fiches C/S/C. Trois identités uniques. Midi, 16 h et 20 h restent à venir; journée complète et ponctualité non déclarées. Rattrapages historiques distincts, essais antérieurs inchangés, pas nouvelle annonce de seuil."
+      "notes": "Créneau de 6 h du 13 décembre repris après déclenchement à 9 h 27 Paris et vérifié à 9 h 35 avec trois nouvelles fiches C/S/C. Trois identités uniques. Midi, 16 h et 20 h restent à venir; journée complète et ponctualité non déclarées. Rattrapages historiques distincts, essais antérieurs inchangés, pas nouvelle annonce de seuil.",
+      "last_followup_checked_at": "2026-12-13T08:38:46.789Z",
+      "last_followup_slot": "2026-12-13-06h",
+      "last_followup_status": "healthy_exact_publication_verified"
     }
   },
   "public_render_format_recovery": {
@@ -22075,8 +22210,8 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-12T19:39:14.568Z",
-    "slot": "2026-12-12-20h",
+    "checked_at": "2026-12-13T08:38:46.789Z",
+    "slot": "2026-12-13-06h",
     "priority": "2026-12-10-12h",
     "other_incomplete_slots": [
       "2026-12-09-12h",
@@ -22091,7 +22226,7 @@
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Six fiches nouvelles réelles, preuve exacte corrigée et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des six captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Quatre créneaux du 12 achevés, seize projets uniques, retards conservés. Anciens rattrapages séparés; prochaine veille à 6 h le 13.",
+    "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement tardif du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à midi.",
     "resolution": {
       "resolved_at": "2026-12-12T09:39:47.580Z",
       "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
@@ -22220,52 +22355,119 @@
         "historical_priority": "2026-12-10-12h",
         "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu. Anciens rattrapages séparés; prochaine veille à 20 h.",
         "resolution_preserved": true
+      },
+      {
+        "checked_at": "2026-12-12T19:39:14.568Z",
+        "scheduled_checkin_at": "2026-12-12T19:37:13.606Z",
+        "slot": "2026-12-12-20h",
+        "status": "healthy_exact_publication_verified",
+        "publications_during_alert": 0,
+        "announced_publication_count": 6,
+        "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
+        "original_publication_commit": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
+        "projects": [
+          "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
+          "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
+          "rorey-laughing-at-myself-canape-etreinte-emprise-2026",
+          "penelope-csc-etoffe-rivage-confession-2026",
+          "chloe-money-christmas-objets-noel-jeu-adulte-2026",
+          "view-from-bridge-lamama-foyer-loi-passerelle-2026"
+        ],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "github-49016288677",
+          "report_dates": {
+            "coverage": "2026-12-12T19:28:14.860884+00:00",
+            "inspection": "2026-12-12T19:28:30.420619+00:00",
+            "brief": "2026-12-12T19:28:38.967199+00:00",
+            "rss": "2026-12-12T19:06:34.423948+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 660,
+            "inspection": 644,
+            "brief": 636,
+            "rss": 1960
+          },
+          "sources_attempted": 182,
+          "sources_opened": 157,
+          "source_failures": 25,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "note": "Collecte des sources GitHub arrivée pendant la vague : 157/182, distincte du repli local antérieur à publication à 163/182. RSS local toujours frais à ce suivi. Ouvertures mécaniques distinctes des lectures; aucun collecteur relancé par cette alerte."
+        },
+        "verification": {
+          "exactly_three_original_editorial_files": true,
+          "cover_repair_feed_only": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 16634674129,
+          "artifact_sha256": "5b716a5e60f8a1e02d8504a6a2659a1b4e2c694093c3e4908a072ab68635a3da",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 49016744225,
+          "pages_status": "success",
+          "render_run": 49016745518,
+          "render_status": "success",
+          "public_three_json_equal_editorial_commit": true,
+          "original_public_visual_review_at": "2026-12-12T19:36:01.983Z",
+          "new_screenshot_review_during_alert": false,
+          "cover_byte_mismatch_recovered": true
+        },
+        "notification_required": false,
+        "user_action_required": false,
+        "resume_required": false,
+        "next_editorial_slot": "2026-12-13-06h",
+        "historical_priority": "2026-12-10-12h",
+        "note": "Six fiches nouvelles réelles, preuve exacte corrigée et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des six captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Quatre créneaux du 12 achevés, seize projets uniques, retards conservés. Anciens rattrapages séparés; prochaine veille à 6 h le 13.",
+        "resolution_preserved": true
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-12T19:39:14.568Z",
-      "scheduled_checkin_at": "2026-12-12T19:37:13.606Z",
-      "slot": "2026-12-12-20h",
+      "checked_at": "2026-12-13T08:38:46.789Z",
+      "scheduled_checkin_at": "2026-12-13T08:37:42.102Z",
+      "slot": "2026-12-13-06h",
       "status": "healthy_exact_publication_verified",
       "publications_during_alert": 0,
-      "announced_publication_count": 6,
-      "publication_commit": "5439606a750b9e98d4dff75f221e9aae396c274e",
-      "original_publication_commit": "2ae71b1d5c438073d69d30ec2d086a1ad9d5cc50",
+      "announced_publication_count": 3,
+      "publication_commit": "c58bfdcc9cf211437d800ea47cea1292bbda63ba",
       "projects": [
-        "dee-holt-feels-like-home-silhouette-gestes-lien-2026",
-        "victoria-monet-frequency-tour-rideau-ampoules-volume-2026",
-        "rorey-laughing-at-myself-canape-etreinte-emprise-2026",
-        "penelope-csc-etoffe-rivage-confession-2026",
-        "chloe-money-christmas-objets-noel-jeu-adulte-2026",
-        "view-from-bridge-lamama-foyer-loi-passerelle-2026"
+        "cassyette-metamorphosis-enfermement-profondeur-foret-2026",
+        "conversation-astor-canape-couple-lumiere-separation-2026",
+        "noga-erez-call-mommy-visage-cadre-texte-2026"
       ],
       "collection": {
         "fresh": true,
         "coherent": true,
-        "wave_id": "github-49016288677",
+        "wave_id": "local-20261213T082845Z",
         "report_dates": {
-          "coverage": "2026-12-12T19:28:14.860884+00:00",
-          "inspection": "2026-12-12T19:28:30.420619+00:00",
-          "brief": "2026-12-12T19:28:38.967199+00:00",
-          "rss": "2026-12-12T19:06:34.423948+00:00"
+          "coverage": "2026-12-13T08:28:45.182044+00:00",
+          "inspection": "2026-12-13T08:29:02.297071+00:00",
+          "brief": "2026-12-13T08:29:17.409467+00:00",
+          "rss": "2026-12-13T08:29:17.538516+00:00"
         },
         "report_age_seconds": {
-          "coverage": 660,
-          "inspection": 644,
-          "brief": 636,
-          "rss": 1960
+          "coverage": 602,
+          "inspection": 584,
+          "brief": 569,
+          "rss": 569
         },
         "sources_attempted": 182,
-        "sources_opened": 157,
-        "source_failures": 25,
+        "sources_opened": 163,
+        "source_failures": 19,
         "rss_attempted": 43,
         "rss_parsed": 42,
         "rss_failed": 1,
-        "note": "Collecte des sources GitHub arrivée pendant la vague : 157/182, distincte du repli local antérieur à publication à 163/182. RSS local toujours frais à ce suivi. Ouvertures mécaniques distinctes des lectures; aucun collecteur relancé par cette alerte."
+        "note": "Repli public local des deux groupes achevé avant publication, rapports frais. 163 ouvertures mécaniques distinctes des lectures; aucune collecte relancée par cette alerte."
       },
       "verification": {
-        "exactly_three_original_editorial_files": true,
-        "cover_repair_feed_only": true,
+        "exactly_three_editorial_files": true,
         "registry_ids_match": true,
         "new_feed_ids_match": true,
         "verification_json_read_directly_from_zip": true,
@@ -22273,25 +22475,24 @@
         "verified_new_projects_exact": true,
         "verified_cards_exact": true,
         "generic_render_not_counted": true,
-        "artifact_id": 16634674129,
-        "artifact_sha256": "5b716a5e60f8a1e02d8504a6a2659a1b4e2c694093c3e4908a072ab68635a3da",
+        "artifact_id": 16665485182,
+        "artifact_sha256": "715be7daf49ecc418d13cd4e698b56c5e379005e6119a3706773274959feb0b2",
         "artifact_digest_matches_fresh_github": true,
         "artifact_not_expired": true,
-        "pages_run": 49016744225,
+        "pages_run": 49087747888,
         "pages_status": "success",
-        "render_run": 49016745518,
+        "render_run": 49087749400,
         "render_status": "success",
         "public_three_json_equal_editorial_commit": true,
-        "original_public_visual_review_at": "2026-12-12T19:36:01.983Z",
-        "new_screenshot_review_during_alert": false,
-        "cover_byte_mismatch_recovered": true
+        "original_public_visual_review_at": "2026-12-13T08:37:06.602Z",
+        "new_screenshot_review_during_alert": false
       },
       "notification_required": false,
       "user_action_required": false,
       "resume_required": false,
-      "next_editorial_slot": "2026-12-13-06h",
+      "next_editorial_slot": "2026-12-13-12h",
       "historical_priority": "2026-12-10-12h",
-      "note": "Six fiches nouvelles réelles, preuve exacte corrigée et données publiques encore conformes. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Examen visuel des six captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Quatre créneaux du 12 achevés, seize projets uniques, retards conservés. Anciens rattrapages séparés; prochaine veille à 6 h le 13."
+      "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement tardif du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à midi."
     },
     "last_editorial_update_at": "2026-12-13T08:37:07.368Z"
   },
