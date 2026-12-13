@@ -22433,6 +22433,152 @@
         ],
         "result": "Joganiya : portrait officiel habillé et titre lisibles, faible définition agrandie mais aucun visage coupé aux yeux; Wild Rose : photographie du plateau et musiciens chargée, composition du club visible, haut de l’enseigne recadré par la carte; Reble : visage et silhouette noire devant flammes chargés, habillés et lisibles. Trois décryptages ouverts et surlignages présents; intérêt DA exact relevé par Chromium. Bandeau fixe recouvrant une bande des captures longues consigné; aucune garantie de capture sans recouvrement.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues. Vignettes vidéo officielles modestes agrandies pour Joganiya/Reble; Wild Rose photo plus définie avec haut de l’enseigne recadré par object-fit. Pas de garantie de capture sans recouvrement ni changement de l’interface pendant la veille."
+      },
+      "followup_checks": [
+        {
+          "checked_at": "2026-12-13T19:32:58.898Z",
+          "scheduled_checkin_at": "2026-12-13T19:31:38.365Z",
+          "slot": "2026-12-13-20h",
+          "status": "healthy_exact_publication_verified",
+          "publications_during_alert": 0,
+          "announced_publication_count": 3,
+          "publication_commit": "657ad4bfe06a613850482e9a09faff833fdce44b",
+          "projects": [
+            "eetha-joganiya-cercle-public-scene-isolement-2026",
+            "wild-rose-nytw-club-glasgow-reve-country-2026",
+            "reble-zendo-banquet-intrusion-lumiere-2026"
+          ],
+          "collection": {
+            "fresh": true,
+            "coherent": true,
+            "source_execution_run": 49152044694,
+            "rss_execution_run": 49153587141,
+            "source_execution_status": "success",
+            "rss_execution_status": "success",
+            "original_publication_collection_preserved": true,
+            "wave_id": "github-49152044694",
+            "report_dates": {
+              "coverage": "2026-12-13T19:15:49.020465+00:00",
+              "inspection": "2026-12-13T19:16:07.536320+00:00",
+              "brief": "2026-12-13T19:16:17.969496+00:00",
+              "rss": "2026-12-13T19:30:14.887723+00:00"
+            },
+            "report_age_seconds": {
+              "coverage": 1030,
+              "inspection": 1011,
+              "brief": 1001,
+              "rss": 164
+            },
+            "sources_attempted": 182,
+            "sources_opened": 157,
+            "source_failures": 25,
+            "rss_attempted": 43,
+            "rss_parsed": 42,
+            "rss_failed": 1,
+            "note": "Au moment de la publication : sources GitHub 158/182 et RSS local frais, preuve originale conservée. Depuis, nouvelles collectes GitHub automatiques terminées : sources 49152044694, 157/182 à 19 h 15; RSS 49153587141, 42/43 à 19 h 30. Rapports frais et cohérents intégrés sans relance par cette alerte. Ouvertures mécaniques distinctes des lectures."
+          },
+          "verification": {
+            "exactly_three_editorial_files": true,
+            "registry_ids_match": true,
+            "new_feed_ids_match": true,
+            "verification_json_read_directly_from_zip": true,
+            "head_exact": true,
+            "verified_new_projects_exact": true,
+            "verified_cards_exact": true,
+            "generic_render_not_counted": true,
+            "artifact_id": 16690839667,
+            "artifact_sha256": "afc9f9df0fb964a1cac8017320ebcbe764b8b66d8fc20bbc4abe4efb37bb7d3a",
+            "artifact_digest_matches_fresh_github": true,
+            "artifact_not_expired": true,
+            "pages_run": 49151369075,
+            "pages_status": "success",
+            "render_run": 49151370934,
+            "render_status": "success",
+            "public_three_json_equal_editorial_commit": true,
+            "original_public_visual_review_at": "2026-12-13T19:13:51.432Z",
+            "new_screenshot_review_during_alert": false
+          },
+          "triggered_before_followup_time": false,
+          "intended_check_at": "2026-12-13T19:30:00Z",
+          "notification_required": false,
+          "user_action_required": false,
+          "resume_required": false,
+          "next_editorial_slot": "2026-12-14-06h",
+          "historical_priority": "2026-12-10-12h",
+          "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement à 20 h 31 pour le même contrôle échu de 20 h 30, pas report à un autre créneau. Retard du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille le 14 à 6 h."
+        }
+      ],
+      "latest_followup": {
+        "checked_at": "2026-12-13T19:32:58.898Z",
+        "scheduled_checkin_at": "2026-12-13T19:31:38.365Z",
+        "slot": "2026-12-13-20h",
+        "status": "healthy_exact_publication_verified",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "657ad4bfe06a613850482e9a09faff833fdce44b",
+        "projects": [
+          "eetha-joganiya-cercle-public-scene-isolement-2026",
+          "wild-rose-nytw-club-glasgow-reve-country-2026",
+          "reble-zendo-banquet-intrusion-lumiere-2026"
+        ],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "source_execution_run": 49152044694,
+          "rss_execution_run": 49153587141,
+          "source_execution_status": "success",
+          "rss_execution_status": "success",
+          "original_publication_collection_preserved": true,
+          "wave_id": "github-49152044694",
+          "report_dates": {
+            "coverage": "2026-12-13T19:15:49.020465+00:00",
+            "inspection": "2026-12-13T19:16:07.536320+00:00",
+            "brief": "2026-12-13T19:16:17.969496+00:00",
+            "rss": "2026-12-13T19:30:14.887723+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1030,
+            "inspection": 1011,
+            "brief": 1001,
+            "rss": 164
+          },
+          "sources_attempted": 182,
+          "sources_opened": 157,
+          "source_failures": 25,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "note": "Au moment de la publication : sources GitHub 158/182 et RSS local frais, preuve originale conservée. Depuis, nouvelles collectes GitHub automatiques terminées : sources 49152044694, 157/182 à 19 h 15; RSS 49153587141, 42/43 à 19 h 30. Rapports frais et cohérents intégrés sans relance par cette alerte. Ouvertures mécaniques distinctes des lectures."
+        },
+        "verification": {
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 16690839667,
+          "artifact_sha256": "afc9f9df0fb964a1cac8017320ebcbe764b8b66d8fc20bbc4abe4efb37bb7d3a",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 49151369075,
+          "pages_status": "success",
+          "render_run": 49151370934,
+          "render_status": "success",
+          "public_three_json_equal_editorial_commit": true,
+          "original_public_visual_review_at": "2026-12-13T19:13:51.432Z",
+          "new_screenshot_review_during_alert": false
+        },
+        "triggered_before_followup_time": false,
+        "intended_check_at": "2026-12-13T19:30:00Z",
+        "notification_required": false,
+        "user_action_required": false,
+        "resume_required": false,
+        "next_editorial_slot": "2026-12-14-06h",
+        "historical_priority": "2026-12-10-12h",
+        "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement à 20 h 31 pour le même contrôle échu de 20 h 30, pas report à un autre créneau. Retard du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille le 14 à 6 h."
       }
     }
   },
@@ -22482,7 +22628,7 @@
     ],
     "notes": "Les quatre vagues du 13 sont vérifiées : douze nouvelles identités, retard important du matin conservé. Pour le 14 à 6 h, rafraîchir les rapports et rechercher de nouvelles sorties, plutôt que remplir avec les films trop conventionnels. Joganiya nouveau film du 11, Wild Rose nouvelle galerie du 11 sur production déjà en cours, Reble nouvel entretien du 11 sur ancien film du 13 novembre : ne pas les republier sous leurs autres URL. Archives pédagogiques 2024–2026 et classiques distinctes du flux récent; rattrapages historiques séparés. Aucune nouvelle notification du seuil déjà atteint."
   },
-  "updated_at": "2026-12-13T19:14:31.175Z",
+  "updated_at": "2026-12-13T19:32:58.898Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -23007,8 +23153,8 @@
       "resume_priority": null,
       "historical_resume_priority": "2026-12-10-12h",
       "notes": "Les quatre créneaux du 13 décembre sont vérifiés : 3 à 6 h après déclenchement tardif de 9 h 27, 3 à midi après 12 h 01, 3 à 16 h après 16 h 03, 3 à 20 h après déclenchement 20 h 00 min 39 et preuve publique à 20 h 12. Douze nouvelles identités uniques. Journée complète, ponctualité parfaite non déclarée en raison du retard du matin. Rattrapages historiques séparés, essais antérieurs inchangés, pas nouvelle annonce de seuil.",
-      "last_followup_checked_at": "2026-12-13T15:30:13.001Z",
-      "last_followup_slot": "2026-12-13-16h",
+      "last_followup_checked_at": "2026-12-13T19:32:58.898Z",
+      "last_followup_slot": "2026-12-13-20h",
       "last_followup_status": "healthy_exact_publication_verified"
     }
   },
@@ -23339,8 +23485,8 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-13T15:30:13.001Z",
-    "slot": "2026-12-13-16h",
+    "checked_at": "2026-12-13T19:32:58.898Z",
+    "slot": "2026-12-13-20h",
     "priority": "2026-12-10-12h",
     "other_incomplete_slots": [
       "2026-12-09-12h",
@@ -23351,11 +23497,11 @@
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "healthy_exact_publication_verified",
-    "last_verified_publication_commit": "81f9995a7dab1783130a8ad99201b98f56594f4d",
+    "last_verified_publication_commit": "657ad4bfe06a613850482e9a09faff833fdce44b",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement anticipé de cette alerte à 16 h 28 conservé; validation finale à partir de 16 h 30. Retard du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à 20 h.",
+    "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement à 20 h 31 pour le même contrôle échu de 20 h 30, pas report à un autre créneau. Retard du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille le 14 à 6 h.",
     "resolution": {
       "resolved_at": "2026-12-12T09:39:47.580Z",
       "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
@@ -23692,44 +23838,117 @@
         "historical_priority": "2026-12-10-12h",
         "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement anticipé de cette alerte à 12 h 25 conservé; validation finale à partir de 12 h 30. Retard du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à 16 h.",
         "resolution_preserved": true
+      },
+      {
+        "checked_at": "2026-12-13T15:30:13.001Z",
+        "scheduled_checkin_at": "2026-12-13T15:28:04.127Z",
+        "slot": "2026-12-13-16h",
+        "status": "healthy_exact_publication_verified",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "81f9995a7dab1783130a8ad99201b98f56594f4d",
+        "projects": [
+          "warpaint-disco-very-archives-regard-public-2026",
+          "christmas-carol-pac-nyc-croix-portes-public-2026",
+          "badmixy-waiting-for-ailes-distinction-uniforme-2026"
+        ],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "local-20261213T150419Z",
+          "report_dates": {
+            "coverage": "2026-12-13T15:04:19.883534+00:00",
+            "inspection": "2026-12-13T15:04:35.925559+00:00",
+            "brief": "2026-12-13T15:04:45.060576+00:00",
+            "rss": "2026-12-13T15:04:45.180998+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1553,
+            "inspection": 1537,
+            "brief": 1528,
+            "rss": 1528
+          },
+          "sources_attempted": 182,
+          "sources_opened": 162,
+          "source_failures": 20,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "note": "Repli public local des deux groupes achevé avant publication, rapports frais. 162 ouvertures mécaniques distinctes des lectures; aucune collecte relancée par cette alerte."
+        },
+        "verification": {
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 16681042807,
+          "artifact_sha256": "ee5743053451ec2a802cbfe0625a59b43710d11b05a829640f65b1e6917bf88c",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 49126434800,
+          "pages_status": "success",
+          "render_run": 49126435689,
+          "render_status": "success",
+          "public_three_json_equal_editorial_commit": true,
+          "original_public_visual_review_at": "2026-12-13T15:16:42.871Z",
+          "new_screenshot_review_during_alert": false
+        },
+        "triggered_before_followup_time": true,
+        "intended_check_at": "2026-12-13T15:30:00Z",
+        "notification_required": false,
+        "user_action_required": false,
+        "resume_required": false,
+        "next_editorial_slot": "2026-12-13-20h",
+        "historical_priority": "2026-12-10-12h",
+        "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement anticipé de cette alerte à 16 h 28 conservé; validation finale à partir de 16 h 30. Retard du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à 20 h.",
+        "resolution_preserved": true
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-13T15:30:13.001Z",
-      "scheduled_checkin_at": "2026-12-13T15:28:04.127Z",
-      "slot": "2026-12-13-16h",
+      "checked_at": "2026-12-13T19:32:58.898Z",
+      "scheduled_checkin_at": "2026-12-13T19:31:38.365Z",
+      "slot": "2026-12-13-20h",
       "status": "healthy_exact_publication_verified",
       "publications_during_alert": 0,
       "announced_publication_count": 3,
-      "publication_commit": "81f9995a7dab1783130a8ad99201b98f56594f4d",
+      "publication_commit": "657ad4bfe06a613850482e9a09faff833fdce44b",
       "projects": [
-        "warpaint-disco-very-archives-regard-public-2026",
-        "christmas-carol-pac-nyc-croix-portes-public-2026",
-        "badmixy-waiting-for-ailes-distinction-uniforme-2026"
+        "eetha-joganiya-cercle-public-scene-isolement-2026",
+        "wild-rose-nytw-club-glasgow-reve-country-2026",
+        "reble-zendo-banquet-intrusion-lumiere-2026"
       ],
       "collection": {
         "fresh": true,
         "coherent": true,
-        "wave_id": "local-20261213T150419Z",
+        "source_execution_run": 49152044694,
+        "rss_execution_run": 49153587141,
+        "source_execution_status": "success",
+        "rss_execution_status": "success",
+        "original_publication_collection_preserved": true,
+        "wave_id": "github-49152044694",
         "report_dates": {
-          "coverage": "2026-12-13T15:04:19.883534+00:00",
-          "inspection": "2026-12-13T15:04:35.925559+00:00",
-          "brief": "2026-12-13T15:04:45.060576+00:00",
-          "rss": "2026-12-13T15:04:45.180998+00:00"
+          "coverage": "2026-12-13T19:15:49.020465+00:00",
+          "inspection": "2026-12-13T19:16:07.536320+00:00",
+          "brief": "2026-12-13T19:16:17.969496+00:00",
+          "rss": "2026-12-13T19:30:14.887723+00:00"
         },
         "report_age_seconds": {
-          "coverage": 1553,
-          "inspection": 1537,
-          "brief": 1528,
-          "rss": 1528
+          "coverage": 1030,
+          "inspection": 1011,
+          "brief": 1001,
+          "rss": 164
         },
         "sources_attempted": 182,
-        "sources_opened": 162,
-        "source_failures": 20,
+        "sources_opened": 157,
+        "source_failures": 25,
         "rss_attempted": 43,
         "rss_parsed": 42,
         "rss_failed": 1,
-        "note": "Repli public local des deux groupes achevé avant publication, rapports frais. 162 ouvertures mécaniques distinctes des lectures; aucune collecte relancée par cette alerte."
+        "note": "Au moment de la publication : sources GitHub 158/182 et RSS local frais, preuve originale conservée. Depuis, nouvelles collectes GitHub automatiques terminées : sources 49152044694, 157/182 à 19 h 15; RSS 49153587141, 42/43 à 19 h 30. Rapports frais et cohérents intégrés sans relance par cette alerte. Ouvertures mécaniques distinctes des lectures."
       },
       "verification": {
         "exactly_three_editorial_files": true,
@@ -23740,26 +23959,26 @@
         "verified_new_projects_exact": true,
         "verified_cards_exact": true,
         "generic_render_not_counted": true,
-        "artifact_id": 16681042807,
-        "artifact_sha256": "ee5743053451ec2a802cbfe0625a59b43710d11b05a829640f65b1e6917bf88c",
+        "artifact_id": 16690839667,
+        "artifact_sha256": "afc9f9df0fb964a1cac8017320ebcbe764b8b66d8fc20bbc4abe4efb37bb7d3a",
         "artifact_digest_matches_fresh_github": true,
         "artifact_not_expired": true,
-        "pages_run": 49126434800,
+        "pages_run": 49151369075,
         "pages_status": "success",
-        "render_run": 49126435689,
+        "render_run": 49151370934,
         "render_status": "success",
         "public_three_json_equal_editorial_commit": true,
-        "original_public_visual_review_at": "2026-12-13T15:16:42.871Z",
+        "original_public_visual_review_at": "2026-12-13T19:13:51.432Z",
         "new_screenshot_review_during_alert": false
       },
-      "triggered_before_followup_time": true,
-      "intended_check_at": "2026-12-13T15:30:00Z",
+      "triggered_before_followup_time": false,
+      "intended_check_at": "2026-12-13T19:30:00Z",
       "notification_required": false,
       "user_action_required": false,
       "resume_required": false,
-      "next_editorial_slot": "2026-12-13-20h",
+      "next_editorial_slot": "2026-12-14-06h",
       "historical_priority": "2026-12-10-12h",
-      "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement anticipé de cette alerte à 16 h 28 conservé; validation finale à partir de 16 h 30. Retard du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille à 20 h."
+      "note": "Trois fiches nouvelles réelles, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement à 20 h 31 pour le même contrôle échu de 20 h 30, pas report à un autre créneau. Retard du créneau de 6 h conservé. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages historiques séparés; prochaine veille le 14 à 6 h."
     },
     "last_editorial_update_at": "2026-12-13T11:12:16.858Z"
   },
