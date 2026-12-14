@@ -3960,6 +3960,58 @@
             "text": "la tension vient de la place que le corps cherche à prendre dans un espace trop réglé"
           }
         ]
+      },
+      {
+        "id": "2026-12-14-16h",
+        "slot": "2026-12-14-16h",
+        "status": "public_verified",
+        "projects": [
+          "tiakola-theodora-nocturne-cortege-proximite-2026",
+          "wonderful-life-portland-studio-radio-imagination-2026",
+          "ko1keyz-white-love-lettres-uniforme-couleur-2026",
+          "spring-awakening-seaview-porte-foret-limites-2026",
+          "zigzag-baby-driver-jeep-echelle-mondes-2026"
+        ],
+        "count": 5,
+        "publication_commit": "90045df38c63bb33d56d265d78a85fb30a4bfa47",
+        "trigger": "scheduled_editorial_same_due_slot",
+        "feed_count": 332,
+        "verified_at": "2026-12-14T15:21:52.220Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49320386445",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49320390388",
+        "artifact_id": 16772230569,
+        "artifact_sha256": "4a633991b10b608693d9b69f500ed4f27771507ce9b7d6b12c1842b74c831cbd",
+        "proof_head": "90045df38c63bb33d56d265d78a85fb30a4bfa47",
+        "proof_base": "7c49e427db8a0d0dff641cc941529f17a3338d8c",
+        "verified_new_projects": [
+          "tiakola-theodora-nocturne-cortege-proximite-2026",
+          "wonderful-life-portland-studio-radio-imagination-2026",
+          "ko1keyz-white-love-lettres-uniforme-couleur-2026",
+          "spring-awakening-seaview-porte-foret-limites-2026",
+          "zigzag-baby-driver-jeep-echelle-mondes-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "tiakola-theodora-nocturne-cortege-proximite-2026",
+            "text": "la rencontre paraît collective parce que le cadre laisse les autres exister autour des vedettes"
+          },
+          {
+            "project_id": "wonderful-life-portland-studio-radio-imagination-2026",
+            "text": "Le public voit les moyens de raconter et complète lui-même le monde raconté"
+          },
+          {
+            "project_id": "ko1keyz-white-love-lettres-uniforme-couleur-2026",
+            "text": "Le message qu’ils transportent finit par modifier leur propre environnement"
+          },
+          {
+            "project_id": "spring-awakening-seaview-porte-foret-limites-2026",
+            "text": "la porte maintient une règle humaine dans un lieu qui semble pouvoir lui échapper"
+          },
+          {
+            "project_id": "zigzag-baby-driver-jeep-echelle-mondes-2026",
+            "text": "le véhicule permet d’entrer dans des mondes impossibles sans perdre complètement la mesure humaine"
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -23112,66 +23164,386 @@
         "cover_repair_verified": true,
         "initial_thumbnail_variation_preserved": true
       }
+    },
+    "2026-12-14-16h": {
+      "id": "2026-12-14-16h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-14T15:24:02.876Z",
+      "published_count": 5,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-14T15:08:48.522Z",
+        "slot_paris": "2026-12-14 16:00 Europe/Paris",
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-14T15:20:32.095Z",
+        "note": "Déclenchement éditorial à 16 h 08 Paris, même créneau de 16 h. Le matin incomplet, midi vérifié et les rattrapages historiques restent distincts."
+      },
+      "collection": {
+        "wave_id": "local-20261214T150931Z",
+        "coverage_checked_at": "2026-12-14T15:09:31.623510+00:00",
+        "inspection_updated_at": "2026-12-14T15:09:47.985440+00:00",
+        "brief_prepared_at": "2026-12-14T15:09:56.573316+00:00",
+        "rss_collected_at": "2026-12-14T15:09:56.709069+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "image_candidates": 103,
+        "brief_unapproved": 32,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "b9e41279e0a287c524fdc761a5f80f9be898299b",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_local_groups": [
+          "sources",
+          "rss"
+        ],
+        "actual_refresh_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Connecteur : nom exact et ID 1449156184 vérifiés. Rapports locaux de midi périmés et dix dernières exécutions contrôlées : aucun collecteur actif, pas collecte distante aujourd’hui. Workflow_dispatch absent du connecteur, pas extraction d’identifiant précédemment refusée. Deux groupes rafraîchis via repli public établi, 162/182 ouvertures mécaniques, 20 échecs, 155/160 inspections, 103 images candidates non validées automatiquement. Titres des 32 brief et 34 RSS effectivement lus; contrôle strict de fraîcheur passé. Pas 182 lectures éditoriales prétendues."
+      },
+      "publication": {
+        "id": "2026-12-14-16h",
+        "slot": "2026-12-14-16h",
+        "status": "public_verified",
+        "projects": [
+          "tiakola-theodora-nocturne-cortege-proximite-2026",
+          "wonderful-life-portland-studio-radio-imagination-2026",
+          "ko1keyz-white-love-lettres-uniforme-couleur-2026",
+          "spring-awakening-seaview-porte-foret-limites-2026",
+          "zigzag-baby-driver-jeep-echelle-mondes-2026"
+        ],
+        "count": 5,
+        "publication_commit": "90045df38c63bb33d56d265d78a85fb30a4bfa47",
+        "trigger": "scheduled_editorial_same_due_slot",
+        "feed_count": 332,
+        "verified_at": "2026-12-14T15:21:52.220Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49320386445",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49320390388",
+        "artifact_id": 16772230569,
+        "artifact_sha256": "4a633991b10b608693d9b69f500ed4f27771507ce9b7d6b12c1842b74c831cbd",
+        "proof_head": "90045df38c63bb33d56d265d78a85fb30a4bfa47",
+        "proof_base": "7c49e427db8a0d0dff641cc941529f17a3338d8c",
+        "verified_new_projects": [
+          "tiakola-theodora-nocturne-cortege-proximite-2026",
+          "wonderful-life-portland-studio-radio-imagination-2026",
+          "ko1keyz-white-love-lettres-uniforme-couleur-2026",
+          "spring-awakening-seaview-porte-foret-limites-2026",
+          "zigzag-baby-driver-jeep-echelle-mondes-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "tiakola-theodora-nocturne-cortege-proximite-2026",
+            "text": "la rencontre paraît collective parce que le cadre laisse les autres exister autour des vedettes"
+          },
+          {
+            "project_id": "wonderful-life-portland-studio-radio-imagination-2026",
+            "text": "Le public voit les moyens de raconter et complète lui-même le monde raconté"
+          },
+          {
+            "project_id": "ko1keyz-white-love-lettres-uniforme-couleur-2026",
+            "text": "Le message qu’ils transportent finit par modifier leur propre environnement"
+          },
+          {
+            "project_id": "spring-awakening-seaview-porte-foret-limites-2026",
+            "text": "la porte maintient une règle humaine dans un lieu qui semble pouvoir lui échapper"
+          },
+          {
+            "project_id": "zigzag-baby-driver-jeep-echelle-mondes-2026",
+            "text": "le véhicule permet d’entrer dans des mondes impossibles sans perdre complètement la mesure humaine"
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-14T15:21:38.889Z",
+        "selection": "Cinq fiches C/S/C/S/C, trois clips et deux spectacles : La Nocturne vrai film du 12, Portland retour critique du 14 sur reprise du 5, White Love vrai film du 14, Spring Awakening nouveaux comptes rendus du 14 sur ouverture du 13, BABY DRIVER nouveau film du 14 japonais/13 UTC. Fraîcheur des sources distincte de l’ancienneté des galeries et du début des séries. Sources complémentaires recherchées largement au-delà des rapports, sans remplir avec annonce, doublon ou document non vu.",
+        "visuals": "La Nocturne : 13 planches L3 de 2 s et hqdefault déjà réellement vues en préparation à midi, description primaire entière lue, contrôle des trois historiques renouvelé à 16 h. White Love : 11 planches de 2 s toutes vues et 4 couvertures comparées. BABY DRIVER : 13 planches de 2 s toutes vues et 4 couvertures comparées, hq2 portrait habillé près du véhicule choisi. Portland : image scénique du nouvel article vue mais date de prise non établie; portrait officiel d’Anita Stewart effectivement vu, clairement contextual. Spring : quatre photographies officielles Matthew Murphy toutes vues, ensemble habillé choisi. Aucun schéma, illustration fabriquée en substitution, écoute ou visionnage continu prétendus.",
+        "theory": "AGENTS et barème relus. BASE_ANALYSE_DA, synthèses/extraits existants : Howard, Barnwell, Block, Albers, Landis et Prince pour convention, seuil, échelle, costume et continuité. Pas nouvelle lecture intégrale des ouvrages du Drive.",
+        "other_candidates": [
+          {
+            "project": "A View from the Bridge — La MaMa",
+            "url": "https://viewfromthebridgeplay.com/",
+            "status": "duplicate_existing_project_rejected",
+            "evidence": "Primaire, critique New York Theatre Guide et article photos BWW du 11 lus; quatre photos Emilio Madrid téléchargées et réellement vues avant contrôle final d’identité. Dédoublonnage révèle fiche view-from-bridge-lamama-foyer-loi-passerelle-2026 déjà publiée le 12 à 20 h. Rejet malgré nouvelles critiques et autre URL; ne pas en faire une sixième fiche ni nouvelle vague."
+          },
+          {
+            "project": "It’s a Wonderful Life — photographie du nouvel article",
+            "status": "photo_date_not_established_contextual_primary_portrait_preferred",
+            "evidence": "Photo d’un acteur en ailes devant micro réellement vue. Anciens retours 2017/2019 retrouvés; pas correspondance exacte de fichier établie ni date de prise confirmée. Ne pas affirmer cette photo ancienne ou de 2026 sans preuve. Portrait primaire d’Anita Stewart vérifié et contextual choisi. Entretien PlayNotes pages 6–11 seulement lu dans extrait indexé; lecteur web Internal Error et tentative directe fetch failed, pas brochure entière ouverte prétendue."
+          },
+          {
+            "project": "Spring Awakening — évolution de la piste",
+            "status": "new_substantial_stage_reports_after_opening",
+            "evidence": "Ancienne galerie du 9 avait été écartée pour manque de nouvelle révélation. Désormais critiques Sommers/Bernardo du 14 10:00/10:01 EST réellement lues, porte mobile, rapport des corps au sol et réserves sur distance picturale. Ce sont nouvelles observations de réception scénique, pas simple mise à jour de la date des photos. Les deux auteurs travaillent pour le même média; pas consensus indépendant fabriqué."
+          },
+          {
+            "project": "Esremborak — Tenchu",
+            "status": "discovered_not_reviewed_or_selected",
+            "evidence": "Résultats Team PCheng du 14/Popnable donnent film du 11. Index Team PCheng a échoué en lecture directe, aucun primaire, image ou date horaire vérifié; pas film analysé prétendu, pas nouveauté du 14 déduite d’un article récent."
+          },
+          {
+            "project": "Mark Lee — WINDMILL",
+            "status": "duplicate_detected_in_initial_triage",
+            "evidence": "Recherche récente retrouvée, historique contient déjà Mark Lee/WINDMILL. Pas nouveau film ou image ouverte à ce passage, pas réédition de fiche."
+          },
+          {
+            "project": "Autres résultats de découverte",
+            "status": "announcements_or_audio_not_selected",
+            "evidence": "KO1KEYZ audio Topic HEVnzXUVHAQ et teaser distingués du vrai CPs1FSFN38E. Forestella du 15 encore à venir, NouerA logo reveal et casting Backstage ne sont pas nouveaux films ou spectacles vus. N.Flying/OAH/Kim Ji Woong seulement titres de l’index direct lus, aucun primaire ni planche inspecté. Julie Nolke seulement découverte, aucun film examiné."
+          },
+          {
+            "project": "DK — 채로 / Harkels",
+            "status": "prior_handoff_limits_preserved",
+            "evidence": "Pistes relues : DK vrai tmPS3wJ-MUQ déjà trouvé à midi, 4/13 planches vues, pas nouvel examen de ses images à 16 h. Harkels date/photo non établies, pas contourner l’incertitude ou le refus Vimeo de l’autre projet Perevez. Créneaux 9 midi, 10 midi/16 h et 14 matin relus, restent hors décompte; Qujila et HIMEHINA déjà publiées ne leur sont pas réattribuées."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=KSCLq2pWem0",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Vrai film TIAKOLA officiel de 221 s, description entière lue, 13 planches L3 de 2 s toutes vues et vignette hqdefault habillée vue pendant l’attente du déploiement de midi. Alex Haze/Romancia, chef opérateur Jules Navarro, cadreuse roller Emma Simon, production Datway/Insomnia. Cette recherche préparatoire n’était pas une publication de midi; identité absente des trois historiques à 16 h."
+          },
+          {
+            "url": "https://generations.fr/news/musique/82378/tiakola-et-theodora-devoilent-le-clip-de-la-nocturne-tourne-la-nuit-precedente-dans-les-rues-de-paris",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Article du 13 décembre entier lu à midi, repris pour cette sélection : tournage nocturne dans Paris, vélos et rollers, réalisation Alex Haze et Romancia. Le 11.12.2026 du titre correspond au tournage; la publication primaire est le 12 à 22:30:36 UTC. Ancien embed du 8 octobre présent chez Rapus exclu."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/KSCLq2pWem0/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Couverture originale ou portrait primaire contextuel réellement vu, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.portlandstage.org/show/its-a-wonderful-life-a-live-radio-play/",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Page officielle du spectacle entière lue sur présentation et équipe : studio WBFR, bruitages Foley en direct, piano et ensemble jeune, Anita Stewart mise en scène et scénographie, Kathleen Payton Brown costumes, Bryon Winn lumière. PlayNotes saison 53, passages 6–11 lus dans l’extrait indexé : entretien Stewart sur espace/mouvement, bruitages et imagination du public; ouverture du lecteur et téléchargement direct non aboutis, pas brochure intégrale prétendue."
+          },
+          {
+            "url": "https://www.broadwayworld.com/article/Review-ITS-A-WONDERFUL-LIFE-Delights-at-Portland-Stage-20261214",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Critique entière de Carla Maria Verdino-Süllwold lue, publiée le 14; production déjà en cours du 5 au 24, pas créée ce jour. Nouveau retour scénique précis : alternance aux microphones et scènes minimales, plateau tournant pour parcours de George, changements de personnages par accessoires. Orthographes primaires Bryon Winn et Myles C. Hatch privilégiées. Image scénique de l’article vue mais date de prise non établie, écartée pour la couverture."
+          },
+          {
+            "url": "https://www.portlandstage.org/wp-content/uploads/2026/04/Anita-Color-Headshot-cropped.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Couverture originale ou portrait primaire contextuel réellement vu, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://embed-rech-01.dialog.cm/portlandstage8/docs/playnotes_-_season_53_issue_3_-_it_s_a_wonderful_",
+            "locator": "Extrait indexé lu, pages 6–11 seulement : repères costume/accessoires et entretien Anita Stewart avec Todd Brian Backus sur conception du lieu, mouvement, Foley et participation imaginative du public. Lecteur web Internal Error et tentative directe fetch failed; ne pas prétendre avoir ouvert toutes les pages de la brochure.",
+            "status": "indexed_excerpt_read_direct_reader_unavailable",
+            "checked_at": "2026-12-14T15:21:38.889Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=CPs1FSFN38E",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "KO1KEYZ officiel, film complet de 188 s, publié le 14 à 12:00:08 UTC. Description entière lue, 11 planches L3 de 2 s toutes vues et quatre couvertures officielles comparées. Présentation japonaise des messagers de l’amour, lettres qui deviennent roses et tombent comme première neige. Aucun réalisateur individuel confirmé dans cette description."
+          },
+          {
+            "url": "https://www.kpopscope.com/articol/ko1keyz-white-love-japoneza-coreeana-videoclip-14-decembrie-2026?lang=en",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Article du 14 entièrement lu via HTTP 200 après Internal Error web. Distingue deux versions audio, premier passage MAMA du 21 novembre, teaser, live de sortie et vrai film complet du 14 à 12 h UTC. L’index web était vieux du 11, la page directe plus fraîche n’est pas assimilée à la page déjà en cache."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/CPs1FSFN38E/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Couverture originale ou portrait primaire contextuel réellement vu, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://studioseaview.com/show/spring-awakening/",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Page officielle lue, présentation/équipe/galerie : mise en scène Danya Taymor, chorégraphie Celia Rowlson-Hall, scénographie Christine Jones et Brett J. Banakis, costumes Kaye Voyce, lumière Brian MacDevitt. Quatre photos Matthew Murphy réellement vues, galeries déjà disponibles auparavant; distinction entre ancien visuel et nouvelle réception scénique du 14."
+          },
+          {
+            "url": "https://nystagereview.com/2026/12/14/spring-awakening-anybody-want-a-mocktail/",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Critique entière de Michael Sommers lue, 14 décembre 10 h EST = 15 h UTC. Nouvelle observation d’exécution : porte mobile dans forêt, feuilles d’automne, lumière et distance picturale dont l’auteur discute l’effet sur l’énergie de l’œuvre. Ouverture officielle le 13, premières depuis le 27 novembre. Pas nouvelle galerie du 14 prétendue."
+          },
+          {
+            "url": "https://studioseaview.com/app/uploads/2026/11/The-Cast-of-Spring-Awakening.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Couverture originale ou portrait primaire contextuel réellement vu, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://nystagereview.com/2026/12/14/spring-awakening-sounds-like-teen-spirit/",
+            "locator": "Critique entière de Melissa Rose Bernardo du 14 à 10:01 EST = 15:01 UTC lue : forêt et sol de terre, dramaturgie des positions corporelles, appréciation des tableaux simples et réserves sur certains gestes surchargés. Avis attribué, pas consensus inventé.",
+            "status": "consulted",
+            "checked_at": "2026-12-14T15:21:38.889Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=S5nnXw6ZA5s",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Chaîne officielle -SKS- ZIGZAG, film de 214 s, description complète lue sans crédit visuel individuel. Treize planches L3 de 2 s toutes vues et quatre couvertures officielles comparées. Petit tout-terrain à emblème noir reconnaissable dans paysages variés, vues depuis habitacle, silhouettes auprès du véhicule et monolithe final. Fabrication des environnements non documentée dans les sources consultées."
+          },
+          {
+            "url": "https://zigzag.asia/news/20261214.html",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Annonce officielle entière lue HTTP 200 : nouveau MV BABY DRIVER, datée du 14 décembre japonais et lien S5nnXw6ZA5s. Primaire vidéo : 13 décembre 15:00:33 UTC = 14 à 00:00 JST, pas incohérence ni ancien film rebaptisé. Album best of du 23 annoncé séparément, pas déjà sorti."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/S5nnXw6ZA5s/hq2.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-14T15:21:38.889Z",
+            "locator": "Couverture originale ou portrait primaire contextuel réellement vu, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.tubetre.com/videos/view/S5nnXw6ZA5s",
+            "locator": "Données de publication et description lues via résultat web : 14 décembre 00:00 JST, chaîne ZIGZAG et film complet. Commentaires de fans non utilisés comme preuve d’intention ou de fabrication.",
+            "status": "consulted",
+            "checked_at": "2026-12-14T15:21:38.889Z"
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-14-16h",
+        "first_step": "completed",
+        "completed_at": "2026-12-14T15:21:52.220Z"
+      },
+      "notes": "Vague de 16 h, déclenchement à 16 h 08 Paris, cinq fiches uniques C/S/C/S/C : La Nocturne, It’s a Wonderful Life Portland, White Love, Spring Awakening, BABY DRIVER. Collectes locales fraîches, publication exactement trois JSON. Preuve Chromium du SHA éditorial lue directement dans ZIP dont empreinte concorde avec GitHub, cinq identités exactes, cinq cartes et intérêts DA conformes, trois JSON publics égaux au commit; cinq décryptages et flux réellement vus. Une seule vague comptée. Portland portrait primaire contextuel assumé, Spring nouvelles critiques du 14 distinctes de galerie antérieure, pas cinq nouvelles productions du jour prétendues. A View from the Bridge écarté car déjà publié malgré une autre source fraîche. Matin du 14 et rattrapages historiques restent distincts.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 49320386445,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "90045df38c63bb33d56d265d78a85fb30a4bfa47"
+        },
+        "chromium": {
+          "run_id": 49320390388,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "90045df38c63bb33d56d265d78a85fb30a4bfa47"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true,
+        "publicly_verified_new_project_count": 5
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-14T15:24:02.876Z",
+        "screenshots_viewed": 5,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49320390388,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "tiakola-theodora-nocturne-cortege-proximite-2026",
+          "wonderful-life-portland-studio-radio-imagination-2026",
+          "ko1keyz-white-love-lettres-uniforme-couleur-2026",
+          "spring-awakening-seaview-porte-foret-limites-2026",
+          "zigzag-baby-driver-jeep-echelle-mondes-2026"
+        ],
+        "result": "Les cinq nouvelles cartes, couvertures authentiques et analyses se chargent; textes d’intérêt DA et surlignages concordent. La Nocturne couple habillé dans cortège, Portland portrait officiel d’Anita Stewart clairement contextual dans métadonnées, White Love douze interprètes habillés dans cadran, Spring ensemble habillé auprès d’arbre, BABY DRIVER portrait officiel près du véhicule. Cinq captures de décryptage et flux tous effectivement vus. Pas film ou spectacle intégral en continu prétendu. Bandeau fixe recouvrant une bande des captures longues; vignettes officielles vidéo agrandies et définition limitée; recadrage object-fit du haut du groupe Spring constaté, pas nouvelle interface ni garantie de cadrage intégral.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune capture sans recouvrement garantie. Vignettes officielles vidéo agrandies et définition limitée. Object-fit recadre le haut de l’ensemble Spring et une partie du portrait d’Anita Stewart; couvertures restent identifiables, pas interface changée pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-14-16h",
-    "previous_slot": "2026-12-14-12h",
-    "checked_at": "2026-12-14T12:31:43.035Z",
-    "status": "noon_verified_fresh_research_required",
+    "slot": "2026-12-14-20h",
+    "previous_slot": "2026-12-14-16h",
+    "checked_at": "2026-12-14T15:24:50.945Z",
+    "status": "16h_five_projects_verified_fresh_research_required",
     "candidate_handoff": [
       {
-        "project": "Tiakola & Theodora — La Nocturne",
-        "url": "https://www.youtube.com/watch?v=KSCLq2pWem0",
-        "status": "primary_date_credits_thirteen_sheets_and_cover_reviewed",
-        "pending": "Primaire TIAKOLA 12 décembre 22:30:36 UTC, 221 s; le 11.12.2026 du titre correspond au tournage. Treize planches L3 de 2 s toutes vues et hqdefault habillée vue pendant l’attente de déploiement. Description entière lue, Alex Haze/Romancia, chef opérateur Jules Navarro, cadreuse roller Emma Simon, Datway/Insomnia. Articles Rapus et Générations entiers lus : Rapus embed 9eCuEIUNRjc ancien du 8 octobre exclu; Générations a permis le vrai lien. Corps ensemble et proximité de caméra parmi vélos, lumières de rue, passage du cortège au groupe serré et pause restauration. Reprendre le contrôle du mécanisme, le score, doublons et fraîcheur avant publication; pas nouvelle fiche déjà comptée. Ne pas déduire un mouvement continu ou rythme musical des planches."
+        "project": "OAH! — 자유의지",
+        "url": "https://www.kpopscope.com/articol/oah-free-will-jayuui-ji-single-videoclip-14-decembrie-2026?lang=en",
+        "status": "index_discovery_only_not_primary_reviewed",
+        "pending": "Titre de l’index public direct du 14 lu : vrai film complet distinct du teaser et audio annoncé. Article dédié, primaire vidéo, date précise, crédits et visuels NON ouverts à ce passage. Chercher avant de noter, ne pas reprendre la date musicale sans contrôle."
       },
       {
-        "project": "DK — 채로",
-        "url": "https://www.youtube.com/watch?v=tmPS3wJ-MUQ",
-        "status": "full_mv_identified_angle_not_selected",
-        "pending": "Vrai film officiel du 13 décembre 09:47:10 UTC, 231 s; description entière lue. Treize planches téléchargées, seulement 0–3 vues. Groupe dans hangar à piliers orange, portraits, instruments; angle non retenu. Ne pas revenir au teaser oOXl4XFB_Nk ni prétendre avoir vu les neuf autres planches."
+        "project": "N.Flying — Snowball",
+        "url": "https://www.kpopscope.com/articol/nflying-snowball-single-iarna-teaser-14-decembrie-2026?lang=en",
+        "status": "index_discovery_only_not_primary_reviewed",
+        "pending": "Titre index direct lu : single et full special clip du 14 à 09 h UTC annoncés. Pas article dédié, primaire ni image inspectés; ne pas transformer titre en analyse validée."
+      },
+      {
+        "project": "Kim Ji Woong — NOISE",
+        "url": "https://www.kpopscope.com/articol/kim-ji-woong-noise-in-blue-wishlist-seul-tokyo-decembrie-2026?lang=en",
+        "status": "index_discovery_only_not_primary_reviewed",
+        "pending": "Index direct mentionne EP et full video du 14, mais dateline éditoriale du 11; aucune ouverture du primaire/film/images. Vérifier la vraie sortie et le dispositif."
+      },
+      {
+        "project": "Films in Concert — Home Alone 2, Royal Albert Hall",
+        "status": "fresh_review_search_discovery_only",
+        "pending": "Résultat BWW du 13 par Abbie Grundy aperçu pendant recherche de spectacles. Article, date effective de représentation et visuels NON ouverts. Évaluer mécanisme de présentation concert/cinéma, sans supposer un apport DA suffisant de l’étiquette ciné-concert."
       },
       {
         "project": "Harkels Puppetry — Eyre Square",
         "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
         "status": "date_and_visual_unverified",
-        "pending": "Piste antérieure conservée, pas nouveau contrôle des visuels à midi. Date réelle et photo/captation authentique toujours à établir."
-      },
-      {
-        "project": "It’s a Wonderful Life — Portland Stage",
-        "status": "rss_discovery_not_opened",
-        "pending": "Nouvelle critique RSS du 14 repérée parmi les titres, article et visuels non ouverts; rechercher la production exacte et la nouveauté avant tout score."
+        "pending": "Piste antérieure conservée, aucun nouveau contrôle de date/photo à 16 h. Ne pas publier seulement le titre séduisant ni contourner les refus d’un autre site."
       }
     ],
     "not_selected_or_expiring": [
       {
-        "project": "Clara Kimera — Godless",
-        "url": "https://www.youtube.com/watch?v=SqHl4z6NScw",
-        "status": "outside_72h",
-        "pending": "Film officiel du 11 à 05:00:10 UTC. Neuf planches téléchargées mais aucune vue. Baware récent ne renouvelle pas la sortie."
+        "project": "DK — 채로",
+        "url": "https://www.youtube.com/watch?v=tmPS3wJ-MUQ",
+        "status": "full_mv_identified_angle_not_selected_four_of_thirteen_sheets_seen",
+        "pending": "Vrai primaire du 13 à 09:47:10 UTC, 231 s. Description entière et quatre planches réellement vues à midi; aucune nouvelle à 16 h. Groupe dans hangar à piliers orange, portraits, instruments, angle non retenu. Ne pas revenir au teaser ni remplir une vague avec ce seul décor."
       },
       {
-        "project": "Spring Awakening Studio Seaview",
-        "status": "no_fresh_visual_revelation_verified",
-        "pending": "Ouverture du 13 passée, mais galerie connue du 9. Aucune nouvelle image vue ou révélation établie; pas recycler l’ancienne galerie depuis la seule ouverture."
+        "project": "A View from the Bridge — La MaMa",
+        "url": "https://viewfromthebridgeplay.com/",
+        "status": "duplicate_existing_project",
+        "pending": "Déjà publié 12 décembre 20 h sous view-from-bridge-lamama-foyer-loi-passerelle-2026. Quatre photos Emilio Madrid vues à 16 h et sources récentes lues; aucun nouvel identifiant à créer depuis les critiques du 13/14."
+      },
+      {
+        "project": "Esremborak — Tenchu",
+        "status": "date_and_images_not_verified",
+        "pending": "Nouvel article du 14 repéré mais primaire supposé du 11; horaire inconnu et peut dépasser 72 h. Aucune image vue, aucun score, ne pas prolonger la fraîcheur depuis un nouvel article."
       }
     ],
     "published_do_not_repeat": [
-      "afterglow-chambre-fragments-duo-memoire-2026",
-      "anyma-aeden-paris-colonnes-salle-ecran-2026",
-      "usher-on-me-couloir-corps-pression-espace-2026"
+      "tiakola-theodora-nocturne-cortege-proximite-2026",
+      "wonderful-life-portland-studio-radio-imagination-2026",
+      "ko1keyz-white-love-lettres-uniforme-couleur-2026",
+      "spring-awakening-seaview-porte-foret-limites-2026",
+      "zigzag-baby-driver-jeep-echelle-mondes-2026"
     ],
-    "additional_discovery": {
-      "url": "https://baware.fr/la-selection-de-clips-du-lundi-14-decembre-2026/",
-      "status": "article_read_sixteen_embeds_discovered",
-      "pending": "Seize liens extraits et titres lus, pas seize films vus. Plusieurs primaires restent non ouverts. Date de l’article ne prouve pas nouveauté des clips; Don McLean 1971, Cassyette déjà publiée, Tim Dup du 9, Clara hors fenêtre."
-    },
     "historical_resume_priority": "2026-12-14-06h",
     "older_historical_priority": "2026-12-10-12h",
-    "notes": "Midi du 14 vérifié après une correction de couverture, trois nouvelles identités uniques. Vague du matin manquante conservée séparément, sans y réattribuer Afterglow, Anyma ou Usher. Prochaine échéance 16 h à préparer avec rapports frais, recherche large et alternance; pas ouverture anticipée du créneau comme déjà publié. Archives pédagogiques 2024–2026 et classiques distinctes des nouveautés. Aucun nouvel avis du seuil historique déjà atteint."
+    "notes": "Cinq nouvelles fiches de 16 h vérifiées sur le site, huit identités du 14 en deux vagues. Matin du 14 incomplet conservé séparément, aucune réattribution de ces cinq identités. Prochaine échéance 20 h : rafraîchir rapports et sélectionner de nouvelles sorties avec alternance, sources et visuels authentiques; pas annonce ou audio seul. Spring Awakening est désormais publié : nouvelles critiques/galeries ultérieures ne créent pas un nouveau projet. Archives 2024–2026 et classiques distinctes du flux récent. Seuil historique de validation déjà acquis, pas nouvelle notification."
   },
-  "updated_at": "2026-12-14T12:31:43.035Z",
+  "updated_at": "2026-12-14T15:24:50.945Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -23701,16 +24073,16 @@
       "last_followup_status": "healthy_exact_publication_verified"
     },
     "2026-12-14": {
-      "checked_at": "2026-12-14T12:30:55.787Z",
+      "checked_at": "2026-12-14T15:24:02.876Z",
       "verified_slots": [
-        "2026-12-14-12h"
+        "2026-12-14-12h",
+        "2026-12-14-16h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 8,
       "incomplete_slots": [
         "2026-12-14-06h"
       ],
       "upcoming_slots": [
-        "2026-12-14-16h",
         "2026-12-14-20h"
       ],
       "all_four_daily_slots_complete": false,
@@ -23720,7 +24092,7 @@
       "last_followup_checked_at": "2026-12-14T12:09:55.570Z",
       "last_followup_slot": "2026-12-14-12h",
       "last_followup_status": "incomplete_editorial_execution_not_recorded",
-      "notes": "Une vague du 14 vérifiée, trois nouvelles identités uniques. Midi livré en retard après reprise à 13 h 11 Paris et réparation du visuel, pas ponctualité affirmée. Matin du 14 reste incomplet; 16 h et 20 h à venir. Alertes antérieures conservées comme constats datés, pas remplacées rétroactivement par le résultat de cette veille."
+      "notes": "Deux vagues du 14 vérifiées : midi trois fiches après réparation de couverture, 16 h cinq fiches, total huit identités uniques. Déclenchements retardés conservés. Matin du 14 incomplet, 20 h à venir; ni les nouvelles critiques de productions déjà en cours ni un déploiement technique ne sont présentés comme une autre vague. Aucune clôture rétroactive des rattrapages historiques."
     }
   },
   "public_render_format_recovery": {
@@ -24075,7 +24447,7 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "prepare_2026_12_14_16h_and_resume_missing_morning_separately",
+    "next_action": "prepare_2026_12_14_20h_and_resume_missing_morning_separately",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "incomplete_editorial_execution_not_recorded",
@@ -24102,19 +24474,20 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-14-12h",
-      "publication_commit": "0765da8f46f43801cd15542b299a8bd85507e508",
-      "original_publication_commit": "1ae7e2e664ddcc13af9cd2cc27dd21a20e879f12",
+      "slot": "2026-12-14-16h",
+      "publication_commit": "90045df38c63bb33d56d265d78a85fb30a4bfa47",
       "projects": [
-        "afterglow-chambre-fragments-duo-memoire-2026",
-        "anyma-aeden-paris-colonnes-salle-ecran-2026",
-        "usher-on-me-couloir-corps-pression-espace-2026"
+        "tiakola-theodora-nocturne-cortege-proximite-2026",
+        "wonderful-life-portland-studio-radio-imagination-2026",
+        "ko1keyz-white-love-lettres-uniforme-couleur-2026",
+        "spring-awakening-seaview-porte-foret-limites-2026",
+        "zigzag-baby-driver-jeep-echelle-mondes-2026"
       ],
-      "verified_at": "2026-12-14T12:29:32.703Z",
-      "render_run": 49286282587,
-      "artifact_id": 16750807963,
-      "publicly_verified_new_projects": 3,
-      "note": "Reprise éditoriale réelle postérieure à l’alerte du 14. Son ancien latest_check et les followup_checks conservent le constat sans publication de 13 h 09; aucune publication pendant cette alerte prétendue."
+      "verified_at": "2026-12-14T15:21:52.220Z",
+      "render_run": 49320390388,
+      "artifact_id": 16772230569,
+      "publicly_verified_new_projects": 5,
+      "note": "Vague régulière de 16 h, aucune exécution future de l’alerte 16 h 30 ni publication pendant une alerte prétendue. Latest_check antérieur et constats de midi préservés."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -24915,6 +25288,63 @@
       "notes": "Reprendre midi du 14, pas attendre de réattribuer ses fiches à 16 h. Rafraîchir sources et RSS après vérification des exécutions actives. Pistes DK/Harkels conservées comme non validées; tous les films déjà publiés ou hors 72 h restent exclus des nouveautés. Cette alerte ne sélectionne ni ne publie de fiche.",
       "upcoming_scheduled_slot": "2026-12-14-16h",
       "resume_required": true
+    },
+    {
+      "slot": "2026-12-14-16h",
+      "previous_slot": "2026-12-14-12h",
+      "checked_at": "2026-12-14T12:31:43.035Z",
+      "status": "noon_verified_fresh_research_required",
+      "candidate_handoff": [
+        {
+          "project": "Tiakola & Theodora — La Nocturne",
+          "url": "https://www.youtube.com/watch?v=KSCLq2pWem0",
+          "status": "primary_date_credits_thirteen_sheets_and_cover_reviewed",
+          "pending": "Primaire TIAKOLA 12 décembre 22:30:36 UTC, 221 s; le 11.12.2026 du titre correspond au tournage. Treize planches L3 de 2 s toutes vues et hqdefault habillée vue pendant l’attente de déploiement. Description entière lue, Alex Haze/Romancia, chef opérateur Jules Navarro, cadreuse roller Emma Simon, Datway/Insomnia. Articles Rapus et Générations entiers lus : Rapus embed 9eCuEIUNRjc ancien du 8 octobre exclu; Générations a permis le vrai lien. Corps ensemble et proximité de caméra parmi vélos, lumières de rue, passage du cortège au groupe serré et pause restauration. Reprendre le contrôle du mécanisme, le score, doublons et fraîcheur avant publication; pas nouvelle fiche déjà comptée. Ne pas déduire un mouvement continu ou rythme musical des planches."
+        },
+        {
+          "project": "DK — 채로",
+          "url": "https://www.youtube.com/watch?v=tmPS3wJ-MUQ",
+          "status": "full_mv_identified_angle_not_selected",
+          "pending": "Vrai film officiel du 13 décembre 09:47:10 UTC, 231 s; description entière lue. Treize planches téléchargées, seulement 0–3 vues. Groupe dans hangar à piliers orange, portraits, instruments; angle non retenu. Ne pas revenir au teaser oOXl4XFB_Nk ni prétendre avoir vu les neuf autres planches."
+        },
+        {
+          "project": "Harkels Puppetry — Eyre Square",
+          "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
+          "status": "date_and_visual_unverified",
+          "pending": "Piste antérieure conservée, pas nouveau contrôle des visuels à midi. Date réelle et photo/captation authentique toujours à établir."
+        },
+        {
+          "project": "It’s a Wonderful Life — Portland Stage",
+          "status": "rss_discovery_not_opened",
+          "pending": "Nouvelle critique RSS du 14 repérée parmi les titres, article et visuels non ouverts; rechercher la production exacte et la nouveauté avant tout score."
+        }
+      ],
+      "not_selected_or_expiring": [
+        {
+          "project": "Clara Kimera — Godless",
+          "url": "https://www.youtube.com/watch?v=SqHl4z6NScw",
+          "status": "outside_72h",
+          "pending": "Film officiel du 11 à 05:00:10 UTC. Neuf planches téléchargées mais aucune vue. Baware récent ne renouvelle pas la sortie."
+        },
+        {
+          "project": "Spring Awakening Studio Seaview",
+          "status": "no_fresh_visual_revelation_verified",
+          "pending": "Ouverture du 13 passée, mais galerie connue du 9. Aucune nouvelle image vue ou révélation établie; pas recycler l’ancienne galerie depuis la seule ouverture."
+        }
+      ],
+      "published_do_not_repeat": [
+        "afterglow-chambre-fragments-duo-memoire-2026",
+        "anyma-aeden-paris-colonnes-salle-ecran-2026",
+        "usher-on-me-couloir-corps-pression-espace-2026"
+      ],
+      "additional_discovery": {
+        "url": "https://baware.fr/la-selection-de-clips-du-lundi-14-decembre-2026/",
+        "status": "article_read_sixteen_embeds_discovered",
+        "pending": "Seize liens extraits et titres lus, pas seize films vus. Plusieurs primaires restent non ouverts. Date de l’article ne prouve pas nouveauté des clips; Don McLean 1971, Cassyette déjà publiée, Tim Dup du 9, Clara hors fenêtre."
+      },
+      "historical_resume_priority": "2026-12-14-06h",
+      "older_historical_priority": "2026-12-10-12h",
+      "notes": "Midi du 14 vérifié après une correction de couverture, trois nouvelles identités uniques. Vague du matin manquante conservée séparément, sans y réattribuer Afterglow, Anyma ou Usher. Prochaine échéance 16 h à préparer avec rapports frais, recherche large et alternance; pas ouverture anticipée du créneau comme déjà publié. Archives pédagogiques 2024–2026 et classiques distinctes des nouveautés. Aucun nouvel avis du seuil historique déjà atteint."
     }
   ]
 }
