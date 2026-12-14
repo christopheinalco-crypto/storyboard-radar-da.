@@ -3918,6 +3918,48 @@
             "text": "le pouvoir tient aussi dans la manière d'occuper l'espace"
           }
         ]
+      },
+      {
+        "id": "2026-12-14-12h",
+        "slot": "2026-12-14-12h",
+        "status": "public_verified",
+        "projects": [
+          "afterglow-chambre-fragments-duo-memoire-2026",
+          "anyma-aeden-paris-colonnes-salle-ecran-2026",
+          "usher-on-me-couloir-corps-pression-espace-2026"
+        ],
+        "count": 3,
+        "publication_commit": "0765da8f46f43801cd15542b299a8bd85507e508",
+        "trigger": "scheduled_editorial_same_due_slot",
+        "feed_count": 327,
+        "original_publication_commit": "1ae7e2e664ddcc13af9cd2cc27dd21a20e879f12",
+        "cover_repair_commit": "0765da8f46f43801cd15542b299a8bd85507e508",
+        "verified_at": "2026-12-14T12:29:32.703Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49286280010",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49286282587",
+        "artifact_id": 16750807963,
+        "artifact_sha256": "072744148b8ab244fa977b59aec1a50c638c4c6346c80b335098608100872156",
+        "proof_head": "0765da8f46f43801cd15542b299a8bd85507e508",
+        "proof_base": "a6244d620414ec2fa40599cbde665347a6e1fa16",
+        "verified_new_projects": [
+          "afterglow-chambre-fragments-duo-memoire-2026",
+          "anyma-aeden-paris-colonnes-salle-ecran-2026",
+          "usher-on-me-couloir-corps-pression-espace-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "afterglow-chambre-fragments-duo-memoire-2026",
+            "text": "le souvenir tient aux repères qui restent, même quand le lieu ne forme plus un tout"
+          },
+          {
+            "project_id": "anyma-aeden-paris-colonnes-salle-ecran-2026",
+            "text": "le spectacle déborde de l’écran quand son architecture trouve un prolongement auprès du public"
+          },
+          {
+            "project_id": "usher-on-me-couloir-corps-pression-espace-2026",
+            "text": "la tension vient de la place que le corps cherche à prendre dans un espace trop réglé"
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -22606,12 +22648,12 @@
     },
     "2026-12-14-12h": {
       "id": "2026-12-14-12h",
-      "status": "in_progress",
-      "stage": "reviewed_cover_repair_pending",
-      "checked_at": "2026-12-14T12:25:30.130Z",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-14T12:30:55.787Z",
       "published_count": 3,
-      "public_render_verified": false,
-      "resume_required": true,
+      "public_render_verified": true,
+      "resume_required": false,
       "followup_detected_at": "2026-12-14T12:09:55.570Z",
       "detected_by_followup_slot": "2026-12-14-12h",
       "collection_snapshot": {
@@ -22622,10 +22664,10 @@
       },
       "resume_plan": {
         "slot": "2026-12-14-12h",
-        "first_step": "inspect_exact_chromium_artifact_and_all_three_cards",
-        "publication_sha": "1ae7e2e664ddcc13af9cd2cc27dd21a20e879f12"
+        "first_step": "completed",
+        "completed_at": "2026-12-14T12:29:32.703Z"
       },
-      "notes": "Premier contrôle machine réussi; contrôle visuel révèle hqdefault variable. Relecture de remplacement enregistrée avant correction limitée au flux. Zéro vague comptée pour ce créneau à ce stade.",
+      "notes": "Midi du 14 repris au déclenchement retardé de 13 h 11 Paris. Trois fiches C/S/C uniques : Afterglow, Anyma, Usher. Collecte locale fraîche, publication originale exactement trois JSON. Premier rendu machine réussi mais vignette Afterglow différente du visuel relu : correction de couverture via parcours existant, relecture et empreinte enregistrées avant commit du flux seul. Nouveau contrôle Chromium exact du SHA correctif, trois identités originales, empreinte du photogramme et trois JSON publics concordants; trois captures de décryptage et flux réellement vus. Une seule vague comptée après réparation, ni réparation ni déploiement technique comptés séparément. Matin du 14 incomplet et rattrapages historiques distincts.",
       "followup_checks": [
         {
           "checked_at": "2026-12-14T12:09:55.570Z",
@@ -22840,20 +22882,47 @@
       "publication": {
         "id": "2026-12-14-12h",
         "slot": "2026-12-14-12h",
-        "status": "published_pending_exact_public_proof",
+        "status": "public_verified",
         "projects": [
           "afterglow-chambre-fragments-duo-memoire-2026",
           "anyma-aeden-paris-colonnes-salle-ecran-2026",
           "usher-on-me-couloir-corps-pression-espace-2026"
         ],
         "count": 3,
-        "publication_commit": "1ae7e2e664ddcc13af9cd2cc27dd21a20e879f12",
+        "publication_commit": "0765da8f46f43801cd15542b299a8bd85507e508",
         "trigger": "scheduled_editorial_same_due_slot",
         "feed_count": 327,
-        "original_publication_commit": "1ae7e2e664ddcc13af9cd2cc27dd21a20e879f12"
+        "original_publication_commit": "1ae7e2e664ddcc13af9cd2cc27dd21a20e879f12",
+        "cover_repair_commit": "0765da8f46f43801cd15542b299a8bd85507e508",
+        "verified_at": "2026-12-14T12:29:32.703Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49286280010",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49286282587",
+        "artifact_id": 16750807963,
+        "artifact_sha256": "072744148b8ab244fa977b59aec1a50c638c4c6346c80b335098608100872156",
+        "proof_head": "0765da8f46f43801cd15542b299a8bd85507e508",
+        "proof_base": "a6244d620414ec2fa40599cbde665347a6e1fa16",
+        "verified_new_projects": [
+          "afterglow-chambre-fragments-duo-memoire-2026",
+          "anyma-aeden-paris-colonnes-salle-ecran-2026",
+          "usher-on-me-couloir-corps-pression-espace-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "afterglow-chambre-fragments-duo-memoire-2026",
+            "text": "le souvenir tient aux repères qui restent, même quand le lieu ne forme plus un tout"
+          },
+          {
+            "project_id": "anyma-aeden-paris-colonnes-salle-ecran-2026",
+            "text": "le spectacle déborde de l’écran quand son architecture trouve un prolongement auprès du public"
+          },
+          {
+            "project_id": "usher-on-me-couloir-corps-pression-espace-2026",
+            "text": "la tension vient de la place que le corps cherche à prendre dans un espace trop réglé"
+          }
+        ]
       },
       "research_audit": {
-        "status": "three_reviewed_projects_public_proof_pending",
+        "status": "completed_with_exact_public_proof",
         "checked_at": "2026-12-14T12:25:30.130Z",
         "selection": "Trois nouvelles fiches C/S/C : première vidéo Afterglow du 14 à 12 h UTC, Anyma concert du 12 et reportage/photo du 13, Usher film du 12 à 01 h UTC. Dates projet/source distinctes. Décor en fragments, prolongement d’architecture écran/salle, résistance du couloir aux gestes. Pas remplissage avec clips dont l’angle est insuffisant, anciens ou sources à vidéo incorrecte.",
         "visuals": "Afterglow : 14 planches L3 de 2 s toutes vues et 4 couvertures comparées. Anyma : une photo 2560×1647 réellement examinée, pas captation complète prétendue. Usher : 14 planches L3 de 2 s toutes vues et quatre couvertures comparées, hq2 habillée retenue; hqdefault/hq3 trop dénudées ou intimes écartées. Trois couvertures rouvertes avant publication. Pas écoute, synchronisme ou films vus en continu prétendus.",
@@ -22874,8 +22943,9 @@
           {
             "project": "Tiakola et Theodora — La Nocturne",
             "url": "https://generations.fr/news/musique/82378/tiakola-et-theodora-devoilent-le-clip-de-la-nocturne-tourne-la-nuit-precedente-dans-les-rues-de-paris",
-            "status": "correct_new_video_identified_not_yet_inspected",
-            "evidence": "Rapus et Générations entiers lus. Rapus embarque 9eCuEIUNRjc : primaire effectivement ouvert mais ancienne réédition du 8 octobre, 72 s, autre chaîne; neuf planches téléchargées NON vues. Générations permet de trouver KSCLq2pWem0, pas encore ouvert ni images vues. La date 11.12.2026 est celle du tournage, pas date de publication primaire vérifiée."
+            "status": "correct_new_video_reviewed_candidate_for_next_slot",
+            "evidence": "Pendant l’attente du premier déploiement : primaire TIAKOLA ouvert, sortie réelle 12 décembre 22:30:36 UTC, 221 s. Description entière lue, 13 planches L3 de 2 s toutes vues et hqdefault habillée vue. Alex Haze/Romancia, chef opérateur Jules Navarro, cadreuse roller Emma Simon, Datway/Insomnia. Le 11.12.2026 du titre est tournage, pas sortie. Rassemblement de vélos rouges/bleus, artistes en tenues d’hiver au niveau des participants, passages de circulation ouverte à rassemblement plus dense et pause restauration. Angle potentiel : organiser une proximité mobile et collective plutôt que détacher les vedettes dans un décor fermé. Pas caméra en mouvement continu, musique ou sécurité du tournage démontrées par planches. Candidat pour la prochaine sélection seulement, pas quatrième publication ni rattrapage du matin.",
+            "previous_limit": "Pendant la sélection de midi, vrai lien KSCLq2pWem0 trouvé mais pas encore ouvert; ancien lien Rapus exclu."
           },
           {
             "project": "Baware — sélection du lundi 14",
@@ -22959,6 +23029,18 @@
             "status": "opened",
             "checked_at": "2026-12-14T12:25:30.130Z",
             "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KSCLq2pWem0",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:29:02.564Z",
+            "locator": "Pendant l’attente du premier déploiement : primaire TIAKOLA ouvert, sortie réelle 12 décembre 22:30:36 UTC, 221 s. Description entière lue, 13 planches L3 de 2 s toutes vues et hqdefault habillée vue. Alex Haze/Romancia, chef opérateur Jules Navarro, cadreuse roller Emma Simon, Datway/Insomnia. Le 11.12.2026 du titre est tournage, pas sortie. Rassemblement de vélos rouges/bleus, artistes en tenues d’hiver au niveau des participants, passages de circulation ouverte à rassemblement plus dense et pause restauration. Angle potentiel : organiser une proximité mobile et collective plutôt que détacher les vedettes dans un décor fermé. Pas caméra en mouvement continu, musique ou sécurité du tournage démontrées par planches. Candidat pour la prochaine sélection seulement, pas quatrième publication ni rattrapage du matin."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/KSCLq2pWem0/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:29:02.564Z",
+            "locator": "Couverture originale réellement vue, les deux interprètes habillés sur vélos entourés de participants et lumières urbaines; pas autorisation de réhébergement inventée."
           }
         ]
       },
@@ -22989,58 +23071,107 @@
           "checked_at": "2026-12-14T12:28:23.748Z",
           "note": "Anyma et Usher conformes; Afterglow poster de première dans Chromium différent des portraits relus. Même œuvre, aucun schéma, mais couverture et texte alternatif à stabiliser."
         }
-      ]
+      ],
+      "publication_verification": {
+        "pages": {
+          "run_id": 49286280010,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "0765da8f46f43801cd15542b299a8bd85507e508"
+        },
+        "chromium": {
+          "run_id": 49286282587,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "0765da8f46f43801cd15542b299a8bd85507e508"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true,
+        "original_editorial_commit_exactly_three_files": true,
+        "cover_repair_commit_feed_only": true,
+        "repaired_image_sha256_verified_by_chromium": "0b97981522c4a921ac48953a98057e0e96b0eeb9b6a2c2312b0149cec0929c4c"
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-14T12:30:55.787Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49286282587,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "afterglow-chambre-fragments-duo-memoire-2026",
+          "anyma-aeden-paris-colonnes-salle-ecran-2026",
+          "usher-on-me-couloir-corps-pression-espace-2026"
+        ],
+        "result": "Les trois cartes, images authentiques et analyses se chargent; intérêt DA et surlignage conformes aux textes relus. Afterglow montre désormais le gros plan habillé près du lit, conforme à hq1 et au texte alternatif, à la place du poster de première variable. Anyma : photographie d’architecture écran/salle, Usher : interprète habillé dans le couloir. Fiches 1,2,3 et flux du nouvel artefact tous examinés. Le bandeau fixe recouvre toujours une bande des captures longues; aucune absence de recouvrement ni image haute définition pour les vignettes officielles affirmée.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille.",
+        "cover_repair_verified": true,
+        "initial_thumbnail_variation_preserved": true
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-14-12h",
-    "previous_slot": "2026-12-14-06h",
-    "checked_at": "2026-12-14T12:09:55.570Z",
-    "status": "overdue_noon_editorial_resume_required",
+    "slot": "2026-12-14-16h",
+    "previous_slot": "2026-12-14-12h",
+    "checked_at": "2026-12-14T12:31:43.035Z",
+    "status": "noon_verified_fresh_research_required",
     "candidate_handoff": [
       {
+        "project": "Tiakola & Theodora — La Nocturne",
+        "url": "https://www.youtube.com/watch?v=KSCLq2pWem0",
+        "status": "primary_date_credits_thirteen_sheets_and_cover_reviewed",
+        "pending": "Primaire TIAKOLA 12 décembre 22:30:36 UTC, 221 s; le 11.12.2026 du titre correspond au tournage. Treize planches L3 de 2 s toutes vues et hqdefault habillée vue pendant l’attente de déploiement. Description entière lue, Alex Haze/Romancia, chef opérateur Jules Navarro, cadreuse roller Emma Simon, Datway/Insomnia. Articles Rapus et Générations entiers lus : Rapus embed 9eCuEIUNRjc ancien du 8 octobre exclu; Générations a permis le vrai lien. Corps ensemble et proximité de caméra parmi vélos, lumières de rue, passage du cortège au groupe serré et pause restauration. Reprendre le contrôle du mécanisme, le score, doublons et fraîcheur avant publication; pas nouvelle fiche déjà comptée. Ne pas déduire un mouvement continu ou rythme musical des planches."
+      },
+      {
         "project": "DK — 채로",
-        "url": "https://www.youtube.com/watch?v=oOXl4XFB_Nk",
-        "status": "teaser_only_full_mv_not_verified",
-        "pending": "Single du 13 confirmé via Melon lors de la veille précédente; ce lien est un teaser du 7. Chercher vrai film complet et date, sans rebaptiser le teaser. Pas nouveau visuel examiné à 20 h."
+        "url": "https://www.youtube.com/watch?v=tmPS3wJ-MUQ",
+        "status": "full_mv_identified_angle_not_selected",
+        "pending": "Vrai film officiel du 13 décembre 09:47:10 UTC, 231 s; description entière lue. Treize planches téléchargées, seulement 0–3 vues. Groupe dans hangar à piliers orange, portraits, instruments; angle non retenu. Ne pas revenir au teaser oOXl4XFB_Nk ni prétendre avoir vu les neuf autres planches."
       },
       {
         "project": "Harkels Puppetry — Eyre Square",
         "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
         "status": "date_and_visual_unverified",
-        "pending": "Article entier lu lors de la veille précédente; date réelle et photo/captation authentique de la performance non établies. Aucun nouveau contrôle de ces visuels à 20 h."
+        "pending": "Piste antérieure conservée, pas nouveau contrôle des visuels à midi. Date réelle et photo/captation authentique toujours à établir."
+      },
+      {
+        "project": "It’s a Wonderful Life — Portland Stage",
+        "status": "rss_discovery_not_opened",
+        "pending": "Nouvelle critique RSS du 14 repérée parmi les titres, article et visuels non ouverts; rechercher la production exacte et la nouveauté avant tout score."
       }
     ],
     "not_selected_or_expiring": [
       {
-        "project": "BNYX & Jack Harlow — Motion",
-        "url": "https://www.youtube.com/watch?v=GO0SjUbOtd0",
-        "status": "eight_sheets_seen_angle_insufficient",
-        "pending": "Huit planches de 2 s toutes vues à 20 h, club/rue, portraits et textures. Angle non retenu. Sortie 11 décembre 05:00:33 UTC : échéance 72 h le 14 à 05:00:33, ne pas recycler au-delà."
+        "project": "Clara Kimera — Godless",
+        "url": "https://www.youtube.com/watch?v=SqHl4z6NScw",
+        "status": "outside_72h",
+        "pending": "Film officiel du 11 à 05:00:10 UTC. Neuf planches téléchargées mais aucune vue. Baware récent ne renouvelle pas la sortie."
       },
       {
-        "project": "Keaton Henson — You (Version)",
-        "url": "https://www.youtube.com/watch?v=9V50ZfUpVQw",
-        "status": "portrait_angle_insufficient_eight_of_seventeen_sheets_seen",
-        "pending": "Portrait noir et blanc devant rideau, 8/17 planches vues, pas mécanisme assez spécifique retenu. Sortie 11 décembre 09:35:05 UTC; pas publier pour le quota."
-      },
-      {
-        "project": "American Blonde — Santa Got Stranded Down in Alabama",
-        "url": "https://www.youtube.com/watch?v=xSdCKqkTCPQ",
-        "status": "illustrative_angle_insufficient_expiring_before_next_slot",
-        "pending": "Sept planches sur dix vues à 16 h, aucune nouvelle à 20 h. Sortie 11 décembre 03:00:32 UTC : hors 72 h au prochain créneau du 14 à 6 h. Archive éventuelle distincte du flux."
+        "project": "Spring Awakening Studio Seaview",
+        "status": "no_fresh_visual_revelation_verified",
+        "pending": "Ouverture du 13 passée, mais galerie connue du 9. Aucune nouvelle image vue ou révélation établie; pas recycler l’ancienne galerie depuis la seule ouverture."
       }
     ],
     "published_do_not_repeat": [
-      "eetha-joganiya-cercle-public-scene-isolement-2026",
-      "wild-rose-nytw-club-glasgow-reve-country-2026",
-      "reble-zendo-banquet-intrusion-lumiere-2026"
+      "afterglow-chambre-fragments-duo-memoire-2026",
+      "anyma-aeden-paris-colonnes-salle-ecran-2026",
+      "usher-on-me-couloir-corps-pression-espace-2026"
     ],
-    "notes": "Reprendre midi du 14, pas attendre de réattribuer ses fiches à 16 h. Rafraîchir sources et RSS après vérification des exécutions actives. Pistes DK/Harkels conservées comme non validées; tous les films déjà publiés ou hors 72 h restent exclus des nouveautés. Cette alerte ne sélectionne ni ne publie de fiche.",
-    "upcoming_scheduled_slot": "2026-12-14-16h",
-    "resume_required": true
+    "additional_discovery": {
+      "url": "https://baware.fr/la-selection-de-clips-du-lundi-14-decembre-2026/",
+      "status": "article_read_sixteen_embeds_discovered",
+      "pending": "Seize liens extraits et titres lus, pas seize films vus. Plusieurs primaires restent non ouverts. Date de l’article ne prouve pas nouveauté des clips; Don McLean 1971, Cassyette déjà publiée, Tim Dup du 9, Clara hors fenêtre."
+    },
+    "historical_resume_priority": "2026-12-14-06h",
+    "older_historical_priority": "2026-12-10-12h",
+    "notes": "Midi du 14 vérifié après une correction de couverture, trois nouvelles identités uniques. Vague du matin manquante conservée séparément, sans y réattribuer Afterglow, Anyma ou Usher. Prochaine échéance 16 h à préparer avec rapports frais, recherche large et alternance; pas ouverture anticipée du créneau comme déjà publié. Archives pédagogiques 2024–2026 et classiques distinctes des nouveautés. Aucun nouvel avis du seuil historique déjà atteint."
   },
-  "updated_at": "2026-12-14T12:28:23.748Z",
+  "updated_at": "2026-12-14T12:31:43.035Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -23570,12 +23701,13 @@
       "last_followup_status": "healthy_exact_publication_verified"
     },
     "2026-12-14": {
-      "checked_at": "2026-12-14T12:25:30.130Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
-        "2026-12-14-06h",
+      "checked_at": "2026-12-14T12:30:55.787Z",
+      "verified_slots": [
         "2026-12-14-12h"
+      ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [
+        "2026-12-14-06h"
       ],
       "upcoming_slots": [
         "2026-12-14-16h",
@@ -23583,12 +23715,12 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-14-12h",
+      "resume_priority": "2026-12-14-06h",
       "historical_resume_priority": "2026-12-10-12h",
       "last_followup_checked_at": "2026-12-14T12:09:55.570Z",
       "last_followup_slot": "2026-12-14-12h",
       "last_followup_status": "incomplete_editorial_execution_not_recorded",
-      "notes": "Deux créneaux échus sans preuve éditoriale au registre. Zéro publication validée du 14, aucune vague comptée. Les 69 vagues déjà vérifiées et les 12 fiches du 13 restent inchangées. Reprise de midi prioritaire, matin à conserver séparément."
+      "notes": "Une vague du 14 vérifiée, trois nouvelles identités uniques. Midi livré en retard après reprise à 13 h 11 Paris et réparation du visuel, pas ponctualité affirmée. Matin du 14 reste incomplet; 16 h et 20 h à venir. Alertes antérieures conservées comme constats datés, pas remplacées rétroactivement par le résultat de cette veille."
     }
   },
   "public_render_format_recovery": {
@@ -23943,7 +24075,7 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "resume_2026_12_14_12h_refresh_both_collection_groups_then_editorial_selection",
+    "next_action": "prepare_2026_12_14_16h_and_resume_missing_morning_separately",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "incomplete_editorial_execution_not_recorded",
@@ -23970,18 +24102,19 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-13-20h",
-      "publication_commit": "657ad4bfe06a613850482e9a09faff833fdce44b",
+      "slot": "2026-12-14-12h",
+      "publication_commit": "0765da8f46f43801cd15542b299a8bd85507e508",
+      "original_publication_commit": "1ae7e2e664ddcc13af9cd2cc27dd21a20e879f12",
       "projects": [
-        "eetha-joganiya-cercle-public-scene-isolement-2026",
-        "wild-rose-nytw-club-glasgow-reve-country-2026",
-        "reble-zendo-banquet-intrusion-lumiere-2026"
+        "afterglow-chambre-fragments-duo-memoire-2026",
+        "anyma-aeden-paris-colonnes-salle-ecran-2026",
+        "usher-on-me-couloir-corps-pression-espace-2026"
       ],
-      "verified_at": "2026-12-13T19:12:11.079Z",
-      "render_run": 49151370934,
-      "artifact_id": 16690839667,
+      "verified_at": "2026-12-14T12:29:32.703Z",
+      "render_run": 49286282587,
+      "artifact_id": 16750807963,
       "publicly_verified_new_projects": 3,
-      "note": "Vague régulière de 20 h, aucune nouvelle exécution des alertes de suivi ni nouvelle publication pendant ces alertes prétendues."
+      "note": "Reprise éditoriale réelle postérieure à l’alerte du 14. Son ancien latest_check et les followup_checks conservent le constat sans publication de 13 h 09; aucune publication pendant cette alerte prétendue."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -24734,6 +24867,54 @@
       "notes": "Les quatre vagues du 13 sont vérifiées : douze nouvelles identités, retard important du matin conservé. Pour le 14 à 6 h, rafraîchir les rapports et rechercher de nouvelles sorties, plutôt que remplir avec les films trop conventionnels. Joganiya nouveau film du 11, Wild Rose nouvelle galerie du 11 sur production déjà en cours, Reble nouvel entretien du 11 sur ancien film du 13 novembre : ne pas les republier sous leurs autres URL. Archives pédagogiques 2024–2026 et classiques distinctes du flux récent; rattrapages historiques séparés. Aucune nouvelle notification du seuil déjà atteint.",
       "archived_at": "2026-12-14T12:09:55.570Z",
       "reason": "Créneau de 6 h échu sans preuve éditoriale; reprise de midi enregistrée, pistes conservées."
+    },
+    {
+      "slot": "2026-12-14-12h",
+      "previous_slot": "2026-12-14-06h",
+      "checked_at": "2026-12-14T12:09:55.570Z",
+      "status": "overdue_noon_editorial_resume_required",
+      "candidate_handoff": [
+        {
+          "project": "DK — 채로",
+          "url": "https://www.youtube.com/watch?v=oOXl4XFB_Nk",
+          "status": "teaser_only_full_mv_not_verified",
+          "pending": "Single du 13 confirmé via Melon lors de la veille précédente; ce lien est un teaser du 7. Chercher vrai film complet et date, sans rebaptiser le teaser. Pas nouveau visuel examiné à 20 h."
+        },
+        {
+          "project": "Harkels Puppetry — Eyre Square",
+          "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
+          "status": "date_and_visual_unverified",
+          "pending": "Article entier lu lors de la veille précédente; date réelle et photo/captation authentique de la performance non établies. Aucun nouveau contrôle de ces visuels à 20 h."
+        }
+      ],
+      "not_selected_or_expiring": [
+        {
+          "project": "BNYX & Jack Harlow — Motion",
+          "url": "https://www.youtube.com/watch?v=GO0SjUbOtd0",
+          "status": "eight_sheets_seen_angle_insufficient",
+          "pending": "Huit planches de 2 s toutes vues à 20 h, club/rue, portraits et textures. Angle non retenu. Sortie 11 décembre 05:00:33 UTC : échéance 72 h le 14 à 05:00:33, ne pas recycler au-delà."
+        },
+        {
+          "project": "Keaton Henson — You (Version)",
+          "url": "https://www.youtube.com/watch?v=9V50ZfUpVQw",
+          "status": "portrait_angle_insufficient_eight_of_seventeen_sheets_seen",
+          "pending": "Portrait noir et blanc devant rideau, 8/17 planches vues, pas mécanisme assez spécifique retenu. Sortie 11 décembre 09:35:05 UTC; pas publier pour le quota."
+        },
+        {
+          "project": "American Blonde — Santa Got Stranded Down in Alabama",
+          "url": "https://www.youtube.com/watch?v=xSdCKqkTCPQ",
+          "status": "illustrative_angle_insufficient_expiring_before_next_slot",
+          "pending": "Sept planches sur dix vues à 16 h, aucune nouvelle à 20 h. Sortie 11 décembre 03:00:32 UTC : hors 72 h au prochain créneau du 14 à 6 h. Archive éventuelle distincte du flux."
+        }
+      ],
+      "published_do_not_repeat": [
+        "eetha-joganiya-cercle-public-scene-isolement-2026",
+        "wild-rose-nytw-club-glasgow-reve-country-2026",
+        "reble-zendo-banquet-intrusion-lumiere-2026"
+      ],
+      "notes": "Reprendre midi du 14, pas attendre de réattribuer ses fiches à 16 h. Rafraîchir sources et RSS après vérification des exécutions actives. Pistes DK/Harkels conservées comme non validées; tous les films déjà publiés ou hors 72 h restent exclus des nouveautés. Cette alerte ne sélectionne ni ne publie de fiche.",
+      "upcoming_scheduled_slot": "2026-12-14-16h",
+      "resume_required": true
     }
   ]
 }
