@@ -4012,6 +4012,46 @@
             "text": "le véhicule permet d’entrer dans des mondes impossibles sans perdre complètement la mesure humaine"
           }
         ]
+      },
+      {
+        "id": "2026-12-14-20h",
+        "slot": "2026-12-14-20h",
+        "status": "public_verified",
+        "projects": [
+          "kim-ji-woong-noise-cables-pression-corps-2026",
+          "hoolie-hydro-local-hero-transitions-communaute-2026",
+          "south-arcade-splitscreen-salon-interface-concert-2026"
+        ],
+        "count": 3,
+        "publication_commit": "80caa9ae64656f59eb77701e0bc6751af0ae05e2",
+        "trigger": "scheduled_editorial_early_preparation_published_after_due_time",
+        "feed_count": 335,
+        "verified_at": "2026-12-14T19:09:58.587Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49368874865",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49368876555",
+        "artifact_id": 16796649287,
+        "artifact_sha256": "d8f57d116a586bb013101cb7741f09d7ca1bd20389bf03fadee37e6cfc480a7a",
+        "proof_head": "80caa9ae64656f59eb77701e0bc6751af0ae05e2",
+        "proof_base": "e12c33b8930867db5a138d5dafd26d82a9762d09",
+        "verified_new_projects": [
+          "kim-ji-woong-noise-cables-pression-corps-2026",
+          "hoolie-hydro-local-hero-transitions-communaute-2026",
+          "south-arcade-splitscreen-salon-interface-concert-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "kim-ji-woong-noise-cables-pression-corps-2026",
+            "text": "la pression devient perceptible quand le même motif passe de l’espace à la peau"
+          },
+          {
+            "project_id": "hoolie-hydro-local-hero-transitions-communaute-2026",
+            "text": "Les transitions servent la même idée que les concerts : donner une présence publique à ceux qui font vivre ce territoire"
+          },
+          {
+            "project_id": "south-arcade-splitscreen-salon-interface-concert-2026",
+            "text": "le groupe devient à la fois personnage à sélectionner et présence physique face à nous"
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -23635,75 +23675,330 @@
         "older_historical_priority": "2026-12-10-12h",
         "note": "Cinq nouvelles fiches réelles de 16 h, trois clips et deux spectacles, preuve exacte et données publiques encore conformes. Examen visuel des cinq captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement à 16 h 31 pour le suivi échu de 16 h 30. Huit identités du 14 en deux vagues; matin du 14 toujours incomplet, pas quatre créneaux déclarés terminés. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages séparés; prochaine veille à 20 h."
       }
+    },
+    "2026-12-14-20h": {
+      "id": "2026-12-14-20h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-14T19:12:16.530Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-14T18:59:52.206Z",
+        "slot_paris": "2026-12-14 20:00 Europe/Paris",
+        "early_preparation": true,
+        "delayed_trigger": false,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-14T19:08:39.357Z",
+        "note": "Préparation huit secondes avant 20 h; collecte et recherche poursuivies à l’heure prévue, publication après 19 h UTC contrôlée par le garde temporel. Même créneau de 20 h, pas simple constat que 16 h était fini. Matin du 14 et rattrapages historiques restent distincts."
+      },
+      "collection": {
+        "wave_id": "local-20261214T190049Z",
+        "coverage_checked_at": "2026-12-14T19:00:49.763066+00:00",
+        "inspection_updated_at": "2026-12-14T19:01:06.231255+00:00",
+        "brief_prepared_at": "2026-12-14T19:01:14.952586+00:00",
+        "rss_collected_at": "2026-12-14T19:01:15.076341+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "image_candidates": 101,
+        "brief_unapproved": 34,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "ea93e28248d6034728c452862cab71b7ba67e609",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_local_groups": [
+          "sources",
+          "rss"
+        ],
+        "actual_refresh_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Connecteur : nom exact et ID 1449156184 vérifiés. Rapports de 15 h périmés et dix dernières exécutions contrôlées : aucun collecteur actif; workflow_dispatch toujours absent du connecteur. Repli public local établi des deux groupes, sans extraction d’identifiant précédemment refusée. 163/182 ouvertures mécaniques, 19 échecs, 155/160 inspections, 101 images candidates non validées automatiquement. Titres du brief de 34 candidats et des 37 RSS effectivement lus; contrôle strict de fraîcheur passé. Pas 182 lectures éditoriales prétendues."
+      },
+      "publication": {
+        "id": "2026-12-14-20h",
+        "slot": "2026-12-14-20h",
+        "status": "public_verified",
+        "projects": [
+          "kim-ji-woong-noise-cables-pression-corps-2026",
+          "hoolie-hydro-local-hero-transitions-communaute-2026",
+          "south-arcade-splitscreen-salon-interface-concert-2026"
+        ],
+        "count": 3,
+        "publication_commit": "80caa9ae64656f59eb77701e0bc6751af0ae05e2",
+        "trigger": "scheduled_editorial_early_preparation_published_after_due_time",
+        "feed_count": 335,
+        "verified_at": "2026-12-14T19:09:58.587Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49368874865",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49368876555",
+        "artifact_id": 16796649287,
+        "artifact_sha256": "d8f57d116a586bb013101cb7741f09d7ca1bd20389bf03fadee37e6cfc480a7a",
+        "proof_head": "80caa9ae64656f59eb77701e0bc6751af0ae05e2",
+        "proof_base": "e12c33b8930867db5a138d5dafd26d82a9762d09",
+        "verified_new_projects": [
+          "kim-ji-woong-noise-cables-pression-corps-2026",
+          "hoolie-hydro-local-hero-transitions-communaute-2026",
+          "south-arcade-splitscreen-salon-interface-concert-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "kim-ji-woong-noise-cables-pression-corps-2026",
+            "text": "la pression devient perceptible quand le même motif passe de l’espace à la peau"
+          },
+          {
+            "project_id": "hoolie-hydro-local-hero-transitions-communaute-2026",
+            "text": "Les transitions servent la même idée que les concerts : donner une présence publique à ceux qui font vivre ce territoire"
+          },
+          {
+            "project_id": "south-arcade-splitscreen-salon-interface-concert-2026",
+            "text": "le groupe devient à la fois personnage à sélectionner et présence physique face à nous"
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-14T19:09:55.941Z",
+        "selection": "Trois fiches C/S/C : NOISE vrai film du 14 à 03 h UTC, Hoolie concert du 12 et comptes rendus du 13, SplitScreen vrai film du 13 à 19 h UTC distinct de l’audio du 13 novembre et de l’EP encore futur du 18. Deux clips retenus sur quatre primaires inspectés, choix de motifs reliés au corps et d’interface structurante. Pour le show, transitions d’hommages aux communautés et cabine rouge du finale, pas seul grand rassemblement.",
+        "visuals": "NOISE : 11 planches L3 de 2 s toutes vues et 4 couvertures comparées, hqdefault visage/haut blanc retenue, chemise ouverte hq1 écartée. SplitScreen : 12 planches de 2 s toutes vues et 4 couvertures comparées, hq1 veste/casque retenue au lieu du portrait bleu plus dénudé. Hoolie : quatre photos Kevin Kerr distinctes toutes vues, une URL redimensionnée en doublon non comptée comme cinquième photo; couverture Donnie Munro/cabine du concert exact. Pas écoute ou film/spectacle en continu prétendus.",
+        "theory": "AGENTS et barème relus. BASE_ANALYSE_DA, synthèses/extraits déjà établis : Howard/Auslander pour public et transitions, Barnwell/Block pour relation corps-objet et espace, Prince/Murch pour fonction des effets et continuité d’interface. Pas nouvelles lectures intégrales des ouvrages du Drive.",
+        "other_candidates": [
+          {
+            "project": "OAH! — 자유의지",
+            "url": "https://www.youtube.com/watch?v=UnzZ43g0GWw",
+            "status": "primary_date_credits_three_of_thirteen_sheets_seen_not_selected",
+            "evidence": "Article dédié entier et description primaire entière lus : vrai film du 14 à 05:37:24 UTC, 218 s, vidéo KIWA MEDIA, distinct du teaser/audio. Treize planches L3 téléchargées, seulement 0,5,10 réellement vues : groupe derrière vitrine, salle usée, club bleu, toit et confettis. Pas angle assez établi retenu, pas totalité du film ou couverture examinée prétendue."
+          },
+          {
+            "project": "N.Flying — Snowball",
+            "url": "https://www.youtube.com/watch?v=1lLCeK90hKY",
+            "status": "primary_date_three_of_twelve_sheets_seen_not_selected",
+            "evidence": "Article dédié entier lu, primaire officiel du 14 à 09:00:25 UTC, 199 s. Douze planches téléchargées, seulement 0,5,10 vues : boule à facettes et points lumineux, scènes bleues et fond plus clair, groupe. Principaux paragraphes coréens/anglais de description lus, pas totalité finale ni écoute prétendue; angle pas approfondi suffisamment pour publication. Concerts 24–26 encore futurs, d5GGu4Mfiu8 non ouvert comme vrai concert déjà réalisé."
+          },
+          {
+            "project": "Home Alone 2 — Royal Albert Hall",
+            "status": "recent_concert_but_specific_visual_angle_unestablished",
+            "evidence": "Compte rendu Abbie Grundy du 13 entier lu; texte indexé Jonathan Marshall du 14 consulté et dates du 12 recoupées via RPO. Désaccord sur certaines chansons en direct ou enregistrées non tranché. Aucun visuel du dispositif de ce concert effectivement vu; images repérées de film ou d’ancienne édition ne servent pas à inventer une analyse de scénographie du 12. Pas retenu pour remplir une deuxième place de spectacle."
+          },
+          {
+            "project": "Harkels Puppetry — Eyre Square",
+            "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
+            "status": "article_reopened_performance_date_and_visual_still_unverified",
+            "evidence": "Article du 12 rouvert et entier relu : même costume artiste/double miniature, doigté et question non résolue sur dispositif sonore. Date réelle de la performance et visuel authentique contrôlé toujours non établis; pas garantie de musique jouée en direct ni nouvelle sortie déduite du nouvel article."
+          },
+          {
+            "project": "The Three Musketeers — RSC",
+            "url": "https://www.broadwayworld.com/westend/article/Review-THE-THREE-MUSKETEERS-Royal-Shakespeare-Theatre-20261214",
+            "status": "older_design_already_described_not_new_revelation",
+            "evidence": "Nouveau compte rendu du 14 consulté et page ouverte HTTP 200 : trampolines, combats, bruitages, costumes. Recherche montre mêmes partis pris déjà détaillés dans critiques du 9 et synthèse du 11, donc article du 14 ne suffit pas à renouveler les 72 h. Aucune photo vue; galerie ancienne pas datée du 14 artificiellement."
+          },
+          {
+            "project": "Hoolie — preuve primaire et photos",
+            "status": "redirect_and_duplicate_image_limits_preserved",
+            "evidence": "Page OVO 2026 HTTP 200 mais redirigée vers grille générique des événements à venir; elle ne confirme plus la représentation du 12. Primaire Julie Fowlis garde date et thème, reportage Glasgow et BWW recoupent soirée réellement passée. Photo de foule surexposée ne prouve pas elle-même contenu des projections; contenu attribué au reportage, rythme des transitions à BWW."
+          },
+          {
+            "project": "Autres pistes fraîches des rapports",
+            "status": "titles_read_not_projects_reviewed",
+            "evidence": "VOGUE de Don Toliver/Jordan Hemingway, Carnaval des animaux immersif au Pôle Pixel, Mirrors Shatter in Your Eyes, Poetics of Soil et laser Pangolin découverts dans titres frais. Articles/primaires/visuels non ouverts à ce passage, aucun score ou date exacte fabriqué. La prospection large n’est pas assimilée à la lecture intégrale de 163 sites."
+          },
+          {
+            "project": "Créneaux incomplets et doublons",
+            "status": "historical_limits_preserved",
+            "evidence": "Registre des créneaux 9 midi, 10 midi/16 h et 14 matin relu. Qujila, HIMEHINA et A View from the Bridge déjà publiés; aucun nouvel identifiant à leur attribuer, pas contournement du refus Vimeo de Perevez. Les trois fiches de 20 h ne ferment ni le matin ni ces créneaux historiques."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=ZQ02L2B8kRY",
+            "status": "opened",
+            "checked_at": "2026-12-14T19:09:55.941Z",
+            "locator": "KIM JI WOONG officiel, NOISE, 188 s, description complète lue et métadonnée de sortie contrôlée. Onze planches L3 de 2 s toutes vues et quatre couvertures officielles comparées. Crédits visuels individuels non confirmés dans la description; ne pas attribuer une identité depuis le petit carton illisible. Analyse d’images fixes, pas écoute ou film en continu prétendus."
+          },
+          {
+            "url": "https://www.kpopscope.com/articol/kim-ji-woong-noise-in-blue-wishlist-seul-tokyo-decembrie-2026?lang=en",
+            "status": "opened",
+            "checked_at": "2026-12-14T19:09:55.941Z",
+            "locator": "Article dédié entier lu via HTTP 200 : EP et vrai MV du 14 décembre à 12 h KST/03 h UTC distincts du teaser du 11 et des rendez-vous WISHLIST. Dateline ancienne du 11 de l’article non assimilée à la sortie du film; primaire contrôlé au 14 03:00:04 UTC. Portrait d’archive février 2025 de l’article non utilisé pour illustrer le film."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/ZQ02L2B8kRY/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-14T19:09:55.941Z",
+            "locator": "Couverture originale du projet réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.juliefowlis.com/event/hoolie-in-the-hydro-local-hero/",
+            "status": "opened",
+            "checked_at": "2026-12-14T19:09:55.941Z",
+            "locator": "Page officielle de Julie Fowlis ouverte et lue : concert du 12 décembre 2026 à OVO Hydro, cinquième édition Local Hero, inspiration du film et célébration des héros de communautés. Page OVO Hydro du 2026 redirige désormais vers liste générique d’événements futurs : ne pas la compter comme confirmation actuelle du concert du 12. Date et thème confirmés sur le primaire de l’artiste et compte rendu du lendemain."
+          },
+          {
+            "url": "https://theglasgowreporter.co.uk/2026/12/local-heroes-take-centre-stage-at-hoolie-in-the-hydro/",
+            "status": "opened",
+            "checked_at": "2026-12-14T19:09:55.941Z",
+            "locator": "Reportage entier d’Una Purdie du 13 lu, JSON-LD 20:46:44 UTC. Concert du samedi 12, thème Local Heroes, photos/récits de personnes des communautés projetés aux écrans, cabine rouge et hommage au film Local Hero. Quatre photographies Kevin Kerr distinctes réellement vues, une cinquième URL n’est qu’un doublon redimensionné de la première."
+          },
+          {
+            "url": "https://i0.wp.com/theglasgowreporter.co.uk/cms/wp-content/uploads/2026/12/Hoolie-5_LocalHero_Quick-Edits_KevinKerr1010-1224.webp?resize=696%2C464&ssl=1",
+            "status": "opened",
+            "checked_at": "2026-12-14T19:09:55.941Z",
+            "locator": "Couverture originale du projet réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.broadwayworld.com/scotland/article/Review-HOOLIE-IN-THE-HYDRO-OVO-Hydro-20261213",
+            "locator": "Deuxième compte rendu indépendant ouvert HTTP 200 : thème Local Hero, déroulé des transitions et cabine du finale. Pas synchronisme personnellement vérifié ni nombre de spectateurs déduit de photo.",
+            "status": "consulted",
+            "checked_at": "2026-12-14T19:09:55.941Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=j94gkmLLy08",
+            "status": "opened",
+            "checked_at": "2026-12-14T19:09:55.941Z",
+            "locator": "South Arcade officiel, SplitScreen, 205 s. Description entière et génériques vus : Aaron Bishop réalisation/montage/titres/VFX, Harvey Davies image, Elle Prudence production design, Flash Dance Floors installation du sol, Quill animation 3D, Alyssa Medina couleur, production Curfew. Douze planches L3 de 2 s toutes vues et quatre couvertures officielles comparées."
+          },
+          {
+            "url": "https://femmusic.com/2026/12/14/south-arcade-splitscreen/",
+            "status": "opened",
+            "checked_at": "2026-12-14T19:09:55.941Z",
+            "locator": "Article d’Alex Teitz du 14 entièrement lu : nouveau film SplitScreen, EP Welcome 2 The Real World annoncé pour le 18, propos du groupe sur nostalgie jeux/voitures des années 2000 et désir d’expérience réelle. C’est une présentation de l’EP, pas un propos du réalisateur sur chaque plan. Primaire du vrai film vérifié au 13 19:00:06 UTC, audio du 13 novembre distinct."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/j94gkmLLy08/hq1.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-14T19:09:55.941Z",
+            "locator": "Couverture originale du projet réellement vue, crédit et sobriété contrôlés."
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-14-20h",
+        "first_step": "completed",
+        "completed_at": "2026-12-14T19:09:58.587Z"
+      },
+      "notes": "Vague de 20 h préparée à 19 h 59 min 52 Paris et publiée après l’heure prévue. Trois fiches uniques C/S/C : NOISE, Hoolie in the Hydro, SplitScreen. Collectes locales fraîches, publication exactement trois JSON. Preuve Chromium du SHA éditorial lue directement dans ZIP dont empreinte concorde avec GitHub, trois identités exactes, cartes et intérêts DA conformes, trois JSON publics égaux au commit; trois décryptages et flux réellement vus. Une seule vague comptée. Dates réelles film/compte rendu/concert distinguées, couvertures authentiques et habillées; aucune image substitutive générée. Matin du 14 et rattrapages historiques restent distincts.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 49368874865,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "80caa9ae64656f59eb77701e0bc6751af0ae05e2"
+        },
+        "chromium": {
+          "run_id": 49368876555,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "80caa9ae64656f59eb77701e0bc6751af0ae05e2"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true,
+        "publicly_verified_new_project_count": 3
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-14T19:12:16.530Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49368876555,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "kim-ji-woong-noise-cables-pression-corps-2026",
+          "hoolie-hydro-local-hero-transitions-communaute-2026",
+          "south-arcade-splitscreen-salon-interface-concert-2026"
+        ],
+        "result": "Les trois cartes, images du même projet et décryptages se chargent. NOISE montre le visage et la matière noire avec haut blanc, Hoolie Donnie Munro à la guitare devant cabine rouge, SplitScreen chanteuse habillée avec casque. Intérêts DA et surlignages correspondent aux analyses. Trois captures de décryptage et flux tous effectivement vus. Pas visionnage continu ni écoute personnelle prétendus. Bandeau fixe recouvrant une bande des captures longues; vignettes officielles vidéo agrandies et définition limitée; recadrage object-fit du haut du portrait Hoolie constaté, pas nouvelle interface ni garantie de cadrage intégral.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune capture sans recouvrement garantie. Vignettes officielles vidéo agrandies et définition limitée. Object-fit recadre le haut du portrait Hoolie et le haut du visage NOISE; couvertures restent identifiables, pas interface changée pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-14-20h",
-    "previous_slot": "2026-12-14-16h",
-    "checked_at": "2026-12-14T15:24:50.945Z",
-    "status": "16h_five_projects_verified_fresh_research_required",
+    "slot": "2026-12-15-06h",
+    "previous_slot": "2026-12-14-20h",
+    "checked_at": "2026-12-14T19:13:20.779Z",
+    "status": "three_daily_waves_verified_morning_missing_new_research_required",
     "candidate_handoff": [
       {
         "project": "OAH! — 자유의지",
-        "url": "https://www.kpopscope.com/articol/oah-free-will-jayuui-ji-single-videoclip-14-decembrie-2026?lang=en",
-        "status": "index_discovery_only_not_primary_reviewed",
-        "pending": "Titre de l’index public direct du 14 lu : vrai film complet distinct du teaser et audio annoncé. Article dédié, primaire vidéo, date précise, crédits et visuels NON ouverts à ce passage. Chercher avant de noter, ne pas reprendre la date musicale sans contrôle."
+        "url": "https://www.youtube.com/watch?v=UnzZ43g0GWw",
+        "status": "primary_date_credits_three_of_thirteen_sheets_seen",
+        "pending": "Vrai film du 14 décembre 05:37:24 UTC, 218 s. Article dédié et description primaire entiers lus : vidéo KIWA MEDIA, distinct du teaser/audio. Treize planches L3 téléchargées, seulement 0,5,10 réellement vues. Groupe derrière vitrine, salle usée, club bleu, toit et confettis. Reprendre le vrai angle et les dix autres planches avant score; couverture téléchargée mais non vue. Aucune nouvelle fiche comptée. Ne pas rebaptiser KIWA MEDIA réalisateur individuel sans crédit."
       },
       {
         "project": "N.Flying — Snowball",
-        "url": "https://www.kpopscope.com/articol/nflying-snowball-single-iarna-teaser-14-decembrie-2026?lang=en",
-        "status": "index_discovery_only_not_primary_reviewed",
-        "pending": "Titre index direct lu : single et full special clip du 14 à 09 h UTC annoncés. Pas article dédié, primaire ni image inspectés; ne pas transformer titre en analyse validée."
+        "url": "https://www.youtube.com/watch?v=1lLCeK90hKY",
+        "status": "primary_date_three_of_twelve_sheets_seen",
+        "pending": "Vrai special clip officiel du 14 décembre 09:00:25 UTC, 199 s. Article dédié entier et principaux paragraphes descriptifs primaire lus; pas toute la fin de description. Douze planches téléchargées, seules 0,5,10 vues : boule à facettes et points, états bleus puis plus clairs. Chercher mécanisme de regard au-delà de jolie lumière, examiner le reste et la couverture. Concerts 24–26 futurs, ne pas les présenter comme déjà vus."
       },
       {
-        "project": "Kim Ji Woong — NOISE",
-        "url": "https://www.kpopscope.com/articol/kim-ji-woong-noise-in-blue-wishlist-seul-tokyo-decembrie-2026?lang=en",
-        "status": "index_discovery_only_not_primary_reviewed",
-        "pending": "Index direct mentionne EP et full video du 14, mais dateline éditoriale du 11; aucune ouverture du primaire/film/images. Vérifier la vraie sortie et le dispositif."
+        "project": "Don Toliver / Tame Impala / FKA twigs — VOGUE",
+        "url": "https://www.promonews.tv/videos/2026/12/14/don-toliver-ft-tame-impala-fka-twigs-vogue-jordan-hemingway/97240",
+        "status": "rss_title_discovery_only",
+        "pending": "Titre récent du 14 par Jordan Hemingway dans RSS; article, date du film, primaire, crédits et visuels NON ouverts à 20 h. Rechercher sans supposer la nouveauté du film depuis une dateline récente."
       },
       {
-        "project": "Films in Concert — Home Alone 2, Royal Albert Hall",
-        "status": "fresh_review_search_discovery_only",
-        "pending": "Résultat BWW du 13 par Abbie Grundy aperçu pendant recherche de spectacles. Article, date effective de représentation et visuels NON ouverts. Évaluer mécanisme de présentation concert/cinéma, sans supposer un apport DA suffisant de l’étiquette ciné-concert."
+        "project": "Saint-Saëns — Carnaval des animaux immersif, Pôle Pixel",
+        "url": "https://www.lightzoomlumiere.fr/evenement/saint-saens-le-carnaval-des-animaux-immersif-au-pole-pixel/",
+        "status": "rss_title_discovery_only",
+        "pending": "Titre repéré dans RSS, ni article, ni vraie date d’exploitation, ni visuel vus. Contrôler si spectacle réalisé, programmation future ou archive; pas score depuis la seule promesse immersive."
       },
       {
-        "project": "Harkels Puppetry — Eyre Square",
-        "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
-        "status": "date_and_visual_unverified",
-        "pending": "Piste antérieure conservée, aucun nouveau contrôle de date/photo à 16 h. Ne pas publier seulement le titre séduisant ni contourner les refus d’un autre site."
+        "project": "Mirrors Shatter in Your Eyes — Gabriel Andreolli",
+        "url": "https://directorsnotes.com/2026/12/14/gabriel-andreolli-mirrors-shatter-in-your-eyes/",
+        "status": "brief_title_discovery_only",
+        "pending": "Nouveau titre du brief mécanique, article/film/visuels non ouverts; vérifier secteur, date réelle et nouvel apport DA avant de considérer le flux. Poetics of Soil et laser Pangolin également titres seulement, pas films revus."
       }
     ],
     "not_selected_or_expiring": [
       {
-        "project": "DK — 채로",
-        "url": "https://www.youtube.com/watch?v=tmPS3wJ-MUQ",
-        "status": "full_mv_identified_angle_not_selected_four_of_thirteen_sheets_seen",
-        "pending": "Vrai primaire du 13 à 09:47:10 UTC, 231 s. Description entière et quatre planches réellement vues à midi; aucune nouvelle à 16 h. Groupe dans hangar à piliers orange, portraits, instruments, angle non retenu. Ne pas revenir au teaser ni remplir une vague avec ce seul décor."
+        "project": "Home Alone 2 — Royal Albert Hall",
+        "status": "specific_visual_angle_and_actual_stage_image_unestablished",
+        "pending": "BWW du 13 entier lu; texte indexé LondonTheatre1 du 14 et dates RPO du 12 consultés. Aucun vrai visuel du dispositif de ce concert vu. Comptes rendus divergent sur certaines chansons jouées en direct ou enregistrées; ne pas trancher ni publier le seul éloge musical comme analyse DA."
       },
       {
-        "project": "A View from the Bridge — La MaMa",
-        "url": "https://viewfromthebridgeplay.com/",
-        "status": "duplicate_existing_project",
-        "pending": "Déjà publié 12 décembre 20 h sous view-from-bridge-lamama-foyer-loi-passerelle-2026. Quatre photos Emilio Madrid vues à 16 h et sources récentes lues; aucun nouvel identifiant à créer depuis les critiques du 13/14."
+        "project": "Harkels Puppetry — Eyre Square",
+        "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
+        "status": "performance_date_and_visual_still_unverified",
+        "pending": "Article du 12 entier relu à 20 h : costume double, doigté, doute sur dispositif sonore. Date réelle du spectacle et photographie/captation vérifiée toujours non établies; ne pas transformer article récent en nouvelle performance."
       },
       {
-        "project": "Esremborak — Tenchu",
-        "status": "date_and_images_not_verified",
-        "pending": "Nouvel article du 14 repéré mais primaire supposé du 11; horaire inconnu et peut dépasser 72 h. Aucune image vue, aucun score, ne pas prolonger la fraîcheur depuis un nouvel article."
+        "project": "The Three Musketeers — RSC",
+        "status": "same_design_already_described_outside_72h",
+        "pending": "Critique BWW du 14 consultée mais trampolines, combats, bruitages et costumes déjà détaillés dès le 9 et synthèse du 11. Pas nouvelle révélation substantielle établie; aucune photo vue. Éventuelle archive pédagogique distincte."
       }
     ],
     "published_do_not_repeat": [
-      "tiakola-theodora-nocturne-cortege-proximite-2026",
-      "wonderful-life-portland-studio-radio-imagination-2026",
-      "ko1keyz-white-love-lettres-uniforme-couleur-2026",
-      "spring-awakening-seaview-porte-foret-limites-2026",
-      "zigzag-baby-driver-jeep-echelle-mondes-2026"
+      "kim-ji-woong-noise-cables-pression-corps-2026",
+      "hoolie-hydro-local-hero-transitions-communaute-2026",
+      "south-arcade-splitscreen-salon-interface-concert-2026"
     ],
     "historical_resume_priority": "2026-12-14-06h",
     "older_historical_priority": "2026-12-10-12h",
-    "notes": "Cinq nouvelles fiches de 16 h vérifiées sur le site, huit identités du 14 en deux vagues. Matin du 14 incomplet conservé séparément, aucune réattribution de ces cinq identités. Prochaine échéance 20 h : rafraîchir rapports et sélectionner de nouvelles sorties avec alternance, sources et visuels authentiques; pas annonce ou audio seul. Spring Awakening est désormais publié : nouvelles critiques/galeries ultérieures ne créent pas un nouveau projet. Archives 2024–2026 et classiques distinctes du flux récent. Seuil historique de validation déjà acquis, pas nouvelle notification."
+    "notes": "Trois vagues du 14 vérifiées et onze identités uniques, matin manquant conservé séparément. 20 h préparé légèrement avant l’heure, publié après, preuve exacte et captures relues. NOISE, Hoolie et SplitScreen ne doivent pas être republiés sous une autre source. Pour le 15 à 6 h, rafraîchir les rapports et rechercher de nouvelles sorties, plutôt que remplir avec les deux clips de groupe encore partiellement examinés. Rattrapages historiques distincts de cette échéance. Seuil historique de validation déjà acquis, aucune nouvelle notification."
   },
-  "updated_at": "2026-12-14T15:33:48.603Z",
+  "updated_at": "2026-12-14T19:13:20.779Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -24233,18 +24528,17 @@
       "last_followup_status": "healthy_exact_publication_verified"
     },
     "2026-12-14": {
-      "checked_at": "2026-12-14T15:24:02.876Z",
+      "checked_at": "2026-12-14T19:12:16.530Z",
       "verified_slots": [
         "2026-12-14-12h",
-        "2026-12-14-16h"
+        "2026-12-14-16h",
+        "2026-12-14-20h"
       ],
-      "verified_new_projects": 8,
+      "verified_new_projects": 11,
       "incomplete_slots": [
         "2026-12-14-06h"
       ],
-      "upcoming_slots": [
-        "2026-12-14-20h"
-      ],
+      "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": "2026-12-14-06h",
@@ -24252,7 +24546,7 @@
       "last_followup_checked_at": "2026-12-14T15:33:48.603Z",
       "last_followup_slot": "2026-12-14-16h",
       "last_followup_status": "healthy_exact_publication_verified",
-      "notes": "Deux vagues du 14 vérifiées : midi trois fiches après réparation de couverture, 16 h cinq fiches, total huit identités uniques. Déclenchements retardés conservés. Matin du 14 incomplet, 20 h à venir; ni les nouvelles critiques de productions déjà en cours ni un déploiement technique ne sont présentés comme une autre vague. Aucune clôture rétroactive des rattrapages historiques."
+      "notes": "Trois vagues du 14 vérifiées : midi trois fiches après réparation de couverture, 16 h cinq, 20 h trois; onze identités uniques. Vague de 20 h préparée légèrement avant l’heure et publiée après. Retards des déclenchements de midi/16 h conservés, matin du 14 incomplet; pas quatre créneaux terminés ni journée entièrement ponctuelle prétendus. Les déploiements techniques ne sont pas de nouvelles vagues. Aucun nouveau seuil historique annoncé."
     }
   },
   "public_render_format_recovery": {
@@ -24607,7 +24901,7 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "prepare_2026_12_14_20h_and_resume_missing_morning_separately",
+    "next_action": "prepare_2026_12_15_06h_and_resume_missing_2026_12_14_morning_separately",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "healthy_exact_publication_verified",
@@ -24634,20 +24928,18 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-14-16h",
-      "publication_commit": "90045df38c63bb33d56d265d78a85fb30a4bfa47",
+      "slot": "2026-12-14-20h",
+      "publication_commit": "80caa9ae64656f59eb77701e0bc6751af0ae05e2",
       "projects": [
-        "tiakola-theodora-nocturne-cortege-proximite-2026",
-        "wonderful-life-portland-studio-radio-imagination-2026",
-        "ko1keyz-white-love-lettres-uniforme-couleur-2026",
-        "spring-awakening-seaview-porte-foret-limites-2026",
-        "zigzag-baby-driver-jeep-echelle-mondes-2026"
+        "kim-ji-woong-noise-cables-pression-corps-2026",
+        "hoolie-hydro-local-hero-transitions-communaute-2026",
+        "south-arcade-splitscreen-salon-interface-concert-2026"
       ],
-      "verified_at": "2026-12-14T15:21:52.220Z",
-      "render_run": 49320390388,
-      "artifact_id": 16772230569,
-      "publicly_verified_new_projects": 5,
-      "note": "Vague régulière de 16 h, aucune exécution future de l’alerte 16 h 30 ni publication pendant une alerte prétendue. Latest_check antérieur et constats de midi préservés."
+      "verified_at": "2026-12-14T19:09:58.587Z",
+      "render_run": 49368876555,
+      "artifact_id": 16796649287,
+      "publicly_verified_new_projects": 3,
+      "note": "Vague régulière de 20 h, aucune exécution future de l’alerte 20 h 30 ni publication pendant une alerte prétendue. Latest_check de 16 h 30 et ses constats conservés."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -25585,6 +25877,72 @@
       "historical_resume_priority": "2026-12-14-06h",
       "older_historical_priority": "2026-12-10-12h",
       "notes": "Midi du 14 vérifié après une correction de couverture, trois nouvelles identités uniques. Vague du matin manquante conservée séparément, sans y réattribuer Afterglow, Anyma ou Usher. Prochaine échéance 16 h à préparer avec rapports frais, recherche large et alternance; pas ouverture anticipée du créneau comme déjà publié. Archives pédagogiques 2024–2026 et classiques distinctes des nouveautés. Aucun nouvel avis du seuil historique déjà atteint."
+    },
+    {
+      "slot": "2026-12-14-20h",
+      "previous_slot": "2026-12-14-16h",
+      "checked_at": "2026-12-14T15:24:50.945Z",
+      "status": "16h_five_projects_verified_fresh_research_required",
+      "candidate_handoff": [
+        {
+          "project": "OAH! — 자유의지",
+          "url": "https://www.kpopscope.com/articol/oah-free-will-jayuui-ji-single-videoclip-14-decembrie-2026?lang=en",
+          "status": "index_discovery_only_not_primary_reviewed",
+          "pending": "Titre de l’index public direct du 14 lu : vrai film complet distinct du teaser et audio annoncé. Article dédié, primaire vidéo, date précise, crédits et visuels NON ouverts à ce passage. Chercher avant de noter, ne pas reprendre la date musicale sans contrôle."
+        },
+        {
+          "project": "N.Flying — Snowball",
+          "url": "https://www.kpopscope.com/articol/nflying-snowball-single-iarna-teaser-14-decembrie-2026?lang=en",
+          "status": "index_discovery_only_not_primary_reviewed",
+          "pending": "Titre index direct lu : single et full special clip du 14 à 09 h UTC annoncés. Pas article dédié, primaire ni image inspectés; ne pas transformer titre en analyse validée."
+        },
+        {
+          "project": "Kim Ji Woong — NOISE",
+          "url": "https://www.kpopscope.com/articol/kim-ji-woong-noise-in-blue-wishlist-seul-tokyo-decembrie-2026?lang=en",
+          "status": "index_discovery_only_not_primary_reviewed",
+          "pending": "Index direct mentionne EP et full video du 14, mais dateline éditoriale du 11; aucune ouverture du primaire/film/images. Vérifier la vraie sortie et le dispositif."
+        },
+        {
+          "project": "Films in Concert — Home Alone 2, Royal Albert Hall",
+          "status": "fresh_review_search_discovery_only",
+          "pending": "Résultat BWW du 13 par Abbie Grundy aperçu pendant recherche de spectacles. Article, date effective de représentation et visuels NON ouverts. Évaluer mécanisme de présentation concert/cinéma, sans supposer un apport DA suffisant de l’étiquette ciné-concert."
+        },
+        {
+          "project": "Harkels Puppetry — Eyre Square",
+          "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
+          "status": "date_and_visual_unverified",
+          "pending": "Piste antérieure conservée, aucun nouveau contrôle de date/photo à 16 h. Ne pas publier seulement le titre séduisant ni contourner les refus d’un autre site."
+        }
+      ],
+      "not_selected_or_expiring": [
+        {
+          "project": "DK — 채로",
+          "url": "https://www.youtube.com/watch?v=tmPS3wJ-MUQ",
+          "status": "full_mv_identified_angle_not_selected_four_of_thirteen_sheets_seen",
+          "pending": "Vrai primaire du 13 à 09:47:10 UTC, 231 s. Description entière et quatre planches réellement vues à midi; aucune nouvelle à 16 h. Groupe dans hangar à piliers orange, portraits, instruments, angle non retenu. Ne pas revenir au teaser ni remplir une vague avec ce seul décor."
+        },
+        {
+          "project": "A View from the Bridge — La MaMa",
+          "url": "https://viewfromthebridgeplay.com/",
+          "status": "duplicate_existing_project",
+          "pending": "Déjà publié 12 décembre 20 h sous view-from-bridge-lamama-foyer-loi-passerelle-2026. Quatre photos Emilio Madrid vues à 16 h et sources récentes lues; aucun nouvel identifiant à créer depuis les critiques du 13/14."
+        },
+        {
+          "project": "Esremborak — Tenchu",
+          "status": "date_and_images_not_verified",
+          "pending": "Nouvel article du 14 repéré mais primaire supposé du 11; horaire inconnu et peut dépasser 72 h. Aucune image vue, aucun score, ne pas prolonger la fraîcheur depuis un nouvel article."
+        }
+      ],
+      "published_do_not_repeat": [
+        "tiakola-theodora-nocturne-cortege-proximite-2026",
+        "wonderful-life-portland-studio-radio-imagination-2026",
+        "ko1keyz-white-love-lettres-uniforme-couleur-2026",
+        "spring-awakening-seaview-porte-foret-limites-2026",
+        "zigzag-baby-driver-jeep-echelle-mondes-2026"
+      ],
+      "historical_resume_priority": "2026-12-14-06h",
+      "older_historical_priority": "2026-12-10-12h",
+      "notes": "Cinq nouvelles fiches de 16 h vérifiées sur le site, huit identités du 14 en deux vagues. Matin du 14 incomplet conservé séparément, aucune réattribution de ces cinq identités. Prochaine échéance 20 h : rafraîchir rapports et sélectionner de nouvelles sorties avec alternance, sources et visuels authentiques; pas annonce ou audio seul. Spring Awakening est désormais publié : nouvelles critiques/galeries ultérieures ne créent pas un nouveau projet. Archives 2024–2026 et classiques distinctes du flux récent. Seuil historique de validation déjà acquis, pas nouvelle notification."
     }
   ]
 }
