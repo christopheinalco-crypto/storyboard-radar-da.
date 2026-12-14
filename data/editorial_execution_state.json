@@ -22606,10 +22606,10 @@
     },
     "2026-12-14-12h": {
       "id": "2026-12-14-12h",
-      "status": "incomplete",
-      "stage": "editorial_execution_not_recorded",
-      "checked_at": "2026-12-14T12:09:55.570Z",
-      "published_count": 0,
+      "status": "in_progress",
+      "stage": "reviewed_cover_repair_pending",
+      "checked_at": "2026-12-14T12:25:30.130Z",
+      "published_count": 3,
       "public_render_verified": false,
       "resume_required": true,
       "followup_detected_at": "2026-12-14T12:09:55.570Z",
@@ -22622,10 +22622,10 @@
       },
       "resume_plan": {
         "slot": "2026-12-14-12h",
-        "first_step": "refresh_sources_and_rss_then_resume_editorial_selection",
-        "candidate_handoff_preserved_from": "2026-12-14-06h"
+        "first_step": "inspect_exact_chromium_artifact_and_all_three_cards",
+        "publication_sha": "1ae7e2e664ddcc13af9cd2cc27dd21a20e879f12"
       },
-      "notes": "Alerte reçue à 13 h 07 Paris pour le suivi échu de midi à 12 h 30. Aucun commit éditorial ni identité du 14 à 6 h ou midi dans le registre distant, aucun collecteur actif; rapports sources/RSS de la veille périmés. Le flux public correspond toujours aux dernières fiches vérifiées du 13 à 20 h. Ce constat est une absence de preuve d’exécution, pas une vague terminée avec zéro sujet validé. Pas publication, recherche éditoriale ou nouveau contrôle visuel prétendus pendant cette alerte. Reprendre le même créneau de midi au prochain passage éditorial, rafraîchir les deux groupes puis traiter la sélection. Matin du 14 et rattrapages historiques restent distincts.",
+      "notes": "Premier contrôle machine réussi; contrôle visuel révèle hqdefault variable. Relecture de remplacement enregistrée avant correction limitée au flux. Zéro vague comptée pour ce créneau à ce stade.",
       "followup_checks": [
         {
           "checked_at": "2026-12-14T12:09:55.570Z",
@@ -22785,7 +22785,211 @@
         "notification_required": false,
         "user_action_required": false,
         "note": "Alerte reçue à 13 h 07 Paris pour le suivi échu de midi à 12 h 30. Aucun commit éditorial ni identité du 14 à 6 h ou midi dans le registre distant, aucun collecteur actif; rapports sources/RSS de la veille périmés. Le flux public correspond toujours aux dernières fiches vérifiées du 13 à 20 h. Ce constat est une absence de preuve d’exécution, pas une vague terminée avec zéro sujet validé. Pas publication, recherche éditoriale ou nouveau contrôle visuel prétendus pendant cette alerte. Reprendre le même créneau de midi au prochain passage éditorial, rafraîchir les deux groupes puis traiter la sélection. Matin du 14 et rattrapages historiques restent distincts."
-      }
+      },
+      "timing": {
+        "editorial_trigger_at": "2026-12-14T12:11:21.456Z",
+        "slot_paris": "2026-12-14 12:00 Europe/Paris",
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-14T12:24:11.017Z",
+        "note": "Déclenchement éditorial retardé à 13 h 11 Paris pour le même créneau de midi. Alerte antérieure du même jour à 13 h 07 conservée dans followup_checks/latest_followup. Le matin ne reçoit pas les fiches de midi."
+      },
+      "collection": {
+        "wave_id": "local-20261214T121202Z",
+        "coverage_checked_at": "2026-12-14T12:12:02.831137+00:00",
+        "inspection_updated_at": "2026-12-14T12:12:19.118693+00:00",
+        "brief_prepared_at": "2026-12-14T12:12:30.088697+00:00",
+        "rss_collected_at": "2026-12-14T12:12:30.206015+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "image_candidates": 106,
+        "brief_unapproved": 33,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "a6244d620414ec2fa40599cbde665347a6e1fa16",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_local_groups": [
+          "sources",
+          "rss"
+        ],
+        "actual_refresh_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Nom exact et ID 1449156184 vérifiés au connecteur. Rapports du 13 au soir périmés; dix dernières exécutions relues, aucun collecteur actif. Le connecteur ne propose pas workflow_dispatch; repli local public établi sans extraction d’identifiant refusée auparavant. 162/182 ouvertures mécaniques, 20 échecs; 156/160 inspections, 106 images candidates non validées automatiquement; titres des 33 brief et 36 RSS réellement lus. Contrôle strict de fraîcheur passé. Pas 182 lectures éditoriales prétendues."
+      },
+      "publication": {
+        "id": "2026-12-14-12h",
+        "slot": "2026-12-14-12h",
+        "status": "published_pending_exact_public_proof",
+        "projects": [
+          "afterglow-chambre-fragments-duo-memoire-2026",
+          "anyma-aeden-paris-colonnes-salle-ecran-2026",
+          "usher-on-me-couloir-corps-pression-espace-2026"
+        ],
+        "count": 3,
+        "publication_commit": "1ae7e2e664ddcc13af9cd2cc27dd21a20e879f12",
+        "trigger": "scheduled_editorial_same_due_slot",
+        "feed_count": 327,
+        "original_publication_commit": "1ae7e2e664ddcc13af9cd2cc27dd21a20e879f12"
+      },
+      "research_audit": {
+        "status": "three_reviewed_projects_public_proof_pending",
+        "checked_at": "2026-12-14T12:25:30.130Z",
+        "selection": "Trois nouvelles fiches C/S/C : première vidéo Afterglow du 14 à 12 h UTC, Anyma concert du 12 et reportage/photo du 13, Usher film du 12 à 01 h UTC. Dates projet/source distinctes. Décor en fragments, prolongement d’architecture écran/salle, résistance du couloir aux gestes. Pas remplissage avec clips dont l’angle est insuffisant, anciens ou sources à vidéo incorrecte.",
+        "visuals": "Afterglow : 14 planches L3 de 2 s toutes vues et 4 couvertures comparées. Anyma : une photo 2560×1647 réellement examinée, pas captation complète prétendue. Usher : 14 planches L3 de 2 s toutes vues et quatre couvertures comparées, hq2 habillée retenue; hqdefault/hq3 trop dénudées ou intimes écartées. Trois couvertures rouvertes avant publication. Pas écoute, synchronisme ou films vus en continu prétendus.",
+        "theory": "AGENTS et barème relus. BASE_ANALYSE_DA, synthèses et extraits existants : Barnwell/Affron/Block, Howard/Auslander pour espace, échelle et regard. Pas nouvelle lecture intégrale des 3050 ouvrages du Drive.",
+        "other_candidates": [
+          {
+            "project": "DK — 채로",
+            "url": "https://www.youtube.com/watch?v=tmPS3wJ-MUQ",
+            "status": "full_mv_identified_angle_not_selected",
+            "evidence": "Chaîne officielle ouverte : première vraie vidéo identifiée, 13 décembre 09:47:10 UTC, 231 s. Description complète lue, 13 planches L3 téléchargées, seulement 0–3 vues. Groupe dans hangar à piliers orange, portraits et instruments; angle non retenu. Ne plus conserver ce projet comme seulement teaser, mais ne pas attribuer examen des 9 autres planches ou couverture."
+          },
+          {
+            "project": "Clara Kimera — Godless",
+            "url": "https://www.youtube.com/watch?v=SqHl4z6NScw",
+            "status": "outside_72h_not_selected",
+            "evidence": "Découverte Baware du 14, vrai primaire du 11 à 05:00:10 UTC, 152 s. Neuf planches téléchargées NON examinées, aucune couverture vue. Source récente ne remet pas à zéro la date du film."
+          },
+          {
+            "project": "Tiakola et Theodora — La Nocturne",
+            "url": "https://generations.fr/news/musique/82378/tiakola-et-theodora-devoilent-le-clip-de-la-nocturne-tourne-la-nuit-precedente-dans-les-rues-de-paris",
+            "status": "correct_new_video_identified_not_yet_inspected",
+            "evidence": "Rapus et Générations entiers lus. Rapus embarque 9eCuEIUNRjc : primaire effectivement ouvert mais ancienne réédition du 8 octobre, 72 s, autre chaîne; neuf planches téléchargées NON vues. Générations permet de trouver KSCLq2pWem0, pas encore ouvert ni images vues. La date 11.12.2026 est celle du tournage, pas date de publication primaire vérifiée."
+          },
+          {
+            "project": "Baware — sélection du lundi 14",
+            "url": "https://baware.fr/la-selection-de-clips-du-lundi-14-decembre-2026/",
+            "status": "sixteen_embeds_discovered_not_sixteen_films_reviewed",
+            "evidence": "Page entière lue via HTTP 200 après Internal Error web. Seize liens extraits depuis youtube_url. Aucun nouveau primaire Davodka, Morphelancolie, Manael Bugle, Inraza, Trent Richardson, Zoe Ravaz, Max Parker, Dominique Daumann, RK, Parpaing Papier, Hina, Jetsetters examiné; Tim Dup recherche indépendante le donne au 9, Don McLean archive 1971, Cassyette déjà publiée. Ne pas faire passer ce dépouillement pour 16 films vus."
+          },
+          {
+            "project": "Spring Awakening Studio Seaview",
+            "status": "no_fresh_visual_revelation_verified",
+            "evidence": "Ouverture du 13 désormais passée, mais galerie identifiée du 9 plus ancienne; aucune nouvelle photo vue. Ni ouverture seule ni nouvelle revue annoncée sans contrôle ne suffisent à renouveler les images."
+          },
+          {
+            "project": "Anyma — limites factuelles",
+            "status": "official_schedule_preferred",
+            "evidence": "Reportage entier affirme clôture mondiale, mais calendrier officiel dans résultats conserve São Paulo le 23, Santiago le 31 et Tulum en janvier. Clôture retirée. Origine ÆDEN Coachella, Paris pas première mondiale. Aucun propos sur l’évolution temporelle ou la synchronisation depuis une seule photo. Présence numérique de LISA pas transformée en présence physique."
+          },
+          {
+            "project": "Harkels et rattrapages historiques",
+            "status": "prior_limits_preserved",
+            "evidence": "Harkels date/photo non établies, pas réexamen des visuels prétendu. Créneaux du 9 midi, 10 midi et 10 à 16 h relus; Qujila déjà 10 à 20 h, HIMEHINA déjà 13 midi, Perevez garde son refus Vimeo sans contournement. Ces fiches de midi du 14 ne clôturent aucun créneau historique."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=DDuNMxDZ0l4",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:25:30.130Z",
+            "locator": "Ryosuke Yamada & JEONGHAN, Afterglow, film officiel Hey! Say! JUMP de 232 s, publié le 14 décembre à 12:00:08 UTC. Description entière lue, 14 planches L3 de 2 s toutes vues et quatre couvertures comparées. Réalisation visuelle non créditée dans la description; ne pas déchiffrer/attribuer un nom incertain au carton final."
+          },
+          {
+            "url": "https://www.seoulpulsenews.com/2026/12/jeonghan-ryosuke-yamada-afterglow-mv-time.html",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:25:30.130Z",
+            "locator": "Article du 14 décembre : corps éditorial entier lu via page publique HTTP 200 après Internal Error web. Sortie audio le 13 à 15 h UTC, MV prévu le 14 à 12 h UTC sur Hey! Say! JUMP, distinction avec prestation FNS du 9. Date réelle du film vérifiée sur le primaire, pas le seul compte à rebours."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/DDuNMxDZ0l4/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:25:30.130Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.anyma.com/paris",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:25:30.130Z",
+            "locator": "Page officielle Paris ouverte HTTP 200 : ÆDEN à Paris le 12 décembre 2026, création présentée à Coachella 2026, pas première mondiale parisienne. Page Plenitude Arena ouverte et calendrier officiel recoupé par résultat de recherche, sans prétendre avoir vu le concert."
+          },
+          {
+            "url": "https://www.defense-92.fr/musique/anyma-electrise-la-plenitude-arena-avec-son-show-monumental-et-sa-scenographie-futuriste-89531",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:25:30.130Z",
+            "locator": "Reportage entier lu, publié le 13 décembre à 13:10:06 UTC selon JSON-LD, concert du 12. Photo IMG_6390 réellement ouverte. Le texte distingue colonnes physiques dans la fosse et architecture numérique; ne pas reprendre sa clôture mondiale, contredite par le calendrier officiel avec dates ultérieures."
+          },
+          {
+            "url": "https://www.defense-92.fr/wp-content/uploads/2026/12/IMG_6390-scaled.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:25:30.130Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          },
+          {
+            "url": "https://www.plenitudearena.com/en/event/anyma-2/",
+            "locator": "Page officielle du lieu ouverte : concert Anyma du 12 décembre 2026. Présentation de la tournée et de l’expérience audiovisuelle, sans attribuer une première mondiale à cette date.",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:25:30.130Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=opKbWjsSgNU",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:25:30.130Z",
+            "locator": "Usher officiel, On Me, 238 s. Métadonnées primaires et principaux crédits de description lus : réalisateurs/directeurs créatifs Emmanuel Adjei et Rudy Grazziani, image Erick Benji Flores, production design Pele Kudren, costumes Jeremy Haynes, chorégraphie Corinthea Rio Henderson. Quatorze planches L3 de 2 s toutes vues, quatre couvertures comparées."
+          },
+          {
+            "url": "https://thatgrapejuice.net/2026/12/new-video-usher-on-me-starring-jodie-turner-smith/",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:25:30.130Z",
+            "locator": "Article entier lu, daté du 11 décembre aux États-Unis. On Me avec Jodie Turner-Smith, réalisation Emmanuel Adjei et Rudy Grazziani. Primaire vérifié le 12 à 01:00:10 UTC; ne pas confondre date locale et autre sortie."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/opKbWjsSgNU/hq2.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-14T12:25:30.130Z",
+            "locator": "Couverture originale réellement vue, crédit et sobriété contrôlés."
+          }
+        ]
+      },
+      "technical_recovery": {
+        "previous_failed_pages_run": 49153939221,
+        "failed_head": "e47602a83f798acbd1990427aeb20342b8675aeb",
+        "reason": "Timeout reached, aborting!",
+        "recovery_run": 49283002578,
+        "recovery_head": "de0a2775b07e505cf22a6ffda52b4ef3d11c4ef7",
+        "recovery_conclusion": "success",
+        "checked_before_editorial_publication": true,
+        "new_publications_in_technical_recovery": 0
+      },
+      "public_render_attempts": [
+        {
+          "head": "1ae7e2e664ddcc13af9cd2cc27dd21a20e879f12",
+          "pages_run": 49285523560,
+          "render_run": 49285525719,
+          "artifact_id": 16751326531,
+          "digest": "82fc135ed12fc6f62a1e5c76e799397339fb21c39e1df0307bcc3f884e199cdf",
+          "machine_verification": "success",
+          "visual_verification": "cover_varies_from_reviewed_thumbnail",
+          "verification_json_read_directly_from_zip": true,
+          "exact_three_ids": true,
+          "screenshots_viewed": 3,
+          "flux_screenshots_viewed": 1,
+          "counted_as_wave": false,
+          "checked_at": "2026-12-14T12:28:23.748Z",
+          "note": "Anyma et Usher conformes; Afterglow poster de première dans Chromium différent des portraits relus. Même œuvre, aucun schéma, mais couverture et texte alternatif à stabiliser."
+        }
+      ]
     }
   },
   "next_wave_preparation": {
@@ -22836,7 +23040,7 @@
     "upcoming_scheduled_slot": "2026-12-14-16h",
     "resume_required": true
   },
-  "updated_at": "2026-12-14T12:09:55.570Z",
+  "updated_at": "2026-12-14T12:28:23.748Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -23366,7 +23570,7 @@
       "last_followup_status": "healthy_exact_publication_verified"
     },
     "2026-12-14": {
-      "checked_at": "2026-12-14T12:09:55.570Z",
+      "checked_at": "2026-12-14T12:25:30.130Z",
       "verified_slots": [],
       "verified_new_projects": 0,
       "incomplete_slots": [
@@ -23670,6 +23874,22 @@
       "resolved_at": "2026-12-12T19:33:28.715Z",
       "public_render_verified": true,
       "render_run": 49016745518
+    },
+    "afterglow-chambre-fragments-duo-memoire-2026": {
+      "original_image": "https://i.ytimg.com/vi/DDuNMxDZ0l4/hqdefault.jpg",
+      "image_url": "https://i.ytimg.com/vi/DDuNMxDZ0l4/hq1.jpg",
+      "source_url": "https://www.youtube.com/watch?v=DDuNMxDZ0l4",
+      "image_source_url": "https://www.youtube.com/watch?v=DDuNMxDZ0l4",
+      "image_credit": "Hey! Say! JUMP / Storm Labels — photogramme officiel Afterglow, 2026. Auteur individuel de l’extraction non identifié.",
+      "image_alt": "Gros plan d’un interprète d’Afterglow, habillé, avec un arceau du lit métallique derrière son visage.",
+      "image_kind": "project",
+      "sha256": "0b97981522c4a921ac48953a98057e0e96b0eeb9b6a2c2312b0149cec0929c4c",
+      "checked_at": "2026-12-14T12:28:23.748Z",
+      "authentic": true,
+      "visual_review": {
+        "method": "Trois photogrammes officiels hq1/hq2/hq3 téléchargés puis réellement examinés; hq1 habillée et lit visible choisie. Deux téléchargements de la même URL hq1 ont la même empreinte. Correction via parcours existant avec contrôle Chromium du même fichier, pas réhébergement ni image générée.",
+        "reason": "Le premier rendu public retourne pour hqdefault une affiche officielle YouTube Premiere, alors que le terminal avait montré les portraits doubles. Image authentique mais incohérente avec l’alt et le visuel relu; ne pas compter la vague avant remplacement stable. Cause CDN/cache non établie."
+      }
     }
   },
   "historical_recovery_review": {
