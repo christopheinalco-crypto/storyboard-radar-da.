@@ -25040,7 +25040,7 @@
     "next_action": "À20h Paris, vérifier fraîcheur des deux groupes et absence de collecteur actif. Rechercher d’abord clips et spectacles des24h, dédoublonner toute identité, examiner plusieurs vues puis noter. Reprendre tout commit éditorial du créneau existant au contrôle public exact avant nouvelle publication. Les neuf projets du jour ne ferment aucun ancien retard. Si déclenchement dans les cinq minutes avant l’heure, préparer puis publier seulement une fois20h échu.",
     "user_action_required": false
   },
-  "updated_at": "2026-12-15T15:10:29.438Z",
+  "updated_at": "2026-12-15T15:33:23.410Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -25607,8 +25607,8 @@
       "resume_priority": null,
       "historical_resume_priority": "2026-12-14-06h",
       "notes": "Trois vagues du 15 décembre vérifiées : trois fiches à 6 h, trois à midi, trois à 16 h, soit neuf nouveaux projets uniques. Préparation anticipée de 16 h poursuivie jusqu’à publication après l’heure; retards de déclenchement du matin et de midi conservés, pas ponctualité parfaite prétendue. 20 h reste à traiter à l’heure prévue. Matin du 14 et rattrapages historiques séparés et incomplets; déploiements techniques exclus des nouvelles vagues. Essais initiaux déjà validés ne font pas l’objet d’une nouvelle annonce.",
-      "last_followup_checked_at": "2026-12-15T11:32:42.813Z",
-      "last_followup_slot": "2026-12-15-12h",
+      "last_followup_checked_at": "2026-12-15T15:33:23.410Z",
+      "last_followup_slot": "2026-12-15-16h",
       "last_followup_status": "healthy_exact_publication_verified"
     }
   },
@@ -26764,47 +26764,124 @@
         "historical_priority": "2026-12-14-06h",
         "older_historical_priority": "2026-12-10-12h",
         "note": "Suivi de 6 h 30 déclenché à 6 h 33 : même créneau de 6 h contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Midi, 16 h et 20 h restent à traiter; retards historiques conservés séparément."
+      },
+      {
+        "checked_at": "2026-12-15T11:32:42.813Z",
+        "scheduled_checkin_at": "2026-12-15T11:31:28.953Z",
+        "intended_check_at": "2026-12-15T11:30:00Z",
+        "slot": "2026-12-15-12h",
+        "status": "healthy_exact_publication_verified",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "0112548b6ffc095769c8b15c0a870a1559567671",
+        "projects": [
+          "nokkanda-voiture-turquoise-rue-studio-2026",
+          "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+          "asake-wa-arene-vide-public-presence-2026"
+        ],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "local-20261215T110559Z",
+          "report_dates": {
+            "coverage": "2026-12-15T11:05:59.192334+00:00",
+            "inspection": "2026-12-15T11:06:15.376997+00:00",
+            "brief": "2026-12-15T11:06:23.974759+00:00",
+            "rss": "2026-12-15T11:06:24.096694+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1604,
+            "inspection": 1587,
+            "brief": 1579,
+            "rss": 1579
+          },
+          "sources_attempted": 182,
+          "sources_opened": 163,
+          "source_failures": 19,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "active_collectors": 0,
+          "refreshed_during_alert": false,
+          "note": "Repli public local des deux groupes achevé à la veille de midi; rapports frais et cohérents, contrôle strict réussi. 163 ouvertures mécaniques distinctes des lectures éditoriales. Aucun collecteur relancé pendant cette alerte."
+        },
+        "verification": {
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 16870943057,
+          "artifact_sha256": "5f1b79ce1fb716ce31fc107e9c78e7e1b4ffb03c9e7f23c2418c58e68c51d5dd",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 49526792840,
+          "pages_status": "success",
+          "render_run": 49526794291,
+          "render_status": "success",
+          "public_three_json_equal_editorial_commit": true,
+          "original_public_visual_review_at": "2026-12-15T11:15:12.683Z",
+          "new_screenshot_review_during_alert": false,
+          "latest_state_deployment": {
+            "run_id": 49527436096,
+            "head": "b1228ee43deadf3fc5bc6967fd6bcd9ce45d1f1d",
+            "status": "success",
+            "editorial_publication": false
+          }
+        },
+        "triggered_before_followup_time": false,
+        "delayed_trigger": true,
+        "notification_required": false,
+        "user_action_required": false,
+        "resume_required": false,
+        "next_editorial_slot": "2026-12-15-16h",
+        "historical_priority": "2026-12-14-06h",
+        "older_historical_priority": "2026-12-10-12h",
+        "note": "Suivi de 12 h 30 déclenché à 12 h 31 : même créneau de midi contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. 16 h et 20 h restent à traiter; retards historiques conservés séparément."
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-15T11:32:42.813Z",
-      "scheduled_checkin_at": "2026-12-15T11:31:28.953Z",
-      "intended_check_at": "2026-12-15T11:30:00Z",
-      "slot": "2026-12-15-12h",
+      "checked_at": "2026-12-15T15:33:23.410Z",
+      "scheduled_checkin_at": "2026-12-15T15:32:03.099Z",
+      "intended_check_at": "2026-12-15T15:30:00Z",
+      "slot": "2026-12-15-16h",
       "status": "healthy_exact_publication_verified",
       "publications_during_alert": 0,
       "announced_publication_count": 3,
-      "publication_commit": "0112548b6ffc095769c8b15c0a870a1559567671",
+      "publication_commit": "a5f525f2554bf1fb0b89547a359bfd4db930c155",
       "projects": [
-        "nokkanda-voiture-turquoise-rue-studio-2026",
-        "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
-        "asake-wa-arene-vide-public-presence-2026"
+        "jamie-woon-ghost-fleurs-matiere-personnages-2026",
+        "adela-jingle-ball-boston-pointes-barre-2026",
+        "youngboy-exit-decors-hopital-performance-2026"
       ],
       "collection": {
         "fresh": true,
         "coherent": true,
-        "wave_id": "local-20261215T110559Z",
+        "wave_id": "local-20261215T145937Z",
         "report_dates": {
-          "coverage": "2026-12-15T11:05:59.192334+00:00",
-          "inspection": "2026-12-15T11:06:15.376997+00:00",
-          "brief": "2026-12-15T11:06:23.974759+00:00",
-          "rss": "2026-12-15T11:06:24.096694+00:00"
+          "coverage": "2026-12-15T14:59:37.586159+00:00",
+          "inspection": "2026-12-15T14:59:53.431757+00:00",
+          "brief": "2026-12-15T15:00:02.200529+00:00",
+          "rss": "2026-12-15T15:00:02.326685+00:00"
         },
         "report_age_seconds": {
-          "coverage": 1604,
-          "inspection": 1587,
-          "brief": 1579,
-          "rss": 1579
+          "coverage": 2026,
+          "inspection": 2010,
+          "brief": 2001,
+          "rss": 2001
         },
         "sources_attempted": 182,
-        "sources_opened": 163,
-        "source_failures": 19,
+        "sources_opened": 165,
+        "source_failures": 17,
         "rss_attempted": 43,
         "rss_parsed": 42,
         "rss_failed": 1,
         "active_collectors": 0,
         "refreshed_during_alert": false,
-        "note": "Repli public local des deux groupes achevé à la veille de midi; rapports frais et cohérents, contrôle strict réussi. 163 ouvertures mécaniques distinctes des lectures éditoriales. Aucun collecteur relancé pendant cette alerte."
+        "note": "Repli public local des deux groupes achevé à la veille de 16 h; rapports frais et cohérents, contrôle strict réussi. 165 ouvertures mécaniques distinctes des lectures éditoriales. Aucun collecteur relancé pendant cette alerte."
       },
       "verification": {
         "exactly_three_editorial_files": true,
@@ -26815,20 +26892,20 @@
         "verified_new_projects_exact": true,
         "verified_cards_exact": true,
         "generic_render_not_counted": true,
-        "artifact_id": 16870943057,
-        "artifact_sha256": "5f1b79ce1fb716ce31fc107e9c78e7e1b4ffb03c9e7f23c2418c58e68c51d5dd",
+        "artifact_id": 16896240612,
+        "artifact_sha256": "1d725ced312e34869daf9345a0e7b0a6cfd8cc3da78f136b51068565cea091b1",
         "artifact_digest_matches_fresh_github": true,
         "artifact_not_expired": true,
-        "pages_run": 49526792840,
+        "pages_run": 49571574347,
         "pages_status": "success",
-        "render_run": 49526794291,
+        "render_run": 49571576427,
         "render_status": "success",
         "public_three_json_equal_editorial_commit": true,
-        "original_public_visual_review_at": "2026-12-15T11:15:12.683Z",
+        "original_public_visual_review_at": "2026-12-15T15:09:37.443Z",
         "new_screenshot_review_during_alert": false,
         "latest_state_deployment": {
-          "run_id": 49527436096,
-          "head": "b1228ee43deadf3fc5bc6967fd6bcd9ce45d1f1d",
+          "run_id": 49572340100,
+          "head": "0fd47e96bef01950ac9cb8ccc78ba4dc3b39fb17",
           "status": "success",
           "editorial_publication": false
         }
@@ -26838,10 +26915,10 @@
       "notification_required": false,
       "user_action_required": false,
       "resume_required": false,
-      "next_editorial_slot": "2026-12-15-16h",
+      "next_editorial_slot": "2026-12-15-20h",
       "historical_priority": "2026-12-14-06h",
       "older_historical_priority": "2026-12-10-12h",
-      "note": "Suivi de 12 h 30 déclenché à 12 h 31 : même créneau de midi contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. 16 h et 20 h restent à traiter; retards historiques conservés séparément."
+      "note": "Suivi de 16 h 30 déclenché à 16 h 32 : même créneau de 16 h contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. 20 h reste à traiter; retards historiques conservés séparément."
     },
     "last_editorial_update_at": "2026-12-15T15:10:29.438Z"
   },
