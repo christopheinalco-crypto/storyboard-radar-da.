@@ -24421,7 +24421,7 @@
     "next_action": "À midi Paris, vérifier la fraîcheur des deux groupes de rapports et les collecteurs actifs, rechercher clips et spectacles nouveaux, dédoublonner toute identité, ne publier qu’après score et vrai examen d’images. Pour tout commit du créneau existant reprendre le contrôle exact avant nouvelle publication. Les trois fiches du matin ne ferment aucun ancien retard.",
     "user_action_required": false
   },
-  "updated_at": "2026-12-15T05:15:16.793Z",
+  "updated_at": "2026-12-15T05:35:03.400Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -24987,7 +24987,10 @@
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-14-06h",
-      "notes": "Une vague du 15 décembre vérifiée à 6 h : trois nouveaux projets uniques. Déclenchement à 6 h 02 conservé, pas ponctualité parfaite déclarée. Midi, 16 h et 20 h restent à traiter aux heures prévues. Matin du 14 et autres rattrapages historiques restent distincts et incomplets; pas nouvelle annonce des essais déjà validés."
+      "notes": "Une vague du 15 décembre vérifiée à 6 h : trois nouveaux projets uniques. Déclenchement à 6 h 02 conservé, pas ponctualité parfaite déclarée. Midi, 16 h et 20 h restent à traiter aux heures prévues. Matin du 14 et autres rattrapages historiques restent distincts et incomplets; pas nouvelle annonce des essais déjà validés.",
+      "last_followup_checked_at": "2026-12-15T05:35:03.400Z",
+      "last_followup_slot": "2026-12-15-06h",
+      "last_followup_status": "healthy_exact_publication_verified"
     }
   },
   "public_render_format_recovery": {
@@ -25988,47 +25991,124 @@
         "older_historical_priority": "2026-12-10-12h",
         "note": "Cinq nouvelles fiches réelles de 16 h, trois clips et deux spectacles, preuve exacte et données publiques encore conformes. Examen visuel des cinq captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement à 16 h 31 pour le suivi échu de 16 h 30. Huit identités du 14 en deux vagues; matin du 14 toujours incomplet, pas quatre créneaux déclarés terminés. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages séparés; prochaine veille à 20 h.",
         "resolution_preserved": true
+      },
+      {
+        "checked_at": "2026-12-14T19:30:19.964Z",
+        "scheduled_checkin_at": "2026-12-14T19:26:52.612Z",
+        "intended_check_at": "2026-12-14T19:30:00Z",
+        "slot": "2026-12-14-20h",
+        "status": "healthy_exact_publication_verified",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "80caa9ae64656f59eb77701e0bc6751af0ae05e2",
+        "projects": [
+          "kim-ji-woong-noise-cables-pression-corps-2026",
+          "hoolie-hydro-local-hero-transitions-communaute-2026",
+          "south-arcade-splitscreen-salon-interface-concert-2026"
+        ],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "local-20261214T190049Z",
+          "report_dates": {
+            "coverage": "2026-12-14T19:00:49.763066+00:00",
+            "inspection": "2026-12-14T19:01:06.231255+00:00",
+            "brief": "2026-12-14T19:01:14.952586+00:00",
+            "rss": "2026-12-14T19:01:15.076341+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1770,
+            "inspection": 1754,
+            "brief": 1745,
+            "rss": 1745
+          },
+          "sources_attempted": 182,
+          "sources_opened": 163,
+          "source_failures": 19,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "active_collectors": 0,
+          "refreshed_during_alert": false,
+          "note": "Repli public local des deux groupes achevé avant publication, rapports frais. 163 ouvertures mécaniques distinctes des lectures; aucune collecte relancée par cette alerte."
+        },
+        "verification": {
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 16796649287,
+          "artifact_sha256": "d8f57d116a586bb013101cb7741f09d7ca1bd20389bf03fadee37e6cfc480a7a",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 49368874865,
+          "pages_status": "success",
+          "render_run": 49368876555,
+          "render_status": "success",
+          "public_three_json_equal_editorial_commit": true,
+          "original_public_visual_review_at": "2026-12-14T19:12:16.530Z",
+          "new_screenshot_review_during_alert": false,
+          "latest_state_deployment": {
+            "run_id": 49369846995,
+            "head": "1bf6dc4c3a8bb693107d13ac91c785815468a3b8",
+            "status": "success",
+            "editorial_publication": false
+          }
+        },
+        "triggered_before_followup_time": true,
+        "delayed_trigger": false,
+        "notification_required": false,
+        "user_action_required": false,
+        "resume_required": false,
+        "next_editorial_slot": "2026-12-15-06h",
+        "historical_priority": "2026-12-14-06h",
+        "older_historical_priority": "2026-12-10-12h",
+        "note": "Trois nouvelles fiches réelles de 20 h, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement anticipé à 20 h 26 min 52, préparation puis attente du suivi de 20 h 30 avant contrôle final. Onze identités du 14 en trois vagues, matin du 14 toujours incomplet, pas quatre créneaux déclarés terminés. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages séparés; prochaine veille le 15 à 6 h."
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-14T19:30:19.964Z",
-      "scheduled_checkin_at": "2026-12-14T19:26:52.612Z",
-      "intended_check_at": "2026-12-14T19:30:00Z",
-      "slot": "2026-12-14-20h",
+      "checked_at": "2026-12-15T05:35:03.400Z",
+      "scheduled_checkin_at": "2026-12-15T05:33:22.878Z",
+      "intended_check_at": "2026-12-15T05:30:00Z",
+      "slot": "2026-12-15-06h",
       "status": "healthy_exact_publication_verified",
       "publications_during_alert": 0,
       "announced_publication_count": 3,
-      "publication_commit": "80caa9ae64656f59eb77701e0bc6751af0ae05e2",
+      "publication_commit": "e156053df5a9890acd739dbef3f694a7070207fd",
       "projects": [
-        "kim-ji-woong-noise-cables-pression-corps-2026",
-        "hoolie-hydro-local-hero-transitions-communaute-2026",
-        "south-arcade-splitscreen-salon-interface-concert-2026"
+        "oah-free-will-vitrine-piece-groupe-2026",
+        "afrika-sings-theatre-arts-praticables-couleur-2026",
+        "nflying-snowball-piece-lumiere-enveloppe-2026"
       ],
       "collection": {
         "fresh": true,
         "coherent": true,
-        "wave_id": "local-20261214T190049Z",
+        "wave_id": "local-20261215T050354Z",
         "report_dates": {
-          "coverage": "2026-12-14T19:00:49.763066+00:00",
-          "inspection": "2026-12-14T19:01:06.231255+00:00",
-          "brief": "2026-12-14T19:01:14.952586+00:00",
-          "rss": "2026-12-14T19:01:15.076341+00:00"
+          "coverage": "2026-12-15T05:03:55.131273+00:00",
+          "inspection": "2026-12-15T05:04:11.096868+00:00",
+          "brief": "2026-12-15T05:04:19.016643+00:00",
+          "rss": "2026-12-15T05:04:19.150998+00:00"
         },
         "report_age_seconds": {
-          "coverage": 1770,
-          "inspection": 1754,
-          "brief": 1745,
-          "rss": 1745
+          "coverage": 1868,
+          "inspection": 1852,
+          "brief": 1844,
+          "rss": 1844
         },
         "sources_attempted": 182,
-        "sources_opened": 163,
-        "source_failures": 19,
+        "sources_opened": 164,
+        "source_failures": 18,
         "rss_attempted": 43,
         "rss_parsed": 42,
         "rss_failed": 1,
         "active_collectors": 0,
         "refreshed_during_alert": false,
-        "note": "Repli public local des deux groupes achevé avant publication, rapports frais. 163 ouvertures mécaniques distinctes des lectures; aucune collecte relancée par cette alerte."
+        "note": "Repli public local des deux groupes achevé à la veille de 6 h; rapports frais et cohérents, contrôle strict réussi. 164 ouvertures mécaniques distinctes des lectures éditoriales. Aucun collecteur relancé pendant cette alerte."
       },
       "verification": {
         "exactly_three_editorial_files": true,
@@ -26039,33 +26119,33 @@
         "verified_new_projects_exact": true,
         "verified_cards_exact": true,
         "generic_render_not_counted": true,
-        "artifact_id": 16796649287,
-        "artifact_sha256": "d8f57d116a586bb013101cb7741f09d7ca1bd20389bf03fadee37e6cfc480a7a",
+        "artifact_id": 16845587167,
+        "artifact_sha256": "db57d80c784543c06e91da03c116378f85567209029c13e4cee8da41098fa575",
         "artifact_digest_matches_fresh_github": true,
         "artifact_not_expired": true,
-        "pages_run": 49368874865,
+        "pages_run": 49469083351,
         "pages_status": "success",
-        "render_run": 49368876555,
+        "render_run": 49469085193,
         "render_status": "success",
         "public_three_json_equal_editorial_commit": true,
-        "original_public_visual_review_at": "2026-12-14T19:12:16.530Z",
+        "original_public_visual_review_at": "2026-12-15T05:14:36.158Z",
         "new_screenshot_review_during_alert": false,
         "latest_state_deployment": {
-          "run_id": 49369846995,
-          "head": "1bf6dc4c3a8bb693107d13ac91c785815468a3b8",
+          "run_id": 49469507523,
+          "head": "ef645237c7eefe32c3c6842ede00e2cbca3fd6b9",
           "status": "success",
           "editorial_publication": false
         }
       },
-      "triggered_before_followup_time": true,
-      "delayed_trigger": false,
+      "triggered_before_followup_time": false,
+      "delayed_trigger": true,
       "notification_required": false,
       "user_action_required": false,
       "resume_required": false,
-      "next_editorial_slot": "2026-12-15-06h",
+      "next_editorial_slot": "2026-12-15-12h",
       "historical_priority": "2026-12-14-06h",
       "older_historical_priority": "2026-12-10-12h",
-      "note": "Trois nouvelles fiches réelles de 20 h, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement anticipé à 20 h 26 min 52, préparation puis attente du suivi de 20 h 30 avant contrôle final. Onze identités du 14 en trois vagues, matin du 14 toujours incomplet, pas quatre créneaux déclarés terminés. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages séparés; prochaine veille le 15 à 6 h."
+      "note": "Suivi de 6 h 30 déclenché à 6 h 33 : même créneau de 6 h contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Midi, 16 h et 20 h restent à traiter; retards historiques conservés séparément."
     },
     "last_editorial_update_at": "2026-12-15T05:15:16.793Z"
   },
