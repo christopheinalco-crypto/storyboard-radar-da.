@@ -4132,6 +4132,46 @@
             "text": "Le public transforme la lecture du volume."
           }
         ]
+      },
+      {
+        "id": "2026-12-15-16h",
+        "slot": "2026-12-15-16h",
+        "status": "public_verified",
+        "projects": [
+          "jamie-woon-ghost-fleurs-matiere-personnages-2026",
+          "adela-jingle-ball-boston-pointes-barre-2026",
+          "youngboy-exit-decors-hopital-performance-2026"
+        ],
+        "count": 3,
+        "publication_commit": "a5f525f2554bf1fb0b89547a359bfd4db930c155",
+        "trigger": "scheduled_editorial_early_preparation_published_after_due_time",
+        "feed_count": 344,
+        "verified_at": "2026-12-15T15:08:03.721Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49571574347",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49571576427",
+        "artifact_id": 16896240612,
+        "artifact_sha256": "1d725ced312e34869daf9345a0e7b0a6cfd8cc3da78f136b51068565cea091b1",
+        "proof_head": "a5f525f2554bf1fb0b89547a359bfd4db930c155",
+        "proof_base": "8b5b5d93674eb703cd18d75c39afb7b81e962f07",
+        "verified_new_projects": [
+          "jamie-woon-ghost-fleurs-matiere-personnages-2026",
+          "adela-jingle-ball-boston-pointes-barre-2026",
+          "youngboy-exit-decors-hopital-performance-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "jamie-woon-ghost-fleurs-matiere-personnages-2026",
+            "text": "Le végétal change de rôle : matière, décor, puis présence vivante."
+          },
+          {
+            "project_id": "adela-jingle-ball-boston-pointes-barre-2026",
+            "text": "Le changement de chaussure devient un changement de langage scénique."
+          },
+          {
+            "project_id": "youngboy-exit-decors-hopital-performance-2026",
+            "text": "Le décor indique deux rapports différents au corps : agir et subir."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -24670,56 +24710,337 @@
         "result": "Les trois couvertures publiques correspondent exactement aux visuels examinés : NOKKANDA vignette officielle de groupe habillé/titre rose, Holiday Show affiche officielle bleue 2026 avec portraits et titre, Wa hq3 Asake en tenue blanche sur scène. Images chargées, aucune image fabriquée ou substitution. Cartes visibles, décryptages ouverts, titres, intérêt DA et enseignements surlignés observés. Bandeau fixe masque toujours une zone dans les captures longues; vignettes officielles YouTube modestes agrandies, pas qualité haute définition ou captures sans recouvrement prétendues.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
       }
+    },
+    "2026-12-15-16h": {
+      "id": "2026-12-15-16h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-15T15:09:37.443Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-15T14:58:32.648Z",
+        "slot_paris": "2026-12-15 16:00 Europe/Paris",
+        "early_preparation": true,
+        "delayed_trigger": false,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-15T15:07:01.276Z",
+        "note": "Préparation commencée 1 min 27 s avant 16 h. Collecte et recherche poursuivies en franchissant l’heure prévue; garde temporel interdit toute publication avant 15 h UTC. Même créneau de 16 h, aucune conclusion prématurée à partir de midi déjà fini. Rattrapages historiques séparés."
+      },
+      "collection": {
+        "wave_id": "local-20261215T145937Z",
+        "coverage_checked_at": "2026-12-15T14:59:37.586159+00:00",
+        "inspection_updated_at": "2026-12-15T14:59:53.431757+00:00",
+        "brief_prepared_at": "2026-12-15T15:00:02.200529+00:00",
+        "rss_collected_at": "2026-12-15T15:00:02.326685+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 165,
+        "source_failures": 17,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "image_candidates": 105,
+        "brief_unapproved": 34,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "28de94424b60d1a55706c6e5149bc56d1d655f8a",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_local_groups": [
+          "sources",
+          "rss"
+        ],
+        "actual_refresh_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Nom exact avec point final et ID 1449156184 vérifiés par connecteur. Rapports de midi périmés et dix dernières exécutions contrôlées : aucun collecteur actif. workflow_dispatch absent des outils disponibles, repli public local établi des deux groupes sans extraction de secret précédemment refusée. 165/182 ouvertures mécaniques, 17 échecs; 156/160 inspections, 105 images candidates non validées automatiquement. Titres des 34 candidats du brief et 48 RSS réellement lus. Fraîcheur/cohérence strictes validées. Pas 182 lectures éditoriales prétendues."
+      },
+      "publication": {
+        "id": "2026-12-15-16h",
+        "slot": "2026-12-15-16h",
+        "status": "public_verified",
+        "projects": [
+          "jamie-woon-ghost-fleurs-matiere-personnages-2026",
+          "adela-jingle-ball-boston-pointes-barre-2026",
+          "youngboy-exit-decors-hopital-performance-2026"
+        ],
+        "count": 3,
+        "publication_commit": "a5f525f2554bf1fb0b89547a359bfd4db930c155",
+        "trigger": "scheduled_editorial_early_preparation_published_after_due_time",
+        "feed_count": 344,
+        "verified_at": "2026-12-15T15:08:03.721Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49571574347",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49571576427",
+        "artifact_id": 16896240612,
+        "artifact_sha256": "1d725ced312e34869daf9345a0e7b0a6cfd8cc3da78f136b51068565cea091b1",
+        "proof_head": "a5f525f2554bf1fb0b89547a359bfd4db930c155",
+        "proof_base": "8b5b5d93674eb703cd18d75c39afb7b81e962f07",
+        "verified_new_projects": [
+          "jamie-woon-ghost-fleurs-matiere-personnages-2026",
+          "adela-jingle-ball-boston-pointes-barre-2026",
+          "youngboy-exit-decors-hopital-performance-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "jamie-woon-ghost-fleurs-matiere-personnages-2026",
+            "text": "Le végétal change de rôle : matière, décor, puis présence vivante."
+          },
+          {
+            "project_id": "adela-jingle-ball-boston-pointes-barre-2026",
+            "text": "Le changement de chaussure devient un changement de langage scénique."
+          },
+          {
+            "project_id": "youngboy-exit-decors-hopital-performance-2026",
+            "text": "Le décor indique deux rapports différents au corps : agir et subir."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-15T15:08:16.469Z",
+        "selection": "Trois fiches alternées C/S/C. Ghost nouveau film du14 à17UTC, animation traditionnelle MAIXU distincte de la chanson antérieure. ADÉLA au Jingle Ball Boston13, compte rendu14 et photos15, sans présenter la barre déjà utilisée ailleurs comme invention nouvelle. Exit vrai film du14 à22:33UTC, carton RichPorter lisible. Plusieurs candidats frais ou présumés frais approfondis et écartés pour date, doublon ou angle faible; priorité aux clips conservée.",
+        "visuals": "Ghost :17 planchesL3 de2s toutes vues et4 couvertures comparées, hqdefault paysage miniature retenue. Exit :13 planches toutes vues et4 couvertures comparées, hq3 portrait habillé sur fond rouge retenue, soins/violence écartés de couverture. ADÉLA :quatre photos distinctes du concert/tapis rouge exactsBoston réellement vues, plus visuel officielKiss108; visuel officiel sobre retenu, pas image dénudée ou clichéNewYork. Aucun schéma ou visuel fabriqué. Pas écoute ni film/spectacle en continu prétendus.",
+        "theory": "AGENTS, barème et base d’analyse relus. Barnwell/Block pour fonction d’accessoires, matière et place du corps, Howard/McKinney pour espace et figures, Landis pour costume qui permet une action. Synthèses/extraits déjà établis, pas nouvelle lecture intégrale des livres du Drive.",
+        "other_candidates": [
+          {
+            "project": "Sunnan — Echoes In Time",
+            "url": "https://www.promonews.tv/videos/2026/12/15/sunnan-echoes-time-nicolina-knapp/97256",
+            "status": "old_film_new_article_not_daily_news",
+            "evidence": "Article15 entier lu, primaire rOwnUB9DIfM ouvert : vrai film du10 à16:00:01UTC,267s. Première Atwood du10 retrouvée dans index : ancien film, pas nouveauté15.15planches téléchargées,aucune vue;description primaire seulement début1200caractères lu. CréditsAIartists trouvés dans article, aucune couverture ou certification sansIA inventées. Pas révélation fraîche substantielle retenue."
+          },
+          {
+            "project": "Michelle Kash — Messin Around",
+            "url": "https://www.promonews.tv/videos/2026/12/15/michelle-kash-messin-around-amabelle-morning-sophia-terranova/97264",
+            "status": "old_film_new_article_not_daily_news",
+            "evidence": "Article15 entier lu, primaireTAKJKz431Ik du4décembre05:00:27UTC,179s,description entière lue.11planches téléchargées,aucune vue. Presse et site artiste annonçaient déjà vidéo4décembre; pas nouveau film déduit de Promonews15."
+          },
+          {
+            "project": "Rsko / Mauvais Djo — Chambre d’hôtel",
+            "url": "https://www.youtube.com/watch?v=lT588-003v4",
+            "status": "fresh_primary_limited_frames_angle_not_selected",
+            "evidence": "Article Rap2France du15 et description primaire entière lus, vrai film14 à17:00:06UTC,152s. JahmalJB,JulienRuchot,FNTYLS documentés.9planches téléchargées, seulement0,4,8 vues : préparation dans salle de bain, chambre de fête,près des fenêtres. Pas totalité du film/cover vue ni angle spécifique retenu; présence de l’expression chambre d’hôtel ailleurs dans historique ne suffit pas à identifier un doublon de ce clip."
+          },
+          {
+            "project": "Park Ji Hyeon — 이 밤의 부르스",
+            "url": "https://www.youtube.com/watch?v=mQUuhI8tEfA",
+            "status": "fresh_primary_limited_frames_angle_not_selected",
+            "evidence": "Vrai MV officiel14 à03:02:17UTC,224s;description entière très courte lue, article KpopScope indexé consulté.13planches téléchargées, seulement0,4,8 vues : pièce,table,allumette,portraits et nuit monochromes. Pas partie pris plus précis retenu que solitude/noirblanc, donc pas note suffisante ni couverture validée pour remplir."
+          },
+          {
+            "project": "leanne — Pakiusap Ko / KYSB — Still Love / Prey",
+            "status": "original_dates_older_than_recent_press",
+            "evidence": "PakiusapKo nouvel article15 mais sortie19novembre retrouvée dans index d’artiste;primaire fTdnO_OzqMI non ouvert, pas date finale certifiée ni fiche. KYSB source12 à18hKST hors72h à16hParis15, pas confusion avec KiT du14. Prey article14 mais première vidéo déjà13novembre en sourceBWW,index seulement consulté. Aucun visuel nouveau vu ni ancien projet redaté."
+          },
+          {
+            "project": "WANTED — Tamron Hall",
+            "url": "https://www.broadwayworld.com/article/Video-WANTED-Performs-Inheritance-on-the-TAMRON-HALL-SHOW-20261214",
+            "status": "existing_project_new_tv_item_not_republished",
+            "evidence": "Article14 entier lu, passage TV et linksInstagram repérés,aucune vidéo ou image examinée. ProjetWANTED déjà dans analyses au28novembre avec charpente/projections : même identité historique. Pas nouveau numéro publié sans mécanisme distinct établi ni simple doublon sous URLTV."
+          },
+          {
+            "project": "Autres sources et anciennes reprises",
+            "status": "scope_and_limits_preserved",
+            "evidence": "Catalogue/brief/RSS exploités. ArticlePravda15 lu uniquement pour spectacle, vie privée non utilisée; photos exactesBoston vues et crédits relevés, les photosNY11 de Boston.com non prises pour Boston. Plans des9midi,10midi/16h et14matin à reprendre sans réattribuer les nouvelles fiches de16h; aucun contournement des accès refusés ou doublon pour fermer artificiellement des retards."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=GvOp-cXRNEQ",
+            "status": "opened",
+            "checked_at": "2026-12-15T15:08:16.469Z",
+            "locator": "Chaîne officielle de Jamie Woon : vrai nouveau film Ghost, pas ancienne piste audio ou captation. Dix-sept planches L3 de deux secondes toutes examinées et quatre couvertures officielles comparées. Plans de fleurs naturelles, fleurs-personnages, créature modelée, terre et maquettes. Analyse de photogrammes, pas écoute ou visionnage continu prétendus."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=GvOp-cXRNEQ",
+            "status": "opened",
+            "checked_at": "2026-12-15T15:08:16.469Z",
+            "locator": "Publication originale Jamie Woon du 14 décembre à 17:00:30 UTC, film de 287 s. Description entière lue : réalisation/production/création MAIXU, animation traditionnelle image par image; neuf mois et deux personnes selon la présentation officielle. Date du film distincte de celle antérieure de la chanson."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/GvOp-cXRNEQ/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-15T15:08:16.469Z",
+            "locator": "Couverture originale effectivement vue et comparée avant publication; provenance/crédit enregistrés, pas licence ouverte inventée."
+          },
+          {
+            "url": "https://www.maixu.studio",
+            "locator": "Site officiel ouvert HTTP200 : MAIXU, filmmaking/fabrication/research et rubriques creative direction/art department. Pas making-of détaillé lu ni vérification indépendante des neuf mois.",
+            "status": "consulted",
+            "checked_at": "2026-12-15T15:08:16.469Z"
+          },
+          {
+            "url": "https://kiss108.iheart.com/featured/kiss108-jingle-ball/",
+            "status": "opened",
+            "checked_at": "2026-12-15T15:08:16.469Z",
+            "locator": "Page officielle Kiss108 ouverte HTTP200 et lue : événement effectivement tenu le13décembre2026 au TDGarden Boston, ADÉLA dans la programmation, confirmé par compte rendu et légendes photo. Horaire18hEST/23hUTC est début du festival annoncé, pas début exact du set d’ADÉLA. Pas nouvelle scénographie de tournée ou invention des pointes en décembre prétendues."
+          },
+          {
+            "url": "https://www.boston.com/culture/concert-reviews/2026/12/14/review-setlist-kiss-108-jingle-ball-at-td-garden-boston-dec-13-2026/",
+            "status": "opened",
+            "checked_at": "2026-12-15T15:08:16.469Z",
+            "locator": "Compte rendu de Samantha Genzer du14 à09:48 lu : concert Boston13, ADÉLA change talons pour pointes pendant le deuxième titre, utilise barre, parle au public pendant changement de chaussures. Photos illustrant d’autres artistes dans cet article légendées NewYork11, non prises comme preuves de Boston."
+          },
+          {
+            "url": "https://i.iheart.com/v3/re/new_assets/6ab4425acbebf1826acfd771?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+            "status": "opened",
+            "checked_at": "2026-12-15T15:08:16.469Z",
+            "locator": "Couverture originale effectivement vue et comparée avant publication; provenance/crédit enregistrés, pas licence ouverte inventée."
+          },
+          {
+            "url": "https://www.pravda.sk/koktail/hviezdne-kauzy/clanok/2098103-extremna-roznozka-a-odhalene-prsia-slovenska-popstar-adela-to-na-vianocnej-sou-poriadne-rozbalila",
+            "locator": "Article du15 entier lu sur passage Boston et costumes : quatre photos distinctes examinées, dont trois du plateau et une du tapis rouge. La photo séparée avec partenaire àLosAngeles n’a pas été téléchargée/vérifiée et n’est pas preuve de la représentation.",
+            "status": "consulted",
+            "checked_at": "2026-12-15T15:08:16.469Z"
+          },
+          {
+            "url": "https://kiss108.iheart.com/featured/kiss108-jingle-ball/content/2026-09-24-just-announced-kiss-108s-jingle-ball-returns-to-td-garden-on-december-13/",
+            "locator": "Annonce officielle indexée consultée : date13décembre, début18hEST et programme. Source ancienne de contexte, réalisation effective recoupée sur page officielle après événement et compte rendu.",
+            "status": "consulted",
+            "checked_at": "2026-12-15T15:08:16.469Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=mSeXTKI8Dzs",
+            "status": "opened",
+            "checked_at": "2026-12-15T15:08:16.469Z",
+            "locator": "Chaîne officielle YoungBoy Never Broke Again, Exit,215s,14décembre22:33:34UTC. Description entière lue. Treize planchesL3 de2s toutes vues et4couvertures comparées. Carton DIRECTED BY RICH PORTER lisible sur planche3; autre vidéo Dn1AcbeZ4As non officielle écartée. Fiction mise en scène, pas événement médical réel."
+          },
+          {
+            "url": "https://hiphop.ninja/article/nba-youngboy-s-exit-ends-with-him-in-the-back-of-an-ambulance-1475",
+            "status": "opened",
+            "checked_at": "2026-12-15T15:08:16.469Z",
+            "locator": "Article entier lu HTTP200 : film officiel du14 à17:33EST, réalisationRichPorter, fusillade jouée et ambulance. Résumé réducteur du titre ne remplace pas inspection des scènes d’hôpital et autres décors. Pas statistiques d’engagement ni date d’un incident réel reprises."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/mSeXTKI8Dzs/hq3.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-15T15:08:16.469Z",
+            "locator": "Couverture originale effectivement vue et comparée avant publication; provenance/crédit enregistrés, pas licence ouverte inventée."
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-15-16h",
+        "first_step": "completed",
+        "completed_at": "2026-12-15T15:08:03.721Z"
+      },
+      "notes": "Trois fiches alternées C/S/C de 16 h publiées ensemble et vérifiées. Préparation commencée avant l’heure, publication après 15 h UTC. Ghost vrai nouveau film du14, ADÉLA spectacle Boston13 avec photos exactes et visuel officiel sobre, Exit vrai film du14 et réalisation Rich Porter confirmée au carton. Pages et Chromium réussis pour le SHA éditorial exact; verification.json lu dans ZIP dont SHA256 concorde avec GitHub, trois identifiants exactement conformes au registre et trois JSON publics égaux au commit. Trois captures de décryptage et flux réellement vus. Neuf nouvelles identités du15 en trois vagues, sans réannoncer les essais historiques déjà validés ni fermer les anciens retards.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 49571574347,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a5f525f2554bf1fb0b89547a359bfd4db930c155"
+        },
+        "chromium": {
+          "run_id": 49571576427,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a5f525f2554bf1fb0b89547a359bfd4db930c155"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-15T15:09:37.443Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49571576427,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "jamie-woon-ghost-fleurs-matiere-personnages-2026",
+          "adela-jingle-ball-boston-pointes-barre-2026",
+          "youngboy-exit-decors-hopital-performance-2026"
+        ],
+        "result": "Les trois couvertures publiques correspondent aux fichiers examinés : Ghost hqdefault paysage miniature filmé en animation traditionnelle, ADÉLA visuel officiel Kiss108 Jingle Ball, Exit hq3 portrait habillé sur fond rouge. Images chargées, cartes et décryptages ouverts, titres, intérêt DA et enseignements surlignés observés. Pas schéma, image fabriquée ou photo d’une autre soirée. Photos réelles d’ADÉLA au13 utilisées pour analyse mais couverture officielle sobre. Bandeau fixe recouvrant une zone des captures longues et définition modeste des vignettes officielles YouTube toujours consignés.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-15-16h",
-    "previous_slot": "2026-12-15-12h",
-    "checked_at": "2026-12-15T11:16:07.776Z",
-    "status": "morning_and_noon_exact_publications_verified_new_research_required",
+    "slot": "2026-12-15-20h",
+    "previous_slot": "2026-12-15-16h",
+    "checked_at": "2026-12-15T15:10:29.438Z",
+    "status": "three_daily_waves_nine_unique_projects_verified_evening_requires_new_research",
     "candidate_handoff": [
       {
-        "project": "Forestella — This is our Christmas",
-        "url": "https://www.youtube.com/watch?v=HrLGkzWcGfs",
-        "status": "primary_date_credits_all_sheets_seen_not_selected",
-        "pending": "Vrai MV officiel du 15 à 09:00:09 UTC, 284 s. Description entière et 16 planches L3 toutes examinées : archives de scènes, coulisses, anniversaires, présence du public et retour aux quatre chanteurs. Production Jungkook Lim et réalisation Youngmin Lee/Myungjin Jeon chez DOT documentées. Dates des anciennes captations non établies. Angle DA encore trop peu spécifique pour publication, ne pas remplir la vague avec une simple compilation de moments chaleureux. Couverture hqdefault téléchargée non examinée, pas couverture validée."
+        "project": "Rsko / Mauvais Djo — Chambre d’hôtel",
+        "url": "https://www.youtube.com/watch?v=lT588-003v4",
+        "status": "fresh_primary_limited_frames_weak_angle_not_selected",
+        "pending": "Vrai film du14 à17:00:06 UTC, 152s. Article Rap2France du15 et description entière lus : Jahmal JB, Julien Ruchot, FNTYLS. Neuf planches téléchargées, seulement0,4,8 vues. Salle de bain, chambre de fête, fenêtres : aucun mécanisme DA assez précis retenu. Reprendre les six autres planches et comparer couverture sobre seulement si un angle se confirme; pas fiche prête ou couverture vue prétendues."
       },
       {
-        "project": "leanne / Mariah Deborah — Pakiusap Ko",
-        "url": "https://www.simpol.ph/leanne-and-mariah-deborah-delivers-tender-romance-with-new-mv/",
-        "status": "discovered_article_excerpt_only",
-        "pending": "Article du 15 repéré dans recherche, évoque Jaime Morados/Quismo et intimité entre deux personnages dans la nature. Primaire, date originale du film, séquences, crédits et visuels non ouverts; pas fiche validée ni promesse de parti pris fort déduite d’un extrait."
+        "project": "Park Ji Hyeon — 이 밤의 부르스",
+        "url": "https://www.youtube.com/watch?v=mQUuhI8tEfA",
+        "status": "fresh_primary_limited_frames_weak_angle_not_selected",
+        "pending": "Vrai film officiel du14 à03:02:17 UTC, 224s, description courte entière lue, article KpopScope indexé consulté. Treize planches téléchargées, seulement0,4,8 vues : pièce,table,allumette,portraits et nuit monochromes. Solitude/noir et blanc insuffisants à eux seuls : chercher fonction du lieu et des objets, sinon écarter. Pas couverture validée ni promesse de publication."
       },
       {
-        "project": "Jingle Ball — Boston",
-        "url": "https://www.boston.com/culture/concert-reviews/2026/12/14/review-setlist-kiss-108-jingle-ball-at-td-garden-boston-dec-13-2026/",
-        "status": "review_current_original_visuals_and_angle_not_completed",
-        "pending": "Compte rendu du 14 HTTP 200 : ADÉLA change de chaussures et utilise une barre de ballet, Hilary Duff décor rose. Images identifiées par légendes comme New York le 11, pas Boston le 13; aucune vue effectivement examinée. Si repris, vérifier un visuel sobre authentique et l’angle sur le bon concert; ne pas transformer une photo NY en preuve de Boston."
-      },
-      {
-        "project": "Références plus anciennes : Carnaval immersif / Earth Harp / Mirrors Shatter",
-        "status": "reference_library_separate_from_daily_wave",
-        "pending": "Conserver les dates réelles et limites déjà consignées. Carnaval article du 10 et ouverture du 5; Earth Harp communiqué du 14 relate septembre/novembre; Mirrors court de fiction et entretien du 14, film non examiné. Rechercher plusieurs vues et crédits pour un fonds pédagogique distinct, sans remplacer une nouveauté du flux."
+        "project": "Nouvelles sorties internationales",
+        "url": "https://yardhyperadio.com/new-releases/",
+        "status": "discovery_index_only",
+        "pending": "Index du15 consulté : plusieurs Chronic Law et autres titres du14/15. Primaires, dates exactes, faits, images et angles non vérifiés; prospection possible en complément des182 sources, sans transformer le classement ou la date d’index en nouveauté certifiée."
       }
     ],
-    "already_published": [
+    "already_published_today": [
+      "oah-free-will-vitrine-piece-groupe-2026",
+      "afrika-sings-theatre-arts-praticables-couleur-2026",
+      "nflying-snowball-piece-lumiere-enveloppe-2026",
       "nokkanda-voiture-turquoise-rue-studio-2026",
       "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
-      "asake-wa-arene-vide-public-presence-2026"
+      "asake-wa-arene-vide-public-presence-2026",
+      "jamie-woon-ghost-fleurs-matiere-personnages-2026",
+      "adela-jingle-ball-boston-pointes-barre-2026",
+      "youngboy-exit-decors-hopital-performance-2026"
     ],
     "excluded_existing_primary_ids": [
+      "GvOp-cXRNEQ",
+      "mSeXTKI8Dzs",
       "rebpHTOHISA",
       "-vjrBqk-dNo",
       "UnzZ43g0GWw",
       "1lLCeK90hKY",
       "1QVc2oudTYU"
     ],
+    "excluded_stale_or_existing_candidates": [
+      {
+        "project": "Sunnan / Michelle Kash",
+        "reason": "Articles Promonews du15 mais vrais films du10 et du4. Aucun nouveau détail substantiel de DA retenu pour renouveler la fenêtre."
+      },
+      {
+        "project": "Pakiusap Ko / KYSB / Prey",
+        "reason": "Dates originales antérieures : Pakiusap Ko signalé19novembre (primaire non ouvert), KYSB12 à09UTC hors72h, Prey première déjà13novembre. Pas nouveau film déduit de presse récente."
+      },
+      {
+        "project": "WANTED / Forestella",
+        "reason": "WANTED déjà dans l’historique, passageTV nouveau non examiné et sans angle distinct établi. Forestella16planches vues à midi mais compilation encore trop peu spécifique pour publication."
+      }
+    ],
     "historical_resume_priority": "2026-12-14-06h",
     "older_historical_resume_priority": "2026-12-10-12h",
-    "next_action": "À 16 h Paris, vérifier la fraîcheur des deux groupes de rapports et les collecteurs actifs. Rechercher d’abord des clips et spectacles des dernières 24 h, dédoublonner l’identité entière, vérifier plusieurs vues avant score. Reprendre tout commit éditorial du créneau existant au contrôle public exact avant nouvelle publication. Les six fiches du jour ne ferment aucun ancien retard.",
+    "next_action": "À20h Paris, vérifier fraîcheur des deux groupes et absence de collecteur actif. Rechercher d’abord clips et spectacles des24h, dédoublonner toute identité, examiner plusieurs vues puis noter. Reprendre tout commit éditorial du créneau existant au contrôle public exact avant nouvelle publication. Les neuf projets du jour ne ferment aucun ancien retard. Si déclenchement dans les cinq minutes avant l’heure, préparer puis publier seulement une fois20h échu.",
     "user_action_required": false
   },
-  "updated_at": "2026-12-15T11:32:42.813Z",
+  "updated_at": "2026-12-15T15:10:29.438Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -25270,22 +25591,22 @@
       "notes": "Trois vagues du 14 vérifiées : midi trois fiches après réparation de couverture, 16 h cinq, 20 h trois; onze identités uniques. Vague de 20 h préparée légèrement avant l’heure et publiée après. Retards des déclenchements de midi/16 h conservés, matin du 14 incomplet; pas quatre créneaux terminés ni journée entièrement ponctuelle prétendus. Les déploiements techniques ne sont pas de nouvelles vagues. Aucun nouveau seuil historique annoncé."
     },
     "2026-12-15": {
-      "checked_at": "2026-12-15T11:15:12.683Z",
+      "checked_at": "2026-12-15T15:09:37.443Z",
       "verified_slots": [
         "2026-12-15-06h",
-        "2026-12-15-12h"
+        "2026-12-15-12h",
+        "2026-12-15-16h"
       ],
-      "verified_new_projects": 6,
+      "verified_new_projects": 9,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-15-16h",
         "2026-12-15-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-14-06h",
-      "notes": "Deux vagues du 15 décembre vérifiées : trois fiches à 6 h et trois à midi, soit six nouveaux projets uniques. Déclenchements à 6 h 02 et 12 h 04 conservés, pas ponctualité parfaite déclarée. 16 h et 20 h restent à traiter aux heures prévues. Matin du 14 et rattrapages historiques séparés et incomplets; les déploiements techniques ne sont pas de nouvelles vagues.",
+      "notes": "Trois vagues du 15 décembre vérifiées : trois fiches à 6 h, trois à midi, trois à 16 h, soit neuf nouveaux projets uniques. Préparation anticipée de 16 h poursuivie jusqu’à publication après l’heure; retards de déclenchement du matin et de midi conservés, pas ponctualité parfaite prétendue. 20 h reste à traiter à l’heure prévue. Matin du 14 et rattrapages historiques séparés et incomplets; déploiements techniques exclus des nouvelles vagues. Essais initiaux déjà validés ne font pas l’objet d’une nouvelle annonce.",
       "last_followup_checked_at": "2026-12-15T11:32:42.813Z",
       "last_followup_slot": "2026-12-15-12h",
       "last_followup_status": "healthy_exact_publication_verified"
@@ -25670,18 +25991,18 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-15-12h",
-      "publication_commit": "0112548b6ffc095769c8b15c0a870a1559567671",
+      "slot": "2026-12-15-16h",
+      "publication_commit": "a5f525f2554bf1fb0b89547a359bfd4db930c155",
       "projects": [
-        "nokkanda-voiture-turquoise-rue-studio-2026",
-        "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
-        "asake-wa-arene-vide-public-presence-2026"
+        "jamie-woon-ghost-fleurs-matiere-personnages-2026",
+        "adela-jingle-ball-boston-pointes-barre-2026",
+        "youngboy-exit-decors-hopital-performance-2026"
       ],
-      "verified_at": "2026-12-15T11:14:08.708Z",
-      "render_run": 49526794291,
-      "artifact_id": 16870943057,
+      "verified_at": "2026-12-15T15:08:03.721Z",
+      "render_run": 49571576427,
+      "artifact_id": 16896240612,
       "publicly_verified_new_projects": 3,
-      "note": "Vague régulière de midi, trois captures et flux vus avec preuve exacte. Dernier suivi réellement exécuté de 6 h 30 conservé; aucun suivi futur de 12 h 30 prétendu."
+      "note": "Vague régulière de16h, trois captures et flux vus avec preuve exacte. Dernier suivi réellement exécuté de12h30 conservé; aucun suivi futur de16h30 prétendu."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -26522,7 +26843,7 @@
       "older_historical_priority": "2026-12-10-12h",
       "note": "Suivi de 12 h 30 déclenché à 12 h 31 : même créneau de midi contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. 16 h et 20 h restent à traiter; retards historiques conservés séparément."
     },
-    "last_editorial_update_at": "2026-12-15T11:16:07.776Z"
+    "last_editorial_update_at": "2026-12-15T15:10:29.438Z"
   },
   "next_wave_preparation_history": [
     {
@@ -27022,6 +27343,54 @@
       "next_action": "À midi Paris, vérifier la fraîcheur des deux groupes de rapports et les collecteurs actifs, rechercher clips et spectacles nouveaux, dédoublonner toute identité, ne publier qu’après score et vrai examen d’images. Pour tout commit du créneau existant reprendre le contrôle exact avant nouvelle publication. Les trois fiches du matin ne ferment aucun ancien retard.",
       "user_action_required": false,
       "archived_at": "2026-12-15T11:16:07.776Z"
+    },
+    {
+      "slot": "2026-12-15-16h",
+      "previous_slot": "2026-12-15-12h",
+      "checked_at": "2026-12-15T11:16:07.776Z",
+      "status": "morning_and_noon_exact_publications_verified_new_research_required",
+      "candidate_handoff": [
+        {
+          "project": "Forestella — This is our Christmas",
+          "url": "https://www.youtube.com/watch?v=HrLGkzWcGfs",
+          "status": "primary_date_credits_all_sheets_seen_not_selected",
+          "pending": "Vrai MV officiel du 15 à 09:00:09 UTC, 284 s. Description entière et 16 planches L3 toutes examinées : archives de scènes, coulisses, anniversaires, présence du public et retour aux quatre chanteurs. Production Jungkook Lim et réalisation Youngmin Lee/Myungjin Jeon chez DOT documentées. Dates des anciennes captations non établies. Angle DA encore trop peu spécifique pour publication, ne pas remplir la vague avec une simple compilation de moments chaleureux. Couverture hqdefault téléchargée non examinée, pas couverture validée."
+        },
+        {
+          "project": "leanne / Mariah Deborah — Pakiusap Ko",
+          "url": "https://www.simpol.ph/leanne-and-mariah-deborah-delivers-tender-romance-with-new-mv/",
+          "status": "discovered_article_excerpt_only",
+          "pending": "Article du 15 repéré dans recherche, évoque Jaime Morados/Quismo et intimité entre deux personnages dans la nature. Primaire, date originale du film, séquences, crédits et visuels non ouverts; pas fiche validée ni promesse de parti pris fort déduite d’un extrait."
+        },
+        {
+          "project": "Jingle Ball — Boston",
+          "url": "https://www.boston.com/culture/concert-reviews/2026/12/14/review-setlist-kiss-108-jingle-ball-at-td-garden-boston-dec-13-2026/",
+          "status": "review_current_original_visuals_and_angle_not_completed",
+          "pending": "Compte rendu du 14 HTTP 200 : ADÉLA change de chaussures et utilise une barre de ballet, Hilary Duff décor rose. Images identifiées par légendes comme New York le 11, pas Boston le 13; aucune vue effectivement examinée. Si repris, vérifier un visuel sobre authentique et l’angle sur le bon concert; ne pas transformer une photo NY en preuve de Boston."
+        },
+        {
+          "project": "Références plus anciennes : Carnaval immersif / Earth Harp / Mirrors Shatter",
+          "status": "reference_library_separate_from_daily_wave",
+          "pending": "Conserver les dates réelles et limites déjà consignées. Carnaval article du 10 et ouverture du 5; Earth Harp communiqué du 14 relate septembre/novembre; Mirrors court de fiction et entretien du 14, film non examiné. Rechercher plusieurs vues et crédits pour un fonds pédagogique distinct, sans remplacer une nouveauté du flux."
+        }
+      ],
+      "already_published": [
+        "nokkanda-voiture-turquoise-rue-studio-2026",
+        "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+        "asake-wa-arene-vide-public-presence-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "rebpHTOHISA",
+        "-vjrBqk-dNo",
+        "UnzZ43g0GWw",
+        "1lLCeK90hKY",
+        "1QVc2oudTYU"
+      ],
+      "historical_resume_priority": "2026-12-14-06h",
+      "older_historical_resume_priority": "2026-12-10-12h",
+      "next_action": "À 16 h Paris, vérifier la fraîcheur des deux groupes de rapports et les collecteurs actifs. Rechercher d’abord des clips et spectacles des dernières 24 h, dédoublonner l’identité entière, vérifier plusieurs vues avant score. Reprendre tout commit éditorial du créneau existant au contrôle public exact avant nouvelle publication. Les six fiches du jour ne ferment aucun ancien retard.",
+      "user_action_required": false,
+      "archived_at": "2026-12-15T15:10:29.438Z"
     }
   ]
 }
