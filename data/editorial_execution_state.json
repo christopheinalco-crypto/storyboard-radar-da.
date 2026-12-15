@@ -4052,6 +4052,46 @@
             "text": "le groupe devient à la fois personnage à sélectionner et présence physique face à nous"
           }
         ]
+      },
+      {
+        "id": "2026-12-15-06h",
+        "slot": "2026-12-15-06h",
+        "status": "public_verified",
+        "projects": [
+          "oah-free-will-vitrine-piece-groupe-2026",
+          "afrika-sings-theatre-arts-praticables-couleur-2026",
+          "nflying-snowball-piece-lumiere-enveloppe-2026"
+        ],
+        "count": 3,
+        "publication_commit": "e156053df5a9890acd739dbef3f694a7070207fd",
+        "trigger": "scheduled_editorial_after_delayed_trigger",
+        "feed_count": 338,
+        "verified_at": "2026-12-15T05:13:19.152Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49469083351",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49469085193",
+        "artifact_id": 16845587167,
+        "artifact_sha256": "db57d80c784543c06e91da03c116378f85567209029c13e4cee8da41098fa575",
+        "proof_head": "e156053df5a9890acd739dbef3f694a7070207fd",
+        "proof_base": "cc9559d920e5df8533451fe6b4fc671850215d6d",
+        "verified_new_projects": [
+          "oah-free-will-vitrine-piece-groupe-2026",
+          "afrika-sings-theatre-arts-praticables-couleur-2026",
+          "nflying-snowball-piece-lumiere-enveloppe-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "oah-free-will-vitrine-piece-groupe-2026",
+            "text": "La façade devient le cadre de scène"
+          },
+          {
+            "project_id": "afrika-sings-theatre-arts-praticables-couleur-2026",
+            "text": "Le groupe devient un fond de scène actif"
+          },
+          {
+            "project_id": "nflying-snowball-piece-lumiere-enveloppe-2026",
+            "text": "La pièce entière porte le motif de la boule à neige."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -24088,73 +24128,300 @@
         "older_historical_priority": "2026-12-10-12h",
         "note": "Trois nouvelles fiches réelles de 20 h, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement anticipé à 20 h 26 min 52, préparation puis attente du suivi de 20 h 30 avant contrôle final. Onze identités du 14 en trois vagues, matin du 14 toujours incomplet, pas quatre créneaux déclarés terminés. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages séparés; prochaine veille le 15 à 6 h."
       }
+    },
+    "2026-12-15-06h": {
+      "id": "2026-12-15-06h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-15T05:14:36.158Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-15T05:02:52.214Z",
+        "slot_paris": "2026-12-15 06:00 Europe/Paris",
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-15T05:12:09.938Z",
+        "note": "Même créneau échu de 6 h après déclenchement à 6 h 02. Reprise des deux pistes du handoff, recherche de spectacles et nouvelles sources. Retards et créneaux historiques séparés; ponctualité parfaite non prétendue."
+      },
+      "collection": {
+        "wave_id": "local-20261215T050354Z",
+        "coverage_checked_at": "2026-12-15T05:03:55.131273+00:00",
+        "inspection_updated_at": "2026-12-15T05:04:11.096868+00:00",
+        "brief_prepared_at": "2026-12-15T05:04:19.016643+00:00",
+        "rss_collected_at": "2026-12-15T05:04:19.150998+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 154,
+        "image_candidates": 103,
+        "brief_unapproved": 34,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "00826a84cf990a738e2b5f6fd8c77647a506ef8d",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_local_groups": [
+          "sources",
+          "rss"
+        ],
+        "actual_refresh_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Nom exact avec point final et ID 1449156184 vérifiés par connecteur. Rapports du 14 décembre 21 h périmés, dix dernières exécutions publiques contrôlées : aucun collecteur actif. workflow_dispatch absent du connecteur; repli public local établi des deux groupes, sans extraction de secret précédemment refusée. 164/182 sources ouvertes mécaniquement, 18 échecs; 154/160 inspections, 103 images candidates non validées automatiquement. Titres des 34 candidats du brief et 45 RSS réellement lus. Fraîcheur et cohérence strictes validées. Pas 182 lectures éditoriales prétendues."
+      },
+      "publication": {
+        "id": "2026-12-15-06h",
+        "slot": "2026-12-15-06h",
+        "status": "public_verified",
+        "projects": [
+          "oah-free-will-vitrine-piece-groupe-2026",
+          "afrika-sings-theatre-arts-praticables-couleur-2026",
+          "nflying-snowball-piece-lumiere-enveloppe-2026"
+        ],
+        "count": 3,
+        "publication_commit": "e156053df5a9890acd739dbef3f694a7070207fd",
+        "trigger": "scheduled_editorial_after_delayed_trigger",
+        "feed_count": 338,
+        "verified_at": "2026-12-15T05:13:19.152Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49469083351",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49469085193",
+        "artifact_id": 16845587167,
+        "artifact_sha256": "db57d80c784543c06e91da03c116378f85567209029c13e4cee8da41098fa575",
+        "proof_head": "e156053df5a9890acd739dbef3f694a7070207fd",
+        "proof_base": "cc9559d920e5df8533451fe6b4fc671850215d6d",
+        "verified_new_projects": [
+          "oah-free-will-vitrine-piece-groupe-2026",
+          "afrika-sings-theatre-arts-praticables-couleur-2026",
+          "nflying-snowball-piece-lumiere-enveloppe-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "oah-free-will-vitrine-piece-groupe-2026",
+            "text": "La façade devient le cadre de scène"
+          },
+          {
+            "project_id": "afrika-sings-theatre-arts-praticables-couleur-2026",
+            "text": "Le groupe devient un fond de scène actif"
+          },
+          {
+            "project_id": "nflying-snowball-piece-lumiere-enveloppe-2026",
+            "text": "La pièce entière porte le motif de la boule à neige."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-15T05:13:30.864Z",
+        "selection": "Trois fiches alternées C/S/C. OAH! et N.Flying : vrais films officiels du 14, distincts des annonces et futurs concerts. Afrika Sings! : début de saison au Cap du 12 et observation publiée le 13 à 00:39 UTC, sans présenter la création antérieure comme première mondiale. Aucun doublon après recherche titres, URL et identifiants dans tout le flux, les analyses et le registre.",
+        "visuals": "OAH! : treize planches L3 de deux secondes toutes vues et quatre couvertures comparées; hq1 habillée choisie au lieu de la vignette avec accessoire à confettis. N.Flying : douze planches toutes vues et quatre couvertures comparées; hq3 bassiste et lumière vert doré retenue. Afrika : trois images effectivement vues, plateau vide récent retenu au lieu du portrait ou de la photo promotionnelle torse découvert déjà publiée en novembre. Crédit photographique collectif sans attribution individuelle fabriquée. Pas écoute ni film/spectacle en continu prétendus.",
+        "theory": "AGENTS, barème et base d’analyse relus. Synthèses/extraits déjà établis : Block pour cadres, répétition et contraste de valeurs, Barnwell pour fonction du lieu, Howard pour architecture et positions, Albers pour couleur en situation. Pas tous les chapitres des livres du Drive nouvellement lus.",
+        "other_candidates": [
+          {
+            "project": "VOGUE — Don Toliver / Jordan Hemingway",
+            "url": "https://www.promonews.tv/videos/2026/12/14/don-toliver-ft-tame-impala-fka-twigs-vogue-jordan-hemingway/97240",
+            "status": "duplicate_existing_project",
+            "evidence": "Article du 14 ouvert HTTP 200 et texte lu. Embed primaire 1QVc2oudTYU déjà dans l’historique; pas nouvelle fiche ni nouveau film déduits de ce nouvel article."
+          },
+          {
+            "project": "Saint-Saëns — Carnaval immersif au Pôle Pixel",
+            "url": "https://www.lightzoomlumiere.fr/evenement/saint-saens-le-carnaval-des-animaux-immersif-au-pole-pixel/",
+            "status": "older_publication_not_new_daily_news",
+            "evidence": "Article ouvert HTTP 200, dateline explicite 10 décembre malgré découverte RSS du 14. Parcours depuis le 5, reportage vidéo primaire du 4 seulement repéré, pas vu. Pas nouvelle révélation dans les 72 h établie; référence historique possible hors flux. Aucun visuel effectivement vu ni confusion Opéra/Orchestre national propagée."
+          },
+          {
+            "project": "Mirrors Shatter in Your Eyes — Gabriel Andreolli",
+            "url": "https://directorsnotes.com/2026/12/14/gabriel-andreolli-mirrors-shatter-in-your-eyes/",
+            "status": "live_action_short_interview_further_primary_review_required",
+            "evidence": "Entretien ouvert HTTP 200 et lu jusqu’aux échanges musique/montage : porte physique en trois parties sur plage et caméra liée au mât, décor Lauren Ferreira. Court de fiction, pas clip : aucun score, sortie originale, film complet ou image examinée prétendus. Éventuelle référence pédagogique à approfondir séparément."
+          },
+          {
+            "project": "William Close — Earth Harp",
+            "url": "https://www.williamearthharp.com/press/",
+            "status": "new_press_release_older_performances_not_daily_wave",
+            "evidence": "Texte de recherche du communiqué daté 14 décembre : ArtPrize du 18 septembre et Grand Egyptian Museum du 5 novembre, pas concert nouvellement réalisé. PDF complet et photos pas vus. Éligible à recherche de référence distincte, pas sortie récente fabriquée."
+          },
+          {
+            "project": "NOKKANDA",
+            "url": "https://www.youtube.com/watch?v=rebpHTOHISA",
+            "status": "discovered_primary_not_opened",
+            "evidence": "Index public trouvé, 14 décembre annoncé; crédit Jacob Cletus et art Dreamcatcher repérés dans texte d’index. Primaire/photogrammes/couverture non ouverts : approfondir, aucun score ou date exacte validée."
+          },
+          {
+            "project": "Limites d’Afrika Sings!",
+            "status": "observed_version_and_image_provenance_preserved",
+            "evidence": "Six interprètes dans la représentation selon critique contre quinze dans promotion/entretien; chiffre non généralisé dans le texte. Seule photo du plateau documente les positions, évolution des costumes attribuée à observation de la critique. Photo promotionnelle Photo-3 déjà dans l’entretien du 18 novembre, pas preuve de captation nouvelle du 12."
+          },
+          {
+            "project": "Créneaux incomplets antérieurs",
+            "status": "reviewed_remain_separate",
+            "evidence": "Plans des 9 midi, 10 midi/16 h et 14 matin relus : rafraîchir la collecte et poursuivre pistes sans réassigner les fiches du jour. Qujila, HIMEHINA et A View from the Bridge déjà publiés; aucun contournement de refus Perevez/Vimeo ni doublon pour fermer artificiellement un ancien créneau."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=UnzZ43g0GWw",
+            "status": "opened",
+            "checked_at": "2026-12-15T05:13:30.864Z",
+            "locator": "Chaîne officielle 자유로워 오아! (OAH!), vrai clip 자유의지 de 218 s publié le 14 décembre à 05:37:24 UTC. Description entière et crédits lus : vidéo KIWA MEDIA. Treize planches L3 de deux secondes toutes examinées; quatre couvertures officielles comparées. Images fixes analysées, pas écoute ou visionnage continu prétendus."
+          },
+          {
+            "url": "https://www.kpopscope.com/articol/oah-free-will-jayuui-ji-single-videoclip-14-decembrie-2026?lang=en",
+            "status": "opened",
+            "checked_at": "2026-12-15T05:13:30.864Z",
+            "locator": "Article dédié du 14 décembre entier lu : single 자유의지, groupe OAH! distinct des homonymes, quatre membres et vidéo officielle. Date du single et sortie du film contrôlées séparément sur le primaire."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/UnzZ43g0GWw/hq1.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-15T05:13:30.864Z",
+            "locator": "Couverture originale du projet effectivement vue et comparée; crédit enregistré, droits réservés sans licence ouverte inventée."
+          },
+          {
+            "url": "https://theatrearts.co.za/show/afrikasingssonwa2026",
+            "status": "opened",
+            "checked_at": "2026-12-15T05:13:30.864Z",
+            "locator": "Page officielle Theatre Arts ouverte HTTP 200 et texte lu : production SSIPA, mise en scène/chorégraphie Sonwa Sakuba, direction musicale Imisebenziemihle Dumbisa, hommage aux artistes africains. Saison du 12 au 19 décembre 2026 recoupée avec le compte rendu et l’entretien du créateur; première locale le 12 à 19 h SAST. Ce début de saison n’est pas présenté comme création mondiale."
+          },
+          {
+            "url": "https://www.broadwayworld.com/south-africa/article/Review-AFRIKA-SINGS-THE-LATE-LEGENDS-at-Theatre-Arts-Observatory-20261212",
+            "status": "opened",
+            "checked_at": "2026-12-15T05:13:30.864Z",
+            "locator": "Critique de Judith Herbig intégralement lue, datée du 12 décembre 19:39:23 EST soit le 13 à 00:39:23 UTC : spectacle effectivement vu, trois praticables, quatre écrans noirs imprimés, bande blanche, tableaux autour des solistes et costumes progressivement colorés. Six interprètes pour la version observée, distincts des quinze annoncés. Photo du plateau et crédits collectifs PR Collett Dawson & the reviewer."
+          },
+          {
+            "url": "https://cloudimages2.broadwayworld.com/upload13/2477172/WhatsApp-Image-2026-12-12-at-21-53-29.jpg?format=auto&width=800",
+            "status": "opened",
+            "checked_at": "2026-12-15T05:13:30.864Z",
+            "locator": "Couverture originale du projet effectivement vue et comparée; crédit enregistré, droits réservés sans licence ouverte inventée."
+          },
+          {
+            "url": "https://www.broadwayworld.com/south-africa/article/Interview-Sonwa-Sakuba-of-AFRIKA-SINGS-THE-LATE-LEGENDS-at-Theatre-Arts-Observatory-20261118",
+            "locator": "Entretien de Sonwa Sakuba du 18 novembre : familiarité des chansons, histoires des artistes, transmettre à de jeunes interprètes sans simple imitation. Dates et crédits détaillés : décor Sakuba/Jacques Du Plessis, costumes Sakuba/Judy Raffan, lumière Frans Zunguze/Sakuba. Source de contexte antérieure, pas actualité artificiellement redatée.",
+            "status": "consulted",
+            "checked_at": "2026-12-15T05:13:30.864Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=1lLCeK90hKY",
+            "status": "opened",
+            "checked_at": "2026-12-15T05:13:30.864Z",
+            "locator": "Chaîne officielle N.Flying, Snowball Special Clip, 199 s environ, publication 14 décembre 09:00:25 UTC. Description coréenne/anglaise entière lue, thème des deux personnes dans une boule à neige. Douze planches L3 de deux secondes toutes vues et quatre couvertures officielles comparées; pas écoute ou visionnage continu prétendus."
+          },
+          {
+            "url": "https://www.kpopscope.com/articol/nflying-snowball-single-iarna-teaser-14-decembrie-2026?lang=en",
+            "status": "opened",
+            "checked_at": "2026-12-15T05:13:30.864Z",
+            "locator": "Article dédié entier lu : sortie du single et vrai special clip le 14 décembre 18 h KST/09 h UTC. Archive photographique 2021 de l’article non assimilée au film. Concerts Once Upon a Snowball du 24 au 26 décembre encore à venir."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/1lLCeK90hKY/hq3.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-15T05:13:30.864Z",
+            "locator": "Couverture originale du projet effectivement vue et comparée; crédit enregistré, droits réservés sans licence ouverte inventée."
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-15-06h",
+        "first_step": "completed",
+        "completed_at": "2026-12-15T05:13:19.152Z"
+      },
+      "notes": "Trois fiches alternées C/S/C du créneau de 6 h publiées ensemble et vérifiées. Deux clips du 14 et nouvelle observation du spectacle repris le 12. Pages et Chromium réussis pour le SHA éditorial exact; verification.json lu directement dans ZIP dont le SHA256 correspond à GitHub. Ensemble exact des trois nouveaux identifiants confirmé et trois JSON publics égaux au commit. Trois captures de décryptage et vue du flux réellement examinées. Aucun seuil historique réannoncé, créneaux antérieurs incomplets conservés.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 49469083351,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e156053df5a9890acd739dbef3f694a7070207fd"
+        },
+        "chromium": {
+          "run_id": 49469085193,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e156053df5a9890acd739dbef3f694a7070207fd"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-15T05:14:36.158Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49469085193,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "oah-free-will-vitrine-piece-groupe-2026",
+          "afrika-sings-theatre-arts-praticables-couleur-2026",
+          "nflying-snowball-piece-lumiere-enveloppe-2026"
+        ],
+        "result": "Les trois couvertures publiques correspondent aux fichiers effectivement examinés : OAH! hq1 groupe habillé/affiches noires rouges, Afrika photo du plateau vide à trois praticables et bande blanche, Snowball hq3 bassiste habillé et points vert doré. Toutes les images chargées, aucun schéma ou visuel fabriqué. Décryptages ouverts, titres, intérêt DA, corps d’analyse et enseignement surligné observés. Bandeau fixe recouvrant une zone des captures longues toujours documenté; images YouTube agrandies de définition modeste, pas garantie de capture parfaite.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-15-06h",
-    "previous_slot": "2026-12-14-20h",
-    "checked_at": "2026-12-14T19:13:20.779Z",
-    "status": "three_daily_waves_verified_morning_missing_new_research_required",
+    "slot": "2026-12-15-12h",
+    "previous_slot": "2026-12-15-06h",
+    "checked_at": "2026-12-15T05:15:16.793Z",
+    "status": "morning_exact_publication_verified_next_slot_requires_new_research",
     "candidate_handoff": [
       {
-        "project": "OAH! — 자유의지",
-        "url": "https://www.youtube.com/watch?v=UnzZ43g0GWw",
-        "status": "primary_date_credits_three_of_thirteen_sheets_seen",
-        "pending": "Vrai film du 14 décembre 05:37:24 UTC, 218 s. Article dédié et description primaire entiers lus : vidéo KIWA MEDIA, distinct du teaser/audio. Treize planches L3 téléchargées, seulement 0,5,10 réellement vues. Groupe derrière vitrine, salle usée, club bleu, toit et confettis. Reprendre le vrai angle et les dix autres planches avant score; couverture téléchargée mais non vue. Aucune nouvelle fiche comptée. Ne pas rebaptiser KIWA MEDIA réalisateur individuel sans crédit."
-      },
-      {
-        "project": "N.Flying — Snowball",
-        "url": "https://www.youtube.com/watch?v=1lLCeK90hKY",
-        "status": "primary_date_three_of_twelve_sheets_seen",
-        "pending": "Vrai special clip officiel du 14 décembre 09:00:25 UTC, 199 s. Article dédié entier et principaux paragraphes descriptifs primaire lus; pas toute la fin de description. Douze planches téléchargées, seules 0,5,10 vues : boule à facettes et points, états bleus puis plus clairs. Chercher mécanisme de regard au-delà de jolie lumière, examiner le reste et la couverture. Concerts 24–26 futurs, ne pas les présenter comme déjà vus."
-      },
-      {
-        "project": "Don Toliver / Tame Impala / FKA twigs — VOGUE",
-        "url": "https://www.promonews.tv/videos/2026/12/14/don-toliver-ft-tame-impala-fka-twigs-vogue-jordan-hemingway/97240",
-        "status": "rss_title_discovery_only",
-        "pending": "Titre récent du 14 par Jordan Hemingway dans RSS; article, date du film, primaire, crédits et visuels NON ouverts à 20 h. Rechercher sans supposer la nouveauté du film depuis une dateline récente."
-      },
-      {
-        "project": "Saint-Saëns — Carnaval des animaux immersif, Pôle Pixel",
-        "url": "https://www.lightzoomlumiere.fr/evenement/saint-saens-le-carnaval-des-animaux-immersif-au-pole-pixel/",
-        "status": "rss_title_discovery_only",
-        "pending": "Titre repéré dans RSS, ni article, ni vraie date d’exploitation, ni visuel vus. Contrôler si spectacle réalisé, programmation future ou archive; pas score depuis la seule promesse immersive."
+        "project": "NOKKANDA",
+        "url": "https://www.youtube.com/watch?v=rebpHTOHISA",
+        "status": "discovered_primary_not_opened",
+        "pending": "14 décembre annoncé dans index public; vérifier primaire, date exacte, dédoublonner identité et examiner plusieurs passages, crédits et couverture authentique sobre avant score. Jacob Cletus et Dreamcatcher repérés dans texte d’index seulement, aucun crédit confirmé sur primaire."
       },
       {
         "project": "Mirrors Shatter in Your Eyes — Gabriel Andreolli",
         "url": "https://directorsnotes.com/2026/12/14/gabriel-andreolli-mirrors-shatter-in-your-eyes/",
-        "status": "brief_title_discovery_only",
-        "pending": "Nouveau titre du brief mécanique, article/film/visuels non ouverts; vérifier secteur, date réelle et nouvel apport DA avant de considérer le flux. Poetics of Soil et laser Pangolin également titres seulement, pas films revus."
-      }
-    ],
-    "not_selected_or_expiring": [
-      {
-        "project": "Home Alone 2 — Royal Albert Hall",
-        "status": "specific_visual_angle_and_actual_stage_image_unestablished",
-        "pending": "BWW du 13 entier lu; texte indexé LondonTheatre1 du 14 et dates RPO du 12 consultés. Aucun vrai visuel du dispositif de ce concert vu. Comptes rendus divergent sur certaines chansons jouées en direct ou enregistrées; ne pas trancher ni publier le seul éloge musical comme analyse DA."
+        "status": "reference_candidate_live_action_short_not_clip",
+        "pending": "Entretien partiellement lu du 14 : porte en trois parties sur plage et caméra liée au mât, décor Lauren Ferreira. Court de fiction, pas clip : vérifier pertinence sectorielle et date originale avant toute fiche. Aucun film ni image réellement vu; possible fonds pédagogique distinct, sans remplacer un spectacle frais."
       },
       {
-        "project": "Harkels Puppetry — Eyre Square",
-        "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
-        "status": "performance_date_and_visual_still_unverified",
-        "pending": "Article du 12 entier relu à 20 h : costume double, doigté, doute sur dispositif sonore. Date réelle du spectacle et photographie/captation vérifiée toujours non établies; ne pas transformer article récent en nouvelle performance."
-      },
-      {
-        "project": "The Three Musketeers — RSC",
-        "status": "same_design_already_described_outside_72h",
-        "pending": "Critique BWW du 14 consultée mais trampolines, combats, bruitages et costumes déjà détaillés dès le 9 et synthèse du 11. Pas nouvelle révélation substantielle établie; aucune photo vue. Éventuelle archive pédagogique distincte."
+        "project": "Saint-Saëns — Carnaval immersif / William Close Earth Harp",
+        "status": "reference_library_candidates_outside_daily_freshness",
+        "pending": "Carnaval article daté 10 malgré RSS14, ouverture5 et reportage4. Earth Harp communiqué14 relate septembre et5novembre. À documenter pour fonds de références distinct avec vraies dates, plusieurs photos et crédits; aucune nouvelle sortie quotidienne ni visuel déjà examiné prétendus."
       }
     ],
-    "published_do_not_repeat": [
-      "kim-ji-woong-noise-cables-pression-corps-2026",
-      "hoolie-hydro-local-hero-transitions-communaute-2026",
-      "south-arcade-splitscreen-salon-interface-concert-2026"
+    "already_published": [
+      "oah-free-will-vitrine-piece-groupe-2026",
+      "afrika-sings-theatre-arts-praticables-couleur-2026",
+      "nflying-snowball-piece-lumiere-enveloppe-2026"
+    ],
+    "excluded_existing_primary_ids": [
+      "1QVc2oudTYU",
+      "UnzZ43g0GWw",
+      "1lLCeK90hKY"
     ],
     "historical_resume_priority": "2026-12-14-06h",
-    "older_historical_priority": "2026-12-10-12h",
-    "notes": "Trois vagues du 14 vérifiées et onze identités uniques, matin manquant conservé séparément. 20 h préparé légèrement avant l’heure, publié après, preuve exacte et captures relues. NOISE, Hoolie et SplitScreen ne doivent pas être republiés sous une autre source. Pour le 15 à 6 h, rafraîchir les rapports et rechercher de nouvelles sorties, plutôt que remplir avec les deux clips de groupe encore partiellement examinés. Rattrapages historiques distincts de cette échéance. Seuil historique de validation déjà acquis, aucune nouvelle notification."
+    "older_historical_resume_priority": "2026-12-10-12h",
+    "next_action": "À midi Paris, vérifier la fraîcheur des deux groupes de rapports et les collecteurs actifs, rechercher clips et spectacles nouveaux, dédoublonner toute identité, ne publier qu’après score et vrai examen d’images. Pour tout commit du créneau existant reprendre le contrôle exact avant nouvelle publication. Les trois fiches du matin ne ferment aucun ancien retard.",
+    "user_action_required": false
   },
-  "updated_at": "2026-12-14T19:30:19.964Z",
+  "updated_at": "2026-12-15T05:15:16.793Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -24703,6 +24970,24 @@
       "last_followup_slot": "2026-12-14-20h",
       "last_followup_status": "healthy_exact_publication_verified",
       "notes": "Trois vagues du 14 vérifiées : midi trois fiches après réparation de couverture, 16 h cinq, 20 h trois; onze identités uniques. Vague de 20 h préparée légèrement avant l’heure et publiée après. Retards des déclenchements de midi/16 h conservés, matin du 14 incomplet; pas quatre créneaux terminés ni journée entièrement ponctuelle prétendus. Les déploiements techniques ne sont pas de nouvelles vagues. Aucun nouveau seuil historique annoncé."
+    },
+    "2026-12-15": {
+      "checked_at": "2026-12-15T05:14:36.158Z",
+      "verified_slots": [
+        "2026-12-15-06h"
+      ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
+      "upcoming_slots": [
+        "2026-12-15-12h",
+        "2026-12-15-16h",
+        "2026-12-15-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": null,
+      "historical_resume_priority": "2026-12-14-06h",
+      "notes": "Une vague du 15 décembre vérifiée à 6 h : trois nouveaux projets uniques. Déclenchement à 6 h 02 conservé, pas ponctualité parfaite déclarée. Midi, 16 h et 20 h restent à traiter aux heures prévues. Matin du 14 et autres rattrapages historiques restent distincts et incomplets; pas nouvelle annonce des essais déjà validés."
     }
   },
   "public_render_format_recovery": {
@@ -25084,18 +25369,18 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-14-20h",
-      "publication_commit": "80caa9ae64656f59eb77701e0bc6751af0ae05e2",
+      "slot": "2026-12-15-06h",
+      "publication_commit": "e156053df5a9890acd739dbef3f694a7070207fd",
       "projects": [
-        "kim-ji-woong-noise-cables-pression-corps-2026",
-        "hoolie-hydro-local-hero-transitions-communaute-2026",
-        "south-arcade-splitscreen-salon-interface-concert-2026"
+        "oah-free-will-vitrine-piece-groupe-2026",
+        "afrika-sings-theatre-arts-praticables-couleur-2026",
+        "nflying-snowball-piece-lumiere-enveloppe-2026"
       ],
-      "verified_at": "2026-12-14T19:09:58.587Z",
-      "render_run": 49368876555,
-      "artifact_id": 16796649287,
+      "verified_at": "2026-12-15T05:13:19.152Z",
+      "render_run": 49469085193,
+      "artifact_id": 16845587167,
       "publicly_verified_new_projects": 3,
-      "note": "Vague régulière de 20 h, aucune exécution future de l’alerte 20 h 30 ni publication pendant une alerte prétendue. Latest_check de 16 h 30 et ses constats conservés."
+      "note": "Vague régulière du matin, trois captures et flux vus avec preuve exacte. Dernier suivi réellement exécuté du 14 à 20 h 30 conservé; aucun suivi futur de 6 h 30 prétendu."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -25782,7 +26067,7 @@
       "older_historical_priority": "2026-12-10-12h",
       "note": "Trois nouvelles fiches réelles de 20 h, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement anticipé à 20 h 26 min 52, préparation puis attente du suivi de 20 h 30 avant contrôle final. Onze identités du 14 en trois vagues, matin du 14 toujours incomplet, pas quatre créneaux déclarés terminés. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages séparés; prochaine veille le 15 à 6 h."
     },
-    "last_editorial_update_at": "2026-12-13T11:12:16.858Z"
+    "last_editorial_update_at": "2026-12-15T05:15:16.793Z"
   },
   "next_wave_preparation_history": [
     {
@@ -26177,6 +26462,71 @@
       "historical_resume_priority": "2026-12-14-06h",
       "older_historical_priority": "2026-12-10-12h",
       "notes": "Cinq nouvelles fiches de 16 h vérifiées sur le site, huit identités du 14 en deux vagues. Matin du 14 incomplet conservé séparément, aucune réattribution de ces cinq identités. Prochaine échéance 20 h : rafraîchir rapports et sélectionner de nouvelles sorties avec alternance, sources et visuels authentiques; pas annonce ou audio seul. Spring Awakening est désormais publié : nouvelles critiques/galeries ultérieures ne créent pas un nouveau projet. Archives 2024–2026 et classiques distinctes du flux récent. Seuil historique de validation déjà acquis, pas nouvelle notification."
+    },
+    {
+      "slot": "2026-12-15-06h",
+      "previous_slot": "2026-12-14-20h",
+      "checked_at": "2026-12-14T19:13:20.779Z",
+      "status": "three_daily_waves_verified_morning_missing_new_research_required",
+      "candidate_handoff": [
+        {
+          "project": "OAH! — 자유의지",
+          "url": "https://www.youtube.com/watch?v=UnzZ43g0GWw",
+          "status": "primary_date_credits_three_of_thirteen_sheets_seen",
+          "pending": "Vrai film du 14 décembre 05:37:24 UTC, 218 s. Article dédié et description primaire entiers lus : vidéo KIWA MEDIA, distinct du teaser/audio. Treize planches L3 téléchargées, seulement 0,5,10 réellement vues. Groupe derrière vitrine, salle usée, club bleu, toit et confettis. Reprendre le vrai angle et les dix autres planches avant score; couverture téléchargée mais non vue. Aucune nouvelle fiche comptée. Ne pas rebaptiser KIWA MEDIA réalisateur individuel sans crédit."
+        },
+        {
+          "project": "N.Flying — Snowball",
+          "url": "https://www.youtube.com/watch?v=1lLCeK90hKY",
+          "status": "primary_date_three_of_twelve_sheets_seen",
+          "pending": "Vrai special clip officiel du 14 décembre 09:00:25 UTC, 199 s. Article dédié entier et principaux paragraphes descriptifs primaire lus; pas toute la fin de description. Douze planches téléchargées, seules 0,5,10 vues : boule à facettes et points, états bleus puis plus clairs. Chercher mécanisme de regard au-delà de jolie lumière, examiner le reste et la couverture. Concerts 24–26 futurs, ne pas les présenter comme déjà vus."
+        },
+        {
+          "project": "Don Toliver / Tame Impala / FKA twigs — VOGUE",
+          "url": "https://www.promonews.tv/videos/2026/12/14/don-toliver-ft-tame-impala-fka-twigs-vogue-jordan-hemingway/97240",
+          "status": "rss_title_discovery_only",
+          "pending": "Titre récent du 14 par Jordan Hemingway dans RSS; article, date du film, primaire, crédits et visuels NON ouverts à 20 h. Rechercher sans supposer la nouveauté du film depuis une dateline récente."
+        },
+        {
+          "project": "Saint-Saëns — Carnaval des animaux immersif, Pôle Pixel",
+          "url": "https://www.lightzoomlumiere.fr/evenement/saint-saens-le-carnaval-des-animaux-immersif-au-pole-pixel/",
+          "status": "rss_title_discovery_only",
+          "pending": "Titre repéré dans RSS, ni article, ni vraie date d’exploitation, ni visuel vus. Contrôler si spectacle réalisé, programmation future ou archive; pas score depuis la seule promesse immersive."
+        },
+        {
+          "project": "Mirrors Shatter in Your Eyes — Gabriel Andreolli",
+          "url": "https://directorsnotes.com/2026/12/14/gabriel-andreolli-mirrors-shatter-in-your-eyes/",
+          "status": "brief_title_discovery_only",
+          "pending": "Nouveau titre du brief mécanique, article/film/visuels non ouverts; vérifier secteur, date réelle et nouvel apport DA avant de considérer le flux. Poetics of Soil et laser Pangolin également titres seulement, pas films revus."
+        }
+      ],
+      "not_selected_or_expiring": [
+        {
+          "project": "Home Alone 2 — Royal Albert Hall",
+          "status": "specific_visual_angle_and_actual_stage_image_unestablished",
+          "pending": "BWW du 13 entier lu; texte indexé LondonTheatre1 du 14 et dates RPO du 12 consultés. Aucun vrai visuel du dispositif de ce concert vu. Comptes rendus divergent sur certaines chansons jouées en direct ou enregistrées; ne pas trancher ni publier le seul éloge musical comme analyse DA."
+        },
+        {
+          "project": "Harkels Puppetry — Eyre Square",
+          "url": "https://www.revue-as.fr/2026/12/12/harkels-puppetry-la-dissociation-mecanique-a-eyre-square/",
+          "status": "performance_date_and_visual_still_unverified",
+          "pending": "Article du 12 entier relu à 20 h : costume double, doigté, doute sur dispositif sonore. Date réelle du spectacle et photographie/captation vérifiée toujours non établies; ne pas transformer article récent en nouvelle performance."
+        },
+        {
+          "project": "The Three Musketeers — RSC",
+          "status": "same_design_already_described_outside_72h",
+          "pending": "Critique BWW du 14 consultée mais trampolines, combats, bruitages et costumes déjà détaillés dès le 9 et synthèse du 11. Pas nouvelle révélation substantielle établie; aucune photo vue. Éventuelle archive pédagogique distincte."
+        }
+      ],
+      "published_do_not_repeat": [
+        "kim-ji-woong-noise-cables-pression-corps-2026",
+        "hoolie-hydro-local-hero-transitions-communaute-2026",
+        "south-arcade-splitscreen-salon-interface-concert-2026"
+      ],
+      "historical_resume_priority": "2026-12-14-06h",
+      "older_historical_priority": "2026-12-10-12h",
+      "notes": "Trois vagues du 14 vérifiées et onze identités uniques, matin manquant conservé séparément. 20 h préparé légèrement avant l’heure, publié après, preuve exacte et captures relues. NOISE, Hoolie et SplitScreen ne doivent pas être republiés sous une autre source. Pour le 15 à 6 h, rafraîchir les rapports et rechercher de nouvelles sorties, plutôt que remplir avec les deux clips de groupe encore partiellement examinés. Rattrapages historiques distincts de cette échéance. Seuil historique de validation déjà acquis, aucune nouvelle notification.",
+      "archived_at": "2026-12-15T05:15:16.793Z"
     }
   ]
 }
