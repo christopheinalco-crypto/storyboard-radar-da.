@@ -4092,6 +4092,46 @@
             "text": "La pièce entière porte le motif de la boule à neige."
           }
         ]
+      },
+      {
+        "id": "2026-12-15-12h",
+        "slot": "2026-12-15-12h",
+        "status": "public_verified",
+        "projects": [
+          "nokkanda-voiture-turquoise-rue-studio-2026",
+          "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+          "asake-wa-arene-vide-public-presence-2026"
+        ],
+        "count": 3,
+        "publication_commit": "0112548b6ffc095769c8b15c0a870a1559567671",
+        "trigger": "scheduled_editorial_after_delayed_trigger",
+        "feed_count": 341,
+        "verified_at": "2026-12-15T11:14:08.708Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49526792840",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49526794291",
+        "artifact_id": 16870943057,
+        "artifact_sha256": "5f1b79ce1fb716ce31fc107e9c78e7e1b4ffb03c9e7f23c2418c58e68c51d5dd",
+        "proof_head": "0112548b6ffc095769c8b15c0a870a1559567671",
+        "proof_base": "3809d23e3dda83816a08abf5d93cb3e1a026888b",
+        "verified_new_projects": [
+          "nokkanda-voiture-turquoise-rue-studio-2026",
+          "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+          "asake-wa-arene-vide-public-presence-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "nokkanda-voiture-turquoise-rue-studio-2026",
+            "text": "La voiture sert de raccord entre deux mondes visuels"
+          },
+          {
+            "project_id": "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+            "text": "La préparation de la fête devient le fil du concert."
+          },
+          {
+            "project_id": "asake-wa-arene-vide-public-presence-2026",
+            "text": "Le public transforme la lecture du volume."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -24380,48 +24420,306 @@
         "result": "Les trois couvertures publiques correspondent aux fichiers effectivement examinés : OAH! hq1 groupe habillé/affiches noires rouges, Afrika photo du plateau vide à trois praticables et bande blanche, Snowball hq3 bassiste habillé et points vert doré. Toutes les images chargées, aucun schéma ou visuel fabriqué. Décryptages ouverts, titres, intérêt DA, corps d’analyse et enseignement surligné observés. Bandeau fixe recouvrant une zone des captures longues toujours documenté; images YouTube agrandies de définition modeste, pas garantie de capture parfaite.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
       }
+    },
+    "2026-12-15-12h": {
+      "id": "2026-12-15-12h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-15T11:15:12.683Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-15T11:04:58.710Z",
+        "slot_paris": "2026-12-15 12:00 Europe/Paris",
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-15T11:12:30.539Z",
+        "note": "Même créneau échu de midi après déclenchement à 12 h 04. Recherche et collecte poursuivies sans reporter la publication à16h. Matin du15 vérifié conservé et rattrapages antérieurs séparés."
+      },
+      "collection": {
+        "wave_id": "local-20261215T110559Z",
+        "coverage_checked_at": "2026-12-15T11:05:59.192334+00:00",
+        "inspection_updated_at": "2026-12-15T11:06:15.376997+00:00",
+        "brief_prepared_at": "2026-12-15T11:06:23.974759+00:00",
+        "rss_collected_at": "2026-12-15T11:06:24.096694+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_failures": 19,
+        "inspections_attempted": 160,
+        "inspections_opened": 155,
+        "image_candidates": 101,
+        "brief_unapproved": 34,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "3f421f4a1d9ebf1986611fd2398cb4b82306dc44",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_local_groups": [
+          "sources",
+          "rss"
+        ],
+        "actual_refresh_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Nom exact avec point final et ID 1449156184 vérifiés par connecteur. Quatre rapports du matin de plus d’une heure, dix dernières exécutions contrôlées : aucun collecteur actif. workflow_dispatch absent des outils disponibles, repli public local établi des deux groupes sans extraction de secret précédemment refusée. 163/182 ouvertures mécaniques, 19 échecs; 155/160 inspections, 101 images candidates non validées automatiquement. Titres des 34 candidats du brief et 46 RSS effectivement lus. Contrôle strict de fraîcheur/cohérence passé. Pas 182 lectures éditoriales prétendues."
+      },
+      "publication": {
+        "id": "2026-12-15-12h",
+        "slot": "2026-12-15-12h",
+        "status": "public_verified",
+        "projects": [
+          "nokkanda-voiture-turquoise-rue-studio-2026",
+          "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+          "asake-wa-arene-vide-public-presence-2026"
+        ],
+        "count": 3,
+        "publication_commit": "0112548b6ffc095769c8b15c0a870a1559567671",
+        "trigger": "scheduled_editorial_after_delayed_trigger",
+        "feed_count": 341,
+        "verified_at": "2026-12-15T11:14:08.708Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49526792840",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49526794291",
+        "artifact_id": 16870943057,
+        "artifact_sha256": "5f1b79ce1fb716ce31fc107e9c78e7e1b4ffb03c9e7f23c2418c58e68c51d5dd",
+        "proof_head": "0112548b6ffc095769c8b15c0a870a1559567671",
+        "proof_base": "3809d23e3dda83816a08abf5d93cb3e1a026888b",
+        "verified_new_projects": [
+          "nokkanda-voiture-turquoise-rue-studio-2026",
+          "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+          "asake-wa-arene-vide-public-presence-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "nokkanda-voiture-turquoise-rue-studio-2026",
+            "text": "La voiture sert de raccord entre deux mondes visuels"
+          },
+          {
+            "project_id": "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+            "text": "La préparation de la fête devient le fil du concert."
+          },
+          {
+            "project_id": "asake-wa-arene-vide-public-presence-2026",
+            "text": "Le public transforme la lecture du volume."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-15T11:13:35.805Z",
+        "selection": "Trois fiches alternées C/S/C : NOKKANDA vrai clip du 14 à 13:08 UTC, The Holiday Show dernier week-end des 12/13 et compte rendu du 14 à 19:52 EST (15 à 00:52 UTC), Wa nouveau film officiel du 13 à 10 UTC distinct du visualizer d’avril et des dates originales de captation non établies. Deux clips retenus sur quatre primaires documentés; aucun ancien projet redaté depuis une tendance ou nouvelle page.",
+        "visuals": "NOKKANDA : 14 planches L3 de 2 s toutes vues et 4 couvertures comparées; vignette officielle groupe habillé/titre rose retenue, bikini hq1 exclu. Wa : 9 planches L3 toutes vues et 4 couvertures comparées; hq3 tenue blanche sur scène retenue. Holiday Show : photo de production, affiche 2026 bleue et bannière composite originales toutes vues; affiche 2026 sobre retenue en couverture, pas bannière avec costumes ouverts ni ancienne THS24 aussi trouvée dans HTML. Aucun schéma ou visuel fabriqué, pas écoute ou film/spectacle en continu prétendus.",
+        "theory": "AGENTS et barème relus, base d’analyse relue : Barnwell pour fonction d’accessoire et lieu, Block/Albers pour éléments stables et couleur environnante, Howard/Auslander pour place du public et distinction film/expérience en salle. Synthèses/extraits déjà établis, pas nouvelle lecture intégrale des livres du Drive.",
+        "other_candidates": [
+          {
+            "project": "Forestella — This is our Christmas",
+            "url": "https://www.youtube.com/watch?v=HrLGkzWcGfs",
+            "status": "primary_frames_reviewed_editorial_angle_not_selected",
+            "evidence": "Vrai MV officiel du15 à09:00:09UTC,284s, description entière lue : DOT/production Jungkook Lim/réalisation Youngmin Lee et Myungjin Jeon.16planches L3 toutes vues : backstage, concerts, anniversaires et plans du public sur plusieurs sites. Pas dates de ces captations établies ni nouveau concertdu15 prétendu; montage souvenir ne fournit pas encore angle DA assez spécifique retenu. hqdefault téléchargée non examinée, pas couverture validée ni fiche publiée. AnnonceKpopScope et textes d’index consultés, page complète d’annonce non ouverte."
+          },
+          {
+            "project": "LNGSHOT — Wanna Go",
+            "url": "https://www.youtube.com/watch?v=UO40CROuitg",
+            "status": "outside_72h_despite_trending_today",
+            "evidence": "Métadonnées indexées du primaire et article dédiéKpopScope consultés :10décembre15UTC (11minuitKST), pas nouveau film du15. Primaire non ouvert directement ni images vues; pas publication à partir du classement dujour."
+          },
+          {
+            "project": "EBiDAN — Yes! Tokyo / Jamie Miller — Babydoll / Kyary — Chair",
+            "status": "older_releases_not_daily_news",
+            "evidence": "Classements récents trompeurs : Yes!Tokyo juillet2026, Babydoll25novembre, Chair8/9décembre. Dates anciennes retrouvées dans résultats primaires/communiqué pour Chair; aucun image/film ouvert et pas fiche nouvelle inventée. Kyaryconcert Londres14 seulement annoncé, pas exécution ou visuel contrôlés."
+          },
+          {
+            "project": "Jingle Ball — Boston13décembre",
+            "url": "https://www.boston.com/culture/concert-reviews/2026/12/14/review-setlist-kiss-108-jingle-ball-at-td-garden-boston-dec-13-2026/",
+            "status": "current_review_images_not_actual_boston_show_verified",
+            "evidence": "Article HTTP200 lu sur passages Nickelback, groupes,ADÉLAetTXT : changement chaussures/barre de danse et décor rose final décrits. Légendes des photos observées dans texte disent NewYork11décembre, pas Boston13; aucune photo réellement vue ni confusion de salle effectuée. Pas fiche retenue pour remplir une place de spectacle."
+          },
+          {
+            "project": "Holiday Show — limites documentaires",
+            "status": "partial_program_and_access_limits_preserved",
+            "evidence": "PrimaireGMCW entier lu et critiqueAnneValentino entière lue. Programme trouvédans index : dates, mission, A P.C.Christmas et Marge consultés par extraits seulement; accès document complet échoué (web InternalError,fetchfailed), pas toutes pages prétendues. URLDCTheaterArts essayée403, pas utilisée ni contournée. Critique ne précise pas quelle soirée a été vue; datefinale13recoupée au primaire, pas attribuée automatiquement au témoignage."
+          },
+          {
+            "project": "Wa — directeur et date de captation",
+            "status": "unconfirmed_details_omitted",
+            "evidence": "Description originale entière lue : pas réalisateur; carton de fin vu mais caractères petits non transcrits avec certitude. QNC index citeMoon mais pas attribution publiée sans confirmation primaire. Compte de fans parleTheO2/20000, ces chiffres et date de concert non repris. Nouveauté vérifiée : film officiel du13, pas visualizeravril ni liveLondonjuillet."
+          },
+          {
+            "project": "Anciens créneaux incomplets",
+            "status": "plans_reviewed_no_reassignment",
+            "evidence": "Plans des9midi,10midi/16h et14matin relus; Qujila,HIMEHINA,AViewFromBridge déjà publiés dans autres créneaux, Perevez pas contourné. Les trois fiches de midi n’effacent ni retards historiques ni sources refusées."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=rebpHTOHISA",
+            "status": "opened",
+            "checked_at": "2026-12-15T11:13:35.805Z",
+            "locator": "Page originale et description officielle ouvertes. Quatorze planches L3 de deux secondes toutes vues, de la plage et des voitures au studio blanc puis à la salle de jeu; quatre couvertures officielles comparées. Analyse de photogrammes, pas écoute ou film en continu prétendus."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=rebpHTOHISA",
+            "status": "opened",
+            "checked_at": "2026-12-15T11:13:35.805Z",
+            "locator": "Publication officielle MONEY VERSE RECORDS, vraie vidéo du 14 décembre à 13:08:06 UTC, 232 s. Description entière et carton de crédits examinés : réalisation Jacob Cletus, image/montage Louis Gibson, production Strum Creative, art decor Dreamcatcher Decor & Events, danse Chatambeez."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/rebpHTOHISA/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-15T11:13:35.805Z",
+            "locator": "Couverture originale effectivement vue et comparée avant publication, provenance/crédit enregistrés, pas licence ouverte inventée."
+          },
+          {
+            "url": "https://www.gmcw.org/the-holiday-show/",
+            "status": "opened",
+            "checked_at": "2026-12-15T11:13:35.805Z",
+            "locator": "Page officielle GMCW ouverte et entière lue : direction artistique Thea Kano, concert au Lincoln Theatre les 5,12,13 décembre 2026, dernière le 13 à 17 h EST. Plein chœur, ensembles, GenOUT, programme pop/traditions, environ 90 min sans entracte. Actualité : dernier week-end et compte rendu récent; première du 5 non redatée."
+          },
+          {
+            "url": "https://mdtheatreguide.com/2026/12/concert-review-the-holiday-show-presented-by-the-gay-mens-chorus-of-washington-dc-at-lincoln-theatre-2/",
+            "status": "opened",
+            "checked_at": "2026-12-15T11:13:35.805Z",
+            "locator": "Compte rendu entier d’Anne Valentino lu HTTP 200, daté du 14 décembre 19:52:40 EST, soit le 15 à 00:52:40 UTC. Représentations du 5 au 13, personnage Marge préparant fête d’entreprise multiconfessionnelle, ensembles et invitation sur scène avec boissons. Critique ne précise pas quelle soirée a été vue; ne pas l’attribuer d’office à la dernière du 13."
+          },
+          {
+            "url": "https://www.gmcw.org/wp-content/uploads/2026/08/THS26-1200x630-v2.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-15T11:13:35.805Z",
+            "locator": "Couverture originale effectivement vue et comparée avant publication, provenance/crédit enregistrés, pas licence ouverte inventée."
+          },
+          {
+            "url": "https://www.gmcw.org/",
+            "locator": "Mission de l’organisme lue sur site officiel : promouvoir égalité et inclusion par les performances et l’éducation, dignité pour tous. Pas attribution de cette phrase à un nouveau discours du spectacle.",
+            "status": "consulted",
+            "checked_at": "2026-12-15T11:13:35.805Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-vjrBqk-dNo",
+            "status": "opened",
+            "checked_at": "2026-12-15T11:13:35.805Z",
+            "locator": "AsakeVEVO, vrai clip Wa du 13 décembre 10:00:15 UTC, 146 s. Description entière lue, neuf planches L3 de deux secondes toutes examinées et quatre couvertures comparées. Visualizer d’avril dLwsz1lxxYM distinct, pas traité comme nouveau clip. Les dates originales des séquences de concert ne sont pas établies; seule la sortie du film est datée ici."
+          },
+          {
+            "url": "https://nigerianwaves.com/asake-wa-video-money-album/",
+            "status": "opened",
+            "checked_at": "2026-12-15T11:13:35.805Z",
+            "locator": "Article entier de Temitope Akinola du 13 décembre lu HTTP 200 : nouveau clip Wa sur chaîne officielle, distinct de la sortie antérieure de l’album M$NEY. Aucun réalisateur dans la description au moment de l’article. Ne pas reprendre statistiques ou chiffres d’audience sans utilité pour l’angle."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/-vjrBqk-dNo/hq3.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-15T11:13:35.805Z",
+            "locator": "Couverture originale effectivement vue et comparée avant publication, provenance/crédit enregistrés, pas licence ouverte inventée."
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-15-12h",
+        "first_step": "completed",
+        "completed_at": "2026-12-15T11:14:08.708Z"
+      },
+      "notes": "Trois fiches alternées C/S/C de midi publiées ensemble et vérifiées. NOKKANDA vrai film du 14, Holiday Show dernier week-end du 12/13 et compte rendu récent, Wa vrai film du 13 distinct des captations antérieures. Pages et Chromium réussis pour le SHA éditorial exact; verification.json lu directement dans ZIP dont SHA256 concorde avec GitHub. Ensemble exact des trois nouveaux identifiants confirmé, trois JSON publics égaux au commit. Trois captures de décryptage et vue du flux réellement examinées. Six nouvelles identités du 15 en deux vagues; pas ancien seuil réannoncé ni retard historique effacé.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 49526792840,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "0112548b6ffc095769c8b15c0a870a1559567671"
+        },
+        "chromium": {
+          "run_id": 49526794291,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "0112548b6ffc095769c8b15c0a870a1559567671"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-15T11:15:12.683Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49526794291,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "nokkanda-voiture-turquoise-rue-studio-2026",
+          "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+          "asake-wa-arene-vide-public-presence-2026"
+        ],
+        "result": "Les trois couvertures publiques correspondent exactement aux visuels examinés : NOKKANDA vignette officielle de groupe habillé/titre rose, Holiday Show affiche officielle bleue 2026 avec portraits et titre, Wa hq3 Asake en tenue blanche sur scène. Images chargées, aucune image fabriquée ou substitution. Cartes visibles, décryptages ouverts, titres, intérêt DA et enseignements surlignés observés. Bandeau fixe masque toujours une zone dans les captures longues; vignettes officielles YouTube modestes agrandies, pas qualité haute définition ou captures sans recouvrement prétendues.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-15-12h",
-    "previous_slot": "2026-12-15-06h",
-    "checked_at": "2026-12-15T05:15:16.793Z",
-    "status": "morning_exact_publication_verified_next_slot_requires_new_research",
+    "slot": "2026-12-15-16h",
+    "previous_slot": "2026-12-15-12h",
+    "checked_at": "2026-12-15T11:16:07.776Z",
+    "status": "morning_and_noon_exact_publications_verified_new_research_required",
     "candidate_handoff": [
       {
-        "project": "NOKKANDA",
-        "url": "https://www.youtube.com/watch?v=rebpHTOHISA",
-        "status": "discovered_primary_not_opened",
-        "pending": "14 décembre annoncé dans index public; vérifier primaire, date exacte, dédoublonner identité et examiner plusieurs passages, crédits et couverture authentique sobre avant score. Jacob Cletus et Dreamcatcher repérés dans texte d’index seulement, aucun crédit confirmé sur primaire."
+        "project": "Forestella — This is our Christmas",
+        "url": "https://www.youtube.com/watch?v=HrLGkzWcGfs",
+        "status": "primary_date_credits_all_sheets_seen_not_selected",
+        "pending": "Vrai MV officiel du 15 à 09:00:09 UTC, 284 s. Description entière et 16 planches L3 toutes examinées : archives de scènes, coulisses, anniversaires, présence du public et retour aux quatre chanteurs. Production Jungkook Lim et réalisation Youngmin Lee/Myungjin Jeon chez DOT documentées. Dates des anciennes captations non établies. Angle DA encore trop peu spécifique pour publication, ne pas remplir la vague avec une simple compilation de moments chaleureux. Couverture hqdefault téléchargée non examinée, pas couverture validée."
       },
       {
-        "project": "Mirrors Shatter in Your Eyes — Gabriel Andreolli",
-        "url": "https://directorsnotes.com/2026/12/14/gabriel-andreolli-mirrors-shatter-in-your-eyes/",
-        "status": "reference_candidate_live_action_short_not_clip",
-        "pending": "Entretien partiellement lu du 14 : porte en trois parties sur plage et caméra liée au mât, décor Lauren Ferreira. Court de fiction, pas clip : vérifier pertinence sectorielle et date originale avant toute fiche. Aucun film ni image réellement vu; possible fonds pédagogique distinct, sans remplacer un spectacle frais."
+        "project": "leanne / Mariah Deborah — Pakiusap Ko",
+        "url": "https://www.simpol.ph/leanne-and-mariah-deborah-delivers-tender-romance-with-new-mv/",
+        "status": "discovered_article_excerpt_only",
+        "pending": "Article du 15 repéré dans recherche, évoque Jaime Morados/Quismo et intimité entre deux personnages dans la nature. Primaire, date originale du film, séquences, crédits et visuels non ouverts; pas fiche validée ni promesse de parti pris fort déduite d’un extrait."
       },
       {
-        "project": "Saint-Saëns — Carnaval immersif / William Close Earth Harp",
-        "status": "reference_library_candidates_outside_daily_freshness",
-        "pending": "Carnaval article daté 10 malgré RSS14, ouverture5 et reportage4. Earth Harp communiqué14 relate septembre et5novembre. À documenter pour fonds de références distinct avec vraies dates, plusieurs photos et crédits; aucune nouvelle sortie quotidienne ni visuel déjà examiné prétendus."
+        "project": "Jingle Ball — Boston",
+        "url": "https://www.boston.com/culture/concert-reviews/2026/12/14/review-setlist-kiss-108-jingle-ball-at-td-garden-boston-dec-13-2026/",
+        "status": "review_current_original_visuals_and_angle_not_completed",
+        "pending": "Compte rendu du 14 HTTP 200 : ADÉLA change de chaussures et utilise une barre de ballet, Hilary Duff décor rose. Images identifiées par légendes comme New York le 11, pas Boston le 13; aucune vue effectivement examinée. Si repris, vérifier un visuel sobre authentique et l’angle sur le bon concert; ne pas transformer une photo NY en preuve de Boston."
+      },
+      {
+        "project": "Références plus anciennes : Carnaval immersif / Earth Harp / Mirrors Shatter",
+        "status": "reference_library_separate_from_daily_wave",
+        "pending": "Conserver les dates réelles et limites déjà consignées. Carnaval article du 10 et ouverture du 5; Earth Harp communiqué du 14 relate septembre/novembre; Mirrors court de fiction et entretien du 14, film non examiné. Rechercher plusieurs vues et crédits pour un fonds pédagogique distinct, sans remplacer une nouveauté du flux."
       }
     ],
     "already_published": [
-      "oah-free-will-vitrine-piece-groupe-2026",
-      "afrika-sings-theatre-arts-praticables-couleur-2026",
-      "nflying-snowball-piece-lumiere-enveloppe-2026"
+      "nokkanda-voiture-turquoise-rue-studio-2026",
+      "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+      "asake-wa-arene-vide-public-presence-2026"
     ],
     "excluded_existing_primary_ids": [
-      "1QVc2oudTYU",
+      "rebpHTOHISA",
+      "-vjrBqk-dNo",
       "UnzZ43g0GWw",
-      "1lLCeK90hKY"
+      "1lLCeK90hKY",
+      "1QVc2oudTYU"
     ],
     "historical_resume_priority": "2026-12-14-06h",
     "older_historical_resume_priority": "2026-12-10-12h",
-    "next_action": "À midi Paris, vérifier la fraîcheur des deux groupes de rapports et les collecteurs actifs, rechercher clips et spectacles nouveaux, dédoublonner toute identité, ne publier qu’après score et vrai examen d’images. Pour tout commit du créneau existant reprendre le contrôle exact avant nouvelle publication. Les trois fiches du matin ne ferment aucun ancien retard.",
+    "next_action": "À 16 h Paris, vérifier la fraîcheur des deux groupes de rapports et les collecteurs actifs. Rechercher d’abord des clips et spectacles des dernières 24 h, dédoublonner l’identité entière, vérifier plusieurs vues avant score. Reprendre tout commit éditorial du créneau existant au contrôle public exact avant nouvelle publication. Les six fiches du jour ne ferment aucun ancien retard.",
     "user_action_required": false
   },
-  "updated_at": "2026-12-15T05:35:03.400Z",
+  "updated_at": "2026-12-15T11:16:07.776Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -24972,14 +25270,14 @@
       "notes": "Trois vagues du 14 vérifiées : midi trois fiches après réparation de couverture, 16 h cinq, 20 h trois; onze identités uniques. Vague de 20 h préparée légèrement avant l’heure et publiée après. Retards des déclenchements de midi/16 h conservés, matin du 14 incomplet; pas quatre créneaux terminés ni journée entièrement ponctuelle prétendus. Les déploiements techniques ne sont pas de nouvelles vagues. Aucun nouveau seuil historique annoncé."
     },
     "2026-12-15": {
-      "checked_at": "2026-12-15T05:14:36.158Z",
+      "checked_at": "2026-12-15T11:15:12.683Z",
       "verified_slots": [
-        "2026-12-15-06h"
+        "2026-12-15-06h",
+        "2026-12-15-12h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 6,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-15-12h",
         "2026-12-15-16h",
         "2026-12-15-20h"
       ],
@@ -24987,7 +25285,7 @@
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-14-06h",
-      "notes": "Une vague du 15 décembre vérifiée à 6 h : trois nouveaux projets uniques. Déclenchement à 6 h 02 conservé, pas ponctualité parfaite déclarée. Midi, 16 h et 20 h restent à traiter aux heures prévues. Matin du 14 et autres rattrapages historiques restent distincts et incomplets; pas nouvelle annonce des essais déjà validés.",
+      "notes": "Deux vagues du 15 décembre vérifiées : trois fiches à 6 h et trois à midi, soit six nouveaux projets uniques. Déclenchements à 6 h 02 et 12 h 04 conservés, pas ponctualité parfaite déclarée. 16 h et 20 h restent à traiter aux heures prévues. Matin du 14 et rattrapages historiques séparés et incomplets; les déploiements techniques ne sont pas de nouvelles vagues.",
       "last_followup_checked_at": "2026-12-15T05:35:03.400Z",
       "last_followup_slot": "2026-12-15-06h",
       "last_followup_status": "healthy_exact_publication_verified"
@@ -25372,18 +25670,18 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-15-06h",
-      "publication_commit": "e156053df5a9890acd739dbef3f694a7070207fd",
+      "slot": "2026-12-15-12h",
+      "publication_commit": "0112548b6ffc095769c8b15c0a870a1559567671",
       "projects": [
-        "oah-free-will-vitrine-piece-groupe-2026",
-        "afrika-sings-theatre-arts-praticables-couleur-2026",
-        "nflying-snowball-piece-lumiere-enveloppe-2026"
+        "nokkanda-voiture-turquoise-rue-studio-2026",
+        "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+        "asake-wa-arene-vide-public-presence-2026"
       ],
-      "verified_at": "2026-12-15T05:13:19.152Z",
-      "render_run": 49469085193,
-      "artifact_id": 16845587167,
+      "verified_at": "2026-12-15T11:14:08.708Z",
+      "render_run": 49526794291,
+      "artifact_id": 16870943057,
       "publicly_verified_new_projects": 3,
-      "note": "Vague régulière du matin, trois captures et flux vus avec preuve exacte. Dernier suivi réellement exécuté du 14 à 20 h 30 conservé; aucun suivi futur de 6 h 30 prétendu."
+      "note": "Vague régulière de midi, trois captures et flux vus avec preuve exacte. Dernier suivi réellement exécuté de 6 h 30 conservé; aucun suivi futur de 12 h 30 prétendu."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -26147,7 +26445,7 @@
       "older_historical_priority": "2026-12-10-12h",
       "note": "Suivi de 6 h 30 déclenché à 6 h 33 : même créneau de 6 h contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Midi, 16 h et 20 h restent à traiter; retards historiques conservés séparément."
     },
-    "last_editorial_update_at": "2026-12-15T05:15:16.793Z"
+    "last_editorial_update_at": "2026-12-15T11:16:07.776Z"
   },
   "next_wave_preparation_history": [
     {
@@ -26607,6 +26905,46 @@
       "older_historical_priority": "2026-12-10-12h",
       "notes": "Trois vagues du 14 vérifiées et onze identités uniques, matin manquant conservé séparément. 20 h préparé légèrement avant l’heure, publié après, preuve exacte et captures relues. NOISE, Hoolie et SplitScreen ne doivent pas être republiés sous une autre source. Pour le 15 à 6 h, rafraîchir les rapports et rechercher de nouvelles sorties, plutôt que remplir avec les deux clips de groupe encore partiellement examinés. Rattrapages historiques distincts de cette échéance. Seuil historique de validation déjà acquis, aucune nouvelle notification.",
       "archived_at": "2026-12-15T05:15:16.793Z"
+    },
+    {
+      "slot": "2026-12-15-12h",
+      "previous_slot": "2026-12-15-06h",
+      "checked_at": "2026-12-15T05:15:16.793Z",
+      "status": "morning_exact_publication_verified_next_slot_requires_new_research",
+      "candidate_handoff": [
+        {
+          "project": "NOKKANDA",
+          "url": "https://www.youtube.com/watch?v=rebpHTOHISA",
+          "status": "discovered_primary_not_opened",
+          "pending": "14 décembre annoncé dans index public; vérifier primaire, date exacte, dédoublonner identité et examiner plusieurs passages, crédits et couverture authentique sobre avant score. Jacob Cletus et Dreamcatcher repérés dans texte d’index seulement, aucun crédit confirmé sur primaire."
+        },
+        {
+          "project": "Mirrors Shatter in Your Eyes — Gabriel Andreolli",
+          "url": "https://directorsnotes.com/2026/12/14/gabriel-andreolli-mirrors-shatter-in-your-eyes/",
+          "status": "reference_candidate_live_action_short_not_clip",
+          "pending": "Entretien partiellement lu du 14 : porte en trois parties sur plage et caméra liée au mât, décor Lauren Ferreira. Court de fiction, pas clip : vérifier pertinence sectorielle et date originale avant toute fiche. Aucun film ni image réellement vu; possible fonds pédagogique distinct, sans remplacer un spectacle frais."
+        },
+        {
+          "project": "Saint-Saëns — Carnaval immersif / William Close Earth Harp",
+          "status": "reference_library_candidates_outside_daily_freshness",
+          "pending": "Carnaval article daté 10 malgré RSS14, ouverture5 et reportage4. Earth Harp communiqué14 relate septembre et5novembre. À documenter pour fonds de références distinct avec vraies dates, plusieurs photos et crédits; aucune nouvelle sortie quotidienne ni visuel déjà examiné prétendus."
+        }
+      ],
+      "already_published": [
+        "oah-free-will-vitrine-piece-groupe-2026",
+        "afrika-sings-theatre-arts-praticables-couleur-2026",
+        "nflying-snowball-piece-lumiere-enveloppe-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "1QVc2oudTYU",
+        "UnzZ43g0GWw",
+        "1lLCeK90hKY"
+      ],
+      "historical_resume_priority": "2026-12-14-06h",
+      "older_historical_resume_priority": "2026-12-10-12h",
+      "next_action": "À midi Paris, vérifier la fraîcheur des deux groupes de rapports et les collecteurs actifs, rechercher clips et spectacles nouveaux, dédoublonner toute identité, ne publier qu’après score et vrai examen d’images. Pour tout commit du créneau existant reprendre le contrôle exact avant nouvelle publication. Les trois fiches du matin ne ferment aucun ancien retard.",
+      "user_action_required": false,
+      "archived_at": "2026-12-15T11:16:07.776Z"
     }
   ]
 }
