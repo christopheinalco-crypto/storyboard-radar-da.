@@ -25272,13 +25272,79 @@
         "result": "Les trois captures longues et le flux ont effectivement été examinés. JASP.ER montre le portrait habillé devant portes bleues, Alice l’affiche rose/noire aux dates10–12, Rohff la tenue claire devant hexagones. Aucun visuel substitué, trop dénudé ou schéma. Les textes correspondent aux analyses et les extraits d’intérêt DA aux surlignages. Boutons et zones de décryptage visibles, vignettes officielles modestes agrandies. Bandeau fixe recouvrant une partie des captures longues consigné; pas rendu parfait sans recouvrement prétendu.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
       }
+    },
+    "2026-12-16-06h": {
+      "id": "2026-12-16-06h",
+      "status": "incomplete",
+      "stage": "editorial_pass_not_recorded_and_reports_stale",
+      "checked_at": "2026-12-16T08:45:09.113Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "publication_announced": false,
+      "timing": {
+        "followup_trigger_at": "2026-12-16T08:42:51.329Z",
+        "intended_followup_at": "2026-12-16T05:30:00Z",
+        "slot_paris": "2026-12-16 06:00 Europe/Paris",
+        "followup_delayed": true,
+        "editorial_trigger_at": null
+      },
+      "collection": {
+        "fresh": false,
+        "coherent": true,
+        "wave_id": "github-49684262855",
+        "report_dates": {
+          "coverage": "2026-12-16T00:32:12.775252+00:00",
+          "inspection": "2026-12-16T00:32:30.726427+00:00",
+          "brief": "2026-12-16T00:33:04.264959+00:00",
+          "rss": "2026-12-16T00:44:45.067020+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 29576,
+          "inspection": 29558,
+          "brief": 29525,
+          "rss": 28824
+        },
+        "sources_attempted": 182,
+        "sources_opened": 154,
+        "source_failures": 28,
+        "target_met": true,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_attempted": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "active_collectors": [],
+        "refreshed_during_alert": false,
+        "refresh_required": [
+          "sources",
+          "rss"
+        ],
+        "note": "Collectes GitHub nocturnes réussies mais rapports de00h32–00h44UTC périmés au suivi de08h42UTC. Fraîcheur stricte échouée, cohérence des trois rapports sources conservée. Cette alerte ne relance pas de collecte et ne publie pas de fiche; relecture et actualisation requises au passage éditorial."
+      },
+      "verification": {
+        "announced_editorial_commit": null,
+        "registry_projects_for_slot": 0,
+        "feed_unchanged_since_last_verified_editorial_commit": true,
+        "technical_collector_deployments_not_counted": true,
+        "last_verified_publication_commit": "6ac5cd53d4dd301fef5de968b274d3a96b55f780"
+      },
+      "resume_plan": {
+        "slot": "2026-12-16-06h",
+        "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
+        "next_step": "read_fresh_reports_then_resume_editorial_selection_and_exact_public_render_verification",
+        "no_duplicate_collector_dispatch": true,
+        "publish_only_in_editorial_pass": true,
+        "zero_publications_is_not_completed_editorial_review": true
+      },
+      "notes": "Alerte de6h30 reçue à9h42Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le15à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du15 contrôlée à nouveau par preuve exacte, hors décompte du16. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé."
     }
   },
   "next_wave_preparation": {
     "slot": "2026-12-16-06h",
     "previous_slot": "2026-12-15-20h",
-    "checked_at": "2026-12-15T19:12:23.954Z",
-    "status": "four_daily_waves_twelve_unique_projects_verified_next_morning_requires_fresh_research",
+    "checked_at": "2026-12-16T08:45:09.113Z",
+    "status": "morning_editorial_resume_required_after_delayed_followup",
     "candidate_handoff": [],
     "already_published_previous_day": [
       "oah-free-will-vitrine-piece-groupe-2026",
@@ -25333,10 +25399,10 @@
     ],
     "historical_resume_priority": "2026-12-14-06h",
     "older_historical_resume_priority": "2026-12-10-12h",
-    "next_action": "À6h Paris le16, vérifier fraîcheur des deux groupes et absence de collecteur actif; reprendre un éventuel commit du même créneau au contrôle exact. Rechercher d’abord24h puis72h maximum sans remplir avec des angles faibles, alternance C/S/C et visuels originaux sobres. Si déclenchement dans les cinq minutes avant6h, préparer puis publier seulement après5hUTC. Les douze projets vérifiés du15 ne ferment aucun ancien retard. Aucune fiche prête transmise : nouvelle prospection nécessaire.",
+    "next_action": "Reprendre le créneau6h du16 au prochain passage éditorial : vérifier les collecteurs actifs, actualiser les deux groupes périmés, lire les rapports puis sélectionner de nouvelles identités et vérifier la publication exacte. Garder les vagues12h/16h/20h distinctes et les rattrapages historiques séparés. Aucune publication durant cette alerte.",
     "user_action_required": false
   },
-  "updated_at": "2026-12-15T19:34:45.105Z",
+  "updated_at": "2026-12-16T08:45:09.113Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -25905,6 +25971,27 @@
       "last_followup_checked_at": "2026-12-15T19:34:45.105Z",
       "last_followup_slot": "2026-12-15-20h",
       "last_followup_status": "healthy_exact_publication_verified"
+    },
+    "2026-12-16": {
+      "checked_at": "2026-12-16T08:45:09.113Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-16-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-16-12h",
+        "2026-12-16-16h",
+        "2026-12-16-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": "2026-12-16-06h",
+      "historical_resume_priority": "2026-12-14-06h",
+      "last_followup_checked_at": "2026-12-16T08:45:09.113Z",
+      "last_followup_slot": "2026-12-16-06h",
+      "last_followup_status": "incomplete_editorial_slot_missing_reports_stale",
+      "notes": "Matin du16 non publié et sans passage éditorial enregistré au contrôle tardif de9h42Paris. Rapports nocturnes périmés. Créneau6h à reprendre séparément; midi,16h et20h encore à venir. Les douze projets vérifiés du15 ne sont pas reportés sur le16."
     }
   },
   "public_render_format_recovery": {
@@ -26250,24 +26337,24 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-14T19:30:19.964Z",
-    "slot": "2026-12-14-20h",
-    "priority": "2026-12-14-06h",
+    "checked_at": "2026-12-16T08:45:09.113Z",
+    "slot": "2026-12-16-06h",
+    "priority": "2026-12-16-06h",
     "other_incomplete_slots": [
       "2026-12-14-06h",
       "2026-12-09-12h",
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "prepare_2026_12_16_06h_and_resume_missing_2026_12_14_morning_separately",
+    "next_action": "resume_2026_12_16_06h_editorial_pass_with_fresh_sources_and_rss",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "healthy_exact_publication_verified",
+    "status": "incomplete_editorial_slot_missing_reports_stale",
     "last_verified_publication_commit": "80caa9ae64656f59eb77701e0bc6751af0ae05e2",
     "last_verified_publication_count": 3,
-    "collection_refresh_required": false,
+    "collection_refresh_required": true,
     "user_action_required": false,
-    "note": "Trois nouvelles fiches réelles de 20 h, preuve exacte et données publiques encore conformes. Examen visuel des trois captures et du flux déjà consigné à la publication; aucun nouvel examen visuel prétendu pendant cette alerte. Déclenchement anticipé à 20 h 26 min 52, préparation puis attente du suivi de 20 h 30 avant contrôle final. Onze identités du 14 en trois vagues, matin du 14 toujours incomplet, pas quatre créneaux déclarés terminés. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Rattrapages séparés; prochaine veille le 15 à 6 h.",
+    "note": "Alerte de6h30 reçue à9h42Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le15à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du15 contrôlée à nouveau par preuve exacte, hors décompte du16. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé.",
     "resolution": {
       "resolved_at": "2026-12-12T09:39:47.580Z",
       "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
@@ -27213,86 +27300,171 @@
         "historical_priority": "2026-12-14-06h",
         "older_historical_priority": "2026-12-10-12h",
         "note": "Suivi de 16 h 30 déclenché à 16 h 32 : même créneau de 16 h contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. 20 h reste à traiter; retards historiques conservés séparément."
+      },
+      {
+        "checked_at": "2026-12-15T19:34:45.105Z",
+        "scheduled_checkin_at": "2026-12-15T19:33:23.801Z",
+        "intended_check_at": "2026-12-15T19:30:00Z",
+        "slot": "2026-12-15-20h",
+        "status": "healthy_exact_publication_verified",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "6ac5cd53d4dd301fef5de968b274d3a96b55f780",
+        "projects": [
+          "jasper-yes-sir-bleu-objet-collectif-2026",
+          "alice-walkabout-parcours-public-decors-caches-2026",
+          "rohff-new-prime-lumiere-carrosserie-typographie-2026"
+        ],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "local-20261215T190206Z",
+          "report_dates": {
+            "coverage": "2026-12-15T19:02:06.453747+00:00",
+            "inspection": "2026-12-15T19:02:21.906994+00:00",
+            "brief": "2026-12-15T19:02:30.333839+00:00",
+            "rss": "2026-12-15T19:02:30.453113+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1959,
+            "inspection": 1943,
+            "brief": 1935,
+            "rss": 1935
+          },
+          "sources_attempted": 182,
+          "sources_opened": 163,
+          "source_failures": 19,
+          "rss_attempted": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "active_collectors": 0,
+          "refreshed_during_alert": false,
+          "note": "Repli public local des deux groupes achevé à la veille de 20 h; rapports frais et cohérents, contrôle strict réussi. 163 ouvertures mécaniques distinctes des lectures éditoriales. Aucun collecteur relancé pendant cette alerte."
+        },
+        "verification": {
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 16919687402,
+          "artifact_sha256": "a39fb45510e934fe433508ed0e0f925ac19167ab1481bd132d2bddd411ef0fff",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 49623678020,
+          "pages_status": "success",
+          "render_run": 49623680906,
+          "render_status": "success",
+          "public_three_json_equal_editorial_commit": true,
+          "original_public_visual_review_at": "2026-12-15T19:11:36.581Z",
+          "new_screenshot_review_during_alert": false,
+          "public_execution_registry_equal_to_state_commit": "356b6b25212a3f5c062221e0dffce24fa8f59e21",
+          "latest_additional_pages_run": {
+            "run_id": 49624333610,
+            "head": "6ac5cd53d4dd301fef5de968b274d3a96b55f780",
+            "status": "success",
+            "new_editorial_publication": false,
+            "note": "GitHub reports this additional Pages run at the existing editorial head; it is not counted as another wave. Public execution registry independently matches state commit."
+          }
+        },
+        "triggered_before_followup_time": false,
+        "delayed_trigger": true,
+        "notification_required": false,
+        "user_action_required": false,
+        "resume_required": false,
+        "next_editorial_slot": "2026-12-16-06h",
+        "historical_priority": "2026-12-14-06h",
+        "older_historical_priority": "2026-12-10-12h",
+        "note": "Suivi de 20 h 30 déclenché à 20 h 33 : même créneau de 20 h contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Registre public comparé au commit de suivi; une exécution Pages supplémentaire rapporte le même SHA éditorial et reste exclue du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Les quatre créneaux du15 sont vérifiés avec douze identités; prochain créneau16décembre6h, retards historiques conservés séparément."
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-15T19:34:45.105Z",
-      "scheduled_checkin_at": "2026-12-15T19:33:23.801Z",
-      "intended_check_at": "2026-12-15T19:30:00Z",
-      "slot": "2026-12-15-20h",
-      "status": "healthy_exact_publication_verified",
+      "checked_at": "2026-12-16T08:45:09.113Z",
+      "scheduled_checkin_at": "2026-12-16T08:42:51.329Z",
+      "intended_check_at": "2026-12-16T05:30:00Z",
+      "slot": "2026-12-16-06h",
+      "status": "incomplete_editorial_slot_missing_reports_stale",
       "publications_during_alert": 0,
-      "announced_publication_count": 3,
-      "publication_commit": "6ac5cd53d4dd301fef5de968b274d3a96b55f780",
-      "projects": [
-        "jasper-yes-sir-bleu-objet-collectif-2026",
-        "alice-walkabout-parcours-public-decors-caches-2026",
-        "rohff-new-prime-lumiere-carrosserie-typographie-2026"
-      ],
+      "announced_publication_count": 0,
+      "projects": [],
+      "publication_announced_for_slot": false,
+      "zero_publication_editorial_decision_completed": false,
       "collection": {
-        "fresh": true,
+        "fresh": false,
         "coherent": true,
-        "wave_id": "local-20261215T190206Z",
+        "wave_id": "github-49684262855",
         "report_dates": {
-          "coverage": "2026-12-15T19:02:06.453747+00:00",
-          "inspection": "2026-12-15T19:02:21.906994+00:00",
-          "brief": "2026-12-15T19:02:30.333839+00:00",
-          "rss": "2026-12-15T19:02:30.453113+00:00"
+          "coverage": "2026-12-16T00:32:12.775252+00:00",
+          "inspection": "2026-12-16T00:32:30.726427+00:00",
+          "brief": "2026-12-16T00:33:04.264959+00:00",
+          "rss": "2026-12-16T00:44:45.067020+00:00"
         },
         "report_age_seconds": {
-          "coverage": 1959,
-          "inspection": 1943,
-          "brief": 1935,
-          "rss": 1935
+          "coverage": 29576,
+          "inspection": 29558,
+          "brief": 29525,
+          "rss": 28824
         },
         "sources_attempted": 182,
-        "sources_opened": 163,
-        "source_failures": 19,
+        "sources_opened": 154,
+        "source_failures": 28,
+        "target_met": true,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
         "rss_attempted": 43,
         "rss_parsed": 41,
         "rss_failed": 2,
-        "active_collectors": 0,
+        "active_collectors": [],
         "refreshed_during_alert": false,
-        "note": "Repli public local des deux groupes achevé à la veille de 20 h; rapports frais et cohérents, contrôle strict réussi. 163 ouvertures mécaniques distinctes des lectures éditoriales. Aucun collecteur relancé pendant cette alerte."
+        "refresh_required": [
+          "sources",
+          "rss"
+        ],
+        "note": "Collectes GitHub nocturnes réussies mais rapports de00h32–00h44UTC périmés au suivi de08h42UTC. Fraîcheur stricte échouée, cohérence des trois rapports sources conservée. Cette alerte ne relance pas de collecte et ne publie pas de fiche; relecture et actualisation requises au passage éditorial."
       },
-      "verification": {
+      "last_verified_publication_audit": {
+        "slot": "2026-12-15-20h",
+        "publication_commit": "6ac5cd53d4dd301fef5de968b274d3a96b55f780",
+        "projects": [
+          "jasper-yes-sir-bleu-objet-collectif-2026",
+          "alice-walkabout-parcours-public-decors-caches-2026",
+          "rohff-new-prime-lumiere-carrosserie-typographie-2026"
+        ],
         "exactly_three_editorial_files": true,
-        "registry_ids_match": true,
-        "new_feed_ids_match": true,
         "verification_json_read_directly_from_zip": true,
         "head_exact": true,
         "verified_new_projects_exact": true,
         "verified_cards_exact": true,
-        "generic_render_not_counted": true,
         "artifact_id": 16919687402,
         "artifact_sha256": "a39fb45510e934fe433508ed0e0f925ac19167ab1481bd132d2bddd411ef0fff",
         "artifact_digest_matches_fresh_github": true,
         "artifact_not_expired": true,
         "pages_run": 49623678020,
-        "pages_status": "success",
         "render_run": 49623680906,
-        "render_status": "success",
         "public_three_json_equal_editorial_commit": true,
-        "original_public_visual_review_at": "2026-12-15T19:11:36.581Z",
         "new_screenshot_review_during_alert": false,
-        "public_execution_registry_equal_to_state_commit": "356b6b25212a3f5c062221e0dffce24fa8f59e21",
-        "latest_additional_pages_run": {
-          "run_id": 49624333610,
-          "head": "6ac5cd53d4dd301fef5de968b274d3a96b55f780",
-          "status": "success",
-          "new_editorial_publication": false,
-          "note": "GitHub reports this additional Pages run at the existing editorial head; it is not counted as another wave. Public execution registry independently matches state commit."
-        }
+        "original_public_visual_review_at": "2026-12-15T19:11:36.581Z"
+      },
+      "technical_deployment": {
+        "run_id": 49686427571,
+        "head": "5adf73e39349341228520c1513dc789d0d6e638f",
+        "status": "success",
+        "changed_files": [
+          "data/collection_report.json"
+        ],
+        "new_editorial_publication": false
       },
       "triggered_before_followup_time": false,
       "delayed_trigger": true,
+      "resume_required": true,
       "notification_required": false,
       "user_action_required": false,
-      "resume_required": false,
       "next_editorial_slot": "2026-12-16-06h",
       "historical_priority": "2026-12-14-06h",
-      "older_historical_priority": "2026-12-10-12h",
-      "note": "Suivi de 20 h 30 déclenché à 20 h 33 : même créneau de 20 h contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Registre public comparé au commit de suivi; une exécution Pages supplémentaire rapporte le même SHA éditorial et reste exclue du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Les quatre créneaux du15 sont vérifiés avec douze identités; prochain créneau16décembre6h, retards historiques conservés séparément."
+      "note": "Alerte de6h30 reçue à9h42Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le15à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du15 contrôlée à nouveau par preuve exacte, hors décompte du16. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé."
     },
     "last_editorial_update_at": "2026-12-15T19:12:23.954Z"
   },
