@@ -4212,6 +4212,46 @@
             "text": "La même trame relie le fond lumineux, l'objet et la place de l'interprète."
           }
         ]
+      },
+      {
+        "id": "2026-12-16-20h",
+        "slot": "2026-12-16-20h",
+        "status": "public_verified",
+        "projects": [
+          "lany-stuck-cadre-mobile-bangkok-2026",
+          "beowulf-fingerless-objets-ombres-changement-echelle-2026",
+          "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
+        ],
+        "count": 3,
+        "publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9",
+        "trigger": "scheduled_editorial_early_preparation_published_after_due_time",
+        "feed_count": 350,
+        "verified_at": "2026-12-16T19:10:27.274Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49880745612",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49880747607",
+        "artifact_id": 17037378453,
+        "artifact_sha256": "1d296a6f40dce52b538a3db9b9634a5d49f05aa2022ceaa59ed8d12a68bbddf7",
+        "proof_head": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9",
+        "proof_base": "51448eb0004bf2ca37d88749d3c7a90ebfd4b02e",
+        "verified_new_projects": [
+          "lany-stuck-cadre-mobile-bangkok-2026",
+          "beowulf-fingerless-objets-ombres-changement-echelle-2026",
+          "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "lany-stuck-cadre-mobile-bangkok-2026",
+            "text": "Un repère stable permet de percevoir ce qui change autour."
+          },
+          {
+            "project_id": "beowulf-fingerless-objets-ombres-changement-echelle-2026",
+            "text": "La petite taille de l'objet ne limite pas la taille de l'image qu'il produit."
+          },
+          {
+            "project_id": "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026",
+            "text": "La densité visible dépend de la place des corps autant que de leur nombre."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -25337,72 +25377,381 @@
         "publish_only_in_editorial_pass": true,
         "zero_publications_is_not_completed_editorial_review": true
       },
-      "notes": "Alerte de6h30 reçue à9h42Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le15à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du15 contrôlée à nouveau par preuve exacte, hors décompte du16. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé."
+      "notes": "Alerte de6h30 reçue à9h42Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le15à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du15 contrôlée à nouveau par preuve exacte, hors décompte du16. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé.",
+      "interrupted_research_followup": {
+        "checked_at": "2026-12-16T19:12:24.491Z",
+        "morning_reports_preserved_in_git_stash": true,
+        "editorial_publication_before_evening": false,
+        "candidate_resolution": "PisteLANY initialement repérée au matin interrompu, examinée puis publiée seulement dans la vague20h. Les documents09h n’ont pas été appliqués sur les rapports distants plus récents. Le matin reste incomplet; aucune nouvelle fiche20h réattribuée.",
+        "resume_required": true
+      }
+    },
+    "2026-12-16-20h": {
+      "id": "2026-12-16-20h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-16T19:11:34.862Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-16T18:58:28.621Z",
+        "slot_paris": "2026-12-16 20:00 Europe/Paris",
+        "early_preparation": true,
+        "delayed_trigger": false,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-16T19:09:02.983Z",
+        "note": "Préparation commencée1min31s avant20h, publication gardée après19UTC. Matin du16 interrompu sans publication et collectes08h46 préservées dans un stash nommé; reprise de l’état distant avant collecte20h. Les projets sont affectés uniquement à20h, aucun rattrapage artificiel de6/12/16."
+      },
+      "collection": {
+        "wave_id": "local-20261216T185938Z",
+        "coverage_checked_at": "2026-12-16T18:59:38.953110+00:00",
+        "inspection_updated_at": "2026-12-16T18:59:55.180001+00:00",
+        "brief_prepared_at": "2026-12-16T19:00:10.685953+00:00",
+        "rss_collected_at": "2026-12-16T19:00:10.827404+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "image_candidates": 101,
+        "brief_unapproved": 34,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "b21b382f03a288bc6c56d1e69a36a86d31268483",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_local_groups": [
+          "sources",
+          "rss"
+        ],
+        "actual_refresh_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Dépôt exact point final et ID1449156184 confirmés par connecteur. Rapports distants15h28/15h38 périmés et aucune collecte active parmi dix derniers runs. workflow_dispatch absent des capacités disponibles, repli public local établi des deux groupes sans identifiant. 162/182 ouvertures mécaniques,20erreurs;156/160 inspections,101 images candidates;34 titres du brief et55 RSS lus. Fraîcheur/cohérence strictes passées. Pas182 lectures éditoriales prétendues."
+      },
+      "publication": {
+        "id": "2026-12-16-20h",
+        "slot": "2026-12-16-20h",
+        "status": "public_verified",
+        "projects": [
+          "lany-stuck-cadre-mobile-bangkok-2026",
+          "beowulf-fingerless-objets-ombres-changement-echelle-2026",
+          "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
+        ],
+        "count": 3,
+        "publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9",
+        "trigger": "scheduled_editorial_early_preparation_published_after_due_time",
+        "feed_count": 350,
+        "verified_at": "2026-12-16T19:10:27.274Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49880745612",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/49880747607",
+        "artifact_id": 17037378453,
+        "artifact_sha256": "1d296a6f40dce52b538a3db9b9634a5d49f05aa2022ceaa59ed8d12a68bbddf7",
+        "proof_head": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9",
+        "proof_base": "51448eb0004bf2ca37d88749d3c7a90ebfd4b02e",
+        "verified_new_projects": [
+          "lany-stuck-cadre-mobile-bangkok-2026",
+          "beowulf-fingerless-objets-ombres-changement-echelle-2026",
+          "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "lany-stuck-cadre-mobile-bangkok-2026",
+            "text": "Un repère stable permet de percevoir ce qui change autour."
+          },
+          {
+            "project_id": "beowulf-fingerless-objets-ombres-changement-echelle-2026",
+            "text": "La petite taille de l'objet ne limite pas la taille de l'image qu'il produit."
+          },
+          {
+            "project_id": "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026",
+            "text": "La densité visible dépend de la place des corps autant que de leur nombre."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-16T19:10:36.986Z",
+        "selection": "Trois fiches alternées C/S/C. LANY vrai film du15à13UTC, Bangkok et repères du cadre. Beowulf saison12–21 avec nouveau compte rendu technique15à20:03UTC/16Sydney et photos du mécanisme d’ombres, sans redater l’ouverture12. HeLikesBoys film26octobre, retenu pour nouvelle révélation substantielle de conception dans entretienBedroom16décembre; ces deux dates sont explicites, Mama déjà publié exclu.",
+        "visuals": "LANY :13 planchesL3 toutes vues et quatre couvertures comparées, hqdefault habillée retenue. HeLikesBoys :13 planchesL3 toutes vues, fin noire comprise, quatre couvertures comparées; hqdefault portrait sobre retenu. Beowulf :quatre photographies distinctes effectivement vues, masque tenu, masque porté, silhouettes/ombres et dragon de papier éclairé; Beo1.jpg retenue. Un doublon redimensionnéBeo1 téléchargé mais non compté comme cinquième photo distincte. Photos originales de vrais accessoires, pas schéma ou génération de remplacement. Pas écoute ou film/spectacle en continu prétendus.",
+        "theory": "AGENTS, barème et base relus. Block/Barnwell pour repères et occupation du cadre; Howard/McKinney et Palmer pour lumière, taille et place du public. Synthèses/extraits déjà établis, pas nouvelle lecture intégrale des ouvrages du Drive.",
+        "other_candidates": [
+          {
+            "project": "Helena Deland — Great Dreams",
+            "url": "https://www.youtube.com/watch?v=Y69B1vUH_bI",
+            "status": "fresh_video_limited_viewing_angle_not_selected",
+            "evidence": "Primaire16à05:01:33UTC,303s et description début1200 lus.7planches de5s téléchargées, seulement0,2,4,6 vues; danse cadrée sur pieds et bas du corps, verres au sol. Aucune couverture vue ni totalité du film/écoute prétendue. Recadrage seul non retenu comme leçon suffisamment développée."
+          },
+          {
+            "project": "Boviy — Rebelle / Minimal Wind x Pale Alison — Superhuman",
+            "status": "recent_articles_old_primary_films",
+            "evidence": "FEMMUSIC15 ouvert mais primaires respectivement11décembre10:00:06UTC et27novembre19:00:07UTC.7et12planches téléchargées,aucune vue; aucune couverture vue. Hors72h, pas nouvelle information substantielle de DA tirée des brefs articles15."
+          },
+          {
+            "project": "Lambrini Girls — Don’t Talk To Me Until I’ve Had My Abortion",
+            "url": "https://www.youtube.com/watch?v=rK0Xn158Vf0",
+            "status": "old_film_recent_article_not_daily_news",
+            "evidence": "ArticlePromonews16 entier lu, primaire1décembre19:00:10UTC,211s.12planches téléchargées,aucune vue; description seulement début1200 lu. Déjà ancien film, pas nouveau clip16 ni nouvelle révélation suffisante retenue."
+          },
+          {
+            "project": "The Secret Garden — Signature Theatre",
+            "url": "https://www.youtube.com/watch?v=9ngaKRBp7ts",
+            "status": "fresh_first_look_older_production_pending_further_review",
+            "evidence": "Vrai premier aperçu officiel16à17:04:43UTC,47s,description entière lue,6planches de1s toutes vues. Tableaux avec cadres de portrait portés, boiseries, portes ouvertes et plantes; spectacle depuis8décembre. Pas couverture vue ou analyse prête; page officielle de production complète/crédits et antériorité des informations de DA à recouper. Vidéo de répétition Lily’sEyes déjà2/3décembre, distincte du premier aperçu de scène16."
+          },
+          {
+            "project": "Air Supply — Civic Auckland15décembre",
+            "url": "https://13thfloor.co.nz/air-supply-the-civic-theatre-december-15-2026-13th-floor-concert-review/",
+            "status": "fresh_show_photos_seen_angle_not_retained",
+            "evidence": "Compte rendu16 entier lu viaHTTP200 malgréInternalErrorweb.29URLsphotos distinctes repérées; six photos téléchargées(31,03,07,12,20,25),seulement cinq(31,03,07,12,20) vues. Largeplateau, écranlogo, cordes et costumesmétalliques vus, pas angle assez spécifique retenu ni photo25vue prétendue. Crédit galerieMichaelJeong/JustPhoto."
+          },
+          {
+            "project": "The Hellflowers / Treasure Island Tabard",
+            "status": "old_releases_or_prior_design_info_not_daily_news",
+            "evidence": "Haunted article16 mais vidéos antérieures : WildOnes septembre, Creature novembre, Dahlia24novembre, résultats de dates retrouvés. TreasureIsland revue15 mais ouverture4 et revues10/11 déjàdispositif; pas nouveau détail substantiel retenu. Aucune de leurs images examinée."
+          },
+          {
+            "project": "Chloe Qisha — Mama! et identité Beowulf",
+            "status": "identity_deduplication_resolved",
+            "evidence": "Mama! H46cu415aR4 déjàpublié, nonréédité malgréentretien16. HeLikesBoysRsyyuwIL3j4 absent du flux/analyses/registre. Présence de Beowulf dans historique était sourceBeowulfBoritt deWANTED, aucune identité Fingerless déjàpubliée. Dédupliqué par œuvre et primaire, pas simple correspondance de mots."
+          },
+          {
+            "project": "Reprises historiques et matin interrompu",
+            "status": "separate_incomplete_slots_preserved",
+            "evidence": "Matin16 enregistré incomplet, travail08h46 interrompu sanscommit éditorial; rapports préservés en stash spécifique puis récupérations distantes nocturnes/15h28. Créneaux12/16 du16 absents du registre et aucune identité dans publication-registry pour ces créneaux. Pistes déjàécartéesParkJiHyeon/Rsko entièrementvues la veille, Qujila déjàhistoriquement traité et accès refusés préservés. Pas nouveaux essais de secrets ni accès GMM403. Aucun rattrapage historique fermé avec les trois fiches20h."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=HtWjEHbl0Q4",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z",
+            "locator": "Film officiel complet publié le 15 décembre à 13:00:08 UTC, 230 secondes; description complète lue et générique photographique examiné. Treize planches L3 à intervalles de deux secondes toutes vues, quatre couvertures officielles comparées."
+          },
+          {
+            "url": "https://wespeakmedia2.com/lany-drop-the-bangkok-shot-music-video-for-stuck/",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z",
+            "locator": "Article du 15 décembre ouvert intégralement : nouveau film tourné à Bangkok pendant la Soft World Tour, réalisation Nolan Gross et Paul Klein. Date du film recoupée séparément sur la chaîne officielle; les statistiques de tournée ne fondent pas l'analyse."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/HtWjEHbl0Q4/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z",
+            "locator": "Couverture originale réellement vue, crédit/provenance consignés et absence de licence ouverte inventée."
+          },
+          {
+            "url": "https://fingerlesstheatre.com/beowulf/",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z",
+            "locator": "Page officielle Fingerless Theatre ouverte : adaptation et mise en scène Alex Kendall Robson, saison KXT Underground du12 au21 décembre, direction des marionnettes et du mouvement Jade Fuda, production design Lily Moody, lumière Sophie Parker. Calendrier officiel Humanitix également ouvert : représentations12/13/14 puis19/20/21; la date d'en-tête indexée29octobre n'est pas reprise comme date du spectacle."
+          },
+          {
+            "url": "https://theatrenow.com.au/theatre-now-review-beowulf/",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z",
+            "locator": "Compte rendu de Kate Gaul daté du16 décembre à Sydney, métadonnée de publication15 décembre20:03:14 UTC, obtenu en HTTP200 et lu. Il documente le dispositif de récit, les ombres et ses limites; quatre photographies distinctes créditées Phil Erbacher réellement vues. Nouvel éclairage DA, pas première du spectacle datée du16."
+          },
+          {
+            "url": "https://theatrenow.com.au/wp-content/uploads/2026/11/Beo1.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z",
+            "locator": "Couverture originale réellement vue, crédit/provenance consignés et absence de licence ouverte inventée."
+          },
+          {
+            "url": "https://events.humanitix.com/kxt-undergound-beowulf",
+            "locator": "Description de la saison12–21décembre et dates détaillées, lieu KXT Vault; calendrier observé sans reprise d'un ancien en-tête d'index.",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z"
+          },
+          {
+            "url": "https://theatrenow.com.au/wp-content/uploads/2026/11/Beo3.jpg",
+            "locator": "Photographie du dispositif d'ombres directement ouverte et examinée.",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z"
+          },
+          {
+            "url": "https://theatrenow.com.au/wp-content/uploads/2026/11/Beo2-1024x683.jpg",
+            "locator": "Photographie du masque/corps accroupi directement ouverte et examinée.",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=RsyyuwIL3j4",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z",
+            "locator": "He Likes Boys, film officiel ChloeQishaVEVO du26octobre2026 à17:00:09UTC,215secondes. Treize planches L3 toutes vues et quatre couvertures comparées. Film distinct de Mama! H46cu415aR4 déjà publié; aucune nouvelle entrée de Mama!."
+          },
+          {
+            "url": "https://www.promonews.tv/interviews/she-likes-boys-directing-duo-bedroom-their-new-adventures-chloe-qisha/97177",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z",
+            "locator": "Entretien de conception de Bedroom publié et modifié le16décembre2026, date confirmée dans les métadonnées et texte lu : lieu commun pour les deux clips, bar existant, textures ajoutées, mur rouge lumineux conçu avec Phoebe Shakespeare, regroupement des danseurs et choix d'angles pour fabriquer une foule sans distribution illimitée. Révélation DA récente substantielle; le film reste daté26octobre."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/RsyyuwIL3j4/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-16T19:10:36.986Z",
+            "locator": "Couverture originale réellement vue, crédit/provenance consignés et absence de licence ouverte inventée."
+          }
+        ]
+      },
+      "resume_plan": {
+        "slot": "2026-12-16-20h",
+        "first_step": "completed",
+        "completed_at": "2026-12-16T19:10:27.274Z"
+      },
+      "notes": "Vague20h complète : trois nouvelles identités C/S/C. Pages et Chromium réussis auSHAéditorial exact, verification.json directement lu dansZIP et empreinte conforme àGitHub. Trois captures de cartes/décryptages et flux réellement vus : LANYportraitBangkok, BeowulfphotoPhilErbacher du masque, Chloeportraitofficiel sombre. Images authentiques correctes et surlignage visible. Dates originales et date des nouvelles révélations deDA conservées, aucune vieille sortie relabellisée. Créneaux6/12/16 incomplets séparés, nonfermés par cette vague; aucune validation de journée complète prétendue.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 49880745612,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9"
+        },
+        "chromium": {
+          "run_id": 49880747607,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-16T19:11:34.862Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 49880747607,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "lany-stuck-cadre-mobile-bangkok-2026",
+          "beowulf-fingerless-objets-ombres-changement-echelle-2026",
+          "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
+        ],
+        "result": "Les trois captures longues et le flux ont effectivement été examinés : bons projets, images chargées identiques aux couvertures vues, décryptages ouverts et intérêtsDA tirés des surlignages. LANYhabillé en rue, Beowulfvraiephoto de masque blanc et scène proche, Chloeportrait officiel sobre dans la pénombre. ImageChloe très sombre mais visage discernable, pas éclaircissement ou substitution générés. VignettesYouTube agrandies et bandeaufixe recouvrant une partie des captures longues consignés comme limites existantes; aucun changementUI durant la veille.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
+    },
+    "2026-12-16-12h": {
+      "id": "2026-12-16-12h",
+      "status": "incomplete",
+      "stage": "no_editorial_publication_recorded",
+      "checked_at": "2026-12-16T19:10:36.986Z",
+      "published_count": 0,
+      "publication_announced": false,
+      "public_render_verified": false,
+      "resume_required": true,
+      "resume_plan": {
+        "slot": "2026-12-16-12h",
+        "first_step": "resume_editorial_selection_with_fresh_reports_and_unique_projects",
+        "publish_only_in_editorial_pass": true
+      },
+      "notes": "Constaté au contrôle20h : aucune publication ni identité attribuée à ce créneau dans le registre. Aucun déclenchement précis prétendu; les commits intermédiaires ne contenaient que des collectes et aucun des trois JSON éditoriaux. Rattrapage séparé, hors décompte."
+    },
+    "2026-12-16-16h": {
+      "id": "2026-12-16-16h",
+      "status": "incomplete",
+      "stage": "no_editorial_publication_recorded",
+      "checked_at": "2026-12-16T19:10:36.986Z",
+      "published_count": 0,
+      "publication_announced": false,
+      "public_render_verified": false,
+      "resume_required": true,
+      "resume_plan": {
+        "slot": "2026-12-16-16h",
+        "first_step": "resume_editorial_selection_with_fresh_reports_and_unique_projects",
+        "publish_only_in_editorial_pass": true
+      },
+      "notes": "Constaté au contrôle20h : aucune publication ni identité attribuée à ce créneau dans le registre. Aucun déclenchement précis prétendu; les commits intermédiaires ne contenaient que des collectes et aucun des trois JSON éditoriaux. Rattrapage séparé, hors décompte."
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-16-06h",
-    "previous_slot": "2026-12-15-20h",
-    "checked_at": "2026-12-16T08:45:09.113Z",
-    "status": "morning_editorial_resume_required_after_delayed_followup",
-    "candidate_handoff": [],
-    "already_published_previous_day": [
-      "oah-free-will-vitrine-piece-groupe-2026",
-      "afrika-sings-theatre-arts-praticables-couleur-2026",
-      "nflying-snowball-piece-lumiere-enveloppe-2026",
-      "nokkanda-voiture-turquoise-rue-studio-2026",
-      "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
-      "asake-wa-arene-vide-public-presence-2026",
-      "jamie-woon-ghost-fleurs-matiere-personnages-2026",
-      "adela-jingle-ball-boston-pointes-barre-2026",
-      "youngboy-exit-decors-hopital-performance-2026",
-      "jasper-yes-sir-bleu-objet-collectif-2026",
-      "alice-walkabout-parcours-public-decors-caches-2026",
-      "rohff-new-prime-lumiere-carrosserie-typographie-2026"
+    "slot": "2026-12-17-06h",
+    "previous_slot": "2026-12-16-20h",
+    "checked_at": "2026-12-16T19:12:24.491Z",
+    "status": "evening_three_projects_verified_three_earlier_slots_incomplete_next_morning_requires_fresh_research",
+    "candidate_handoff": [
+      {
+        "project": "The Secret Garden — Signature Theatre",
+        "url": "https://www.youtube.com/watch?v=9ngaKRBp7ts",
+        "status": "fresh_first_look_not_yet_editorially_approved",
+        "pending": "Premier aperçu officiel16décembre17:04:43UTC,47s. SixplanchesL3 de1s toutes vues : boiseries, portraits encadrés portés, silhouettes claires, plantes et ouverture de porte. Description entière et articleBWW16 lus; spectacledepuis8décembre, vidéo de répétition Lily’sEyes2/3décembre distincte. Rechercher page officielle, crédits de décor/lumière et informations visuelles antérieures pour établir une nouvelle révélationDA, puis choisir un visuel sobre. Pas couverture vue ou fiche prête prétendues."
+      },
+      {
+        "project": "Helena Deland — Great Dreams",
+        "url": "https://www.youtube.com/watch?v=Y69B1vUH_bI",
+        "status": "fresh_primary_limited_frames_angle_not_selected",
+        "pending": "Vrai film16à05:01:33UTC,303s.7planches téléchargées, seulement0,2,4,6 vues, cadrage sur pieds et bas du corps, verres au sol. Éventuelle poursuite si un mécanismeDA se précise; trois autres planches et couvertures à examiner, description complète à lire. Pas fiche prête, pas film en continu ou écoute prétendus."
+      }
+    ],
+    "already_published_today": [
+      "lany-stuck-cadre-mobile-bangkok-2026",
+      "beowulf-fingerless-objets-ombres-changement-echelle-2026",
+      "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
     ],
     "excluded_existing_primary_ids": [
+      "HtWjEHbl0Q4",
+      "RsyyuwIL3j4",
+      "H46cu415aR4",
       "Xlc4NiN3ZKk",
       "CV7a2in2a4c",
       "GvOp-cXRNEQ",
-      "mSeXTKI8Dzs",
-      "rebpHTOHISA",
-      "-vjrBqk-dNo",
-      "UnzZ43g0GWw",
-      "1lLCeK90hKY",
-      "1QVc2oudTYU"
+      "mSeXTKI8Dzs"
     ],
     "excluded_stale_or_existing_candidates": [
       {
-        "project": "Rsko / Mauvais Djo — Chambre d’hôtel",
-        "reason": "Les9/9 planches désormais vues; angle trop générique non retenu. Couvertures téléchargées mais non examinées. Aucune fiche prête."
+        "project": "Boviy / Superhuman / Lambrini Girls",
+        "reason": "Articles récents mais vrais films11décembre/27novembre/1erdécembre, aucune nouvelle informationDA substantielle retenue. Planches téléchargées non vues."
       },
       {
-        "project": "Park Ji Hyeon — 이 밤의 부르스",
-        "reason": "Les13/13 planches désormais vues; monochrome et solitude seuls insuffisants. Pas couverture validée ni promesse de publication."
+        "project": "The Hellflowers / Treasure Island",
+        "reason": "Films de septembre/novembre et informations scéniques déjà publiques10/11décembre; pas sorties16."
       },
       {
-        "project": "Chronic Law — Tropical Badness / Chip Teeth",
-        "reason": "Index15 ne prouve pas nouveauté; publications de novembre retrouvées. Ne pas traiter les dates15 comme sorties originales."
+        "project": "Chloe Qisha — Mama!",
+        "reason": "Déjà publié. HeLikesBoys est désormais également publié pour révélations du16 : pas nouvelle fiche par changementURL ou nouvelle image."
       },
       {
-        "project": "Black Doldrums — Die With Me / Sunnan / Michelle Kash",
-        "reason": "Articles du15 mais films déjà10/10/4 décembre. Pas nouveau film ni révélation récente substantielle retenue."
+        "project": "Air Supply — Civic15",
+        "reason": "Photos exactes du concert vues mais angle trop générique non retenu. Six téléchargées,cinq examinées; photo25nonvue."
       },
       {
-        "project": "Midsummer STC / Silver Spring Christmas Carol",
-        "reason": "Comptes rendus14 lus mais détails déjà documentés avant72h; pas nouveauté retenue. PhotoSilverSpring authentique vue et disponible pour référence distincte, pas nouvelle sortie15."
-      },
-      {
-        "project": "WANTED / Forestella / Pakiusap Ko / KYSB / Prey",
-        "reason": "Exclusions et limites antérieures conservées dans le passage16h; pas identité nouvelle produite par une autre URL ou un article récent."
+        "project": "Rsko / Park Ji Hyeon",
+        "reason": "Toutes les planches examinées le15; angles encore trop génériques, pas fiches prêtes ni couvertures validées."
       }
     ],
-    "historical_resume_priority": "2026-12-14-06h",
-    "older_historical_resume_priority": "2026-12-10-12h",
-    "next_action": "Reprendre le créneau6h du16 au prochain passage éditorial : vérifier les collecteurs actifs, actualiser les deux groupes périmés, lire les rapports puis sélectionner de nouvelles identités et vérifier la publication exacte. Garder les vagues12h/16h/20h distinctes et les rattrapages historiques séparés. Aucune publication durant cette alerte.",
+    "historical_resume_priority": "2026-12-16-06h",
+    "other_incomplete_today": [
+      "2026-12-16-12h",
+      "2026-12-16-16h"
+    ],
+    "older_historical_resume_priority": "2026-12-14-06h",
+    "next_action": "À6h Paris17décembre, vérifier fraîcheur sources/RSS et absence de collecteur actif; préparer dans les cinq minutes avant l’heure mais publier seulement après5hUTC. Reprendre tout commit du même créneau au contrôle exact avant nouvelle publication. Dédupliquer les trois nouvelles œuvres20h et toute identité antérieure. Reprises6/12/16du16 et anciens retards séparés, sans leur réattribuer les trois fiches vérifiées du20h. Aucune fiche prête transmise; rechercher des projets nouveaux ou approfondir les deux pistes avant notation.",
     "user_action_required": false
   },
-  "updated_at": "2026-12-16T08:45:09.113Z",
+  "updated_at": "2026-12-16T19:12:24.491Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -25973,17 +26322,17 @@
       "last_followup_status": "healthy_exact_publication_verified"
     },
     "2026-12-16": {
-      "checked_at": "2026-12-16T08:45:09.113Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
-        "2026-12-16-06h"
-      ],
-      "upcoming_slots": [
-        "2026-12-16-12h",
-        "2026-12-16-16h",
+      "checked_at": "2026-12-16T19:11:34.862Z",
+      "verified_slots": [
         "2026-12-16-20h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [
+        "2026-12-16-06h",
+        "2026-12-16-12h",
+        "2026-12-16-16h"
+      ],
+      "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": "2026-12-16-06h",
@@ -25991,7 +26340,7 @@
       "last_followup_checked_at": "2026-12-16T08:45:09.113Z",
       "last_followup_slot": "2026-12-16-06h",
       "last_followup_status": "incomplete_editorial_slot_missing_reports_stale",
-      "notes": "Matin du16 non publié et sans passage éditorial enregistré au contrôle tardif de9h42Paris. Rapports nocturnes périmés. Créneau6h à reprendre séparément; midi,16h et20h encore à venir. Les douze projets vérifiés du15 ne sont pas reportés sur le16."
+      "notes": "Une vague du16 décembre vérifiée :20h, trois nouvelles fiches uniques. Le matin a été interrompu sans publication et12/16h ne présentent aucune publication enregistrée au contrôle20h; trois créneaux incomplets et séparés. Préparation anticipée20h poursuivie jusqu’à publication après l’heure. Les douze projets du15 ne sont ni reportés au16 ni comptés comme rattrapages. Pas quatre vagues réalisées ou ponctualité parfaite prétendues."
     }
   },
   "public_render_format_recovery": {
@@ -26346,7 +26695,7 @@
       "2026-12-10-12h",
       "2026-12-10-16h"
     ],
-    "next_action": "resume_2026_12_16_06h_editorial_pass_with_fresh_sources_and_rss",
+    "next_action": "follow_up_2026_12_16_20h_exact_proof_then_prepare_2026_12_17_06h_with_historical_recoveries_separate",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "incomplete_editorial_slot_missing_reports_stale",
@@ -26373,18 +26722,18 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-15-20h",
-      "publication_commit": "6ac5cd53d4dd301fef5de968b274d3a96b55f780",
+      "slot": "2026-12-16-20h",
+      "publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9",
       "projects": [
-        "jasper-yes-sir-bleu-objet-collectif-2026",
-        "alice-walkabout-parcours-public-decors-caches-2026",
-        "rohff-new-prime-lumiere-carrosserie-typographie-2026"
+        "lany-stuck-cadre-mobile-bangkok-2026",
+        "beowulf-fingerless-objets-ombres-changement-echelle-2026",
+        "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
       ],
-      "verified_at": "2026-12-15T19:10:08.160Z",
-      "render_run": 49623680906,
-      "artifact_id": 16919687402,
+      "verified_at": "2026-12-16T19:10:27.274Z",
+      "render_run": 49880747607,
+      "artifact_id": 17037378453,
       "publicly_verified_new_projects": 3,
-      "note": "Vague régulière20h, trois captures et flux vus avec preuve exacte. Dernier suivi réellement exécuté16h30 conservé; aucun suivi futur20h30 prétendu. Quatre vagues du15, douze identités; retards antérieurs séparés."
+      "note": "Vague régulière20h, trois captures et flux vus avec preuve exacte. Dernier suivi réellement exécuté du matin conservé; pas suivi futur20h30 prétendu. Une seule vague conforme du16, trois identités; matin/midi/16h incomplets séparés."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -27466,7 +27815,7 @@
       "historical_priority": "2026-12-14-06h",
       "note": "Alerte de6h30 reçue à9h42Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le15à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du15 contrôlée à nouveau par preuve exacte, hors décompte du16. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé."
     },
-    "last_editorial_update_at": "2026-12-15T19:12:23.954Z"
+    "last_editorial_update_at": "2026-12-16T19:12:24.491Z"
   },
   "next_wave_preparation_history": [
     {
@@ -28077,6 +28426,68 @@
       "historical_resume_priority": "2026-12-14-06h",
       "older_historical_resume_priority": "2026-12-10-12h",
       "next_action": "À20h Paris, vérifier fraîcheur des deux groupes et absence de collecteur actif. Rechercher d’abord clips et spectacles des24h, dédoublonner toute identité, examiner plusieurs vues puis noter. Reprendre tout commit éditorial du créneau existant au contrôle public exact avant nouvelle publication. Les neuf projets du jour ne ferment aucun ancien retard. Si déclenchement dans les cinq minutes avant l’heure, préparer puis publier seulement une fois20h échu.",
+      "user_action_required": false
+    },
+    {
+      "slot": "2026-12-16-06h",
+      "previous_slot": "2026-12-15-20h",
+      "checked_at": "2026-12-16T08:45:09.113Z",
+      "status": "morning_editorial_resume_required_after_delayed_followup",
+      "candidate_handoff": [],
+      "already_published_previous_day": [
+        "oah-free-will-vitrine-piece-groupe-2026",
+        "afrika-sings-theatre-arts-praticables-couleur-2026",
+        "nflying-snowball-piece-lumiere-enveloppe-2026",
+        "nokkanda-voiture-turquoise-rue-studio-2026",
+        "holiday-show-gmcw-fete-entreprise-fil-conducteur-2026",
+        "asake-wa-arene-vide-public-presence-2026",
+        "jamie-woon-ghost-fleurs-matiere-personnages-2026",
+        "adela-jingle-ball-boston-pointes-barre-2026",
+        "youngboy-exit-decors-hopital-performance-2026",
+        "jasper-yes-sir-bleu-objet-collectif-2026",
+        "alice-walkabout-parcours-public-decors-caches-2026",
+        "rohff-new-prime-lumiere-carrosserie-typographie-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "Xlc4NiN3ZKk",
+        "CV7a2in2a4c",
+        "GvOp-cXRNEQ",
+        "mSeXTKI8Dzs",
+        "rebpHTOHISA",
+        "-vjrBqk-dNo",
+        "UnzZ43g0GWw",
+        "1lLCeK90hKY",
+        "1QVc2oudTYU"
+      ],
+      "excluded_stale_or_existing_candidates": [
+        {
+          "project": "Rsko / Mauvais Djo — Chambre d’hôtel",
+          "reason": "Les9/9 planches désormais vues; angle trop générique non retenu. Couvertures téléchargées mais non examinées. Aucune fiche prête."
+        },
+        {
+          "project": "Park Ji Hyeon — 이 밤의 부르스",
+          "reason": "Les13/13 planches désormais vues; monochrome et solitude seuls insuffisants. Pas couverture validée ni promesse de publication."
+        },
+        {
+          "project": "Chronic Law — Tropical Badness / Chip Teeth",
+          "reason": "Index15 ne prouve pas nouveauté; publications de novembre retrouvées. Ne pas traiter les dates15 comme sorties originales."
+        },
+        {
+          "project": "Black Doldrums — Die With Me / Sunnan / Michelle Kash",
+          "reason": "Articles du15 mais films déjà10/10/4 décembre. Pas nouveau film ni révélation récente substantielle retenue."
+        },
+        {
+          "project": "Midsummer STC / Silver Spring Christmas Carol",
+          "reason": "Comptes rendus14 lus mais détails déjà documentés avant72h; pas nouveauté retenue. PhotoSilverSpring authentique vue et disponible pour référence distincte, pas nouvelle sortie15."
+        },
+        {
+          "project": "WANTED / Forestella / Pakiusap Ko / KYSB / Prey",
+          "reason": "Exclusions et limites antérieures conservées dans le passage16h; pas identité nouvelle produite par une autre URL ou un article récent."
+        }
+      ],
+      "historical_resume_priority": "2026-12-14-06h",
+      "older_historical_resume_priority": "2026-12-10-12h",
+      "next_action": "Reprendre le créneau6h du16 au prochain passage éditorial : vérifier les collecteurs actifs, actualiser les deux groupes périmés, lire les rapports puis sélectionner de nouvelles identités et vérifier la publication exacte. Garder les vagues12h/16h/20h distinctes et les rattrapages historiques séparés. Aucune publication durant cette alerte.",
       "user_action_required": false
     }
   ]
