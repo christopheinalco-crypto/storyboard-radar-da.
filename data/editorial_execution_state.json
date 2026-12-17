@@ -4252,6 +4252,46 @@
             "text": "La densité visible dépend de la place des corps autant que de leur nombre."
           }
         ]
+      },
+      {
+        "id": "2026-12-17-06h",
+        "slot": "2026-12-17-06h",
+        "status": "public_verified",
+        "projects": [
+          "nick-cave-o-children-polaroids-hors-cadre-2026",
+          "secret-garden-signature-portraits-corps-portes-2026",
+          "hot-joy-mean-again-ring-place-du-regard-2026"
+        ],
+        "count": 3,
+        "publication_commit": "e1402aa03f315ea9b5eff827df830184e7ca5564",
+        "trigger": "delayed_scheduled_editorial_resume_same_due_slot",
+        "feed_count": 353,
+        "verified_at": "2026-12-17T08:23:48.524Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50009468043",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50009469899",
+        "artifact_id": 17094138802,
+        "artifact_sha256": "bb91e6bd9ac7058b85467a8e8721b96236ee2f80ad63f793e68e58b96d09b83d",
+        "proof_head": "e1402aa03f315ea9b5eff827df830184e7ca5564",
+        "proof_base": "79b3a7d4b7cc90963a062179fc2a51ad0062cc13",
+        "verified_new_projects": [
+          "nick-cave-o-children-polaroids-hors-cadre-2026",
+          "secret-garden-signature-portraits-corps-portes-2026",
+          "hot-joy-mean-again-ring-place-du-regard-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "nick-cave-o-children-polaroids-hors-cadre-2026",
+            "text": "un monde peut sembler fini tout en continuant à laisser des signes de vie"
+          },
+          {
+            "project_id": "secret-garden-signature-portraits-corps-portes-2026",
+            "text": "Un portrait devient une personne qui peut encore occuper l’espace"
+          },
+          {
+            "project_id": "hot-joy-mean-again-ring-place-du-regard-2026",
+            "text": "être tout près d’une personne éprouvée, lui faire face, puis la voir reprendre le dessus"
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -25688,83 +25728,340 @@
     },
     "2026-12-17-06h": {
       "id": "2026-12-17-06h",
-      "status": "incomplete",
-      "stage": "editorial_pass_not_recorded_and_reports_stale",
-      "checked_at": "2026-12-17T08:13:25.828Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
-      "publication_announced": false,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-17T08:25:17.847Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "previous_check": {
+        "id": "2026-12-17-06h",
+        "status": "incomplete",
+        "stage": "editorial_pass_not_recorded_and_reports_stale",
+        "checked_at": "2026-12-17T08:13:25.828Z",
+        "published_count": 0,
+        "public_render_verified": false,
+        "resume_required": true,
+        "publication_announced": false,
+        "timing": {
+          "followup_trigger_at": "2026-12-17T08:11:51.734Z",
+          "intended_followup_at": "2026-12-17T05:30:00Z",
+          "slot_paris": "2026-12-17 06:00 Europe/Paris",
+          "followup_delayed": true,
+          "editorial_trigger_at": null
+        },
+        "collection": {
+          "fresh": false,
+          "coherent": true,
+          "wave_id": "github-49940283367",
+          "report_dates": {
+            "coverage": "2026-12-17T00:20:07.615488+00:00",
+            "inspection": "2026-12-17T00:20:24.111239+00:00",
+            "brief": "2026-12-17T00:20:33.160272+00:00",
+            "rss": "2026-12-17T00:36:19.349394+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 28398,
+            "inspection": 28382,
+            "brief": 28373,
+            "rss": 27426
+          },
+          "sources_attempted": 182,
+          "sources_opened": 155,
+          "source_failures": 27,
+          "target_met": true,
+          "inspections_attempted": 160,
+          "inspections_opened": 158,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "active_collectors": [],
+          "refreshed_during_alert": false,
+          "refresh_required": [
+            "sources",
+            "rss"
+          ],
+          "note": "Collectes GitHub nocturnes réussies mais rapports de00h20–00h36UTC périmés au suivi de08h11UTC. Fraîcheur stricte échouée, cohérence des trois rapports sources conservée. Cette alerte ne relance pas de collecte et ne publie pas de fiche; relecture et actualisation requises au passage éditorial."
+        },
+        "verification": {
+          "announced_editorial_commit": null,
+          "registry_projects_for_slot": 0,
+          "feed_unchanged_since_last_verified_editorial_commit": true,
+          "technical_collector_deployments_not_counted": true,
+          "last_verified_publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9"
+        },
+        "resume_plan": {
+          "slot": "2026-12-17-06h",
+          "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
+          "next_step": "read_fresh_reports_then_resume_editorial_selection_and_exact_public_render_verification",
+          "no_duplicate_collector_dispatch": true,
+          "publish_only_in_editorial_pass": true,
+          "zero_publications_is_not_completed_editorial_review": true
+        },
+        "notes": "Alerte de6h30 reçue à9h11Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le16à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du16 contrôlée à nouveau par preuve exacte, hors décompte du17. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé."
+      },
       "timing": {
-        "followup_trigger_at": "2026-12-17T08:11:51.734Z",
-        "intended_followup_at": "2026-12-17T05:30:00Z",
+        "editorial_trigger_at": "2026-12-17T08:14:51.745Z",
         "slot_paris": "2026-12-17 06:00 Europe/Paris",
-        "followup_delayed": true,
-        "editorial_trigger_at": null
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-17T08:22:20.317Z",
+        "note": "Déclenchement éditorial reçu à9h14 Paris pour le6h. Reprise de ce même créneau après alerte tardive, aucune affectation artificielle à midi. Retard du déclenchement conservé, ponctualité non revendiquée."
       },
       "collection": {
-        "fresh": false,
+        "wave_id": "local-20261217T081817Z",
+        "coverage_checked_at": "2026-12-17T08:18:17.660727+00:00",
+        "inspection_updated_at": "2026-12-17T08:18:33.560150+00:00",
+        "brief_prepared_at": "2026-12-17T08:18:40.517656+00:00",
+        "rss_collected_at": "2026-12-17T08:18:40.644464+00:00",
+        "fresh": true,
         "coherent": true,
-        "wave_id": "github-49940283367",
-        "report_dates": {
-          "coverage": "2026-12-17T00:20:07.615488+00:00",
-          "inspection": "2026-12-17T00:20:24.111239+00:00",
-          "brief": "2026-12-17T00:20:33.160272+00:00",
-          "rss": "2026-12-17T00:36:19.349394+00:00"
-        },
-        "report_age_seconds": {
-          "coverage": 28398,
-          "inspection": 28382,
-          "brief": 28373,
-          "rss": 27426
-        },
         "sources_attempted": 182,
-        "sources_opened": 155,
-        "source_failures": 27,
+        "sources_opened": 163,
+        "source_failures": 19,
         "target_met": true,
         "inspections_attempted": 160,
-        "inspections_opened": 158,
+        "inspections_opened": 156,
+        "image_candidates": 101,
+        "brief_unapproved": 34,
         "rss_attempted": 43,
         "rss_parsed": 42,
         "rss_failed": 1,
-        "active_collectors": [],
-        "refreshed_during_alert": false,
-        "refresh_required": [
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "entrypoint": "scripts/run-local-collection.py",
+        "collection_commit": "885816f3554b08b4407bef0f8efbbb2a6e51a0f2",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_local_groups": [
           "sources",
           "rss"
         ],
-        "note": "Collectes GitHub nocturnes réussies mais rapports de00h20–00h36UTC périmés au suivi de08h11UTC. Fraîcheur stricte échouée, cohérence des trois rapports sources conservée. Cette alerte ne relance pas de collecte et ne publie pas de fiche; relecture et actualisation requises au passage éditorial."
+        "actual_refresh_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Identité exacte du dépôt point final et ID1449156184 confirmés par connecteur. Rapports00h20/00h36 périmés et aucune collecte active parmi10 derniers runs. Aucun outilworkflow_dispatch disponible : repli public local établi des deux groupes sans accès aux secrets. 163/182 ouvertures mécaniques,19 erreurs;156/160 inspections,101 candidatsimages;34 titresbrief et55RSS lus, pas182 lectures éditoriales prétendues. Fraîcheur/cohérence strictes passées."
       },
-      "verification": {
-        "announced_editorial_commit": null,
-        "registry_projects_for_slot": 0,
-        "feed_unchanged_since_last_verified_editorial_commit": true,
-        "technical_collector_deployments_not_counted": true,
-        "last_verified_publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9"
+      "publication": {
+        "id": "2026-12-17-06h",
+        "slot": "2026-12-17-06h",
+        "status": "public_verified",
+        "projects": [
+          "nick-cave-o-children-polaroids-hors-cadre-2026",
+          "secret-garden-signature-portraits-corps-portes-2026",
+          "hot-joy-mean-again-ring-place-du-regard-2026"
+        ],
+        "count": 3,
+        "publication_commit": "e1402aa03f315ea9b5eff827df830184e7ca5564",
+        "trigger": "delayed_scheduled_editorial_resume_same_due_slot",
+        "feed_count": 353,
+        "verified_at": "2026-12-17T08:23:48.524Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50009468043",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50009469899",
+        "artifact_id": 17094138802,
+        "artifact_sha256": "bb91e6bd9ac7058b85467a8e8721b96236ee2f80ad63f793e68e58b96d09b83d",
+        "proof_head": "e1402aa03f315ea9b5eff827df830184e7ca5564",
+        "proof_base": "79b3a7d4b7cc90963a062179fc2a51ad0062cc13",
+        "verified_new_projects": [
+          "nick-cave-o-children-polaroids-hors-cadre-2026",
+          "secret-garden-signature-portraits-corps-portes-2026",
+          "hot-joy-mean-again-ring-place-du-regard-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "nick-cave-o-children-polaroids-hors-cadre-2026",
+            "text": "un monde peut sembler fini tout en continuant à laisser des signes de vie"
+          },
+          {
+            "project_id": "secret-garden-signature-portraits-corps-portes-2026",
+            "text": "Un portrait devient une personne qui peut encore occuper l’espace"
+          },
+          {
+            "project_id": "hot-joy-mean-again-ring-place-du-regard-2026",
+            "text": "être tout près d’une personne éprouvée, lui faire face, puis la voir reprendre le dessus"
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-17T08:24:23.609Z",
+        "selection": "Trois fiches alternées C/S/C. OChildren vrai nouveau film15décembre pour chanson2004 et anciensrepérages, dates explicites. SecretGarden depuis8décembre : nouveau premieraperçu16à17:04UTC etpremières photosdeproduction16 dévoilent leprincipe desportraits vivants; pas ouverture redatée. MeanAgain nouveauclip16à13:53UTC, différent de sonalbumfutur2027. Scores17/17/18 et relectureindépendante surplace/statutduregard; aucun quota obtenu par remplissage.",
+        "visuals": "NickCave :9planchesL3de5s toutes examinées et4couvertures comparées, hq3diptyqueauthentique retenu, pas imagegénérée. HotJoy :13planchesL3de2s toutes vues et4couvertures comparées, hqdefaultportraitsobre habillé retenu; finnoire planche12. SecretGarden :6planchesL3de1s déjàtoutes vues16, troisplanches0–2 revues17 etdeuxphotosdeproductiondistinctes effectivement vues17; photoDanielRaderMary/portraitsretenue, créditprovenanceconfirmés, pas de licenceouverte inventée. Pas écoute/visionnagecontinu ou spectacleintégral prétendus.",
+        "theory": "AGENTS, barème etbaseDArelus. Block/Barnwell pourcontinuitécontraste/pointdevue, Howard pourcorpsdansespace. Apports issus des synthèses existantes; aucune prétention de lectureintégrale récente desouvragesDrive.",
+        "other_candidates": [
+          {
+            "project": "Olivia Rodrigo — cigarette smoke (live from The Unraveled Tour)",
+            "url": "https://www.youtube.com/watch?v=JlzY6KjIV34",
+            "status": "fresh_video_visual_angle_not_selected",
+            "evidence": "Primaire16à05:00:28UTC396s, descriptionseulementdébut1200lu, FEMMUSIC16texteentierlu.9planchesL3de5stéléchargées,seulement0/4/8 vues :silhouetteguitare etcarrésdelumière essentiellementstables; aucune couverturevue ni spectaclecomplet prétendus. Pas angleDAassezspécifiqueretenu, pas grandeproductiondéduite delaseulenotoriété."
+          },
+          {
+            "project": "Theo Bleak — Light in the Aisle",
+            "url": "https://femmusic.com/2026/12/16/theo-bleak-light-in-the-aisle/",
+            "status": "lyric_video_not_retained",
+            "evidence": "Annonceentièrelue, songthemes/documentmusical, vidéolyrique repérée; pas primairedatée/filmouimagesvues prétendus, aucunelectureDAprête."
+          },
+          {
+            "project": "South Arcade — Splitscreen",
+            "url": "https://www.promonews.tv/videos/2026/12/16/south-arcade-splitscreen-aaron-bishop/97271",
+            "status": "already_published_project_rejected",
+            "evidence": "HTTP200aprèsInternalErrorweb, YTj94gkmLLy08 extrait; déjàpublié14décembre. Pas nouvellefiche ni nouvellesimagesprétendues, articlebody nonextrait correctement lorsdecepassage."
+          },
+          {
+            "project": "Shared Reality Nutcracker / Dance Magazine",
+            "url": "https://dancemagazine.com/cosm-shared-reality-nutcracker/",
+            "status": "inaccessible_403_not_bypassed",
+            "evidence": "DécouvertRSS16. InternalErrorweb, puisHTTP403primaireterminal. Accèsarrêté, pas nouvelleURL/proxy/UAdecontournement, aucuncontenu/images vusprétendus."
+          },
+          {
+            "project": "Stray Kids — Irreplaceable / IU — B-movie",
+            "status": "teasers_not_full_films_not_selected",
+            "evidence": "PagesindexéesJirasi/KpopScope/allkpopetKoreaNow donnent teasing etcalendrier, pas filmintégralvérifié. StrayKids teaser15VZpDviIBfdE identifiéparrecherche; aucun clipintégralouvisuelvu prétendu."
+          },
+          {
+            "project": "Helena Deland / Air Supply / Rsko / Park Ji Hyeon",
+            "status": "previous_handoff_not_newly_approved",
+            "evidence": "Pistesdéjàconsignéespréservées; Helena7planchesdont0/2/4/6vues16, autressheets/covernonvues; AirSupply6photosdown5seen16 anglefaible; Rsko/Parkplanchesentièrementvues15anglesfaibles. Pas artificiellementretenusaujourd’hui."
+          },
+          {
+            "project": "Autres résultats de collecte",
+            "status": "mechanical_triage_only",
+            "evidence": "34titresbriefet55RSS parcourus :nombreux matériels, carrières, logiciels, annoncesdecasting, filmssociaux ouprojetsdéjàpubliés. Pas consultationséditorialescomplètes revendiquées; anciensclipsBoviy/MinimalWind/Lambrini/Sunnan/MichelleKash restenthorsfenêtre sansnouvellepreuveDA."
+          },
+          {
+            "project": "Rattrapages historiques",
+            "status": "separate_incomplete_slots_preserved",
+            "evidence": "Plansde9/10/14et16décembreincompletsrelusdansregistre, pas clôturéspar3sujetsdu17. Matin16rapportsinterrompusrestentpréservésenstashsansréapplication. CollecteouPagesgénérique≠nouvellepublication."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=WLtF7_i_O70",
+            "status": "opened",
+            "checked_at": "2026-12-17T08:24:23.609Z",
+            "locator": "Film officiel publié le15décembre10:00:07UTC,393secondes. Description entière et neuf planches de5s examinées; Polaroids et vidéosJohnHillcoat, réalisationnovembre2026, montageRexLowry/ConorO’Neill dans description, génériquevisibleRexLowry. Pas de visionnage continu ni écoute revendiqués."
+          },
+          {
+            "url": "https://www.nickcave.com/news/o-children-official-video/",
+            "status": "opened",
+            "checked_at": "2026-12-17T08:24:23.609Z",
+            "locator": "Annonce officielle15décembre : première illustration du morceau2004; photographies et films des repérages deTheRoad; intention deHillcoat de rapprocher chanson, images et livre, dédicace àCormacMcCarthy."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/WLtF7_i_O70/hq3.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-17T08:24:23.609Z",
+            "locator": "Couverture originale réellement vue, crédit/provenance consignés et absence de licence ouverte inventée."
+          },
+          {
+            "url": "https://www.sigtheatre.org/shows-and-events/all-events/2026-2027/the-secret-garden",
+            "status": "opened",
+            "checked_at": "2026-12-17T08:24:23.609Z",
+            "locator": "Page officielle entière consultée : saison8décembre2026–21février2027 auMAX, miseenscèneEthanHeard, décorReidThompson,costumesBethGoldenberg,lumièreAmithChandrashaker; lien officielFirstLook9ngaKRBp7ts. Premieraperçu16à17:04:43UTC,47s,sixplanchesL3 de1s toutes vues le16, troisplanches0–2 revues le17; pas spectacleentier revendiqué."
+          },
+          {
+            "url": "https://www.broadwayworld.com/washington-dc/article/Photos-THE-SECRET-GARDEN-at-Signature-Theatre-20261216",
+            "status": "opened",
+            "checked_at": "2026-12-17T08:24:23.609Z",
+            "locator": "Premières photos publiées16décembre, article/crédits/légendes lus. Photo5 :Mary devant cinq figures tenant des cadres, créditDanielRader dans nomfichier. Photo1 :Colin entouré. Nouvelle matière deDA sur spectacle commencé8décembre, pas ouverture redatée16."
+          },
+          {
+            "url": "https://cloudimages2.broadwayworld.com/upload13/2478080/tn-500_7-quinn-titcomb-mary-lennox-and-the-cast-of-the-secret-garden-at-signature-theatre-photo-by-daniel-rader.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-17T08:24:23.609Z",
+            "locator": "Couverture originale réellement vue, crédit/provenance consignés et absence de licence ouverte inventée."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=9ngaKRBp7ts",
+            "locator": "Vidéo officielle47s publiée16décembre17:04:43UTC; description entière lue, sixplanchesde1s examinées,3revues aujourd’hui.",
+            "status": "opened",
+            "checked_at": "2026-12-17T08:24:23.609Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=HdtL2i06VVc",
+            "status": "opened",
+            "checked_at": "2026-12-17T08:24:23.609Z",
+            "locator": "Vidéo officielleTinyEngines publiée16décembre13:53:47UTC,215s; description entière lue (LarryClaudin,JesseBader,WilMcCarthy,STLBoxingAcademy),13planchesL3de2s toutes vues, quatrevignettes comparées. Pas visionnagecontinu/écoute revendiqués."
+          },
+          {
+            "url": "https://stereogum.com/2542270/hot-joy-announce-debut-album-passing-day-hear-mean-again/music",
+            "status": "opened",
+            "checked_at": "2026-12-17T08:24:23.609Z",
+            "locator": "Annonce16décembre18:13UTC, texteentier lu : nouvelle vidéoLarryClaudin, chanson deNicoleBonura surlefait de quitter une période douloureuse; albumPassingDay annoncé26février2027. Ne pas confondre albumfutur etclipactuel."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/HdtL2i06VVc/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-17T08:24:23.609Z",
+            "locator": "Couverture originale réellement vue, crédit/provenance consignés et absence de licence ouverte inventée."
+          },
+          {
+            "url": "https://femmusic.com/2026/12/16/hot-joy-passing-day/",
+            "locator": "Annonce entière consultée :vidéoMeanAgain16, albumPassingDayfutur, proposBonura concernant émancipation ettravaildugroupe; pointd’entrée verslaprimaireTinyEngines.",
+            "status": "opened",
+            "checked_at": "2026-12-17T08:24:23.609Z"
+          }
+        ]
       },
       "resume_plan": {
         "slot": "2026-12-17-06h",
-        "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
-        "next_step": "read_fresh_reports_then_resume_editorial_selection_and_exact_public_render_verification",
-        "no_duplicate_collector_dispatch": true,
-        "publish_only_in_editorial_pass": true,
-        "zero_publications_is_not_completed_editorial_review": true
+        "first_step": "completed",
+        "completed_at": "2026-12-17T08:23:48.524Z"
       },
-      "notes": "Alerte de6h30 reçue à9h11Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le16à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du16 contrôlée à nouveau par preuve exacte, hors décompte du17. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé."
+      "notes": "Vague6h du17 reprise après déclenchement9h14Paris, trois nouvelles identitésC/S/C publiéesensemble et vérifiées. verification.json lu directementdansZIP;SHAe1402aa et3identitésexactes, base79b3a7d. PagesetChromiumréussis, digestAPI/ZIPidentique. TroisJSONpublicsidentiquesaucommit, 3capturesdeficheetflux réellementvues. Déclenchementtardifconservé, aucune ponctualité parfaite prétendue ni clôturedesretards16.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 50009468043,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e1402aa03f315ea9b5eff827df830184e7ca5564"
+        },
+        "chromium": {
+          "run_id": 50009469899,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e1402aa03f315ea9b5eff827df830184e7ca5564"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-17T08:25:17.847Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 50009469899,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "nick-cave-o-children-polaroids-hors-cadre-2026",
+          "secret-garden-signature-portraits-corps-portes-2026",
+          "hot-joy-mean-again-ring-place-du-regard-2026"
+        ],
+        "result": "Les trois cartes sont visibles avec leurs véritables images, les décryptages ouverts et surlignages lisibles :NickCave diptyquePolaroids sol/arbre, SecretGarden Maryetportraitsencadrés, HotJoy portraitaucointdusousserviette. Aucun schéma/imagegénérée. Cadresrecadrésdanslacarte mais sujets reconnaissables. Bandeaufixerecouvretoujoursunebandedescaptureslongues, notammentdébutdel’essentiel; limitationdecaptureconsignée, pas absenceinventéedusectiondanslesdonnées.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-17-06h",
-    "previous_slot": "2026-12-16-20h",
-    "checked_at": "2026-12-17T08:13:25.828Z",
-    "status": "morning_editorial_resume_required_after_delayed_followup",
+    "slot": "2026-12-17-12h",
+    "previous_slot": "2026-12-17-06h",
+    "checked_at": "2026-12-17T08:26:02.036Z",
+    "status": "morning_verified_prepare_noon_at_due_time",
     "candidate_handoff": [
-      {
-        "project": "The Secret Garden — Signature Theatre",
-        "url": "https://www.youtube.com/watch?v=9ngaKRBp7ts",
-        "status": "fresh_first_look_not_yet_editorially_approved",
-        "pending": "Premier aperçu officiel16décembre17:04:43UTC,47s. SixplanchesL3 de1s toutes vues : boiseries, portraits encadrés portés, silhouettes claires, plantes et ouverture de porte. Description entière et articleBWW16 lus; spectacledepuis8décembre, vidéo de répétition Lily’sEyes2/3décembre distincte. Rechercher page officielle, crédits de décor/lumière et informations visuelles antérieures pour établir une nouvelle révélationDA, puis choisir un visuel sobre. Pas couverture vue ou fiche prête prétendues."
-      },
       {
         "project": "Helena Deland — Great Dreams",
         "url": "https://www.youtube.com/watch?v=Y69B1vUH_bI",
@@ -25773,9 +26070,9 @@
       }
     ],
     "already_published_today": [
-      "lany-stuck-cadre-mobile-bangkok-2026",
-      "beowulf-fingerless-objets-ombres-changement-echelle-2026",
-      "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
+      "nick-cave-o-children-polaroids-hors-cadre-2026",
+      "secret-garden-signature-portraits-corps-portes-2026",
+      "hot-joy-mean-again-ring-place-du-regard-2026"
     ],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
@@ -25784,7 +26081,11 @@
       "Xlc4NiN3ZKk",
       "CV7a2in2a4c",
       "GvOp-cXRNEQ",
-      "mSeXTKI8Dzs"
+      "mSeXTKI8Dzs",
+      "WLtF7_i_O70",
+      "HdtL2i06VVc",
+      "9ngaKRBp7ts",
+      "JlzY6KjIV34"
     ],
     "excluded_stale_or_existing_candidates": [
       {
@@ -25806,18 +26107,31 @@
       {
         "project": "Rsko / Park Ji Hyeon",
         "reason": "Toutes les planches examinées le15; angles encore trop génériques, pas fiches prêtes ni couvertures validées."
+      },
+      {
+        "project": "The Secret Garden / O Children / Mean Again",
+        "reason": "Désormais publiés et vérifiés au6h du17; ne pas republier ces œuvres avec une autre image ouURL."
+      },
+      {
+        "project": "Olivia Rodrigo — cigarette smoke",
+        "reason": "Trois planches seulement vues sur9 : silhouette et éclairage stables, angleDA non retenu. Vrai nouveau film16, aucune couverture ou totalité du spectacle examinées."
+      },
+      {
+        "project": "South Arcade — Splitscreen",
+        "reason": "Nouvel article16 avec primairej94gkmLLy08 déjà traité14; identité dédoublonnée."
+      },
+      {
+        "project": "Shared Reality Nutcracker / Dance Magazine",
+        "reason": "HTTP403 le17, ne pas contourner ni prétendre avoir consulté texte/photos."
       }
     ],
     "historical_resume_priority": "2026-12-16-06h",
-    "other_incomplete_today": [
-      "2026-12-16-12h",
-      "2026-12-16-16h"
-    ],
+    "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Reprendre le créneau6h du17 au prochain passage éditorial : vérifier les collecteurs actifs, actualiser les deux groupes périmés, lire les rapports puis sélectionner de nouvelles identités et vérifier la publication exacte. Garder les vagues12h/16h/20h distinctes et les rattrapages historiques séparés. Aucune publication durant cette alerte.",
+    "next_action": "Préparer le créneau de12h Paris avec rapports de moins d’une heure et nouvelles identités. Rechercher largement, viser5–7 si les projets passent réellement lebarème; ne pas abaisser le seuil pour lequota. Si déclenchement dans les5minutes avantmidi, commencer collecte/prospection puis attendre11UTC avantpublication. Les rattrapages historiques restent distincts.",
     "user_action_required": false
   },
-  "updated_at": "2026-12-17T08:13:25.828Z",
+  "updated_at": "2026-12-17T08:26:02.036Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -26409,12 +26723,12 @@
       "notes": "Une vague du16 décembre vérifiée :20h, trois nouvelles fiches uniques. Le matin a été interrompu sans publication et12/16h ne présentent aucune publication enregistrée au contrôle20h; trois créneaux incomplets et séparés. Préparation anticipée20h poursuivie jusqu’à publication après l’heure. Les douze projets du15 ne sont ni reportés au16 ni comptés comme rattrapages. Pas quatre vagues réalisées ou ponctualité parfaite prétendues."
     },
     "2026-12-17": {
-      "checked_at": "2026-12-17T08:13:25.828Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-17T08:25:17.847Z",
+      "verified_slots": [
         "2026-12-17-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-17-12h",
         "2026-12-17-16h",
@@ -26422,12 +26736,12 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-17-06h",
+      "resume_priority": null,
       "historical_resume_priority": "2026-12-16-06h",
       "last_followup_checked_at": "2026-12-17T08:13:25.828Z",
       "last_followup_slot": "2026-12-17-06h",
       "last_followup_status": "incomplete_editorial_slot_missing_reports_stale",
-      "notes": "Matin du17 non publié et sans passage éditorial enregistré au contrôle tardif de9h11Paris. Rapports nocturnes périmés. Créneau6h à reprendre séparément; midi,16h et20h encore à venir. Les trois projets vérifiés du16 ne sont pas reportés sur le17."
+      "notes": "Une vague régulière validée pour le17, trois nouvelles fiches uniques. Le6h a été repris après déclenchement9h14Paris;12h/16h/20h sont àvenir. Aucune quatrevaguesouponctualitéparfaite annoncée. Les rattrapages historiques16etantérieurs restent séparés."
     }
   },
   "public_render_format_recovery": {
@@ -26775,7 +27089,7 @@
   "followup_recovery": {
     "checked_at": "2026-12-17T08:13:25.828Z",
     "slot": "2026-12-17-06h",
-    "priority": "2026-12-17-06h",
+    "priority": null,
     "other_incomplete_slots": [
       "2026-12-14-06h",
       "2026-12-09-12h",
@@ -26783,48 +27097,47 @@
       "2026-12-10-16h",
       "2026-12-16-06h",
       "2026-12-16-12h",
-      "2026-12-16-16h",
-      "2026-12-17-06h"
+      "2026-12-16-16h"
     ],
-    "next_action": "resume_2026_12_17_06h_editorial_pass_with_fresh_sources_and_rss",
+    "next_action": "prepare_2026_12_17_12h_at_due_time_with_fresh_reports",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "incomplete_editorial_slot_missing_reports_stale",
-    "last_verified_publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9",
+    "status": "morning_resolved_after_delayed_editorial_trigger",
+    "last_verified_publication_commit": "e1402aa03f315ea9b5eff827df830184e7ca5564",
     "last_verified_publication_count": 3,
-    "collection_refresh_required": true,
+    "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Alerte de6h30 reçue à9h11Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le16à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du16 contrôlée à nouveau par preuve exacte, hors décompte du17. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé.",
+    "note": "Le manque constaté à08h13UTC est résolu par trois nouvelles fiches du6h publiées au passage éditorial tardif et vérifiées surlepublic. Observation initiale conservée dans latest_check, aucun suivi futur prétendu. Aucun rattrapage du16 assimilé àcette vague.",
     "resolution": {
-      "resolved_at": "2026-12-12T09:39:47.580Z",
-      "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
-      "status": "resolved_by_three_new_publicly_verified_cards_after_cover_repair",
-      "original_publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
-      "publication_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+      "resolved_at": "2026-12-17T08:26:02.036Z",
+      "original_followup_checked_at": "2026-12-17T08:13:25.828Z",
+      "status": "resolved_by_three_new_publicly_verified_cards",
+      "slot": "2026-12-17-06h",
+      "publication_commit": "e1402aa03f315ea9b5eff827df830184e7ca5564",
       "projects": [
-        "mark-lee-dream-paroi-dechirure-espace-2026",
-        "little-night-music-royal-exchange-ornement-regard-2026",
-        "mwmeu-smile-smile-miniature-communaute-2026"
+        "nick-cave-o-children-polaroids-hors-cadre-2026",
+        "secret-garden-signature-portraits-corps-portes-2026",
+        "hot-joy-mean-again-ring-place-du-regard-2026"
       ],
-      "verified_at": "2026-12-12T08:15:15.429Z",
-      "render_run": 48951175179,
-      "artifact_id": 16606911974,
+      "verified_at": "2026-12-17T08:23:48.524Z",
+      "render_run": 50009469899,
+      "artifact_id": 17094138802,
       "preserves_original_missing_observation": true,
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-16-20h",
-      "publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9",
+      "slot": "2026-12-17-06h",
+      "publication_commit": "e1402aa03f315ea9b5eff827df830184e7ca5564",
       "projects": [
-        "lany-stuck-cadre-mobile-bangkok-2026",
-        "beowulf-fingerless-objets-ombres-changement-echelle-2026",
-        "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
+        "nick-cave-o-children-polaroids-hors-cadre-2026",
+        "secret-garden-signature-portraits-corps-portes-2026",
+        "hot-joy-mean-again-ring-place-du-regard-2026"
       ],
-      "verified_at": "2026-12-16T19:10:27.274Z",
-      "render_run": 49880747607,
-      "artifact_id": 17037378453,
+      "verified_at": "2026-12-17T08:23:48.524Z",
+      "render_run": 50009469899,
+      "artifact_id": 17094138802,
       "publicly_verified_new_projects": 3,
-      "note": "Vague régulière20h, trois captures et flux vus avec preuve exacte. Dernier suivi réellement exécuté du matin conservé; pas suivi futur20h30 prétendu. Une seule vague conforme du16, trois identités; matin/midi/16h incomplets séparés."
+      "note": "Trois captures publiques et flux vus avec preuve exacte. Dernière alerte08h13 conservée comme observation historique de manque, résolue par ce passage éditorial; aucun suivi futur prétendu. Une vague du17 vérifiée, créneaux suivantsàvenir."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -26841,6 +27154,23 @@
         "verified_at": "2026-12-11T07:40:33.338Z",
         "render_run": 48738131789,
         "artifact_id": 16498061106,
+        "preserves_original_missing_observation": true,
+        "user_action_required": false
+      },
+      {
+        "resolved_at": "2026-12-12T09:39:47.580Z",
+        "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
+        "status": "resolved_by_three_new_publicly_verified_cards_after_cover_repair",
+        "original_publication_commit": "41862d5ce6431abc9f9efd148f71ccdd4849c702",
+        "publication_commit": "02b643e7d860ba8938f31a1e2aa8cadf3ee23139",
+        "projects": [
+          "mark-lee-dream-paroi-dechirure-espace-2026",
+          "little-night-music-royal-exchange-ornement-regard-2026",
+          "mwmeu-smile-smile-miniature-communaute-2026"
+        ],
+        "verified_at": "2026-12-12T08:15:15.429Z",
+        "render_run": 48951175179,
+        "artifact_id": 16606911974,
         "preserves_original_missing_observation": true,
         "user_action_required": false
       }
@@ -28068,7 +28398,7 @@
       "historical_priority": "2026-12-16-06h",
       "note": "Alerte de6h30 reçue à9h11Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le16à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du16 contrôlée à nouveau par preuve exacte, hors décompte du17. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé."
     },
-    "last_editorial_update_at": "2026-12-16T19:12:24.491Z"
+    "last_editorial_update_at": "2026-12-17T08:26:02.036Z"
   },
   "next_wave_preparation_history": [
     {
