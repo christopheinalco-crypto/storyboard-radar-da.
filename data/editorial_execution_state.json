@@ -4338,6 +4338,46 @@
             "text": "Le personnage devient célèbre sans cesser d’appartenir à son monde d’origine"
           }
         ]
+      },
+      {
+        "id": "2026-12-17-16h",
+        "slot": "2026-12-17-16h",
+        "status": "public_verified",
+        "projects": [
+          "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+          "astral-twin-offf-faces-ecran-present-memoire-2026",
+          "tiwa-savage-african-baddie-architecture-portraits-collectif-2026"
+        ],
+        "count": 3,
+        "publication_commit": "07198b112d7709af5980381a5fa3a706ac8ff5ba",
+        "trigger": "delayed_scheduled_editorial_resume",
+        "feed_count": 360,
+        "verified_at": "2026-12-17T16:36:29.321Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50102838450",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50102842705",
+        "artifact_id": 17140330435,
+        "artifact_sha256": "0a91004b8e20723785cd6b25d801dc9afb186a1eb6b56a191e0fe4c16072843f",
+        "proof_head": "07198b112d7709af5980381a5fa3a706ac8ff5ba",
+        "proof_base": "74994ba5728f244c11a36a49c427c24a8a5c27b7",
+        "verified_new_projects": [
+          "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+          "astral-twin-offf-faces-ecran-present-memoire-2026",
+          "tiwa-savage-african-baddie-architecture-portraits-collectif-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+            "text": "Une règle de contraste constante rend les écarts d’échelle faciles à lire."
+          },
+          {
+            "project_id": "astral-twin-offf-faces-ecran-present-memoire-2026",
+            "text": "Changer de côté change aussi le temps que l’on regarde."
+          },
+          {
+            "project_id": "tiwa-savage-african-baddie-architecture-portraits-collectif-2026",
+            "text": "Le décor et le costume règlent ensemble la place que prend le corps dans l’image."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -26459,50 +26499,128 @@
     },
     "2026-12-17-16h": {
       "id": "2026-12-17-16h",
-      "status": "incomplete",
-      "stage": "editorial_pass_not_recorded_and_reports_stale",
-      "checked_at": "2026-12-17T16:23:11.092Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
-      "publication_announced": false,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-17T16:38:01.117Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "previous_check": {
+        "id": "2026-12-17-16h",
+        "status": "incomplete",
+        "stage": "editorial_pass_not_recorded_and_reports_stale",
+        "checked_at": "2026-12-17T16:23:11.092Z",
+        "published_count": 0,
+        "public_render_verified": false,
+        "resume_required": true,
+        "publication_announced": false,
+        "timing": {
+          "followup_trigger_at": "2026-12-17T16:21:09.982Z",
+          "intended_followup_at": "2026-12-17T15:30:00Z",
+          "slot_paris": "2026-12-17 16:00 Europe/Paris",
+          "followup_delayed": true,
+          "editorial_trigger_at": null
+        },
+        "collection": {
+          "fresh": false,
+          "coherent": true,
+          "wave_id": "github-50038014969",
+          "report_dates": {
+            "coverage": "2026-12-17T11:04:23.028997+00:00",
+            "inspection": "2026-12-17T11:04:42.111714+00:00",
+            "brief": "2026-12-17T11:04:54.270186+00:00",
+            "rss": "2026-12-17T11:15:06.114137+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 19128,
+            "inspection": 19109,
+            "brief": 19097,
+            "rss": 18485
+          },
+          "sources_attempted": 182,
+          "sources_opened": 155,
+          "source_failures": 27,
+          "target_met": true,
+          "inspections_attempted": 160,
+          "inspections_opened": 158,
+          "rss_attempted": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_failures": [
+            {
+              "source": "Graphéine",
+              "url": "https://www.grapheine.com/feed",
+              "error": "The read operation timed out"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "active_collectors": [],
+          "refreshed_during_alert": false,
+          "refresh_required": [
+            "sources",
+            "rss"
+          ],
+          "note": "Rapports sources11h04UTC etRSS11h15UTC périmés au suivi reçuà17h21Paris; fraîcheur stricte échouée, cohérence des trois rapports sources conservée. Dernierscollecteurscomplétés, aucunencours parmi10derniersruns. Cettealerte nerelance pascollecte etnepublieaucunefiche; actualisation au prochain passage éditorial."
+        },
+        "verification": {
+          "announced_editorial_commit": null,
+          "registry_projects_for_slot": 0,
+          "feed_unchanged_since_last_verified_editorial_commit": true,
+          "technical_collector_deployments_not_counted": true,
+          "last_verified_publication_commit": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148"
+        },
+        "resume_plan": {
+          "slot": "2026-12-17-16h",
+          "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
+          "next_step": "read_fresh_reports_then_resume_candidate_handoff_and_exact_public_render_verification",
+          "no_duplicate_collector_dispatch": true,
+          "publish_only_in_editorial_pass": true,
+          "zero_publications_is_not_completed_editorial_review": true
+        },
+        "notes": "Suivi16h30 reçuà17h21Paris :mêmecréneau16h contrôlé. Aucune entréeéditoriale, identité oupublicationattribuéeà16h dansle registre; aucunpassageéditorial enregistré. Les7fichesvérifiéesdes6h/12hrestent distinctes. Preuveexacte du12h relue etrecoupée, aucune nouvellecapturevisuelle pendantalerte. Dernierdéploiement3f98c2f nechangeque registre, exclu du décompte. Créneau16h àreprendre lorsduprochainpassageéditorial, paszéro-sujet validéinventé.20hàvenir etretardshistoriquesconservés."
+      },
       "timing": {
-        "followup_trigger_at": "2026-12-17T16:21:09.982Z",
-        "intended_followup_at": "2026-12-17T15:30:00Z",
+        "editorial_trigger_at": "2026-12-17T16:24:10.398Z",
         "slot_paris": "2026-12-17 16:00 Europe/Paris",
-        "followup_delayed": true,
-        "editorial_trigger_at": null
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-17T16:34:59.501Z",
+        "note": "Déclenchement reçu à 17h24 Paris : reprise du même créneau 16h, pas du créneau 20h. Retard réel conservé ; pas de ponctualité déclarée."
       },
       "collection": {
-        "fresh": false,
+        "wave_id": "local-20261217T162444Z",
+        "coverage_checked_at": "2026-12-17T16:24:45.077105+00:00",
+        "inspection_updated_at": "2026-12-17T16:25:01.029809+00:00",
+        "brief_prepared_at": "2026-12-17T16:25:14.510685+00:00",
+        "rss_collected_at": "2026-12-17T16:25:14.642959+00:00",
+        "fresh": true,
         "coherent": true,
-        "wave_id": "github-50038014969",
-        "report_dates": {
-          "coverage": "2026-12-17T11:04:23.028997+00:00",
-          "inspection": "2026-12-17T11:04:42.111714+00:00",
-          "brief": "2026-12-17T11:04:54.270186+00:00",
-          "rss": "2026-12-17T11:15:06.114137+00:00"
-        },
-        "report_age_seconds": {
-          "coverage": 19128,
-          "inspection": 19109,
-          "brief": 19097,
-          "rss": 18485
-        },
         "sources_attempted": 182,
-        "sources_opened": 155,
-        "source_failures": 27,
+        "sources_opened": 160,
+        "source_failures": 22,
         "target_met": true,
         "inspections_attempted": 160,
-        "inspections_opened": 158,
+        "inspections_opened": 156,
+        "image_candidates": 100,
+        "brief_unapproved": 33,
         "rss_attempted": 43,
-        "rss_parsed": 41,
-        "rss_failed": 2,
+        "rss_parsed": 40,
+        "rss_failed": 3,
         "rss_failures": [
           {
             "source": "Graphéine",
             "url": "https://www.grapheine.com/feed",
-            "error": "The read operation timed out"
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
           },
           {
             "source": "BP&O",
@@ -26510,37 +26628,224 @@
             "error": "HTTP Error 403: Forbidden"
           }
         ],
-        "active_collectors": [],
-        "refreshed_during_alert": false,
-        "refresh_required": [
+        "source_execution": "local_public_fallback",
+        "rss_execution": "local_public_fallback",
+        "collection_commit": "71855743e0b6a2fdacd91403476fb26639c48752",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_local_groups": [
           "sources",
           "rss"
         ],
-        "note": "Rapports sources11h04UTC etRSS11h15UTC périmés au suivi reçuà17h21Paris; fraîcheur stricte échouée, cohérence des trois rapports sources conservée. Dernierscollecteurscomplétés, aucunencours parmi10derniersruns. Cettealerte nerelance pascollecte etnepublieaucunefiche; actualisation au prochain passage éditorial."
+        "actual_refresh_groups": [
+          "sources",
+          "rss"
+        ],
+        "note": "Nom exact avec point final et ID1449156184 confirmés par connecteur au début du passage. Les deux groupes étaient périmés et aucun collecteur actif parmi les dix derniers runs. Aucun outil workflow_dispatch disponible ; repli public local établi des deux groupes, fraîcheur et cohérence strictes passées. 182 tentatives,160 sources ouvertes mécaniquement et22 échecs ;156/160 inspections et100 images candidates,33 titres de brief et63 titres RSS relus. RSS40/43, Graphéine délai, Jack Morton et BP&O403 conservés sans contournement. Ce n’est pas182 lectures éditoriales."
       },
-      "verification": {
-        "announced_editorial_commit": null,
-        "registry_projects_for_slot": 0,
-        "feed_unchanged_since_last_verified_editorial_commit": true,
-        "technical_collector_deployments_not_counted": true,
-        "last_verified_publication_commit": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148"
+      "publication": {
+        "id": "2026-12-17-16h",
+        "slot": "2026-12-17-16h",
+        "status": "public_verified",
+        "projects": [
+          "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+          "astral-twin-offf-faces-ecran-present-memoire-2026",
+          "tiwa-savage-african-baddie-architecture-portraits-collectif-2026"
+        ],
+        "count": 3,
+        "publication_commit": "07198b112d7709af5980381a5fa3a706ac8ff5ba",
+        "trigger": "delayed_scheduled_editorial_resume",
+        "feed_count": 360,
+        "verified_at": "2026-12-17T16:36:29.321Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50102838450",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50102842705",
+        "artifact_id": 17140330435,
+        "artifact_sha256": "0a91004b8e20723785cd6b25d801dc9afb186a1eb6b56a191e0fe4c16072843f",
+        "proof_head": "07198b112d7709af5980381a5fa3a706ac8ff5ba",
+        "proof_base": "74994ba5728f244c11a36a49c427c24a8a5c27b7",
+        "verified_new_projects": [
+          "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+          "astral-twin-offf-faces-ecran-present-memoire-2026",
+          "tiwa-savage-african-baddie-architecture-portraits-collectif-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+            "text": "Une règle de contraste constante rend les écarts d’échelle faciles à lire."
+          },
+          {
+            "project_id": "astral-twin-offf-faces-ecran-present-memoire-2026",
+            "text": "Changer de côté change aussi le temps que l’on regarde."
+          },
+          {
+            "project_id": "tiwa-savage-african-baddie-architecture-portraits-collectif-2026",
+            "text": "Le décor et le costume règlent ensemble la place que prend le corps dans l’image."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-17T16:36:25.402Z",
+        "selection": "Trois projets retenus C/S/C après élargissement et relecture : Face Check et African Baddie, vrais films du16 ; Astral Twin, performance cinétique OFFF avril avec information substantielle du16 sur les faces mémoire. Ancienne performance explicitement datée, pas nouvelle création de décembre. Scores18/17/18, veto passé sur un mécanisme utile aux images et à la scénographie, pas sur robot ou célébrité. Aucun quatrième sujet faible ajouté.",
+        "visuals": "Face Check :13 planches L3 de2s toutes vues. African Baddie :11 planches L3 de2s toutes vues et description/crédits entiers lus. Pour chacun, maxresdefault et trois portraits hq1–3 comparés ; Face Check maxresdefault duo sur fauteuils retenu, plus net. Tiwa maxres2 comparée et retenue : portrait en haut blanc couvrant, bandes latérales noires d’origine ; pas le tableau en robe fendue ou les danseuses plus exposées. Astral Twin : vraie photographie OFFF et photo de développement toutes deux vues ; couverture OFFF crédit Volvox Labs choisie, développement distinct non confondu avec la version à quatre bras. Aucun schéma, génération ni substitution. Pas écoute/visionnage continu ou spectacle entier revendiqués.",
+        "theory": "AGENTS, barème et base DA relus. Block : valeur et stabilité de repères ; Barnwell/Landis : espace/matière/costume ; Howard/McKinney : position du public face à un écran volumique. Synthèses déjà établies du corpus, aucune nouvelle lecture intégrale du Drive prétendue.",
+        "other_candidates": [
+          {
+            "project": "Scrooge! Cirque Extravaganza — Derby",
+            "url": "https://scroogecirque.com/",
+            "status": "rejected_stale_design_information_after_primary_recheck",
+            "evidence": "Piste du midi reprise, site officiel et compte rendu16 relus. Derby15–16 est une étape après Blackpool10–13 ; les mêmes mécanismes Fezziwig/acrobates/fonds animés figurent déjà dans un avis WalesOnline23décembre2025 cité sur le site. Pas de révélation DA récente établie. Bandes-annonces officiellement mélangent artistes passés et présents ; aucune photographie de production examinée. Refus de transformer date locale ou avis récent en nouvelle DA."
+          },
+          {
+            "project": "Coi Leray ft Lucky Daye — Milk N Cookies",
+            "url": "https://www.youtube.com/watch?v=xA7po2VU4IU",
+            "status": "fresh_video_partially_reviewed_not_selected",
+            "evidence": "Film officiel16à18:00:29UTC165s, description entière lue ; dix planches téléchargées, seulement0/3/6/9 examinées. Restaurant de fête, tenues ivoire, fenêtre neige/ville et ensemble de tables ; angle encore trop ordinaire. Couvertures téléchargées non examinées, aucune haute note ni film entier prétendu."
+          },
+          {
+            "project": "Helena Deland / VB by the Sea feat Billy Gibbons — NPC",
+            "status": "previous_handoff_reconsidered_not_approved",
+            "evidence": "Contexte de recherche repris. Helena seulement4/7 planches vues le16, NPC seulement5/15 vues au midi du17, pas nouvelle relecture complète inventée. Aucun angle spécifique retenu automatiquement. Pistes conservées pour approfondissement tant que fraîches."
+          },
+          {
+            "project": "BTS Arirang New Jersey / Ocean Colour Scene / autres spectacles",
+            "status": "broadened_search_not_ready",
+            "evidence": "Recherches fraîches élargies spectacles/concerts/TV. BTS teaser récent sur vieux concert sans nouvelle information DA prouvée, Ocean Colour Scene date du concert hors fenêtre ou incertaine ; MCountdown pages calendrier sans performance primaire17 vérifiée. Aucune photo vue ou projet prêt revendiqué. Mika Ninagawa Grand Palais / Scenography of Voices : résultats de découverte seulement, pas œuvres ouvertes et examinées."
+          },
+          {
+            "project": "Astral Twin — variantes antérieures",
+            "status": "identity_and_recency_reconciled",
+            "evidence": "Description OFFF, page du développeur Bo-Ning Li et prix Applied Arts recoupent projet et équipe ; la version Sónar à deux bras n’est pas la version OFFF à quatre. Le16 est la date de publication d’un entretien enregistré18avril, révélant rôle historique des petites faces. Aucun nouvel événement16 attribué."
+          },
+          {
+            "project": "Autres résultats de collecte",
+            "status": "mechanical_triage_only",
+            "evidence": "33 titres de brief et63 titres RSS relus, puis recherche manuelle élargie. Matériel, postes, bilans et annonces ordinaires écartés. Secret Garden, Chloe Qisha, Don Toliver et South Arcade déjà publiés. Pas lecture intégrale de toutes les pages du catalogue prétendue. Plusieurs nouveaux articles de clips identifiés mais pas automatiquement déclarés récents sans primaire."
+          },
+          {
+            "project": "Accès refusés antérieurs / créneaux incomplets",
+            "status": "preserved_without_bypass",
+            "evidence": "403 antérieurs et refus d’extraction d’identifiants respectés. Aucun accès de secrets. Reprises historiques9/10/14/16 restent séparées : les trois fiches du17 ne comblent pas des créneaux antérieurs. Cette vague n’établit pas que les quatre horaires sont ponctuels."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=NlR5SLvu1mI",
+            "status": "opened",
+            "checked_at": "2026-12-17T16:36:25.402Z",
+            "locator": "Chaîne officielle SUPER JUNIOR-D&E : film du 16 décembre, 214 secondes ; description entière lue, 13 planches de photogrammes à intervalle de 2 secondes toutes examinées. Pas de crédit de réalisation dans la description, aucune attribution inventée."
+          },
+          {
+            "url": "https://kstyle.com/article.ksn?articleNo=2287664",
+            "status": "opened",
+            "checked_at": "2026-12-17T16:36:25.402Z",
+            "locator": "Article du 17 décembre sur le MV Face Check et les quinze ans du duo, recoupé avec le film officiel publié le 16 ; date distincte de la sortie du disque en janvier 2027."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/NlR5SLvu1mI/maxresdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-17T16:36:25.402Z",
+            "locator": "Couverture originale réellement vue ; crédit et provenance enregistrés, pas de licence ouverte inventée."
+          },
+          {
+            "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+            "status": "opened",
+            "checked_at": "2026-12-17T16:36:25.402Z",
+            "locator": "Entretien de Tim Thompson avec Kamil Nawratil publié le 16 décembre, enregistré le 18 avril 2026 à OFFF Barcelona. Sections « The magic trick » et dernier passage sur le point de vue frontal, article entier lu ; nouveauté éditoriale = explication des faces mémoire, pas une nouvelle représentation en décembre. Date seule enregistrée, heure de publication non documentée."
+          },
+          {
+            "url": "https://boningli.com/commercial",
+            "status": "opened",
+            "checked_at": "2026-12-17T16:36:25.402Z",
+            "locator": "Page du développeur : quatre bras, monolithe LED et rendu en temps réel TouchDesigner/GLSL ; recoupement technique du projet, pas preuve de la date de décembre."
+          },
+          {
+            "url": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp?quality=80&resize=850%2C638&ssl=1",
+            "status": "opened",
+            "checked_at": "2026-12-17T16:36:25.402Z",
+            "locator": "Couverture originale réellement vue ; crédit et provenance enregistrés, pas de licence ouverte inventée."
+          },
+          {
+            "url": "https://www.appliedartsmag.com/winners/astral-twin-w227?year=2026",
+            "locator": "Fiche de prix 2026 ouverte : installation audiovisuelle robotique, chorégraphie et crédits dont Kamil Nawratil, Michael Schneider, Zyia Zhang, Javier Cruz, Wenyi Zhang, Kiril Bejoulev et Preto HF.",
+            "status": "opened",
+            "checked_at": "2026-12-17T16:36:25.402Z"
+          },
+          {
+            "url": "https://www.offf.barcelona/post/offf-presents-art-installations-at-the-intersection-of-art-and-technology",
+            "locator": "Présentation officielle OFFF ouverte : Astral Twin et sa chorégraphie robotique. Source antérieure de recoupement ; aucune nouveauté de décembre déduite de cette page.",
+            "status": "opened",
+            "checked_at": "2026-12-17T16:36:25.402Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=g3uqE1JHlNU",
+            "status": "opened",
+            "checked_at": "2026-12-17T16:36:25.402Z",
+            "locator": "Chaîne officielle Tiwa Savage, vidéo du 16 décembre, 194 secondes. Description complète et tous crédits lus : réalisation Jyde Ajala/Jamila G, direction créative SoceFctry, décor Babacar Ndiaye, direction du mouvement Royston Gooden, chorégraphie Mira Jebari. Onze planches L3 à 2 secondes toutes vues, pas visionnage continu revendiqué."
+          },
+          {
+            "url": "https://hiphop.ninja/article/tiwa-savage-turns-an-age-jab-into-a-crown-in-the-african-baddie-video-1508",
+            "status": "opened",
+            "checked_at": "2026-12-17T16:36:25.402Z",
+            "locator": "Article sur le clip African Baddie publié le 16 décembre, réalisateurs Jyde Ajala et Jamila G ; date du film distincte du morceau paru en octobre."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/g3uqE1JHlNU/maxres2.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-17T16:36:25.402Z",
+            "locator": "Couverture originale réellement vue ; crédit et provenance enregistrés, pas de licence ouverte inventée."
+          }
+        ]
       },
       "resume_plan": {
         "slot": "2026-12-17-16h",
-        "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
-        "next_step": "read_fresh_reports_then_resume_candidate_handoff_and_exact_public_render_verification",
-        "no_duplicate_collector_dispatch": true,
-        "publish_only_in_editorial_pass": true,
-        "zero_publications_is_not_completed_editorial_review": true
+        "first_step": "completed",
+        "completed_at": "2026-12-17T16:36:29.321Z"
       },
-      "notes": "Suivi16h30 reçuà17h21Paris :mêmecréneau16h contrôlé. Aucune entréeéditoriale, identité oupublicationattribuéeà16h dansle registre; aucunpassageéditorial enregistré. Les7fichesvérifiéesdes6h/12hrestent distinctes. Preuveexacte du12h relue etrecoupée, aucune nouvellecapturevisuelle pendantalerte. Dernierdéploiement3f98c2f nechangeque registre, exclu du décompte. Créneau16h àreprendre lorsduprochainpassageéditorial, paszéro-sujet validéinventé.20hàvenir etretardshistoriquesconservés."
+      "notes": "Reprise du créneau16h déclenché en retard à17h24 Paris. Trois nouvelles fiches C/S/C vérifiées sur le site public : commit éditorial exact, deux runs réussis, verification.json relu directement dans le ZIP et empreinte conforme. Trois captures de décryptages et flux examinés, trois images authentiques chargées. Aucun rattrapage historique compté avec ces fiches.20h reste à venir.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 50102838450,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "07198b112d7709af5980381a5fa3a706ac8ff5ba"
+        },
+        "chromium": {
+          "run_id": 50102842705,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "07198b112d7709af5980381a5fa3a706ac8ff5ba"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-17T16:38:01.117Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 50102842705,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+          "astral-twin-offf-faces-ecran-present-memoire-2026",
+          "tiwa-savage-african-baddie-architecture-portraits-collectif-2026"
+        ],
+        "result": "Les trois cartes correspondent aux projets et sources revus : duo SUPER JUNIOR-D&E sur fauteuils, colonne et bras d’Astral Twin, Tiwa et danseuse en hauts blancs. Images réellement chargées et nettes, visuels vidéo officiels à meilleure résolution utilisés. Textes français lisibles, surlignages présents et intérêt DA conforme aux analyses. Les trois décryptages sont ouverts sur les captures, comparaison avec les originaux effectuée. Le bandeau fixe recouvre toujours une partie des longues captures : notamment une portion du titre Astral Twin et le début de certains textes ; cette limite de capture n’est pas déclarée corrigée. Aucun schéma ou visuel généré de substitution.",
+        "capture_limit": "Le bandeau fixe recouvre une bande des captures longues et masque certains débuts de texte ; limite de capture observée, aucune correction d’interface revendiquée. Les deux couvertures YouTube officielles sont désormais en1280px, la photo OFFF en850px ; recadrage par les cartes conservé."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-17-16h",
-    "previous_slot": "2026-12-17-12h",
-    "checked_at": "2026-12-17T16:23:11.092Z",
-    "status": "afternoon_editorial_resume_required_after_delayed_followup",
+    "slot": "2026-12-17-20h",
+    "previous_slot": "2026-12-17-16h",
+    "checked_at": "2026-12-17T16:38:41.776Z",
+    "status": "afternoon_verified_evening_preparation_pending",
     "candidate_handoff": [
       {
         "project": "Helena Deland — Great Dreams",
@@ -26549,16 +26854,16 @@
         "pending": "Vrai film16à05:01:33UTC,303s.7planches téléchargées, seulement0,2,4,6 vues, cadrage sur pieds et bas du corps, verres au sol. Éventuelle poursuite si un mécanismeDA se précise; trois autres planches et couvertures à examiner, description complète à lire. Pas fiche prête, pas film en continu ou écoute prétendus."
       },
       {
-        "project": "Scrooge! Cirque Extravaganza — Derby",
-        "url": "https://theatreandtonic.co.uk/blog/scrooge-cirque-extravaganza-review",
-        "status": "fresh_local_show_not_yet_editorially_approved",
-        "pending": "DatesDerby15–16décembre confirmées surscroogecirque.com/derby, compte rendu16 entièrementlu. Fezziwigcirque etapparitionsfantômesacrobatiques décrits, mais aucuneimageexaminée ni créditsapprofondis/anglevisuelvérifié. Lireprimaire, chercherphotographiesauthentiqueset informationsnouvellesdeschoixDA; pas ficheprête."
-      },
-      {
         "project": "VB by the Sea feat Billy Gibbons — NPC",
         "url": "https://www.youtube.com/watch?v=sZW6KmA5tnU",
         "status": "fresh_primary_partially_seen_angle_not_established",
         "pending": "Clip16décembre17:00:08UTC257s. Description entièrelue et15planchesL3de2stéléchargées,seulement0/3/7/11/14vues; dixautres nonvues, aucunecouverturevue. Studio/avion/cadragesdéformés/illustrationglobe aperçus, pas intérêtDAvalidé ni procédédeprisevucommeinnovationautomatique."
+      },
+      {
+        "project": "Coi Leray ft Lucky Daye — Milk N Cookies",
+        "url": "https://www.youtube.com/watch?v=xA7po2VU4IU",
+        "status": "fresh_video_partially_reviewed_not_approved",
+        "pending": "Film16à18:00:29UTC165s ; description complète lue,10 planches téléchargées et seulement0/3/6/9 examinées. Restaurant de fête, tenues ivoire, fenêtre neige/ville. Angle encore ordinaire ; six autres planches et couvertures à examiner, aucun intérêt DA validé. Pas publication pour remplir."
       }
     ],
     "already_published_today": [
@@ -26568,7 +26873,10 @@
       "stray-kids-irreplaceable-seuils-souvenir-2026",
       "cirque-alice-londres-piste-spectateur-echelle-2026",
       "city-gates-johatsu-visage-ville-effacement-2026",
-      "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
+      "bear-piano-rsc-matiere-costume-famille-celebrite-2026",
+      "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+      "astral-twin-offf-faces-ecran-present-memoire-2026",
+      "tiwa-savage-african-baddie-architecture-portraits-collectif-2026"
     ],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
@@ -26583,7 +26891,9 @@
       "9ngaKRBp7ts",
       "JlzY6KjIV34",
       "yiCVIT5q3Uw",
-      "iG6w8ybce6I"
+      "iG6w8ybce6I",
+      "NlR5SLvu1mI",
+      "g3uqE1JHlNU"
     ],
     "excluded_stale_or_existing_candidates": [
       {
@@ -26629,17 +26939,25 @@
       {
         "project": "Bella Kay — Like a Dog",
         "reason": "Vrai clip15,10planches et4couvertures toutes vues, description/crédits lus.13/20; analogiechien/texturecheveux/manteau encoreen surface, pas enseignementDAassezspécifique. Ne pas publierpourremplir."
+      },
+      {
+        "project": "Scrooge! Cirque Extravaganza — Derby",
+        "reason": "Relecture du primaire à16h : tournée de même production déjà jouée en2025, procédés Fezziwig/acrobates/fonds animés déjà décrits dans avis officiel de2025. Date Derby15–16 et revue16 ne suffisent pas à une nouvelle révélation DA. Bandes-annonces mélangent artistes passés/présents, pas preuve de cast2026."
+      },
+      {
+        "project": "Face Check / African Baddie / Astral Twin",
+        "reason": "Publiés et vérifiés au16h du17. Astral Twin est la version OFFF d’avril et une explication publiée16, pas une nouvelle représentation. Ne pas republier ces œuvres via autre source ou image."
       }
     ],
     "historical_resume_priority": "2026-12-16-06h",
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Reprendre le16h du17 au prochain passage éditorial :vérifiercollecteursactifs,actualiser lesdeuxgroupespérimés,lirerapports etreprendre pistesScrooge/NPC/Helena déjàconsignées siellespassent réellementlebarème. Aucunepublicationpendantcettealerte,20h etrattrapageshistoriquesdistincts.",
-    "visual_quality_handoff": "VignettesYouTubehqdefault officielles deStrayKids/CityGates chargées mais petites etagrandies, recadrageparlacarte. Pour prochainschoix, comparer une version officielle de meilleure résolution lorsqu’elle existe et l’examineravantpublication. Un changementde couvertureexistante reste une réparation documentée, pas unenouvellefiche.",
+    "next_action": "Préparer le créneau20h dès son déclenchement : vérifier les collectes actives et la fraîcheur, lire les rapports, dédoublonner les10 projets du jour et tout l’historique ; approfondir les pistes seulement si leur mécanisme DA se précise, rechercher aussi de vrais nouveaux concerts/spectacles. Attendre19UTC avant publication si déclenchement anticipé. Conserver les rattrapages historiques séparés.",
+    "visual_quality_handoff": "Comparer les couvertures officielles à haute résolution avec les portraits pour choisir une image sobre et utile. Cette vague a utilisé maxresdefault pour le duo et maxres2 pour Tiwa après examen ; trois images publiques chargées. Le bandeau fixe continue à masquer une bande de captures longues ; pas correction de l’interface pendant la veille.",
     "proof_recovery_handoff": "API listeActions avait renvoyé un ancien statutin_progress après créationartifact. Endpointsindividuels avecdate/no-cache ont confirmé deuxsuccès puis helpercomplete-radar-wave-fresh.cjs a refait touslescontrôles avecparamètredate. ConservergardesexactSHA/identités/digest/3JSON, ne pas supprimerassertiondesuccès.",
     "user_action_required": false
   },
-  "updated_at": "2026-12-17T16:23:11.092Z",
+  "updated_at": "2026-12-17T16:38:41.776Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -27231,26 +27549,31 @@
       "notes": "Une vague du16 décembre vérifiée :20h, trois nouvelles fiches uniques. Le matin a été interrompu sans publication et12/16h ne présentent aucune publication enregistrée au contrôle20h; trois créneaux incomplets et séparés. Préparation anticipée20h poursuivie jusqu’à publication après l’heure. Les douze projets du15 ne sont ni reportés au16 ni comptés comme rattrapages. Pas quatre vagues réalisées ou ponctualité parfaite prétendues."
     },
     "2026-12-17": {
-      "checked_at": "2026-12-17T16:23:11.092Z",
+      "checked_at": "2026-12-17T16:38:01.117Z",
       "verified_slots": [
         "2026-12-17-06h",
-        "2026-12-17-12h"
-      ],
-      "verified_new_projects": 7,
-      "incomplete_slots": [
+        "2026-12-17-12h",
         "2026-12-17-16h"
       ],
+      "verified_new_projects": 10,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-17-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-17-16h",
+      "resume_priority": null,
       "historical_resume_priority": "2026-12-16-06h",
       "last_followup_checked_at": "2026-12-17T16:23:11.092Z",
       "last_followup_slot": "2026-12-17-16h",
       "last_followup_status": "incomplete_editorial_slot_missing_reports_stale",
-      "notes": "Deux vagues du17 vérifiées,7identités(3au6h,4aumidi). Créneau16h sanspublicationni passageéditorial enregistré aucontrôle reçuà17h21Paris; rapports11h04/11h15périmés. Reprise16h prioritaire au prochainpassageéditorial,20h encoreàvenir. Rattrapageshistoriquesdistincts."
+      "notes": "Trois vagues du17 vérifiées et10 identités uniques :3 au6h,4 au12h,3 au16h.16h reçu à17h24 puis vérifié à17h36 Paris, retard conservé.20h n’est pas encore échu. Les créneaux historiques incomplets restent distincts et les quatre horaires ne sont pas déclarés ponctuels.",
+      "last_followup_resolution": {
+        "slot": "2026-12-17-16h",
+        "checked_at": "2026-12-17T16:38:41.776Z",
+        "publication_commit": "07198b112d7709af5980381a5fa3a706ac8ff5ba",
+        "status": "resolved_by_exact_publication"
+      }
     }
   },
   "public_render_format_recovery": {
@@ -27598,7 +27921,7 @@
   "followup_recovery": {
     "checked_at": "2026-12-17T16:23:11.092Z",
     "slot": "2026-12-17-16h",
-    "priority": "2026-12-17-16h",
+    "priority": null,
     "other_incomplete_slots": [
       "2026-12-14-06h",
       "2026-12-09-12h",
@@ -27606,49 +27929,47 @@
       "2026-12-10-16h",
       "2026-12-16-06h",
       "2026-12-16-12h",
-      "2026-12-16-16h",
-      "2026-12-17-16h"
+      "2026-12-16-16h"
     ],
-    "next_action": "resume_2026_12_17_16h_editorial_pass_with_fresh_sources_and_rss",
+    "next_action": "prepare_2026_12_17_20h_editorial_wave_and_preserve_historical_recovery",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "incomplete_editorial_slot_missing_reports_stale",
-    "last_verified_publication_commit": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148",
-    "last_verified_publication_count": 4,
-    "collection_refresh_required": true,
+    "status": "16h_resolved_by_exact_publication_evening_pending",
+    "last_verified_publication_commit": "07198b112d7709af5980381a5fa3a706ac8ff5ba",
+    "last_verified_publication_count": 3,
+    "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi16h30 reçuà17h21Paris :mêmecréneau16h contrôlé. Aucune entréeéditoriale, identité oupublicationattribuéeà16h dansle registre; aucunpassageéditorial enregistré. Les7fichesvérifiéesdes6h/12hrestent distinctes. Preuveexacte du12h relue etrecoupée, aucune nouvellecapturevisuelle pendantalerte. Dernierdéploiement3f98c2f nechangeque registre, exclu du décompte. Créneau16h àreprendre lorsduprochainpassageéditorial, paszéro-sujet validéinventé.20hàvenir etretardshistoriquesconservés.",
+    "note": "Observation de suivi16h23UTC conservée. Le passage éditorial16h déclenché16h24UTC a publié trois nouvelles fiches, puis preuve exacte et images contrôlées.20h reste à venir. Aucun nouveau suivi ou créneau ancien déclaré vérifié.",
     "resolution": {
-      "resolved_at": "2026-12-17T08:26:02.036Z",
-      "original_followup_checked_at": "2026-12-17T08:13:25.828Z",
+      "resolved_at": "2026-12-17T16:38:41.776Z",
+      "original_followup_checked_at": "2026-12-17T16:23:11.092Z",
       "status": "resolved_by_three_new_publicly_verified_cards",
-      "slot": "2026-12-17-06h",
-      "publication_commit": "e1402aa03f315ea9b5eff827df830184e7ca5564",
+      "slot": "2026-12-17-16h",
+      "publication_commit": "07198b112d7709af5980381a5fa3a706ac8ff5ba",
       "projects": [
-        "nick-cave-o-children-polaroids-hors-cadre-2026",
-        "secret-garden-signature-portraits-corps-portes-2026",
-        "hot-joy-mean-again-ring-place-du-regard-2026"
+        "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+        "astral-twin-offf-faces-ecran-present-memoire-2026",
+        "tiwa-savage-african-baddie-architecture-portraits-collectif-2026"
       ],
-      "verified_at": "2026-12-17T08:23:48.524Z",
-      "render_run": 50009469899,
-      "artifact_id": 17094138802,
+      "verified_at": "2026-12-17T16:36:29.321Z",
+      "render_run": 50102842705,
+      "artifact_id": 17140330435,
       "preserves_original_missing_observation": true,
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-17-12h",
-      "publication_commit": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148",
+      "slot": "2026-12-17-16h",
+      "publication_commit": "07198b112d7709af5980381a5fa3a706ac8ff5ba",
       "projects": [
-        "stray-kids-irreplaceable-seuils-souvenir-2026",
-        "cirque-alice-londres-piste-spectateur-echelle-2026",
-        "city-gates-johatsu-visage-ville-effacement-2026",
-        "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
+        "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+        "astral-twin-offf-faces-ecran-present-memoire-2026",
+        "tiwa-savage-african-baddie-architecture-portraits-collectif-2026"
       ],
-      "verified_at": "2026-12-17T11:10:44.061Z",
-      "render_run": 50039002697,
-      "artifact_id": 17108850299,
-      "publicly_verified_new_projects": 4,
-      "note": "Quatre captures publiques et flux vus avec preuve exacte. Dernière alerte08h13 conservée comme observationhistorique déjà résolue parlematin; pas suivi futur12h30 prétendu. Deux vaguesdu17, septidentitésvérifiées."
+      "verified_at": "2026-12-17T16:36:29.321Z",
+      "render_run": 50102842705,
+      "artifact_id": 17140330435,
+      "publicly_verified_new_projects": 3,
+      "note": "Trois captures publiques et flux vus, preuve exacte et empreinte recoupées. Alerte16h précédente conservée avec son heure réelle, résolue par cette reprise tardive. Trois vagues du17 et10 identités vérifiées ;20h à venir."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -27682,6 +28003,23 @@
         "verified_at": "2026-12-12T08:15:15.429Z",
         "render_run": 48951175179,
         "artifact_id": 16606911974,
+        "preserves_original_missing_observation": true,
+        "user_action_required": false
+      },
+      {
+        "resolved_at": "2026-12-17T08:26:02.036Z",
+        "original_followup_checked_at": "2026-12-17T08:13:25.828Z",
+        "status": "resolved_by_three_new_publicly_verified_cards",
+        "slot": "2026-12-17-06h",
+        "publication_commit": "e1402aa03f315ea9b5eff827df830184e7ca5564",
+        "projects": [
+          "nick-cave-o-children-polaroids-hors-cadre-2026",
+          "secret-garden-signature-portraits-corps-portes-2026",
+          "hot-joy-mean-again-ring-place-du-regard-2026"
+        ],
+        "verified_at": "2026-12-17T08:23:48.524Z",
+        "render_run": 50009469899,
+        "artifact_id": 17094138802,
         "preserves_original_missing_observation": true,
         "user_action_required": false
       }
@@ -29091,7 +29429,7 @@
       "older_historical_priority": "2026-12-14-06h",
       "note": "Suivi16h30 reçuà17h21Paris :mêmecréneau16h contrôlé. Aucune entréeéditoriale, identité oupublicationattribuéeà16h dansle registre; aucunpassageéditorial enregistré. Les7fichesvérifiéesdes6h/12hrestent distinctes. Preuveexacte du12h relue etrecoupée, aucune nouvellecapturevisuelle pendantalerte. Dernierdéploiement3f98c2f nechangeque registre, exclu du décompte. Créneau16h àreprendre lorsduprochainpassageéditorial, paszéro-sujet validéinventé.20hàvenir etretardshistoriquesconservés."
     },
-    "last_editorial_update_at": "2026-12-17T11:13:34.982Z"
+    "last_editorial_update_at": "2026-12-17T16:38:41.776Z"
   },
   "next_wave_preparation_history": [
     {
@@ -29765,6 +30103,110 @@
       "older_historical_resume_priority": "2026-12-10-12h",
       "next_action": "Reprendre le créneau6h du16 au prochain passage éditorial : vérifier les collecteurs actifs, actualiser les deux groupes périmés, lire les rapports puis sélectionner de nouvelles identités et vérifier la publication exacte. Garder les vagues12h/16h/20h distinctes et les rattrapages historiques séparés. Aucune publication durant cette alerte.",
       "user_action_required": false
+    },
+    {
+      "slot": "2026-12-17-16h",
+      "previous_slot": "2026-12-17-12h",
+      "checked_at": "2026-12-17T16:23:11.092Z",
+      "status": "superseded_after_afternoon_wave_verified",
+      "candidate_handoff": [
+        {
+          "project": "Helena Deland — Great Dreams",
+          "url": "https://www.youtube.com/watch?v=Y69B1vUH_bI",
+          "status": "fresh_primary_limited_frames_angle_not_selected",
+          "pending": "Vrai film16à05:01:33UTC,303s.7planches téléchargées, seulement0,2,4,6 vues, cadrage sur pieds et bas du corps, verres au sol. Éventuelle poursuite si un mécanismeDA se précise; trois autres planches et couvertures à examiner, description complète à lire. Pas fiche prête, pas film en continu ou écoute prétendus."
+        },
+        {
+          "project": "Scrooge! Cirque Extravaganza — Derby",
+          "url": "https://theatreandtonic.co.uk/blog/scrooge-cirque-extravaganza-review",
+          "status": "fresh_local_show_not_yet_editorially_approved",
+          "pending": "DatesDerby15–16décembre confirmées surscroogecirque.com/derby, compte rendu16 entièrementlu. Fezziwigcirque etapparitionsfantômesacrobatiques décrits, mais aucuneimageexaminée ni créditsapprofondis/anglevisuelvérifié. Lireprimaire, chercherphotographiesauthentiqueset informationsnouvellesdeschoixDA; pas ficheprête."
+        },
+        {
+          "project": "VB by the Sea feat Billy Gibbons — NPC",
+          "url": "https://www.youtube.com/watch?v=sZW6KmA5tnU",
+          "status": "fresh_primary_partially_seen_angle_not_established",
+          "pending": "Clip16décembre17:00:08UTC257s. Description entièrelue et15planchesL3de2stéléchargées,seulement0/3/7/11/14vues; dixautres nonvues, aucunecouverturevue. Studio/avion/cadragesdéformés/illustrationglobe aperçus, pas intérêtDAvalidé ni procédédeprisevucommeinnovationautomatique."
+        }
+      ],
+      "already_published_today": [
+        "nick-cave-o-children-polaroids-hors-cadre-2026",
+        "secret-garden-signature-portraits-corps-portes-2026",
+        "hot-joy-mean-again-ring-place-du-regard-2026",
+        "stray-kids-irreplaceable-seuils-souvenir-2026",
+        "cirque-alice-londres-piste-spectateur-echelle-2026",
+        "city-gates-johatsu-visage-ville-effacement-2026",
+        "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "HtWjEHbl0Q4",
+        "RsyyuwIL3j4",
+        "H46cu415aR4",
+        "Xlc4NiN3ZKk",
+        "CV7a2in2a4c",
+        "GvOp-cXRNEQ",
+        "mSeXTKI8Dzs",
+        "WLtF7_i_O70",
+        "HdtL2i06VVc",
+        "9ngaKRBp7ts",
+        "JlzY6KjIV34",
+        "yiCVIT5q3Uw",
+        "iG6w8ybce6I"
+      ],
+      "excluded_stale_or_existing_candidates": [
+        {
+          "project": "Boviy / Superhuman / Lambrini Girls",
+          "reason": "Articles récents mais vrais films11décembre/27novembre/1erdécembre, aucune nouvelle informationDA substantielle retenue. Planches téléchargées non vues."
+        },
+        {
+          "project": "The Hellflowers / Treasure Island",
+          "reason": "Films de septembre/novembre et informations scéniques déjà publiques10/11décembre; pas sorties16."
+        },
+        {
+          "project": "Chloe Qisha — Mama!",
+          "reason": "Déjà publié. HeLikesBoys est désormais également publié pour révélations du16 : pas nouvelle fiche par changementURL ou nouvelle image."
+        },
+        {
+          "project": "Air Supply — Civic15",
+          "reason": "Photos exactes du concert vues mais angle trop générique non retenu. Six téléchargées,cinq examinées; photo25nonvue."
+        },
+        {
+          "project": "Rsko / Park Ji Hyeon",
+          "reason": "Toutes les planches examinées le15; angles encore trop génériques, pas fiches prêtes ni couvertures validées."
+        },
+        {
+          "project": "The Secret Garden / O Children / Mean Again",
+          "reason": "Désormais publiés et vérifiés au6h du17; ne pas republier ces œuvres avec une autre image ouURL."
+        },
+        {
+          "project": "Olivia Rodrigo — cigarette smoke",
+          "reason": "Trois planches seulement vues sur9 : silhouette et éclairage stables, angleDA non retenu. Vrai nouveau film16, aucune couverture ou totalité du spectacle examinées."
+        },
+        {
+          "project": "South Arcade — Splitscreen",
+          "reason": "Nouvel article16 avec primairej94gkmLLy08 déjà traité14; identité dédoublonnée."
+        },
+        {
+          "project": "Shared Reality Nutcracker / Dance Magazine",
+          "reason": "HTTP403 le17, ne pas contourner ni prétendre avoir consulté texte/photos."
+        },
+        {
+          "project": "Stray Kids — Irreplaceable / Cirque Alice London / Jōhatsu / The Bear and the Piano RSC",
+          "reason": "Les quatre œuvres sont désormais publiées et vérifiées au12h du17. Pas nouvellesfiches viaunautrearticle/image. CirqueAlicechangementdeproductionLondon déjàtraité, BearPianoétatscompletsdeproduction16 déjàtraités."
+        },
+        {
+          "project": "Bella Kay — Like a Dog",
+          "reason": "Vrai clip15,10planches et4couvertures toutes vues, description/crédits lus.13/20; analogiechien/texturecheveux/manteau encoreen surface, pas enseignementDAassezspécifique. Ne pas publierpourremplir."
+        }
+      ],
+      "historical_resume_priority": "2026-12-16-06h",
+      "other_incomplete_today": [],
+      "older_historical_resume_priority": "2026-12-14-06h",
+      "next_action": "Reprendre le16h du17 au prochain passage éditorial :vérifiercollecteursactifs,actualiser lesdeuxgroupespérimés,lirerapports etreprendre pistesScrooge/NPC/Helena déjàconsignées siellespassent réellementlebarème. Aucunepublicationpendantcettealerte,20h etrattrapageshistoriquesdistincts.",
+      "visual_quality_handoff": "VignettesYouTubehqdefault officielles deStrayKids/CityGates chargées mais petites etagrandies, recadrageparlacarte. Pour prochainschoix, comparer une version officielle de meilleure résolution lorsqu’elle existe et l’examineravantpublication. Un changementde couvertureexistante reste une réparation documentée, pas unenouvellefiche.",
+      "proof_recovery_handoff": "API listeActions avait renvoyé un ancien statutin_progress après créationartifact. Endpointsindividuels avecdate/no-cache ont confirmé deuxsuccès puis helpercomplete-radar-wave-fresh.cjs a refait touslescontrôles avecparamètredate. ConservergardesexactSHA/identités/digest/3JSON, ne pas supprimerassertiondesuccès.",
+      "user_action_required": false,
+      "superseded_at": "2026-12-17T16:38:41.776Z"
     }
   ]
 }
