@@ -27141,7 +27141,7 @@
         "first_step": "completed",
         "completed_at": "2026-12-17T19:22:31.540Z"
       },
-      "notes": "Vague20h déclenchée à20h12 Paris, trois nouvelles fiches C/S/C vérifiées sur le site. Commit exact et3identités concordants, ZIP relu directement et empreinte conforme. Trois captures de décryptages et flux examinés, trois images authentiques chargées. Aucun rattrapage historique soldé avec ces fiches. Quatre vagues du17 sont vérifiées, sans ponctualité des quatre horaires prétendue.",
+      "notes": "Vague20h déclenchée à20h12 Paris, trois nouvelles fiches C/S/C vérifiées sur le site. Commit exact et3identités concordants, ZIP relu directement et empreinte conforme. Trois captures de décryptages et flux examinés, trois images authentiques chargées. Aucun rattrapage historique soldé avec ces fiches. Quatre vagues du17 sont vérifiées, sans ponctualité des quatre horaires prétendue. Espaces de dates polis dans05dff6a et rendu des mêmes trois fiches revérifié, sans nouvelle publication ni décompte.",
       "publication_verification": {
         "pages": {
           "run_id": 50137021079,
@@ -27176,7 +27176,36 @@
         ],
         "result": "Les trois cartes correspondent aux projets et visuels examinés : mains devant barrière translucide pour AK Patterson, vraie photographie de production Snowman avec enfant et interprète suspendus, vignette officielle de groupe DIALOGUE+. Images chargées et lisibles, surlignages présents et intérêt DA conforme aux analyses. Trois décryptages ouverts sur les captures, texte relu. Le bandeau fixe recouvre toujours une portion des captures longues ; pas correction de cette limite revendiquée. Quelques espaces de dates à rétablir dans les textes publics, sans erreur de faits ou d’identité.",
         "capture_limit": "Le bandeau fixe recouvre toujours une portion des captures longues et masque certains débuts de texte ; limite observée, aucune correction d’interface revendiquée. Couvertures YouTube officielles1280px et photo Snowman1024px chargées ; recadrage de carte conservé."
-      }
+      },
+      "content_polish": {
+        "checked_at": "2026-12-17T19:28:24.334Z",
+        "status": "public_verified",
+        "commit": "05dff6aa2ce3a347154b89658e9543738041e7cc",
+        "original_publication_commit": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc",
+        "new_projects": 0,
+        "wave_count_unchanged": true,
+        "scope": "Espaces de dates dans les trois fiches de20h uniquement ; aucun changement de faits, sources, visuels ou identités.",
+        "proof_checked_at": "2026-12-17T19:27:04.464Z",
+        "head": "05dff6aa2ce3a347154b89658e9543738041e7cc",
+        "base": "408cd28a98654cc10b65e589fbb8da32678894f2",
+        "pages_run": 50137985313,
+        "render_run": 50137988468,
+        "artifact_id": 17154148101,
+        "artifact_sha256": "34d5fb313852301d514108b3b35a33e4f1fb41a2bc7c6a1f59a1b4b23842099a",
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_matches_github": true,
+        "verified_new_projects": [],
+        "verified_cards": [
+          "ak-patterson-still-here-tissu-proximite-separation-2026",
+          "snowman-peacock-geste-accessoire-image-continue-2026",
+          "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
+        ],
+        "public_three_json_equal_polished_commit": true,
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "result": "Trois cartes et décryptages revus sur les nouvelles captures : espaces de dates corrigés, images inchangées chargées, surlignages lisibles. Bandeau fixe encore superposé à une bande des captures longues. Retouche distincte, zéro nouvelle identité et zéro nouvelle vague."
+      },
+      "current_render_head": "05dff6aa2ce3a347154b89658e9543738041e7cc"
     }
   },
   "next_wave_preparation": {
@@ -27298,7 +27327,7 @@
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
     "next_action": "Préparer le18décembre6h selon fraîcheur réelle des rapports et collecteurs actifs. Dédoublonner les13projets du17 et tout l’historique ; ne pas recycler Olivia17 ou Keli. Reprendre Coi/Helena/NPC seulement si un angle concret se précise et encore frais, rechercher clips et spectacles nouveaux. Si déclenchement anticipé, attendre5UTC avant publication. Rattrapages historiques séparés.",
-    "visual_quality_handoff": "Trois nouvelles images authentiques chargées au20h ; couvertures originales1280px et vraie photo production1024px. Conserver la sobriété. Bandeau fixe encore superposé aux captures longues. Espaces de dates à polir dans les trois textes de20h sans nouvelle identité.",
+    "visual_quality_handoff": "Trois images authentiques de20h chargées et revues après polissage des dates. Deux couvertures officielles1280px et photo de production1024px ; bandeau fixe encore superposé aux captures longues. Aucune nouvelle fiche ou vague issue de cette retouche.",
     "proof_recovery_handoff": "API listeActions avait renvoyé un ancien statutin_progress après créationartifact. Endpointsindividuels avecdate/no-cache ont confirmé deuxsuccès puis helpercomplete-radar-wave-fresh.cjs a refait touslescontrôles avecparamètredate. ConservergardesexactSHA/identités/digest/3JSON, ne pas supprimerassertiondesuccès.",
     "user_action_required": false,
     "previous_day_published": [
@@ -27317,7 +27346,7 @@
       "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
     ]
   },
-  "updated_at": "2026-12-17T19:25:17.942Z",
+  "updated_at": "2026-12-17T19:28:24.334Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -28328,7 +28357,9 @@
       "render_run": 50137024990,
       "artifact_id": 17154302288,
       "publicly_verified_new_projects": 3,
-      "note": "Trois captures publiques et flux vus avec preuve exacte. Les quatre vagues du17 sont vérifiées :13identités ; retards réels conservés. Dernière alerte16h reste historique, pas nouveau suivi20h30 prétendu."
+      "note": "Trois captures publiques et flux vus avec preuve exacte. Les quatre vagues du17 sont vérifiées :13identités ; retards réels conservés. Dernière alerte16h reste historique, pas nouveau suivi20h30 prétendu.",
+      "current_render_head": "05dff6aa2ce3a347154b89658e9543738041e7cc",
+      "content_polish_render_run": 50137988468
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
