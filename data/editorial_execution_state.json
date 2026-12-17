@@ -4292,6 +4292,52 @@
             "text": "être tout près d’une personne éprouvée, lui faire face, puis la voir reprendre le dessus"
           }
         ]
+      },
+      {
+        "id": "2026-12-17-12h",
+        "slot": "2026-12-17-12h",
+        "status": "public_verified",
+        "projects": [
+          "stray-kids-irreplaceable-seuils-souvenir-2026",
+          "cirque-alice-londres-piste-spectateur-echelle-2026",
+          "city-gates-johatsu-visage-ville-effacement-2026",
+          "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
+        ],
+        "count": 4,
+        "publication_commit": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148",
+        "trigger": "early_scheduled_preparation_published_after_due_time",
+        "feed_count": 357,
+        "verified_at": "2026-12-17T11:10:44.061Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50039000212",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50039002697",
+        "artifact_id": 17108850299,
+        "artifact_sha256": "70092dc67d017698ed9fd0250cf4496e7576b26a252b859433ce2c55a572a668",
+        "proof_head": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148",
+        "proof_base": "e5c68ee22dc6973f231817fc43cd3012c219efdc",
+        "verified_new_projects": [
+          "stray-kids-irreplaceable-seuils-souvenir-2026",
+          "cirque-alice-londres-piste-spectateur-echelle-2026",
+          "city-gates-johatsu-visage-ville-effacement-2026",
+          "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "stray-kids-irreplaceable-seuils-souvenir-2026",
+            "text": "Le sentiment d’appartenance se construit par la place que les corps retrouvent les uns auprès des autres"
+          },
+          {
+            "project_id": "cirque-alice-londres-piste-spectateur-echelle-2026",
+            "text": "On mesure la transformation à partir d’un espace que l’on a déjà compris"
+          },
+          {
+            "project_id": "city-gates-johatsu-visage-ville-effacement-2026",
+            "text": "Disparaître ne signifie pas devenir invisible à chaque instant"
+          },
+          {
+            "project_id": "bear-piano-rsc-matiere-costume-famille-celebrite-2026",
+            "text": "Le personnage devient célèbre sans cesser d’appartenir à son monde d’origine"
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -26054,25 +26100,397 @@
         "result": "Les trois cartes sont visibles avec leurs véritables images, les décryptages ouverts et surlignages lisibles :NickCave diptyquePolaroids sol/arbre, SecretGarden Maryetportraitsencadrés, HotJoy portraitaucointdusousserviette. Aucun schéma/imagegénérée. Cadresrecadrésdanslacarte mais sujets reconnaissables. Bandeaufixerecouvretoujoursunebandedescaptureslongues, notammentdébutdel’essentiel; limitationdecaptureconsignée, pas absenceinventéedusectiondanslesdonnées.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
       }
+    },
+    "2026-12-17-12h": {
+      "id": "2026-12-17-12h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-17T11:12:46.268Z",
+      "published_count": 4,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-17T10:58:54.655Z",
+        "slot_paris": "2026-12-17 12:00 Europe/Paris",
+        "early_preparation": true,
+        "delayed_trigger": false,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-17T11:07:44.414Z",
+        "note": "Préparation commencée1min05 avantmidi, heure prévue11UTC dépassée avant écriture/publication. Rejet non-fast-forward récupéré, publication du même créneau12h; pas report artificiel sur16h."
+      },
+      "collection": {
+        "wave_id": "github-50038014969",
+        "coverage_checked_at": "2026-12-17T11:04:23.028997+00:00",
+        "inspection_updated_at": "2026-12-17T11:04:42.111714+00:00",
+        "brief_prepared_at": "2026-12-17T11:04:54.270186+00:00",
+        "rss_collected_at": "2026-12-17T11:04:32.444218+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 155,
+        "source_failures": 27,
+        "target_met": true,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "image_candidates": 105,
+        "brief_unapproved": 35,
+        "rss_attempted": 43,
+        "rss_parsed": 40,
+        "rss_failed": 3,
+        "rss_failures": [
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "Effie Worldwide",
+            "url": "https://www.effie.org/feed",
+            "error": "mismatched tag: line 93, column 2"
+          },
+          {
+            "source": "Grand Visual",
+            "url": "https://grandvisual.com/feed",
+            "error": "mismatched tag: line 93, column 2"
+          }
+        ],
+        "source_execution": "github",
+        "rss_execution": "github_after_local_refresh_superseded",
+        "collection_commit": "e5c68ee22dc6973f231817fc43cd3012c219efdc",
+        "source_collection_commit": "f60a0c12456d08535f44764b0c5e189a0be6c683",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "active_remote_collectors_before_start": 0,
+        "initially_stale_local_groups": [
+          "rss"
+        ],
+        "actual_refresh_groups": [
+          "rss"
+        ],
+        "note": "Identité exacte du dépôt point final et ID1449156184 confirmés par connecteur. Groupe sources10h53 déjà frais, aucune collecte active parmi10derniers runs; seul RSS08h18 périmé. Aucun outilworkflow_dispatch disponible : repli public local établi RSS10h59,41/43. Collectes GitHub11h04 arrivées pendantprospection : RSS40/43 et sources155/182,158/160 inspections,105images candidates,35titresbrief et53RSS relus. Rapports distants plusrécents conservés après rebase; commitlocalRSS5efa444 écarté car remplacé, pas annoncécomme distant. Fraîcheur/cohérence strictes repassées. Tentative d’ouverture182sources≠182lectureséditoriales."
+      },
+      "publication": {
+        "id": "2026-12-17-12h",
+        "slot": "2026-12-17-12h",
+        "status": "public_verified",
+        "projects": [
+          "stray-kids-irreplaceable-seuils-souvenir-2026",
+          "cirque-alice-londres-piste-spectateur-echelle-2026",
+          "city-gates-johatsu-visage-ville-effacement-2026",
+          "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
+        ],
+        "count": 4,
+        "publication_commit": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148",
+        "trigger": "early_scheduled_preparation_published_after_due_time",
+        "feed_count": 357,
+        "verified_at": "2026-12-17T11:10:44.061Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50039000212",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50039002697",
+        "artifact_id": 17108850299,
+        "artifact_sha256": "70092dc67d017698ed9fd0250cf4496e7576b26a252b859433ce2c55a572a668",
+        "proof_head": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148",
+        "proof_base": "e5c68ee22dc6973f231817fc43cd3012c219efdc",
+        "verified_new_projects": [
+          "stray-kids-irreplaceable-seuils-souvenir-2026",
+          "cirque-alice-londres-piste-spectateur-echelle-2026",
+          "city-gates-johatsu-visage-ville-effacement-2026",
+          "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "stray-kids-irreplaceable-seuils-souvenir-2026",
+            "text": "Le sentiment d’appartenance se construit par la place que les corps retrouvent les uns auprès des autres"
+          },
+          {
+            "project_id": "cirque-alice-londres-piste-spectateur-echelle-2026",
+            "text": "On mesure la transformation à partir d’un espace que l’on a déjà compris"
+          },
+          {
+            "project_id": "city-gates-johatsu-visage-ville-effacement-2026",
+            "text": "Disparaître ne signifie pas devenir invisible à chaque instant"
+          },
+          {
+            "project_id": "bear-piano-rsc-matiere-costume-famille-celebrite-2026",
+            "text": "Le personnage devient célèbre sans cesser d’appartenir à son monde d’origine"
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-17T11:11:05.092Z",
+        "selection": "Quatre fiches alternées C/S/C/S :StrayKids nouveau film17à05UTC, CirqueAlice nouvellesphotosLondon15 etlectures16 surshowcréé2025, CityGates nouveaufilm15, BearPiano premièrepresse/nouveauxétatsdeproduction16 aprèsdébut11. Pas sorties deproductionsanciennes redatées. Quatre retenues après élargissement; deux autresclipsprospectés nonretenus, aucune cinquièmefiche faible pourquota. Scores18/17/17/17 et relecture indépendante.",
+        "visuals": "StrayKids :16planchesL3de2s toutes vues etquatre couvertures comparées, hqdefault groupeneigehabillé retenu. CityGates :12planchesL3de2s toutes vues et4couvertures comparées,hqdefault bancs/figure retenu. CirqueAlice :10photographies londoniennesJohanPersson toutesvues, coverensemble surpiste sobre retenue; granderobe etpublicdeplateau recoupés. BearPiano :3photosT&T et14photosofficiellesRSC toutes vues, avec certains états/prisesdupliqués, pas17photosdistinctes prétendues. CouvertureMarcBrenner oursensmokingaupianovue, provenanceetcrédit. Authenticitécontrôlée, aucun schéma ou imagegénérée de substitution. Pas écoute/visionnage continu ou spectacleentier revendiqués.",
+        "theory": "AGENTS, barème etbaseDArelus. Block/Barnwell pourrepères/cadre/matière; Howard/McKinney/Palmer pourcorps/salle/costume/lumière. Synthèses/extraits déjàétablis; pas nouvellelectureintégrale duDrive.",
+        "other_candidates": [
+          {
+            "project": "Bella Kay — Like a Dog",
+            "url": "https://www.youtube.com/watch?v=JU0n-xuj3hA",
+            "status": "fresh_video_reviewed_below_editorial_threshold",
+            "scores": {
+              "choice": 3,
+              "effect": 3,
+              "lesson": 2,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": "Clip15décembre17:00:20UTC164s, descriptionentière/créditsLuellaRoche/NathanBarlow/RachelWaxenberg etFEMMUSIC16 lus.10planchesL3de2s toutesvues et4couvertures comparées. Chiens,manteauàtexturelongue,cheveux,extérieurparc/néons/salleverts vus. Parentédematièreetmétaphorechien tropen surfacedansl’angleétabli, pas enseignementassezspécifiqueretenu.13/20, nonpublié."
+          },
+          {
+            "project": "VB by the Sea feat Billy Gibbons — NPC",
+            "url": "https://www.youtube.com/watch?v=sZW6KmA5tnU",
+            "status": "fresh_video_partially_reviewed_not_selected",
+            "evidence": "GSMsourceHTTP200liéauprimaire, descriptionentièrelue, vrai nouveauclip16à17:00:08UTC257s.15planchesL3de2stéléchargées,seulement0/3/7/11/14vues :texteintro, enregistrement/avion/cadragestrèsdéformés etillustrationglobe. Aucune couverturevue, aucun filmcomplet prétendu. DispositifDAencorenonétabli; pas déductionhautequalitéde seulthèmeNPCouprocédé360."
+          },
+          {
+            "project": "Scrooge! Cirque Extravaganza — Derby",
+            "url": "https://theatreandtonic.co.uk/blog/scrooge-cirque-extravaganza-review",
+            "status": "fresh_local_show_further_visual_and_design_review_pending",
+            "evidence": "Compte rendu16entierlu, datesDerby15–16 sursiteofficiel retrouvées. Fezziwigcirque/ghostsacrobates rapportés mais pas photographiesexaminées ouprojetdeDAassezdocumenté; aucune imagevue prétendue et paspublicationautomatique parceque variétécircassienne."
+          },
+          {
+            "project": "Stray Kids — teaser / autres reprises récentes",
+            "status": "identity_and_date_reconciliation",
+            "evidence": "Teaser15VZpDviIBfdE distinct duvraifilm17yiCVIT5q3Uw, dateYouTube16Pacific convertie17à05UTC etnoticeJYP1479HTTP200directementlue. CirqueAliceLondoncommence12selonproducteur, pagebilletterieaffiche17carcréneauxrestants. KirstyPainter primaire plutôtqueWhite citéparcertainsarticles. Bear11premièrepublique,16presse, pas16comme première représentation. CityGates article17 n’effacepasfilm15."
+          },
+          {
+            "project": "Shared Reality Nutcracker / sources refusées",
+            "status": "previous_403_preserved_not_retried",
+            "evidence": "DanceMagazine403matin conservé et nonretenté. BP&O403collecteur connu; Dieline403dansRSSlocal puisdernierrapportdistantBP&O403,Effie/GrandVisualXMLmalformé. Aucune tentative decontournement ouaccèssecrets."
+          },
+          {
+            "project": "Helena Deland / reprises historiques",
+            "status": "handoff_preserved_not_filler",
+            "evidence": "Helena GreatDreams :pistepréexistante, seulement4/7planchesvuesle16; pas nouvellerelecturecomplèteprétendue. Registreincomplets9/10/14/16etanciensrelus, pas clôturésparfichesdu17. Projetsetidentitésdescréneauxantérieursgardésséparés."
+          },
+          {
+            "project": "Autres résultats de collecte",
+            "status": "mechanical_triage_only",
+            "evidence": "36titresbriefet53RSS initiaux puis35titresbriefet53RSS distants plusrécents lus. Nouveautésmatériel/casting/mouvements/infrastructuresetbilans personnels ≠projetsDAprêts. Pas articlesintégraux de touscestitres prétendus; projetsdéjàpubliésSecretGarden/ChloeQisha/SouthArcade/DonToliver exclus."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=yiCVIT5q3Uw",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Film officiel JYP Entertainment, publication17décembre05:00:01UTC (dateYouTubePacific16),269s. Description entière et16planchesL3de2s toutes examinées; quatre couvertures officielles comparées. Pas visionnage continu/écoute revendiqués."
+          },
+          {
+            "url": "https://straykids.jype.com/notice/o5hfzsxx?NoticeNumber=1479",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Notice officielle1479 datée17décembre2026, intituléeIrreplaceableM/V, lien directyiCVIT5q3Uw. Film complet distinct du teaserVZpDviIBfdE publié15."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/yiCVIT5q3Uw/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Couverture originale réellement vue, crédit/provenance consignés et absence de licence ouverte inventée."
+          },
+          {
+            "url": "https://www.southbankcentre.co.uk/whats-on/cirque-alice/",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Page officielle duRoyalFestivalHall consultée entière :places àtables surscène, créditsAshJacksMcCready/KirstyPainter, AngelaAaron,costumes,HugoMercier,lumière. Datesaffichéesàpartir17 car datesrestantes; producteurcirquealice.com confirme débutLondon12décembre, pas ouverture17inventée."
+          },
+          {
+            "url": "https://www.whatsonstage.com/news/cirque-alices-european-premiere-first-look-photos-released_1739853/",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Premières photos deproduction londonienne15décembre,10imagesJohanPersson toutes téléchargées HTTP200 et effectivement vues; présence du public auxbords,piste,orgue,grande robe,roue/équilibres. Nouvelle matière pourversionLondon d’unshow crééBrisbane2025, pas nouveaumonde2026inventé."
+          },
+          {
+            "url": "https://www.whatsonstage.com/wp-content/uploads/sites/3/2026/12/Cirque-Alice-at-Royal-Festival-Hall-photo-by-Johan-Persson.jpg?w=640",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Couverture originale réellement vue, crédit/provenance consignés et absence de licence ouverte inventée."
+          },
+          {
+            "url": "https://cirquealice.com/",
+            "locator": "Siteproducteur :RoyalFestivalHall Londres àpartir12décembre2026. Création2025 distincte delanouvelleprésentation européenne.",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z"
+          },
+          {
+            "url": "https://www.whatsonstage.com/news/cirque-alice-at-the-southbank-centre-review_1739898/",
+            "locator": "Critique16décembre lue entière :disque central, placespublicsurplateau, costumes/lumière, effetdeproximitéet limitesnarratives. NomKirstyPainter confirmé parprimaire contrairementKirstyWhite dansArtsdesk/BWW.",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z"
+          },
+          {
+            "url": "https://theartsdesk.com/theatre/cirque-alice-royal-festival-hall-review-flying-winter-wonderland",
+            "locator": "Critique16décembre lue entière :Alice étiréeversplafond, performanceet limitesd’engagement émotionnel; confirmephotos sansprétendreavoirvule spectacle.",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z"
+          },
+          {
+            "url": "https://www.broadwayworld.com/westend/article/Review-CIRQUE-ALICE-Royal-Festival-Hall-20261215",
+            "locator": "Compte rendu15décembre ouvert, mécanisme revue ànuméros/identités etphotographiesJohanPersson, miseenregardcritique; pas sourcedenomscontreprimaire.",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=iG6w8ybce6I",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Clipofficiel thecitygates official publié15décembre05:00:25UTC203s. Descriptionentière lue,12planchesL3de2s toutes examinées, quatre couvertures comparées. DavidD./JahanzaibMirza réalisation, Mirzaimage/montage, RachelMichettiinterprète. Pas filmcontinu/écoute prétendus."
+          },
+          {
+            "url": "https://post-punk.com/montreals-the-city-gates-disappear-into-the-night-in-video-for-johatsu-new-album-uchronie-announced/",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Article15décembreentierlu :départ/anonymat, intentionnocturne/référencesfin80, face/reflet,diner etMontréal. Nouveaufilm15 dansfenêtre72h, pas nouveaufilm17pararticlePMStudio17."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/iG6w8ybce6I/hqdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Couverture originale réellement vue, crédit/provenance consignés et absence de licence ouverte inventée."
+          },
+          {
+            "url": "https://www.pmstudio.com/music/20261217-29588",
+            "locator": "Article17 lu :confirme sortie15, filmMontréal, RachelMichetti, DavidD./JahanzaibMirza etintentionliéeàdisparition volontaire. Datearticle17 nonsubstituéeauprimaire15.",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z"
+          },
+          {
+            "url": "https://www.rsc.org.uk/the-bear-and-the-piano",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Pageofficielle entière, créditscomplets etgalerieproduction consultés :TobyOlié/TomBrady, marionnettesOlié/DaisyBeattie, décor/costumesJeanChan. Premièresreprésentations11, pressepremière16à11h seloncommuniquéofficiel; pas ouverture11effacée.14photosRSC et3photosT&T réellement vues (certainsétatsdupliqués), aucune captationintégrale prétendue."
+          },
+          {
+            "url": "https://theatreandtonic.co.uk/blog/the-bear-and-the-piano-the-other-place-stratford-upon-avon-review",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Critique16 lue entière, troisphotographiesMarcBrenner ouvertes HTTP200 etvues. Révèle étatscompletsdeproduction, oursfeuilles/smoking,pianosforêt/grandeville, journaux/ridaurouge. Confirmation croiséeWhatsOnStage16etgalerieofficielle. Photographiesderépétition7 distinctes."
+          },
+          {
+            "url": "https://images.squarespace-cdn.com/content/v1/63734f8309e2800b55c9fc71/493a912b-da11-4c4e-b003-236bf0ac6b5d/442516_The+Bear+and+The+Piano+-+Production+Images+_2026+%281%29+%281%29.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z",
+            "locator": "Couverture originale réellement vue, crédit/provenance consignés et absence de licence ouverte inventée."
+          },
+          {
+            "url": "https://www.rsc.org.uk/the-bear-and-the-piano/cast-and-creatives",
+            "locator": "Créditsconfirmés :JeanChan décor/costume,Olié etDaisyBeattie marionnettes,TomBrady musique, JessicaHungHanYun lumière,JohnnyEdwards son.",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z"
+          },
+          {
+            "url": "https://www.rsc.org.uk/the-bear-and-the-piano/production-images",
+            "locator": "Galerieofficielle copyrightMarcBrenner;14photos effectivementvues indices1,3,4,5,6,7,8,9,11,12,13,14,15,17, pas17photosdistinctesprétendues puisqueT&Tduplique certainsétats.",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z"
+          },
+          {
+            "url": "https://www.rsc.org.uk/press/releases/first-look-rsc-releases-rehearsal-images-for-the-bear-and-the-piano",
+            "locator": "CommuniquéRSC :représentations11décembre–10janvier, présentationpresse16décembre11h, répétitionsannoncées7. Pas datepresseprisepourpremière représentation.",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z"
+          },
+          {
+            "url": "https://www.whatsonstage.com/news/the-bear-and-the-piano-at-the-rscs-the-other-place-review_1739908/",
+            "locator": "Critique16 lue entière :nouvelleproduction, groupe de5, changementd’échellecostumes, parcoursforestier/ville. Envolentourédetouchesseulementdécritdanscritique, nonreprisdansanalysecarpas imagevue decescène.",
+            "status": "opened",
+            "checked_at": "2026-12-17T11:11:05.092Z"
+          }
+        ]
+      },
+      "publication_recovery": {
+        "initial_local_editorial_commit": "6a3a6cd",
+        "rejected_push": "non-fast-forward",
+        "new_remote_head": "e5c68ee22dc6973f231817fc43cd3012c219efdc",
+        "remote_changes": "six_collection_reports_only_no_editorial_files",
+        "resolution": "rebase_preserving_newer_remote_reports_drop_superseded_local_rss_commit_reapply_four_editorial_cards",
+        "revalidated_after_rebase": true,
+        "pushed_with_pre_push_hook": true,
+        "no_force_push": true,
+        "no_duplicate_publication": true
+      },
+      "resume_plan": {
+        "slot": "2026-12-17-12h",
+        "first_step": "completed",
+        "completed_at": "2026-12-17T11:10:44.061Z"
+      },
+      "notes": "Vague12h du17 préparée avantmidi et publiéeaprès11UTC, quatre nouvelles identitésC/S/C/S publiéesensemble etvérifiées. Rejetnon-fast-forward decollectes résolu sansforcepush etavec revalidation. verification.json lu directementdansZIP;SHA9fe4559 et4identitésexactes, basee5c68ee. PagesetChromiumréussis, digestAPI/ZIPidentique. TroisJSONpublicsidentiquesaucommit, 4capturesdeficheetflux réellementvues. Pas clôture artificielle desretards16 ou anciens.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 50039000212,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148"
+        },
+        "chromium": {
+          "run_id": 50039002697,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true,
+        "api_cache_recovery": {
+          "stale_list_status": "in_progress",
+          "individual_runs_fresh_status": "completed_success",
+          "fresh_query_used": true,
+          "exact_checks_preserved": true
+        }
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-17T11:12:46.268Z",
+        "screenshots_viewed": 4,
+        "flux_screenshots_viewed": 1,
+        "run_id": 50039002697,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "stray-kids-irreplaceable-seuils-souvenir-2026",
+          "cirque-alice-londres-piste-spectateur-echelle-2026",
+          "city-gates-johatsu-visage-ville-effacement-2026",
+          "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
+        ],
+        "result": "Les quatrecartes sont visibles avec leurs véritables images, leursdécryptagesouverts et surlignageslisibles :StrayKidsgroupeneige, CirqueAliceensemblehabillé surpiste/orgue, CityGatesfigurerepérabledansbancs, BearPiano oursensmokingaupianoaveccorpsmanipulateurs. Aucun schéma/imagegénérée. Les vignettes officielles StrayKids/CityGates sontpetites etagrandies, définitionmodeste; pourStrayKids lebordhautdelaphoto estrecadréparlacarte, groupeetombres restent reconnaissables. Bandeaufixerecouvretoujoursunebandedescaptureslongues, notammentdébutdel’essentiel/intention; limiteconsignée, pas absenceinventéedesectiondanslesdonnées.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues; aucune garantie de capture sans recouvrement. Vignettes vidéo officielles modestes agrandies, donc définition limitée. Aucun changement de l’interface pendant la veille."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-17-12h",
-    "previous_slot": "2026-12-17-06h",
-    "checked_at": "2026-12-17T08:26:02.036Z",
-    "status": "morning_verified_prepare_noon_at_due_time",
+    "slot": "2026-12-17-16h",
+    "previous_slot": "2026-12-17-12h",
+    "checked_at": "2026-12-17T11:13:34.982Z",
+    "status": "noon_verified_prepare_afternoon_at_due_time",
     "candidate_handoff": [
       {
         "project": "Helena Deland — Great Dreams",
         "url": "https://www.youtube.com/watch?v=Y69B1vUH_bI",
         "status": "fresh_primary_limited_frames_angle_not_selected",
         "pending": "Vrai film16à05:01:33UTC,303s.7planches téléchargées, seulement0,2,4,6 vues, cadrage sur pieds et bas du corps, verres au sol. Éventuelle poursuite si un mécanismeDA se précise; trois autres planches et couvertures à examiner, description complète à lire. Pas fiche prête, pas film en continu ou écoute prétendus."
+      },
+      {
+        "project": "Scrooge! Cirque Extravaganza — Derby",
+        "url": "https://theatreandtonic.co.uk/blog/scrooge-cirque-extravaganza-review",
+        "status": "fresh_local_show_not_yet_editorially_approved",
+        "pending": "DatesDerby15–16décembre confirmées surscroogecirque.com/derby, compte rendu16 entièrementlu. Fezziwigcirque etapparitionsfantômesacrobatiques décrits, mais aucuneimageexaminée ni créditsapprofondis/anglevisuelvérifié. Lireprimaire, chercherphotographiesauthentiqueset informationsnouvellesdeschoixDA; pas ficheprête."
+      },
+      {
+        "project": "VB by the Sea feat Billy Gibbons — NPC",
+        "url": "https://www.youtube.com/watch?v=sZW6KmA5tnU",
+        "status": "fresh_primary_partially_seen_angle_not_established",
+        "pending": "Clip16décembre17:00:08UTC257s. Description entièrelue et15planchesL3de2stéléchargées,seulement0/3/7/11/14vues; dixautres nonvues, aucunecouverturevue. Studio/avion/cadragesdéformés/illustrationglobe aperçus, pas intérêtDAvalidé ni procédédeprisevucommeinnovationautomatique."
       }
     ],
     "already_published_today": [
       "nick-cave-o-children-polaroids-hors-cadre-2026",
       "secret-garden-signature-portraits-corps-portes-2026",
-      "hot-joy-mean-again-ring-place-du-regard-2026"
+      "hot-joy-mean-again-ring-place-du-regard-2026",
+      "stray-kids-irreplaceable-seuils-souvenir-2026",
+      "cirque-alice-londres-piste-spectateur-echelle-2026",
+      "city-gates-johatsu-visage-ville-effacement-2026",
+      "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
     ],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
@@ -26085,7 +26503,9 @@
       "WLtF7_i_O70",
       "HdtL2i06VVc",
       "9ngaKRBp7ts",
-      "JlzY6KjIV34"
+      "JlzY6KjIV34",
+      "yiCVIT5q3Uw",
+      "iG6w8ybce6I"
     ],
     "excluded_stale_or_existing_candidates": [
       {
@@ -26123,15 +26543,25 @@
       {
         "project": "Shared Reality Nutcracker / Dance Magazine",
         "reason": "HTTP403 le17, ne pas contourner ni prétendre avoir consulté texte/photos."
+      },
+      {
+        "project": "Stray Kids — Irreplaceable / Cirque Alice London / Jōhatsu / The Bear and the Piano RSC",
+        "reason": "Les quatre œuvres sont désormais publiées et vérifiées au12h du17. Pas nouvellesfiches viaunautrearticle/image. CirqueAlicechangementdeproductionLondon déjàtraité, BearPianoétatscompletsdeproduction16 déjàtraités."
+      },
+      {
+        "project": "Bella Kay — Like a Dog",
+        "reason": "Vrai clip15,10planches et4couvertures toutes vues, description/crédits lus.13/20; analogiechien/texturecheveux/manteau encoreen surface, pas enseignementDAassezspécifique. Ne pas publierpourremplir."
       }
     ],
     "historical_resume_priority": "2026-12-16-06h",
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Préparer le créneau de12h Paris avec rapports de moins d’une heure et nouvelles identités. Rechercher largement, viser5–7 si les projets passent réellement lebarème; ne pas abaisser le seuil pour lequota. Si déclenchement dans les5minutes avantmidi, commencer collecte/prospection puis attendre11UTC avantpublication. Les rattrapages historiques restent distincts.",
+    "next_action": "Préparer le créneau de16h Paris avec rapports de moins d’une heure et nouvelles identités. Rechercher largement, viser5–7 si les projets passent réellement lebarème. Si déclenchement dans les5minutes avant16h, commencer collecte/prospection puis attendre15UTC avantpublication. Les rattrapages historiques restent distincts.",
+    "visual_quality_handoff": "VignettesYouTubehqdefault officielles deStrayKids/CityGates chargées mais petites etagrandies, recadrageparlacarte. Pour prochainschoix, comparer une version officielle de meilleure résolution lorsqu’elle existe et l’examineravantpublication. Un changementde couvertureexistante reste une réparation documentée, pas unenouvellefiche.",
+    "proof_recovery_handoff": "API listeActions avait renvoyé un ancien statutin_progress après créationartifact. Endpointsindividuels avecdate/no-cache ont confirmé deuxsuccès puis helpercomplete-radar-wave-fresh.cjs a refait touslescontrôles avecparamètredate. ConservergardesexactSHA/identités/digest/3JSON, ne pas supprimerassertiondesuccès.",
     "user_action_required": false
   },
-  "updated_at": "2026-12-17T08:26:02.036Z",
+  "updated_at": "2026-12-17T11:13:34.982Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -26723,14 +27153,14 @@
       "notes": "Une vague du16 décembre vérifiée :20h, trois nouvelles fiches uniques. Le matin a été interrompu sans publication et12/16h ne présentent aucune publication enregistrée au contrôle20h; trois créneaux incomplets et séparés. Préparation anticipée20h poursuivie jusqu’à publication après l’heure. Les douze projets du15 ne sont ni reportés au16 ni comptés comme rattrapages. Pas quatre vagues réalisées ou ponctualité parfaite prétendues."
     },
     "2026-12-17": {
-      "checked_at": "2026-12-17T08:25:17.847Z",
+      "checked_at": "2026-12-17T11:12:46.268Z",
       "verified_slots": [
-        "2026-12-17-06h"
+        "2026-12-17-06h",
+        "2026-12-17-12h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 7,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-17-12h",
         "2026-12-17-16h",
         "2026-12-17-20h"
       ],
@@ -26741,7 +27171,7 @@
       "last_followup_checked_at": "2026-12-17T08:13:25.828Z",
       "last_followup_slot": "2026-12-17-06h",
       "last_followup_status": "incomplete_editorial_slot_missing_reports_stale",
-      "notes": "Une vague régulière validée pour le17, trois nouvelles fiches uniques. Le6h a été repris après déclenchement9h14Paris;12h/16h/20h sont àvenir. Aucune quatrevaguesouponctualitéparfaite annoncée. Les rattrapages historiques16etantérieurs restent séparés."
+      "notes": "Deux vagues régulières du17 vérifiées, sept nouvelles fiches uniques (3au6h,4aumidi). Préparation12h déclenchée10:58:54UTC, publication après11UTC avec reprise deconflit decollecte. Le6havait étédéclenchétardivement9h14Paris; aucunejournéeentièreponctuelle annoncée.16h/20h restentàvenir. Rattrapageshistoriques16etantérieurs séparés."
     }
   },
   "public_render_format_recovery": {
@@ -27099,15 +27529,15 @@
       "2026-12-16-12h",
       "2026-12-16-16h"
     ],
-    "next_action": "prepare_2026_12_17_12h_at_due_time_with_fresh_reports",
+    "next_action": "prepare_2026_12_17_16h_at_due_time_with_fresh_reports",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "morning_resolved_after_delayed_editorial_trigger",
-    "last_verified_publication_commit": "e1402aa03f315ea9b5eff827df830184e7ca5564",
-    "last_verified_publication_count": 3,
+    "status": "noon_editorial_wave_publicly_verified",
+    "last_verified_publication_commit": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148",
+    "last_verified_publication_count": 4,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Le manque constaté à08h13UTC est résolu par trois nouvelles fiches du6h publiées au passage éditorial tardif et vérifiées surlepublic. Observation initiale conservée dans latest_check, aucun suivi futur prétendu. Aucun rattrapage du16 assimilé àcette vague.",
+    "note": "Le créneau12h du17 préparé avantmidi est maintenant vérifié surlepublic :quatre nouvellescartes, 7identitésdans2vaguesaujourd’hui. La dernièrealerteeffective08h13 reste danslatest_check; aucuncontrôlefutur12h30 prétendu. Rattrapages historiquesconservés.",
     "resolution": {
       "resolved_at": "2026-12-17T08:26:02.036Z",
       "original_followup_checked_at": "2026-12-17T08:13:25.828Z",
@@ -27126,18 +27556,19 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-17-06h",
-      "publication_commit": "e1402aa03f315ea9b5eff827df830184e7ca5564",
+      "slot": "2026-12-17-12h",
+      "publication_commit": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148",
       "projects": [
-        "nick-cave-o-children-polaroids-hors-cadre-2026",
-        "secret-garden-signature-portraits-corps-portes-2026",
-        "hot-joy-mean-again-ring-place-du-regard-2026"
+        "stray-kids-irreplaceable-seuils-souvenir-2026",
+        "cirque-alice-londres-piste-spectateur-echelle-2026",
+        "city-gates-johatsu-visage-ville-effacement-2026",
+        "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
       ],
-      "verified_at": "2026-12-17T08:23:48.524Z",
-      "render_run": 50009469899,
-      "artifact_id": 17094138802,
-      "publicly_verified_new_projects": 3,
-      "note": "Trois captures publiques et flux vus avec preuve exacte. Dernière alerte08h13 conservée comme observation historique de manque, résolue par ce passage éditorial; aucun suivi futur prétendu. Une vague du17 vérifiée, créneaux suivantsàvenir."
+      "verified_at": "2026-12-17T11:10:44.061Z",
+      "render_run": 50039002697,
+      "artifact_id": 17108850299,
+      "publicly_verified_new_projects": 4,
+      "note": "Quatre captures publiques et flux vus avec preuve exacte. Dernière alerte08h13 conservée comme observationhistorique déjà résolue parlematin; pas suivi futur12h30 prétendu. Deux vaguesdu17, septidentitésvérifiées."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -28398,7 +28829,7 @@
       "historical_priority": "2026-12-16-06h",
       "note": "Alerte de6h30 reçue à9h11Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le16à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du16 contrôlée à nouveau par preuve exacte, hors décompte du17. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé."
     },
-    "last_editorial_update_at": "2026-12-17T08:26:02.036Z"
+    "last_editorial_update_at": "2026-12-17T11:13:34.982Z"
   },
   "next_wave_preparation_history": [
     {
