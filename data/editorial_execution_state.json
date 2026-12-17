@@ -27205,14 +27205,127 @@
         "flux_screenshots_viewed": 1,
         "result": "Trois cartes et décryptages revus sur les nouvelles captures : espaces de dates corrigés, images inchangées chargées, surlignages lisibles. Bandeau fixe encore superposé à une bande des captures longues. Retouche distincte, zéro nouvelle identité et zéro nouvelle vague."
       },
-      "current_render_head": "05dff6aa2ce3a347154b89658e9543738041e7cc"
+      "current_render_head": "05dff6aa2ce3a347154b89658e9543738041e7cc",
+      "followup": {
+        "checked_at": "2026-12-17T19:35:36.355Z",
+        "scheduled_checkin_at": "2026-12-17T19:34:22.119Z",
+        "intended_check_at": "2026-12-17T19:30:00Z",
+        "slot": "2026-12-17-20h",
+        "status": "healthy_exact_publication_and_polish_verified",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc",
+        "projects": [
+          "ak-patterson-still-here-tissu-proximite-separation-2026",
+          "snowman-peacock-geste-accessoire-image-continue-2026",
+          "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
+        ],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "github-50134132770",
+          "report_dates": {
+            "coverage": "2026-12-17T19:07:02.332779+00:00",
+            "inspection": "2026-12-17T19:07:19.636992+00:00",
+            "brief": "2026-12-17T19:07:29.448092+00:00",
+            "rss": "2026-12-17T19:18:36.544397+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1714,
+            "inspection": 1697,
+            "brief": 1687,
+            "rss": 1020
+          },
+          "sources_attempted": 182,
+          "sources_opened": 155,
+          "source_failures": 27,
+          "target_met": true,
+          "inspections_attempted": 160,
+          "inspections_opened": 156,
+          "image_candidates": 102,
+          "brief_unapproved": 34,
+          "rss_attempted": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_failures": [
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "active_collectors": [],
+          "refreshed_during_alert": false,
+          "note": "Collectes GitHub19h07 sources et19h18RSS fraîches et cohérentes.155/182ouvertures mécaniques et41/43RSS,27échecs sources et2RSS distincts des lectures éditoriales. Aucun collecteur relancé pendant cette alerte."
+        },
+        "verification": {
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 17154302288,
+          "artifact_sha256": "813a7fbca82aae1141bdce78c04a6a5fe282545872c28526a0e23536ea6600c6",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 50137021079,
+          "pages_status": "success",
+          "render_run": 50137024990,
+          "render_status": "success",
+          "original_public_visual_review_at": "2026-12-17T19:24:39.472Z",
+          "new_screenshot_review_during_alert": false,
+          "content_polish": {
+            "head": "05dff6aa2ce3a347154b89658e9543738041e7cc",
+            "base": "408cd28a98654cc10b65e589fbb8da32678894f2",
+            "artifact_id": 17154148101,
+            "artifact_sha256": "34d5fb313852301d514108b3b35a33e4f1fb41a2bc7c6a1f59a1b4b23842099a",
+            "pages_run": 50137985313,
+            "render_run": 50137988468,
+            "pages_status": "success",
+            "render_status": "success",
+            "verification_json_read_directly_from_zip": true,
+            "artifact_digest_matches_fresh_github": true,
+            "verified_new_projects": [],
+            "verified_cards_exact": true,
+            "new_wave_count": 0,
+            "public_three_json_equal_polished_commit": true,
+            "original_polish_visual_review_at": "2026-12-17T19:28:24.334Z"
+          }
+        },
+        "technical_deployment": {
+          "run_id": 50138487507,
+          "head": "efc8edfb12a16703614d83199a5dcf6891615ed3",
+          "status": "success",
+          "changed_files": [
+            "data/editorial_execution_state.json"
+          ],
+          "new_editorial_publication": false
+        },
+        "triggered_before_followup_time": false,
+        "delayed_trigger": true,
+        "resume_required": false,
+        "notification_required": false,
+        "user_action_required": false,
+        "next_editorial_slot": "2026-12-18-06h",
+        "historical_priority": "2026-12-16-06h",
+        "older_historical_priority": "2026-12-14-06h",
+        "note": "Suivi de20h30 reçu à20h34 Paris, même créneau20h contrôlé. Trois nouvelles identités confirmées dans le commit des trois JSON et l’artefact exact ; retouche des espaces contrôlée séparément avec zéro nouvelle identité. Deux archives relues directement et empreintes comparées aux métadonnées GitHub fraîches, quatre runs réussis et trois JSON publics conformes au commit poli. Les trois couvertures et décryptages ont été vus à la publication puis après retouche ; aucun nouvel examen visuel pendant cette alerte. Dernier déploiement efc8edf ne modifie que le registre, exclu du décompte. Quatre vagues du17 et13identités vérifiées ; retards réels et créneaux historiques incomplets conservés. Prochain créneau18décembre6h."
+      }
     }
   },
   "next_wave_preparation": {
     "slot": "2026-12-18-06h",
     "previous_slot": "2026-12-17-20h",
-    "checked_at": "2026-12-17T19:25:17.942Z",
-    "status": "four_daily_waves_verified_next_morning_preparation_pending",
+    "checked_at": "2026-12-17T19:35:36.355Z",
+    "status": "evening_followup_healthy_next_morning_preparation_pending",
     "candidate_handoff": [
       {
         "project": "Helena Deland — Great Dreams",
@@ -27344,9 +27457,10 @@
       "ak-patterson-still-here-tissu-proximite-separation-2026",
       "snowman-peacock-geste-accessoire-image-continue-2026",
       "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
-    ]
+    ],
+    "last_followup_checked_at": "2026-12-17T19:35:36.355Z"
   },
-  "updated_at": "2026-12-17T19:28:24.334Z",
+  "updated_at": "2026-12-17T19:35:36.355Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -27938,7 +28052,7 @@
       "notes": "Une vague du16 décembre vérifiée :20h, trois nouvelles fiches uniques. Le matin a été interrompu sans publication et12/16h ne présentent aucune publication enregistrée au contrôle20h; trois créneaux incomplets et séparés. Préparation anticipée20h poursuivie jusqu’à publication après l’heure. Les douze projets du15 ne sont ni reportés au16 ni comptés comme rattrapages. Pas quatre vagues réalisées ou ponctualité parfaite prétendues."
     },
     "2026-12-17": {
-      "checked_at": "2026-12-17T19:24:39.472Z",
+      "checked_at": "2026-12-17T19:35:36.355Z",
       "verified_slots": [
         "2026-12-17-06h",
         "2026-12-17-12h",
@@ -27952,10 +28066,10 @@
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-16-06h",
-      "last_followup_checked_at": "2026-12-17T16:23:11.092Z",
-      "last_followup_slot": "2026-12-17-16h",
-      "last_followup_status": "incomplete_editorial_slot_missing_reports_stale",
-      "notes": "Les quatre vagues du17 sont vérifiées :3 au6h,4 au12h,3 au16h,3 au20h, soit13identités uniques.20h reçu à20h12 puis preuve publique20h22 Paris ; retards conservés, les quatre créneaux ne sont pas déclarés ponctuels. Les créneaux historiques incomplets restent distincts.",
+      "last_followup_checked_at": "2026-12-17T19:35:36.355Z",
+      "last_followup_slot": "2026-12-17-20h",
+      "last_followup_status": "healthy_exact_publication_and_polish_verified",
+      "notes": "Suivi20h30 effectué à20h35 Paris :quatre vagues et13identités du17 toujours vérifiées, trois dernières fiches et retouche contrôlées avec preuves distinctes. Pas de nouvelle publication pendant cette alerte ni ponctualité des quatre horaires prétendue. Rattrapages historiques incomplets, prochain créneau18décembre6h.",
       "last_followup_resolution": {
         "slot": "2026-12-17-16h",
         "checked_at": "2026-12-17T16:38:41.776Z",
@@ -28307,8 +28421,8 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-17T16:23:11.092Z",
-    "slot": "2026-12-17-16h",
+    "checked_at": "2026-12-17T19:35:36.355Z",
+    "slot": "2026-12-17-20h",
     "priority": null,
     "other_incomplete_slots": [
       "2026-12-14-06h",
@@ -28322,12 +28436,12 @@
     "next_action": "prepare_2026_12_18_06h_editorial_wave_and_preserve_historical_recovery",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "four_daily_waves_verified_historical_recovery_pending",
+    "status": "healthy_exact_publication_and_polish_verified",
     "last_verified_publication_commit": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Passage20h déclenché20h12, trois fiches vérifiées et13identités sur les quatre créneaux du17. Dernier suivi16h23UTC conservé avec sa résolution ; aucun suivi futur20h30 prétendu. Rattrapages historiques encore incomplets.",
+    "note": "Suivi de20h30 reçu à20h34 Paris, même créneau20h contrôlé. Trois nouvelles identités confirmées dans le commit des trois JSON et l’artefact exact ; retouche des espaces contrôlée séparément avec zéro nouvelle identité. Deux archives relues directement et empreintes comparées aux métadonnées GitHub fraîches, quatre runs réussis et trois JSON publics conformes au commit poli. Les trois couvertures et décryptages ont été vus à la publication puis après retouche ; aucun nouvel examen visuel pendant cette alerte. Dernier déploiement efc8edf ne modifie que le registre, exclu du décompte. Quatre vagues du17 et13identités vérifiées ; retards réels et créneaux historiques incomplets conservés. Prochain créneau18décembre6h.",
     "resolution": {
       "resolved_at": "2026-12-17T16:38:41.776Z",
       "original_followup_checked_at": "2026-12-17T16:23:11.092Z",
@@ -29713,49 +29827,158 @@
         "historical_priority": "2026-12-16-06h",
         "older_historical_priority": "2026-12-14-06h",
         "note": "Suivi12h30 déclenché à12h29min24s, vérificationeffectiveaprès12h30 : mêmecréneau12h contrôlé. Quatre nouvellesidentitésréelles, commitdes3JSON etpreuvepubliqueexacte encoreconformes; quatre couvertures/décryptagesexaminés àlapublication, pas nouvel examenvisuelprétendu pendantcettealerte. Dernierdéploiementtechnique0006db4 modifie seulementRSS, exclu du décompte. Cettealerte nepublieaucunefiche etnerecompteaucunevague. Deuxvaguesdu17vérifiées, septidentités. Lescréneauxhistoriques16etantérieursincomplets restentdistincts, prochaincréneau17décembre16h."
+      },
+      {
+        "checked_at": "2026-12-17T16:23:11.092Z",
+        "scheduled_checkin_at": "2026-12-17T16:21:09.982Z",
+        "intended_check_at": "2026-12-17T15:30:00Z",
+        "slot": "2026-12-17-16h",
+        "status": "incomplete_editorial_slot_missing_reports_stale",
+        "publications_during_alert": 0,
+        "announced_publication_count": 0,
+        "projects": [],
+        "publication_announced_for_slot": false,
+        "zero_publication_editorial_decision_completed": false,
+        "collection": {
+          "fresh": false,
+          "coherent": true,
+          "wave_id": "github-50038014969",
+          "report_dates": {
+            "coverage": "2026-12-17T11:04:23.028997+00:00",
+            "inspection": "2026-12-17T11:04:42.111714+00:00",
+            "brief": "2026-12-17T11:04:54.270186+00:00",
+            "rss": "2026-12-17T11:15:06.114137+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 19128,
+            "inspection": 19109,
+            "brief": 19097,
+            "rss": 18485
+          },
+          "sources_attempted": 182,
+          "sources_opened": 155,
+          "source_failures": 27,
+          "target_met": true,
+          "inspections_attempted": 160,
+          "inspections_opened": 158,
+          "rss_attempted": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_failures": [
+            {
+              "source": "Graphéine",
+              "url": "https://www.grapheine.com/feed",
+              "error": "The read operation timed out"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "active_collectors": [],
+          "refreshed_during_alert": false,
+          "refresh_required": [
+            "sources",
+            "rss"
+          ],
+          "note": "Rapports sources11h04UTC etRSS11h15UTC périmés au suivi reçuà17h21Paris; fraîcheur stricte échouée, cohérence des trois rapports sources conservée. Dernierscollecteurscomplétés, aucunencours parmi10derniersruns. Cettealerte nerelance pascollecte etnepublieaucunefiche; actualisation au prochain passage éditorial."
+        },
+        "last_verified_publication_audit": {
+          "slot": "2026-12-17-12h",
+          "publication_commit": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148",
+          "projects": [
+            "stray-kids-irreplaceable-seuils-souvenir-2026",
+            "cirque-alice-londres-piste-spectateur-echelle-2026",
+            "city-gates-johatsu-visage-ville-effacement-2026",
+            "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
+          ],
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 17108850299,
+          "artifact_sha256": "70092dc67d017698ed9fd0250cf4496e7576b26a252b859433ce2c55a572a668",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 50039000212,
+          "pages_status": "success",
+          "render_run": 50039002697,
+          "render_status": "success",
+          "public_three_json_equal_editorial_commit": true,
+          "original_public_visual_review_at": "2026-12-17T11:12:46.268Z",
+          "new_screenshot_review_during_alert": false
+        },
+        "technical_deployment": {
+          "run_id": 50042812804,
+          "head": "3f98c2fb6abaed935efb0ec0f6c4045e2b7ee774",
+          "status": "success",
+          "changed_files": [
+            "data/editorial_execution_state.json"
+          ],
+          "new_editorial_publication": false
+        },
+        "triggered_before_followup_time": false,
+        "delayed_trigger": true,
+        "resume_required": true,
+        "notification_required": false,
+        "user_action_required": false,
+        "next_editorial_slot": "2026-12-17-16h",
+        "historical_priority": "2026-12-16-06h",
+        "older_historical_priority": "2026-12-14-06h",
+        "note": "Suivi16h30 reçuà17h21Paris :mêmecréneau16h contrôlé. Aucune entréeéditoriale, identité oupublicationattribuéeà16h dansle registre; aucunpassageéditorial enregistré. Les7fichesvérifiéesdes6h/12hrestent distinctes. Preuveexacte du12h relue etrecoupée, aucune nouvellecapturevisuelle pendantalerte. Dernierdéploiement3f98c2f nechangeque registre, exclu du décompte. Créneau16h àreprendre lorsduprochainpassageéditorial, paszéro-sujet validéinventé.20hàvenir etretardshistoriquesconservés."
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-17T16:23:11.092Z",
-      "scheduled_checkin_at": "2026-12-17T16:21:09.982Z",
-      "intended_check_at": "2026-12-17T15:30:00Z",
-      "slot": "2026-12-17-16h",
-      "status": "incomplete_editorial_slot_missing_reports_stale",
+      "checked_at": "2026-12-17T19:35:36.355Z",
+      "scheduled_checkin_at": "2026-12-17T19:34:22.119Z",
+      "intended_check_at": "2026-12-17T19:30:00Z",
+      "slot": "2026-12-17-20h",
+      "status": "healthy_exact_publication_and_polish_verified",
       "publications_during_alert": 0,
-      "announced_publication_count": 0,
-      "projects": [],
-      "publication_announced_for_slot": false,
-      "zero_publication_editorial_decision_completed": false,
+      "announced_publication_count": 3,
+      "publication_commit": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc",
+      "projects": [
+        "ak-patterson-still-here-tissu-proximite-separation-2026",
+        "snowman-peacock-geste-accessoire-image-continue-2026",
+        "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
+      ],
       "collection": {
-        "fresh": false,
+        "fresh": true,
         "coherent": true,
-        "wave_id": "github-50038014969",
+        "wave_id": "github-50134132770",
         "report_dates": {
-          "coverage": "2026-12-17T11:04:23.028997+00:00",
-          "inspection": "2026-12-17T11:04:42.111714+00:00",
-          "brief": "2026-12-17T11:04:54.270186+00:00",
-          "rss": "2026-12-17T11:15:06.114137+00:00"
+          "coverage": "2026-12-17T19:07:02.332779+00:00",
+          "inspection": "2026-12-17T19:07:19.636992+00:00",
+          "brief": "2026-12-17T19:07:29.448092+00:00",
+          "rss": "2026-12-17T19:18:36.544397+00:00"
         },
         "report_age_seconds": {
-          "coverage": 19128,
-          "inspection": 19109,
-          "brief": 19097,
-          "rss": 18485
+          "coverage": 1714,
+          "inspection": 1697,
+          "brief": 1687,
+          "rss": 1020
         },
         "sources_attempted": 182,
         "sources_opened": 155,
         "source_failures": 27,
         "target_met": true,
         "inspections_attempted": 160,
-        "inspections_opened": 158,
+        "inspections_opened": 156,
+        "image_candidates": 102,
+        "brief_unapproved": 34,
         "rss_attempted": 43,
         "rss_parsed": 41,
         "rss_failed": 2,
         "rss_failures": [
           {
-            "source": "Graphéine",
-            "url": "https://www.grapheine.com/feed",
-            "error": "The read operation timed out"
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
           },
           {
             "source": "BP&O",
@@ -29765,21 +29988,9 @@
         ],
         "active_collectors": [],
         "refreshed_during_alert": false,
-        "refresh_required": [
-          "sources",
-          "rss"
-        ],
-        "note": "Rapports sources11h04UTC etRSS11h15UTC périmés au suivi reçuà17h21Paris; fraîcheur stricte échouée, cohérence des trois rapports sources conservée. Dernierscollecteurscomplétés, aucunencours parmi10derniersruns. Cettealerte nerelance pascollecte etnepublieaucunefiche; actualisation au prochain passage éditorial."
+        "note": "Collectes GitHub19h07 sources et19h18RSS fraîches et cohérentes.155/182ouvertures mécaniques et41/43RSS,27échecs sources et2RSS distincts des lectures éditoriales. Aucun collecteur relancé pendant cette alerte."
       },
-      "last_verified_publication_audit": {
-        "slot": "2026-12-17-12h",
-        "publication_commit": "9fe455999c3ca360cae4c9d5f2a8cf0ed01df148",
-        "projects": [
-          "stray-kids-irreplaceable-seuils-souvenir-2026",
-          "cirque-alice-londres-piste-spectateur-echelle-2026",
-          "city-gates-johatsu-visage-ville-effacement-2026",
-          "bear-piano-rsc-matiere-costume-famille-celebrite-2026"
-        ],
+      "verification": {
         "exactly_three_editorial_files": true,
         "registry_ids_match": true,
         "new_feed_ids_match": true,
@@ -29788,21 +29999,37 @@
         "verified_new_projects_exact": true,
         "verified_cards_exact": true,
         "generic_render_not_counted": true,
-        "artifact_id": 17108850299,
-        "artifact_sha256": "70092dc67d017698ed9fd0250cf4496e7576b26a252b859433ce2c55a572a668",
+        "artifact_id": 17154302288,
+        "artifact_sha256": "813a7fbca82aae1141bdce78c04a6a5fe282545872c28526a0e23536ea6600c6",
         "artifact_digest_matches_fresh_github": true,
         "artifact_not_expired": true,
-        "pages_run": 50039000212,
+        "pages_run": 50137021079,
         "pages_status": "success",
-        "render_run": 50039002697,
+        "render_run": 50137024990,
         "render_status": "success",
-        "public_three_json_equal_editorial_commit": true,
-        "original_public_visual_review_at": "2026-12-17T11:12:46.268Z",
-        "new_screenshot_review_during_alert": false
+        "original_public_visual_review_at": "2026-12-17T19:24:39.472Z",
+        "new_screenshot_review_during_alert": false,
+        "content_polish": {
+          "head": "05dff6aa2ce3a347154b89658e9543738041e7cc",
+          "base": "408cd28a98654cc10b65e589fbb8da32678894f2",
+          "artifact_id": 17154148101,
+          "artifact_sha256": "34d5fb313852301d514108b3b35a33e4f1fb41a2bc7c6a1f59a1b4b23842099a",
+          "pages_run": 50137985313,
+          "render_run": 50137988468,
+          "pages_status": "success",
+          "render_status": "success",
+          "verification_json_read_directly_from_zip": true,
+          "artifact_digest_matches_fresh_github": true,
+          "verified_new_projects": [],
+          "verified_cards_exact": true,
+          "new_wave_count": 0,
+          "public_three_json_equal_polished_commit": true,
+          "original_polish_visual_review_at": "2026-12-17T19:28:24.334Z"
+        }
       },
       "technical_deployment": {
-        "run_id": 50042812804,
-        "head": "3f98c2fb6abaed935efb0ec0f6c4045e2b7ee774",
+        "run_id": 50138487507,
+        "head": "efc8edfb12a16703614d83199a5dcf6891615ed3",
         "status": "success",
         "changed_files": [
           "data/editorial_execution_state.json"
@@ -29811,13 +30038,13 @@
       },
       "triggered_before_followup_time": false,
       "delayed_trigger": true,
-      "resume_required": true,
+      "resume_required": false,
       "notification_required": false,
       "user_action_required": false,
-      "next_editorial_slot": "2026-12-17-16h",
+      "next_editorial_slot": "2026-12-18-06h",
       "historical_priority": "2026-12-16-06h",
       "older_historical_priority": "2026-12-14-06h",
-      "note": "Suivi16h30 reçuà17h21Paris :mêmecréneau16h contrôlé. Aucune entréeéditoriale, identité oupublicationattribuéeà16h dansle registre; aucunpassageéditorial enregistré. Les7fichesvérifiéesdes6h/12hrestent distinctes. Preuveexacte du12h relue etrecoupée, aucune nouvellecapturevisuelle pendantalerte. Dernierdéploiement3f98c2f nechangeque registre, exclu du décompte. Créneau16h àreprendre lorsduprochainpassageéditorial, paszéro-sujet validéinventé.20hàvenir etretardshistoriquesconservés."
+      "note": "Suivi de20h30 reçu à20h34 Paris, même créneau20h contrôlé. Trois nouvelles identités confirmées dans le commit des trois JSON et l’artefact exact ; retouche des espaces contrôlée séparément avec zéro nouvelle identité. Deux archives relues directement et empreintes comparées aux métadonnées GitHub fraîches, quatre runs réussis et trois JSON publics conformes au commit poli. Les trois couvertures et décryptages ont été vus à la publication puis après retouche ; aucun nouvel examen visuel pendant cette alerte. Dernier déploiement efc8edf ne modifie que le registre, exclu du décompte. Quatre vagues du17 et13identités vérifiées ; retards réels et créneaux historiques incomplets conservés. Prochain créneau18décembre6h."
     },
     "last_editorial_update_at": "2026-12-17T19:25:17.942Z"
   },
