@@ -4378,6 +4378,46 @@
             "text": "Le décor et le costume règlent ensemble la place que prend le corps dans l’image."
           }
         ]
+      },
+      {
+        "id": "2026-12-17-20h",
+        "slot": "2026-12-17-20h",
+        "status": "public_verified",
+        "projects": [
+          "ak-patterson-still-here-tissu-proximite-separation-2026",
+          "snowman-peacock-geste-accessoire-image-continue-2026",
+          "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
+        ],
+        "count": 3,
+        "publication_commit": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc",
+        "trigger": "delayed_scheduled_editorial_wave",
+        "feed_count": 363,
+        "verified_at": "2026-12-17T19:22:31.540Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50137021079",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50137024990",
+        "artifact_id": 17154302288,
+        "artifact_sha256": "813a7fbca82aae1141bdce78c04a6a5fe282545872c28526a0e23536ea6600c6",
+        "proof_head": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc",
+        "proof_base": "a93d85264c6fa7defa3dcbc46327a217dc766220",
+        "verified_new_projects": [
+          "ak-patterson-still-here-tissu-proximite-separation-2026",
+          "snowman-peacock-geste-accessoire-image-continue-2026",
+          "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "ak-patterson-still-here-tissu-proximite-separation-2026",
+            "text": "La surface qui empêche de voir rend l’effort du corps visible."
+          },
+          {
+            "project_id": "snowman-peacock-geste-accessoire-image-continue-2026",
+            "text": "Le geste relie l’accessoire et l’écran dans une même action."
+          },
+          {
+            "project_id": "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026",
+            "text": "Répéter une situation de portrait rend les différences entre les membres plus visibles."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -26839,13 +26879,311 @@
         "result": "Les trois cartes correspondent aux projets et sources revus : duo SUPER JUNIOR-D&E sur fauteuils, colonne et bras d’Astral Twin, Tiwa et danseuse en hauts blancs. Images réellement chargées et nettes, visuels vidéo officiels à meilleure résolution utilisés. Textes français lisibles, surlignages présents et intérêt DA conforme aux analyses. Les trois décryptages sont ouverts sur les captures, comparaison avec les originaux effectuée. Le bandeau fixe recouvre toujours une partie des longues captures : notamment une portion du titre Astral Twin et le début de certains textes ; cette limite de capture n’est pas déclarée corrigée. Aucun schéma ou visuel généré de substitution.",
         "capture_limit": "Le bandeau fixe recouvre une bande des captures longues et masque certains débuts de texte ; limite de capture observée, aucune correction d’interface revendiquée. Les deux couvertures YouTube officielles sont désormais en1280px, la photo OFFF en850px ; recadrage par les cartes conservé."
       }
+    },
+    "2026-12-17-20h": {
+      "id": "2026-12-17-20h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-17T19:24:39.472Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "editorial_trigger_at": "2026-12-17T19:12:51.680Z",
+        "slot_paris": "2026-12-17 20:00 Europe/Paris",
+        "early_preparation": false,
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-17T19:20:48.617Z",
+        "note": "Créneau20h déclenché à20h12 Paris, publié après recherche ; retard réel conservé."
+      },
+      "collection": {
+        "wave_id": "github-50134132770",
+        "coverage_checked_at": "2026-12-17T19:07:02.332779+00:00",
+        "inspection_updated_at": "2026-12-17T19:07:19.636992+00:00",
+        "brief_prepared_at": "2026-12-17T19:07:29.448092+00:00",
+        "rss_collected_at": "2026-12-17T19:18:36.544397+00:00",
+        "fresh": true,
+        "coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 155,
+        "source_failures": 27,
+        "target_met": true,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "image_candidates": 102,
+        "brief_unapproved": 34,
+        "rss_attempted": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "github",
+        "rss_execution": "github",
+        "collection_commit": "a93d85264c6fa7defa3dcbc46327a217dc766220",
+        "credential_access": false,
+        "workflow_dispatches": 0,
+        "initially_stale_local_groups": [],
+        "actual_refresh_groups": [],
+        "note": "Identité exacte du dépôt et ID1449156184 confirmés par connecteur avant lecture. Rapports GitHub sources19h07 et RSS19h07 frais, donc aucune collecte relancée.34titres de brief et61titres RSS lus ; nouveau RSS19h18 arrivé pendant la prospection et relu après rebase.155/182ouvertures mécaniques,27échecs ;156/160inspections,102images candidates. RSS41/43 : Jack Morton et BP&O403 conservés sans contournement. Ces ouvertures ne sont pas182lectures éditoriales."
+      },
+      "publication": {
+        "id": "2026-12-17-20h",
+        "slot": "2026-12-17-20h",
+        "status": "public_verified",
+        "projects": [
+          "ak-patterson-still-here-tissu-proximite-separation-2026",
+          "snowman-peacock-geste-accessoire-image-continue-2026",
+          "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
+        ],
+        "count": 3,
+        "publication_commit": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc",
+        "trigger": "delayed_scheduled_editorial_wave",
+        "feed_count": 363,
+        "verified_at": "2026-12-17T19:22:31.540Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50137021079",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50137024990",
+        "artifact_id": 17154302288,
+        "artifact_sha256": "813a7fbca82aae1141bdce78c04a6a5fe282545872c28526a0e23536ea6600c6",
+        "proof_head": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc",
+        "proof_base": "a93d85264c6fa7defa3dcbc46327a217dc766220",
+        "verified_new_projects": [
+          "ak-patterson-still-here-tissu-proximite-separation-2026",
+          "snowman-peacock-geste-accessoire-image-continue-2026",
+          "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "ak-patterson-still-here-tissu-proximite-separation-2026",
+            "text": "La surface qui empêche de voir rend l’effort du corps visible."
+          },
+          {
+            "project_id": "snowman-peacock-geste-accessoire-image-continue-2026",
+            "text": "Le geste relie l’accessoire et l’écran dans une même action."
+          },
+          {
+            "project_id": "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026",
+            "text": "Répéter une situation de portrait rend les différences entre les membres plus visibles."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-17T19:22:18.248Z",
+        "selection": "Trois fiches alternées C/S/C après élargissement. AK Patterson : nouveau propos de conception publié17 sur film3 ; Snowman : dossier fabrication16 repris17 sur production déjà jouée cet automne ; DIALOGUE+ : vrai film16 à12:30UTC. Dates séparées et explicites. Scores17/18/16, relecture indépendante. Autres sujets écartés pour manque de nouveauté ou de leçon spécifique, pas de quatrième fiche ajoutée pour quota.",
+        "visuals": "AK Patterson :7planches L3 à5s toutes vues et4couvertures maxres comparées, maxres2 mains/barrière retenue. DIALOGUE+ :14planches L3 à2s toutes vues et4couvertures maxres comparées, vignette groupe titrée d’origine retenue. Snowman :3photographies distinctes333/138/299 vues ;24 téléchargements sont des tailles/variantes de ces3photos, pas24vues distinctes. Couverture138 photographie réelle de production Ellie Kurttz, pas dessin de substitution. Corpus visuel revu, aucune image générée ni schéma. Pas écoute/visionnage continu ou spectacle entier revendiqués.",
+        "theory": "AGENTS, barème et base DA relus. Barnwell/Landis pour matière et corps, Howard/Palmer pour jeu/espace/image, Block pour répétition/variation du portrait. Aucune nouvelle lecture intégrale du Drive prétendue.",
+        "other_candidates": [
+          {
+            "project": "Olivia Rodrigo — The Book of Love",
+            "url": "https://www.youtube.com/watch?v=bHGJkResm5w",
+            "status": "rejected_reupload_of_existing_march_film",
+            "evidence": "FEMMUSIC17 et upload officiel War Child17 à15:00:12UTC semblaient annoncer une sortie neuve. Description complète/crédits lus,15planches L3 à2s toutes vues. Recoupement indépendant : Promonews11mars, Shots27avril, prix British Arrows et projet Academy documentent déjà même film, mêmes enfants/Glazer/Billy Boyd Cape. Aucune révélation DA neuve du17 ; rechargement ne rend pas œuvre récente. Non publié malgré intérêt réel. FEMMUSIC orthographie Cope mais primaire confirme Cape."
+          },
+          {
+            "project": "LEAGUE OF DISTORTION — This Ship’s A Wreck",
+            "url": "https://www.youtube.com/watch?v=Xz2Vngqv2yI",
+            "status": "fresh_video_reviewed_below_editorial_threshold",
+            "scores": {
+              "choice": 3,
+              "effect": 3,
+              "lesson": 2,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": "Vrai film17à15:00:08UTC191s, Napalm officiel ; description entière lue, Mirko Witzki/Witzki Visions/Rusty Reel crédités.11planches L3 à2s toutes vues, silhouettes sombres et surfaces lumineuses bleutées. Angle de dissolution silhouette/fond encore trop générique,13/20. Quatre couvertures maxres téléchargées non vues ; ne pas prétendre contrôle de couverture ou matière/projection identifiée."
+          },
+          {
+            "project": "Theo Bleak — Light in the Aisle",
+            "url": "https://www.youtube.com/watch?v=I5eZqMpT_g0",
+            "status": "fresh_lyric_video_partially_reviewed_not_selected",
+            "evidence": "Film officiel16à00:00:13UTC180s. FEMMUSIC16 et description entière lus.11planches téléchargées, seulement0/3/6/9/10vues : même portrait noir et blanc dans une voiture avec paroles roses. Angle de conception spécifique non établi, pas totalité du film ou couverture examinée prétendue."
+          },
+          {
+            "project": "Tha Engineers feat Jane Handcock — Secrets",
+            "url": "https://www.youtube.com/watch?v=ouEwas8Pf3Y",
+            "status": "fresh_video_partially_reviewed_not_selected",
+            "evidence": "Primaire16à18:00:07UTC211s et description entière lus, HipHop.Ninja16 ouvert.12planches téléchargées, seulement0/3/6/9/11vues : studio sombre, rouge sur portraits à travers grille et groupe sur noir. Crédit final observé Idris Sultan. Angle encore ordinaire, sept autres planches/couvertures non vues ; pas analyse complète ni visuel prêt prétendus."
+          },
+          {
+            "project": "Keli Holiday — Love Was A Stranger director’s cut",
+            "url": "https://www.promonews.tv/videos/2026/12/17/keli-holiday-love-was-stranger-director%E2%80%99s-cut-isaac-brown/97282",
+            "status": "rejected_no_substantial_fresh_design_revelation_established",
+            "evidence": "Article17 entièrement lu et crédits, Vimeo1253178836 identifié mais pas visionné. Film officiel iRINYDqqjH8 existe6octobre, entretien réalisateur RollingStone7octobre explique déjà cible/armes/jugement. Aucun changement DA substantiel du director’s cut établi ; pas nouvelle fiche automatique depuis date d’article."
+          },
+          {
+            "project": "Vaundy Fest — Kiyoshi Nakagawa",
+            "url": "https://visualatelier8.com/kiyoshi-nakagawas-stage-lighting-fest-tokyo/",
+            "status": "historical_broadcast_freshness_not_approved",
+            "evidence": "Article16 retrouvé et texte de recherche lu : émission2juin2025. Dossier primaire v2com14décembre repéré, prix et explications à recouper avant de prétendre une révélation dans72h. Aucune photographie réellement vue ni captation examinée. Piste de référence possible, pas nouveau show16."
+          },
+          {
+            "project": "The Adding Machine — Actors’ Gang",
+            "url": "https://www.broadwayworld.com/los-angeles/article/Photos-THE-ADDING-MACHINE-at-The-Actors-Gang-20261215",
+            "status": "return_announcement_not_ready_as_fresh_design_project",
+            "evidence": "Article15 ouvert, production revient21janvier2027 ; pas première15. Information Anyma/Sisyphe ne suffit pas à prouver un nouveau dispositif récent. Aucune photo vue ou crédit approfondi ; pas fiche prête."
+          },
+          {
+            "project": "Coi Leray / Helena Deland / NPC",
+            "status": "handoff_preserved_not_automatically_published",
+            "evidence": "Pistes déjà partiellement revues, pas nouvelle lecture complète prétendue. Coi reste angle restaurant de fête insuffisant malgré nouvelle source TheSource17 ; NPC et Helena angle non établi. Ni fiches prêtes ni photos vues inventées."
+          },
+          {
+            "project": "Autres résultats et rattrapages historiques",
+            "status": "triage_and_recency_reconciliation",
+            "evidence": "Recherche clips/spectacles/concerts/TV élargie et titres catalogue lus. Palladium Cinderella, Bear and Piano, Secret Garden, Cirque Alice, Face Check, Tiwa, Astral Twin et tous projets antérieurs dédoublonnés. Annonces de matériel/postes/calendriers ≠nouveaux projets DA. Incomplets9/10/14/16 et antérieurs relus dans registre, aucune ancienne vague clôturée avec les fiches du17. Sources403 et refus d’identifiants préservés."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=4Fjzr5C92Jk",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z",
+            "locator": "Chaîne officielle AK Patterson, film publié le3 décembre2026 à09:47:49UTC,302s. Description et crédits entiers lus : Martyn Thomas, image Olli Collins, décor Kristin Duffy, danse et mouvement Laurie Case. Sept planches L3 à5s toutes examinées. Pas écoute ou visionnage continu revendiqués."
+          },
+          {
+            "url": "https://www.promonews.tv/videos/2026/12/17/ak-patterson-im-still-here-martyn-thomas/97289",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z",
+            "locator": "Article du17 décembre entièrement lu : explication de Martyn Thomas sur le tournage à travers matières et tissus pour rendre une présence proche mais inaccessible ; déclaration de Patterson sur sa voix. Clip sorti le3 décembre, pas un nouveau film du17. Actualité retenue = cette explication de conception."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/4Fjzr5C92Jk/maxres2.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z",
+            "locator": "Couverture originale réellement vue, provenance et crédit consignés, aucune licence ouverte inventée."
+          },
+          {
+            "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z",
+            "locator": "Page officielle Sadler’s Wells ouverte : nouvelle production de Will Tuckett, décor Anna Fleischle, costume du Snowman Tahra Zafar ; saison au Peacock jusqu’au3 janvier2027. Le18 décembre affiché est une date restante de billetterie, pas la création. Page officielle Learn the Choreo et ses crédits lus : vidéo Nina Dunn, lumière Matt Daw, danse Footprint Dance documentée."
+          },
+          {
+            "url": "https://www.avinteractive.com/news/media-servers/disguise-brings-real-time-graphics-to-live-snowman-show-17-12-2026/",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z",
+            "locator": "Dossier du17 décembre entièrement lu, recoupé avec communiqué Bubble/Disguise publié le16. Nina Dunn explique suivi des arbres manipulés, oiseaux quittant l’accessoire vers le ciel LED et continuité sol/fond pendant le vol. Nouvelle information de fabrication sur un spectacle déjà joué cet automne, pas première du17."
+          },
+          {
+            "url": "https://cdn.assets-sa.emap.com/wp-content/uploads/sites/9/2026/12/Photo%C2%A9EllieKurttz_-TheSnowman_138_Retouched-1024x682.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z",
+            "locator": "Couverture originale réellement vue, provenance et crédit consignés, aucune licence ouverte inventée."
+          },
+          {
+            "url": "https://bubbleagency.com/the-snowman-sends-christmas-audiences-soaring-with-real-time-stage-graphics-powered-by-disguise-ex-range/",
+            "locator": "Communiqué original Disguise/Bubble du16 décembre ouvert et lu : propos de Nina Dunn sur suivi des gestes, arbres et vol ; même communiqué repris par AV et KitPlus, pas trois témoignages indépendants.",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z"
+          },
+          {
+            "url": "https://www.sadlerswells.com/digital-stage/learn-the-choreo-the-snowman/",
+            "locator": "Page officielle et transcription lues : scène Footprint Dance du début du spectacle et crédits de la production. Transcription consultée, vidéo de13minutes non visionnée en entier.",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z"
+          },
+          {
+            "url": "https://www.londontheatre1.com/reviews/the-snowman-2026-peacock-theatre/",
+            "locator": "Critique du30 novembre recoupant saison21novembre–3janvier et décor/vol ; revue ancienne utilisée pour dater la production, pas pour fabriquer une nouveauté du16.",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vrZnOs7whlA",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z",
+            "locator": "Chaîne officielle DIALOGUE+, clip publié16décembre12:30:08UTC,249s ; description entière lue. Réalisation 安井塑宇, image 佐々木尚, lumière 山田拓実, chorégraphie 沢口かなみ, stylisme 柏木作夢, production SEP. Quatorze planches L3 à2s toutes vues, quatre couvertures maxres comparées."
+          },
+          {
+            "url": "https://dialogue-music.jp/discography/32_novel-plus/",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z",
+            "locator": "Fiche officielle de NOVEL+ entièrement ouverte : titre 嵐の中で咲け, album23décembre distinct du clip16. Notice officielle de campagne du16 confirme le lancement du titre. Article Crunchyroll17 retrouvé pour recoupement mais terminal ne retourne qu’une coquille HTML, pas lecture intégrale revendiquée."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/vrZnOs7whlA/maxresdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z",
+            "locator": "Couverture originale réellement vue, provenance et crédit consignés, aucune licence ouverte inventée."
+          },
+          {
+            "url": "https://dialogue-music.jp/news/2026/12/16-6/",
+            "locator": "Notice officielle LINE MUSIC du16 décembre ouverte : le titre 嵐の中で咲け est disponible le16, album prévu23. Recoupement de date musique, date film vérifiée séparément sur chaîne officielle.",
+            "status": "opened",
+            "checked_at": "2026-12-17T19:22:18.248Z"
+          }
+        ]
+      },
+      "publication_recovery": {
+        "initial_local_editorial_commit": "2cf112f",
+        "rejected_push": "non-fast-forward",
+        "new_remote_head": "a93d852",
+        "remote_changes": "collection_report_only",
+        "resolution": "rebase_preserving_newer_remote_rss_report_then_revalidate_both_guards",
+        "revalidated_after_rebase": true,
+        "pushed_with_pre_push_hook": true,
+        "no_force_push": true,
+        "no_duplicate_publication": true
+      },
+      "resume_plan": {
+        "slot": "2026-12-17-20h",
+        "first_step": "completed",
+        "completed_at": "2026-12-17T19:22:31.540Z"
+      },
+      "notes": "Vague20h déclenchée à20h12 Paris, trois nouvelles fiches C/S/C vérifiées sur le site. Commit exact et3identités concordants, ZIP relu directement et empreinte conforme. Trois captures de décryptages et flux examinés, trois images authentiques chargées. Aucun rattrapage historique soldé avec ces fiches. Quatre vagues du17 sont vérifiées, sans ponctualité des quatre horaires prétendue.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 50137021079,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc"
+        },
+        "chromium": {
+          "run_id": 50137024990,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-17T19:24:39.472Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 50137024990,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "ak-patterson-still-here-tissu-proximite-separation-2026",
+          "snowman-peacock-geste-accessoire-image-continue-2026",
+          "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
+        ],
+        "result": "Les trois cartes correspondent aux projets et visuels examinés : mains devant barrière translucide pour AK Patterson, vraie photographie de production Snowman avec enfant et interprète suspendus, vignette officielle de groupe DIALOGUE+. Images chargées et lisibles, surlignages présents et intérêt DA conforme aux analyses. Trois décryptages ouverts sur les captures, texte relu. Le bandeau fixe recouvre toujours une portion des captures longues ; pas correction de cette limite revendiquée. Quelques espaces de dates à rétablir dans les textes publics, sans erreur de faits ou d’identité.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une portion des captures longues et masque certains débuts de texte ; limite observée, aucune correction d’interface revendiquée. Couvertures YouTube officielles1280px et photo Snowman1024px chargées ; recadrage de carte conservé."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-17-20h",
-    "previous_slot": "2026-12-17-16h",
-    "checked_at": "2026-12-17T16:38:41.776Z",
-    "status": "afternoon_verified_evening_preparation_pending",
+    "slot": "2026-12-18-06h",
+    "previous_slot": "2026-12-17-20h",
+    "checked_at": "2026-12-17T19:25:17.942Z",
+    "status": "four_daily_waves_verified_next_morning_preparation_pending",
     "candidate_handoff": [
       {
         "project": "Helena Deland — Great Dreams",
@@ -26866,18 +27204,7 @@
         "pending": "Film16à18:00:29UTC165s ; description complète lue,10 planches téléchargées et seulement0/3/6/9 examinées. Restaurant de fête, tenues ivoire, fenêtre neige/ville. Angle encore ordinaire ; six autres planches et couvertures à examiner, aucun intérêt DA validé. Pas publication pour remplir."
       }
     ],
-    "already_published_today": [
-      "nick-cave-o-children-polaroids-hors-cadre-2026",
-      "secret-garden-signature-portraits-corps-portes-2026",
-      "hot-joy-mean-again-ring-place-du-regard-2026",
-      "stray-kids-irreplaceable-seuils-souvenir-2026",
-      "cirque-alice-londres-piste-spectateur-echelle-2026",
-      "city-gates-johatsu-visage-ville-effacement-2026",
-      "bear-piano-rsc-matiere-costume-famille-celebrite-2026",
-      "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
-      "astral-twin-offf-faces-ecran-present-memoire-2026",
-      "tiwa-savage-african-baddie-architecture-portraits-collectif-2026"
-    ],
+    "already_published_today": [],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
       "RsyyuwIL3j4",
@@ -26893,7 +27220,9 @@
       "yiCVIT5q3Uw",
       "iG6w8ybce6I",
       "NlR5SLvu1mI",
-      "g3uqE1JHlNU"
+      "g3uqE1JHlNU",
+      "4Fjzr5C92Jk",
+      "vrZnOs7whlA"
     ],
     "excluded_stale_or_existing_candidates": [
       {
@@ -26947,17 +27276,48 @@
       {
         "project": "Face Check / African Baddie / Astral Twin",
         "reason": "Publiés et vérifiés au16h du17. Astral Twin est la version OFFF d’avril et une explication publiée16, pas une nouvelle représentation. Ne pas republier ces œuvres via autre source ou image."
+      },
+      {
+        "project": "AK Patterson / The Snowman / DIALOGUE+",
+        "reason": "Publiés et vérifiés au20h du17. Nouvelles explications17/16 pour AK et Snowman, vrai film16 pour DIALOGUE+. Pas doublon par autre image/article."
+      },
+      {
+        "project": "Olivia Rodrigo — The Book of Love",
+        "reason": "FEMMUSIC et nouvel upload17 trompeurs sur la nouveauté : même film documenté enmars/avril2026 et récompensé avant.15planches toutes vues, pas nouvelle information DA17. Archive éventuelle seulement."
+      },
+      {
+        "project": "League of Distortion — This Ship’s A Wreck",
+        "reason": "11planches toutes vues,13/20 ; angle de silhouette/fond trop générique. Vrai nouveau film17 mais pas publication de remplissage."
+      },
+      {
+        "project": "Keli Holiday / The Adding Machine / Vaundy Fest",
+        "reason": "Sources récentes sur projets anciens ou reprise future. Nouveauté DA dans72h non établie, pas fiches prêtes ; détails dans audit20h."
       }
     ],
     "historical_resume_priority": "2026-12-16-06h",
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Préparer le créneau20h dès son déclenchement : vérifier les collectes actives et la fraîcheur, lire les rapports, dédoublonner les10 projets du jour et tout l’historique ; approfondir les pistes seulement si leur mécanisme DA se précise, rechercher aussi de vrais nouveaux concerts/spectacles. Attendre19UTC avant publication si déclenchement anticipé. Conserver les rattrapages historiques séparés.",
-    "visual_quality_handoff": "Comparer les couvertures officielles à haute résolution avec les portraits pour choisir une image sobre et utile. Cette vague a utilisé maxresdefault pour le duo et maxres2 pour Tiwa après examen ; trois images publiques chargées. Le bandeau fixe continue à masquer une bande de captures longues ; pas correction de l’interface pendant la veille.",
+    "next_action": "Préparer le18décembre6h selon fraîcheur réelle des rapports et collecteurs actifs. Dédoublonner les13projets du17 et tout l’historique ; ne pas recycler Olivia17 ou Keli. Reprendre Coi/Helena/NPC seulement si un angle concret se précise et encore frais, rechercher clips et spectacles nouveaux. Si déclenchement anticipé, attendre5UTC avant publication. Rattrapages historiques séparés.",
+    "visual_quality_handoff": "Trois nouvelles images authentiques chargées au20h ; couvertures originales1280px et vraie photo production1024px. Conserver la sobriété. Bandeau fixe encore superposé aux captures longues. Espaces de dates à polir dans les trois textes de20h sans nouvelle identité.",
     "proof_recovery_handoff": "API listeActions avait renvoyé un ancien statutin_progress après créationartifact. Endpointsindividuels avecdate/no-cache ont confirmé deuxsuccès puis helpercomplete-radar-wave-fresh.cjs a refait touslescontrôles avecparamètredate. ConservergardesexactSHA/identités/digest/3JSON, ne pas supprimerassertiondesuccès.",
-    "user_action_required": false
+    "user_action_required": false,
+    "previous_day_published": [
+      "nick-cave-o-children-polaroids-hors-cadre-2026",
+      "secret-garden-signature-portraits-corps-portes-2026",
+      "hot-joy-mean-again-ring-place-du-regard-2026",
+      "stray-kids-irreplaceable-seuils-souvenir-2026",
+      "cirque-alice-londres-piste-spectateur-echelle-2026",
+      "city-gates-johatsu-visage-ville-effacement-2026",
+      "bear-piano-rsc-matiere-costume-famille-celebrite-2026",
+      "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+      "astral-twin-offf-faces-ecran-present-memoire-2026",
+      "tiwa-savage-african-baddie-architecture-portraits-collectif-2026",
+      "ak-patterson-still-here-tissu-proximite-separation-2026",
+      "snowman-peacock-geste-accessoire-image-continue-2026",
+      "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
+    ]
   },
-  "updated_at": "2026-12-17T16:38:41.776Z",
+  "updated_at": "2026-12-17T19:25:17.942Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -27549,25 +27909,24 @@
       "notes": "Une vague du16 décembre vérifiée :20h, trois nouvelles fiches uniques. Le matin a été interrompu sans publication et12/16h ne présentent aucune publication enregistrée au contrôle20h; trois créneaux incomplets et séparés. Préparation anticipée20h poursuivie jusqu’à publication après l’heure. Les douze projets du15 ne sont ni reportés au16 ni comptés comme rattrapages. Pas quatre vagues réalisées ou ponctualité parfaite prétendues."
     },
     "2026-12-17": {
-      "checked_at": "2026-12-17T16:38:01.117Z",
+      "checked_at": "2026-12-17T19:24:39.472Z",
       "verified_slots": [
         "2026-12-17-06h",
         "2026-12-17-12h",
-        "2026-12-17-16h"
-      ],
-      "verified_new_projects": 10,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+        "2026-12-17-16h",
         "2026-12-17-20h"
       ],
-      "all_four_daily_slots_complete": false,
+      "verified_new_projects": 13,
+      "incomplete_slots": [],
+      "upcoming_slots": [],
+      "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-16-06h",
       "last_followup_checked_at": "2026-12-17T16:23:11.092Z",
       "last_followup_slot": "2026-12-17-16h",
       "last_followup_status": "incomplete_editorial_slot_missing_reports_stale",
-      "notes": "Trois vagues du17 vérifiées et10 identités uniques :3 au6h,4 au12h,3 au16h.16h reçu à17h24 puis vérifié à17h36 Paris, retard conservé.20h n’est pas encore échu. Les créneaux historiques incomplets restent distincts et les quatre horaires ne sont pas déclarés ponctuels.",
+      "notes": "Les quatre vagues du17 sont vérifiées :3 au6h,4 au12h,3 au16h,3 au20h, soit13identités uniques.20h reçu à20h12 puis preuve publique20h22 Paris ; retards conservés, les quatre créneaux ne sont pas déclarés ponctuels. Les créneaux historiques incomplets restent distincts.",
       "last_followup_resolution": {
         "slot": "2026-12-17-16h",
         "checked_at": "2026-12-17T16:38:41.776Z",
@@ -27931,15 +28290,15 @@
       "2026-12-16-12h",
       "2026-12-16-16h"
     ],
-    "next_action": "prepare_2026_12_17_20h_editorial_wave_and_preserve_historical_recovery",
+    "next_action": "prepare_2026_12_18_06h_editorial_wave_and_preserve_historical_recovery",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "16h_resolved_by_exact_publication_evening_pending",
-    "last_verified_publication_commit": "07198b112d7709af5980381a5fa3a706ac8ff5ba",
+    "status": "four_daily_waves_verified_historical_recovery_pending",
+    "last_verified_publication_commit": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Observation de suivi16h23UTC conservée. Le passage éditorial16h déclenché16h24UTC a publié trois nouvelles fiches, puis preuve exacte et images contrôlées.20h reste à venir. Aucun nouveau suivi ou créneau ancien déclaré vérifié.",
+    "note": "Passage20h déclenché20h12, trois fiches vérifiées et13identités sur les quatre créneaux du17. Dernier suivi16h23UTC conservé avec sa résolution ; aucun suivi futur20h30 prétendu. Rattrapages historiques encore incomplets.",
     "resolution": {
       "resolved_at": "2026-12-17T16:38:41.776Z",
       "original_followup_checked_at": "2026-12-17T16:23:11.092Z",
@@ -27958,18 +28317,18 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-17-16h",
-      "publication_commit": "07198b112d7709af5980381a5fa3a706ac8ff5ba",
+      "slot": "2026-12-17-20h",
+      "publication_commit": "eb291adf7166f7a304cfd8a61bd3e9ef30be9ddc",
       "projects": [
-        "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
-        "astral-twin-offf-faces-ecran-present-memoire-2026",
-        "tiwa-savage-african-baddie-architecture-portraits-collectif-2026"
+        "ak-patterson-still-here-tissu-proximite-separation-2026",
+        "snowman-peacock-geste-accessoire-image-continue-2026",
+        "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
       ],
-      "verified_at": "2026-12-17T16:36:29.321Z",
-      "render_run": 50102842705,
-      "artifact_id": 17140330435,
+      "verified_at": "2026-12-17T19:22:31.540Z",
+      "render_run": 50137024990,
+      "artifact_id": 17154302288,
       "publicly_verified_new_projects": 3,
-      "note": "Trois captures publiques et flux vus, preuve exacte et empreinte recoupées. Alerte16h précédente conservée avec son heure réelle, résolue par cette reprise tardive. Trois vagues du17 et10 identités vérifiées ;20h à venir."
+      "note": "Trois captures publiques et flux vus avec preuve exacte. Les quatre vagues du17 sont vérifiées :13identités ; retards réels conservés. Dernière alerte16h reste historique, pas nouveau suivi20h30 prétendu."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -29429,7 +29788,7 @@
       "older_historical_priority": "2026-12-14-06h",
       "note": "Suivi16h30 reçuà17h21Paris :mêmecréneau16h contrôlé. Aucune entréeéditoriale, identité oupublicationattribuéeà16h dansle registre; aucunpassageéditorial enregistré. Les7fichesvérifiéesdes6h/12hrestent distinctes. Preuveexacte du12h relue etrecoupée, aucune nouvellecapturevisuelle pendantalerte. Dernierdéploiement3f98c2f nechangeque registre, exclu du décompte. Créneau16h àreprendre lorsduprochainpassageéditorial, paszéro-sujet validéinventé.20hàvenir etretardshistoriquesconservés."
     },
-    "last_editorial_update_at": "2026-12-17T16:38:41.776Z"
+    "last_editorial_update_at": "2026-12-17T19:25:17.942Z"
   },
   "next_wave_preparation_history": [
     {
@@ -30207,6 +30566,123 @@
       "proof_recovery_handoff": "API listeActions avait renvoyé un ancien statutin_progress après créationartifact. Endpointsindividuels avecdate/no-cache ont confirmé deuxsuccès puis helpercomplete-radar-wave-fresh.cjs a refait touslescontrôles avecparamètredate. ConservergardesexactSHA/identités/digest/3JSON, ne pas supprimerassertiondesuccès.",
       "user_action_required": false,
       "superseded_at": "2026-12-17T16:38:41.776Z"
+    },
+    {
+      "slot": "2026-12-17-20h",
+      "previous_slot": "2026-12-17-16h",
+      "checked_at": "2026-12-17T16:38:41.776Z",
+      "status": "superseded_after_evening_wave_verified",
+      "candidate_handoff": [
+        {
+          "project": "Helena Deland — Great Dreams",
+          "url": "https://www.youtube.com/watch?v=Y69B1vUH_bI",
+          "status": "fresh_primary_limited_frames_angle_not_selected",
+          "pending": "Vrai film16à05:01:33UTC,303s.7planches téléchargées, seulement0,2,4,6 vues, cadrage sur pieds et bas du corps, verres au sol. Éventuelle poursuite si un mécanismeDA se précise; trois autres planches et couvertures à examiner, description complète à lire. Pas fiche prête, pas film en continu ou écoute prétendus."
+        },
+        {
+          "project": "VB by the Sea feat Billy Gibbons — NPC",
+          "url": "https://www.youtube.com/watch?v=sZW6KmA5tnU",
+          "status": "fresh_primary_partially_seen_angle_not_established",
+          "pending": "Clip16décembre17:00:08UTC257s. Description entièrelue et15planchesL3de2stéléchargées,seulement0/3/7/11/14vues; dixautres nonvues, aucunecouverturevue. Studio/avion/cadragesdéformés/illustrationglobe aperçus, pas intérêtDAvalidé ni procédédeprisevucommeinnovationautomatique."
+        },
+        {
+          "project": "Coi Leray ft Lucky Daye — Milk N Cookies",
+          "url": "https://www.youtube.com/watch?v=xA7po2VU4IU",
+          "status": "fresh_video_partially_reviewed_not_approved",
+          "pending": "Film16à18:00:29UTC165s ; description complète lue,10 planches téléchargées et seulement0/3/6/9 examinées. Restaurant de fête, tenues ivoire, fenêtre neige/ville. Angle encore ordinaire ; six autres planches et couvertures à examiner, aucun intérêt DA validé. Pas publication pour remplir."
+        }
+      ],
+      "already_published_today": [
+        "nick-cave-o-children-polaroids-hors-cadre-2026",
+        "secret-garden-signature-portraits-corps-portes-2026",
+        "hot-joy-mean-again-ring-place-du-regard-2026",
+        "stray-kids-irreplaceable-seuils-souvenir-2026",
+        "cirque-alice-londres-piste-spectateur-echelle-2026",
+        "city-gates-johatsu-visage-ville-effacement-2026",
+        "bear-piano-rsc-matiere-costume-famille-celebrite-2026",
+        "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+        "astral-twin-offf-faces-ecran-present-memoire-2026",
+        "tiwa-savage-african-baddie-architecture-portraits-collectif-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "HtWjEHbl0Q4",
+        "RsyyuwIL3j4",
+        "H46cu415aR4",
+        "Xlc4NiN3ZKk",
+        "CV7a2in2a4c",
+        "GvOp-cXRNEQ",
+        "mSeXTKI8Dzs",
+        "WLtF7_i_O70",
+        "HdtL2i06VVc",
+        "9ngaKRBp7ts",
+        "JlzY6KjIV34",
+        "yiCVIT5q3Uw",
+        "iG6w8ybce6I",
+        "NlR5SLvu1mI",
+        "g3uqE1JHlNU"
+      ],
+      "excluded_stale_or_existing_candidates": [
+        {
+          "project": "Boviy / Superhuman / Lambrini Girls",
+          "reason": "Articles récents mais vrais films11décembre/27novembre/1erdécembre, aucune nouvelle informationDA substantielle retenue. Planches téléchargées non vues."
+        },
+        {
+          "project": "The Hellflowers / Treasure Island",
+          "reason": "Films de septembre/novembre et informations scéniques déjà publiques10/11décembre; pas sorties16."
+        },
+        {
+          "project": "Chloe Qisha — Mama!",
+          "reason": "Déjà publié. HeLikesBoys est désormais également publié pour révélations du16 : pas nouvelle fiche par changementURL ou nouvelle image."
+        },
+        {
+          "project": "Air Supply — Civic15",
+          "reason": "Photos exactes du concert vues mais angle trop générique non retenu. Six téléchargées,cinq examinées; photo25nonvue."
+        },
+        {
+          "project": "Rsko / Park Ji Hyeon",
+          "reason": "Toutes les planches examinées le15; angles encore trop génériques, pas fiches prêtes ni couvertures validées."
+        },
+        {
+          "project": "The Secret Garden / O Children / Mean Again",
+          "reason": "Désormais publiés et vérifiés au6h du17; ne pas republier ces œuvres avec une autre image ouURL."
+        },
+        {
+          "project": "Olivia Rodrigo — cigarette smoke",
+          "reason": "Trois planches seulement vues sur9 : silhouette et éclairage stables, angleDA non retenu. Vrai nouveau film16, aucune couverture ou totalité du spectacle examinées."
+        },
+        {
+          "project": "South Arcade — Splitscreen",
+          "reason": "Nouvel article16 avec primairej94gkmLLy08 déjà traité14; identité dédoublonnée."
+        },
+        {
+          "project": "Shared Reality Nutcracker / Dance Magazine",
+          "reason": "HTTP403 le17, ne pas contourner ni prétendre avoir consulté texte/photos."
+        },
+        {
+          "project": "Stray Kids — Irreplaceable / Cirque Alice London / Jōhatsu / The Bear and the Piano RSC",
+          "reason": "Les quatre œuvres sont désormais publiées et vérifiées au12h du17. Pas nouvellesfiches viaunautrearticle/image. CirqueAlicechangementdeproductionLondon déjàtraité, BearPianoétatscompletsdeproduction16 déjàtraités."
+        },
+        {
+          "project": "Bella Kay — Like a Dog",
+          "reason": "Vrai clip15,10planches et4couvertures toutes vues, description/crédits lus.13/20; analogiechien/texturecheveux/manteau encoreen surface, pas enseignementDAassezspécifique. Ne pas publierpourremplir."
+        },
+        {
+          "project": "Scrooge! Cirque Extravaganza — Derby",
+          "reason": "Relecture du primaire à16h : tournée de même production déjà jouée en2025, procédés Fezziwig/acrobates/fonds animés déjà décrits dans avis officiel de2025. Date Derby15–16 et revue16 ne suffisent pas à une nouvelle révélation DA. Bandes-annonces mélangent artistes passés/présents, pas preuve de cast2026."
+        },
+        {
+          "project": "Face Check / African Baddie / Astral Twin",
+          "reason": "Publiés et vérifiés au16h du17. Astral Twin est la version OFFF d’avril et une explication publiée16, pas une nouvelle représentation. Ne pas republier ces œuvres via autre source ou image."
+        }
+      ],
+      "historical_resume_priority": "2026-12-16-06h",
+      "other_incomplete_today": [],
+      "older_historical_resume_priority": "2026-12-14-06h",
+      "next_action": "Préparer le créneau20h dès son déclenchement : vérifier les collectes actives et la fraîcheur, lire les rapports, dédoublonner les10 projets du jour et tout l’historique ; approfondir les pistes seulement si leur mécanisme DA se précise, rechercher aussi de vrais nouveaux concerts/spectacles. Attendre19UTC avant publication si déclenchement anticipé. Conserver les rattrapages historiques séparés.",
+      "visual_quality_handoff": "Comparer les couvertures officielles à haute résolution avec les portraits pour choisir une image sobre et utile. Cette vague a utilisé maxresdefault pour le duo et maxres2 pour Tiwa après examen ; trois images publiques chargées. Le bandeau fixe continue à masquer une bande de captures longues ; pas correction de l’interface pendant la veille.",
+      "proof_recovery_handoff": "API listeActions avait renvoyé un ancien statutin_progress après créationartifact. Endpointsindividuels avecdate/no-cache ont confirmé deuxsuccès puis helpercomplete-radar-wave-fresh.cjs a refait touslescontrôles avecparamètredate. ConservergardesexactSHA/identités/digest/3JSON, ne pas supprimerassertiondesuccès.",
+      "user_action_required": false,
+      "superseded_at": "2026-12-17T19:25:17.942Z"
     }
   ]
 }
