@@ -25685,13 +25685,79 @@
         "publish_only_in_editorial_pass": true
       },
       "notes": "Constaté au contrôle20h : aucune publication ni identité attribuée à ce créneau dans le registre. Aucun déclenchement précis prétendu; les commits intermédiaires ne contenaient que des collectes et aucun des trois JSON éditoriaux. Rattrapage séparé, hors décompte."
+    },
+    "2026-12-17-06h": {
+      "id": "2026-12-17-06h",
+      "status": "incomplete",
+      "stage": "editorial_pass_not_recorded_and_reports_stale",
+      "checked_at": "2026-12-17T08:13:25.828Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "publication_announced": false,
+      "timing": {
+        "followup_trigger_at": "2026-12-17T08:11:51.734Z",
+        "intended_followup_at": "2026-12-17T05:30:00Z",
+        "slot_paris": "2026-12-17 06:00 Europe/Paris",
+        "followup_delayed": true,
+        "editorial_trigger_at": null
+      },
+      "collection": {
+        "fresh": false,
+        "coherent": true,
+        "wave_id": "github-49940283367",
+        "report_dates": {
+          "coverage": "2026-12-17T00:20:07.615488+00:00",
+          "inspection": "2026-12-17T00:20:24.111239+00:00",
+          "brief": "2026-12-17T00:20:33.160272+00:00",
+          "rss": "2026-12-17T00:36:19.349394+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 28398,
+          "inspection": 28382,
+          "brief": 28373,
+          "rss": 27426
+        },
+        "sources_attempted": 182,
+        "sources_opened": 155,
+        "source_failures": 27,
+        "target_met": true,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "rss_attempted": 43,
+        "rss_parsed": 42,
+        "rss_failed": 1,
+        "active_collectors": [],
+        "refreshed_during_alert": false,
+        "refresh_required": [
+          "sources",
+          "rss"
+        ],
+        "note": "Collectes GitHub nocturnes réussies mais rapports de00h20–00h36UTC périmés au suivi de08h11UTC. Fraîcheur stricte échouée, cohérence des trois rapports sources conservée. Cette alerte ne relance pas de collecte et ne publie pas de fiche; relecture et actualisation requises au passage éditorial."
+      },
+      "verification": {
+        "announced_editorial_commit": null,
+        "registry_projects_for_slot": 0,
+        "feed_unchanged_since_last_verified_editorial_commit": true,
+        "technical_collector_deployments_not_counted": true,
+        "last_verified_publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9"
+      },
+      "resume_plan": {
+        "slot": "2026-12-17-06h",
+        "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
+        "next_step": "read_fresh_reports_then_resume_editorial_selection_and_exact_public_render_verification",
+        "no_duplicate_collector_dispatch": true,
+        "publish_only_in_editorial_pass": true,
+        "zero_publications_is_not_completed_editorial_review": true
+      },
+      "notes": "Alerte de6h30 reçue à9h11Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le16à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du16 contrôlée à nouveau par preuve exacte, hors décompte du17. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé."
     }
   },
   "next_wave_preparation": {
     "slot": "2026-12-17-06h",
     "previous_slot": "2026-12-16-20h",
-    "checked_at": "2026-12-16T19:12:24.491Z",
-    "status": "evening_three_projects_verified_three_earlier_slots_incomplete_next_morning_requires_fresh_research",
+    "checked_at": "2026-12-17T08:13:25.828Z",
+    "status": "morning_editorial_resume_required_after_delayed_followup",
     "candidate_handoff": [
       {
         "project": "The Secret Garden — Signature Theatre",
@@ -25748,10 +25814,10 @@
       "2026-12-16-16h"
     ],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "À6h Paris17décembre, vérifier fraîcheur sources/RSS et absence de collecteur actif; préparer dans les cinq minutes avant l’heure mais publier seulement après5hUTC. Reprendre tout commit du même créneau au contrôle exact avant nouvelle publication. Dédupliquer les trois nouvelles œuvres20h et toute identité antérieure. Reprises6/12/16du16 et anciens retards séparés, sans leur réattribuer les trois fiches vérifiées du20h. Aucune fiche prête transmise; rechercher des projets nouveaux ou approfondir les deux pistes avant notation.",
+    "next_action": "Reprendre le créneau6h du17 au prochain passage éditorial : vérifier les collecteurs actifs, actualiser les deux groupes périmés, lire les rapports puis sélectionner de nouvelles identités et vérifier la publication exacte. Garder les vagues12h/16h/20h distinctes et les rattrapages historiques séparés. Aucune publication durant cette alerte.",
     "user_action_required": false
   },
-  "updated_at": "2026-12-16T19:32:08.122Z",
+  "updated_at": "2026-12-17T08:13:25.828Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -26341,6 +26407,27 @@
       "last_followup_slot": "2026-12-16-20h",
       "last_followup_status": "healthy_exact_publication_verified",
       "notes": "Une vague du16 décembre vérifiée :20h, trois nouvelles fiches uniques. Le matin a été interrompu sans publication et12/16h ne présentent aucune publication enregistrée au contrôle20h; trois créneaux incomplets et séparés. Préparation anticipée20h poursuivie jusqu’à publication après l’heure. Les douze projets du15 ne sont ni reportés au16 ni comptés comme rattrapages. Pas quatre vagues réalisées ou ponctualité parfaite prétendues."
+    },
+    "2026-12-17": {
+      "checked_at": "2026-12-17T08:13:25.828Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-17-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-17-12h",
+        "2026-12-17-16h",
+        "2026-12-17-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": "2026-12-17-06h",
+      "historical_resume_priority": "2026-12-16-06h",
+      "last_followup_checked_at": "2026-12-17T08:13:25.828Z",
+      "last_followup_slot": "2026-12-17-06h",
+      "last_followup_status": "incomplete_editorial_slot_missing_reports_stale",
+      "notes": "Matin du17 non publié et sans passage éditorial enregistré au contrôle tardif de9h11Paris. Rapports nocturnes périmés. Créneau6h à reprendre séparément; midi,16h et20h encore à venir. Les trois projets vérifiés du16 ne sont pas reportés sur le17."
     }
   },
   "public_render_format_recovery": {
@@ -26686,9 +26773,9 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-16T19:32:08.122Z",
-    "slot": "2026-12-16-20h",
-    "priority": "2026-12-16-06h",
+    "checked_at": "2026-12-17T08:13:25.828Z",
+    "slot": "2026-12-17-06h",
+    "priority": "2026-12-17-06h",
     "other_incomplete_slots": [
       "2026-12-14-06h",
       "2026-12-09-12h",
@@ -26696,17 +26783,18 @@
       "2026-12-10-16h",
       "2026-12-16-06h",
       "2026-12-16-12h",
-      "2026-12-16-16h"
+      "2026-12-16-16h",
+      "2026-12-17-06h"
     ],
-    "next_action": "prepare_2026_12_17_06h_with_2026_12_16_06h_12h_16h_recovery_separate",
+    "next_action": "resume_2026_12_17_06h_editorial_pass_with_fresh_sources_and_rss",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "healthy_exact_publication_verified",
+    "status": "incomplete_editorial_slot_missing_reports_stale",
     "last_verified_publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9",
     "last_verified_publication_count": 3,
-    "collection_refresh_required": false,
+    "collection_refresh_required": true,
     "user_action_required": false,
-    "note": "Suivi de20h30 déclenché à20h30min59s : même créneau20h contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Une vague du16 vérifiée, trois identités. Matin/midi/16h incomplets et anciens retards conservés séparément; prochain créneau17décembre6h.",
+    "note": "Alerte de6h30 reçue à9h11Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le16à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du16 contrôlée à nouveau par preuve exacte, hors décompte du17. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé.",
     "resolution": {
       "resolved_at": "2026-12-12T09:39:47.580Z",
       "original_followup_checked_at": "2026-12-12T08:02:17.164Z",
@@ -27816,84 +27904,169 @@
         "next_editorial_slot": "2026-12-16-06h",
         "historical_priority": "2026-12-14-06h",
         "note": "Alerte de6h30 reçue à9h42Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le15à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du15 contrôlée à nouveau par preuve exacte, hors décompte du16. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé."
+      },
+      {
+        "checked_at": "2026-12-16T19:32:08.122Z",
+        "scheduled_checkin_at": "2026-12-16T19:30:59.135Z",
+        "intended_check_at": "2026-12-16T19:30:00Z",
+        "slot": "2026-12-16-20h",
+        "status": "healthy_exact_publication_verified",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9",
+        "projects": [
+          "lany-stuck-cadre-mobile-bangkok-2026",
+          "beowulf-fingerless-objets-ombres-changement-echelle-2026",
+          "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
+        ],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "local-20261216T185938Z",
+          "report_dates": {
+            "coverage": "2026-12-16T18:59:38.953110+00:00",
+            "inspection": "2026-12-16T18:59:55.180001+00:00",
+            "brief": "2026-12-16T19:00:10.685953+00:00",
+            "rss": "2026-12-16T19:00:10.827404+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1949,
+            "inspection": 1933,
+            "brief": 1917,
+            "rss": 1917
+          },
+          "sources_attempted": 182,
+          "sources_opened": 162,
+          "source_failures": 20,
+          "rss_attempted": 43,
+          "rss_parsed": 42,
+          "rss_failed": 1,
+          "active_collectors": 0,
+          "refreshed_during_alert": false,
+          "note": "Repli public local des deux groupes achevé à la veille de 20 h; rapports frais et cohérents, contrôle strict réussi. 162 ouvertures mécaniques distinctes des lectures éditoriales. Aucun collecteur relancé pendant cette alerte."
+        },
+        "verification": {
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 17037378453,
+          "artifact_sha256": "1d296a6f40dce52b538a3db9b9634a5d49f05aa2022ceaa59ed8d12a68bbddf7",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 49880745612,
+          "pages_status": "success",
+          "render_run": 49880747607,
+          "render_status": "success",
+          "public_three_json_equal_editorial_commit": true,
+          "original_public_visual_review_at": "2026-12-16T19:11:34.862Z",
+          "new_screenshot_review_during_alert": false,
+          "latest_state_deployment": {
+            "run_id": 49881436866,
+            "head": "02ae63b5656cd551926a5fe07a14c280abc1af85",
+            "status": "success",
+            "editorial_publication": false
+          }
+        },
+        "triggered_before_followup_time": false,
+        "delayed_trigger": true,
+        "notification_required": false,
+        "user_action_required": false,
+        "resume_required": false,
+        "next_editorial_slot": "2026-12-17-06h",
+        "historical_priority": "2026-12-16-06h",
+        "older_historical_priority": "2026-12-14-06h",
+        "note": "Suivi de20h30 déclenché à20h30min59s : même créneau20h contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Une vague du16 vérifiée, trois identités. Matin/midi/16h incomplets et anciens retards conservés séparément; prochain créneau17décembre6h."
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-16T19:32:08.122Z",
-      "scheduled_checkin_at": "2026-12-16T19:30:59.135Z",
-      "intended_check_at": "2026-12-16T19:30:00Z",
-      "slot": "2026-12-16-20h",
-      "status": "healthy_exact_publication_verified",
+      "checked_at": "2026-12-17T08:13:25.828Z",
+      "scheduled_checkin_at": "2026-12-17T08:11:51.734Z",
+      "intended_check_at": "2026-12-17T05:30:00Z",
+      "slot": "2026-12-17-06h",
+      "status": "incomplete_editorial_slot_missing_reports_stale",
       "publications_during_alert": 0,
-      "announced_publication_count": 3,
-      "publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9",
-      "projects": [
-        "lany-stuck-cadre-mobile-bangkok-2026",
-        "beowulf-fingerless-objets-ombres-changement-echelle-2026",
-        "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
-      ],
+      "announced_publication_count": 0,
+      "projects": [],
+      "publication_announced_for_slot": false,
+      "zero_publication_editorial_decision_completed": false,
       "collection": {
-        "fresh": true,
+        "fresh": false,
         "coherent": true,
-        "wave_id": "local-20261216T185938Z",
+        "wave_id": "github-49940283367",
         "report_dates": {
-          "coverage": "2026-12-16T18:59:38.953110+00:00",
-          "inspection": "2026-12-16T18:59:55.180001+00:00",
-          "brief": "2026-12-16T19:00:10.685953+00:00",
-          "rss": "2026-12-16T19:00:10.827404+00:00"
+          "coverage": "2026-12-17T00:20:07.615488+00:00",
+          "inspection": "2026-12-17T00:20:24.111239+00:00",
+          "brief": "2026-12-17T00:20:33.160272+00:00",
+          "rss": "2026-12-17T00:36:19.349394+00:00"
         },
         "report_age_seconds": {
-          "coverage": 1949,
-          "inspection": 1933,
-          "brief": 1917,
-          "rss": 1917
+          "coverage": 28398,
+          "inspection": 28382,
+          "brief": 28373,
+          "rss": 27426
         },
         "sources_attempted": 182,
-        "sources_opened": 162,
-        "source_failures": 20,
+        "sources_opened": 155,
+        "source_failures": 27,
+        "target_met": true,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
         "rss_attempted": 43,
         "rss_parsed": 42,
         "rss_failed": 1,
-        "active_collectors": 0,
+        "active_collectors": [],
         "refreshed_during_alert": false,
-        "note": "Repli public local des deux groupes achevé à la veille de 20 h; rapports frais et cohérents, contrôle strict réussi. 162 ouvertures mécaniques distinctes des lectures éditoriales. Aucun collecteur relancé pendant cette alerte."
+        "refresh_required": [
+          "sources",
+          "rss"
+        ],
+        "note": "Collectes GitHub nocturnes réussies mais rapports de00h20–00h36UTC périmés au suivi de08h11UTC. Fraîcheur stricte échouée, cohérence des trois rapports sources conservée. Cette alerte ne relance pas de collecte et ne publie pas de fiche; relecture et actualisation requises au passage éditorial."
       },
-      "verification": {
+      "last_verified_publication_audit": {
+        "slot": "2026-12-16-20h",
+        "publication_commit": "aba7c34a34c5fb39d55fd995eaaa8b90587591d9",
+        "projects": [
+          "lany-stuck-cadre-mobile-bangkok-2026",
+          "beowulf-fingerless-objets-ombres-changement-echelle-2026",
+          "chloe-qisha-he-likes-boys-foule-cadre-mur-rouge-2026"
+        ],
         "exactly_three_editorial_files": true,
-        "registry_ids_match": true,
-        "new_feed_ids_match": true,
         "verification_json_read_directly_from_zip": true,
         "head_exact": true,
         "verified_new_projects_exact": true,
         "verified_cards_exact": true,
-        "generic_render_not_counted": true,
         "artifact_id": 17037378453,
         "artifact_sha256": "1d296a6f40dce52b538a3db9b9634a5d49f05aa2022ceaa59ed8d12a68bbddf7",
         "artifact_digest_matches_fresh_github": true,
         "artifact_not_expired": true,
         "pages_run": 49880745612,
-        "pages_status": "success",
         "render_run": 49880747607,
-        "render_status": "success",
         "public_three_json_equal_editorial_commit": true,
-        "original_public_visual_review_at": "2026-12-16T19:11:34.862Z",
         "new_screenshot_review_during_alert": false,
-        "latest_state_deployment": {
-          "run_id": 49881436866,
-          "head": "02ae63b5656cd551926a5fe07a14c280abc1af85",
-          "status": "success",
-          "editorial_publication": false
-        }
+        "original_public_visual_review_at": "2026-12-16T19:11:34.862Z"
+      },
+      "technical_deployment": {
+        "run_id": 49943004178,
+        "head": "20d5b3726a9958c2d3ce9d81ab159022e7ee3c32",
+        "status": "success",
+        "changed_files": [
+          "data/collection_report.json"
+        ],
+        "new_editorial_publication": false
       },
       "triggered_before_followup_time": false,
       "delayed_trigger": true,
+      "resume_required": true,
       "notification_required": false,
       "user_action_required": false,
-      "resume_required": false,
       "next_editorial_slot": "2026-12-17-06h",
       "historical_priority": "2026-12-16-06h",
-      "older_historical_priority": "2026-12-14-06h",
-      "note": "Suivi de20h30 déclenché à20h30min59s : même créneau20h contrôlé. Trois nouvelles identités réelles, commit des trois JSON et preuve publique exacte encore conformes; trois couvertures et décryptages examinés à la publication, pas nouvel examen visuel prétendu pendant l’alerte. Déploiement du registre sans nouvelle fiche exclu du décompte. Cette alerte ne publie aucune fiche et ne recompte aucune vague. Une vague du16 vérifiée, trois identités. Matin/midi/16h incomplets et anciens retards conservés séparément; prochain créneau17décembre6h."
+      "note": "Alerte de6h30 reçue à9h11Paris : même créneau6h repris. Aucune entrée éditoriale ni identité publiée pour ce matin dans le registre. Quatre commits nocturnes de collecte, aucun changement des trois JSON éditoriaux depuis le16à20h. Pages réussi et garde-fou de collecte ne valent pas publication. Dernière vague du16 contrôlée à nouveau par preuve exacte, hors décompte du17. Matin à reprendre au prochain passage éditorial; aucun zéro-sujet validé inventé."
     },
     "last_editorial_update_at": "2026-12-16T19:12:24.491Z"
   },
