@@ -4498,6 +4498,46 @@
             "text": "Le cadre choisit la petite portion du décor capable de faire croire à tout le lieu."
           }
         ]
+      },
+      {
+        "id": "2026-12-18-16h",
+        "slot": "2026-12-18-16h",
+        "status": "public_verified",
+        "projects": [
+          "moonwalk-yethu-vedette-monument-groupe-2026",
+          "metropolis-revival-corps-machine-reflets-2026",
+          "helena-deland-great-dreams-appui-hors-champ-2026"
+        ],
+        "count": 3,
+        "publication_commit": "6765d53d5c0d776e3d483f7cb37596f07f49d248",
+        "trigger": "delayed_scheduled_editorial_wave",
+        "feed_count": 372,
+        "verified_at": "2026-12-18T18:10:36.694Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50357284456",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50357285437",
+        "artifact_id": 17252269315,
+        "artifact_sha256": "0671454ef2ed049698102ee8d5d50b7ee1c8c4525dd0a9db5d00c47024d0054e",
+        "proof_head": "6765d53d5c0d776e3d483f7cb37596f07f49d248",
+        "proof_base": "adf7d3cd75cd99a6e98d1ce1d956f664b757b9c9",
+        "verified_new_projects": [
+          "moonwalk-yethu-vedette-monument-groupe-2026",
+          "metropolis-revival-corps-machine-reflets-2026",
+          "helena-deland-great-dreams-appui-hors-champ-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "moonwalk-yethu-vedette-monument-groupe-2026",
+            "text": "La hiérarchie est inscrite dans le décor, ce qui laisse davantage de liberté au groupe."
+          },
+          {
+            "project_id": "metropolis-revival-corps-machine-reflets-2026",
+            "text": "La machine existe dans la relation entre les corps, autant que dans leur apparence."
+          },
+          {
+            "project_id": "helena-deland-great-dreams-appui-hors-champ-2026",
+            "text": "Le détail choisi montre ce que les deux corps font l’un pour l’autre."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -28200,12 +28240,12 @@
     },
     "2026-12-18-16h": {
       "id": "2026-12-18-16h",
-      "status": "incomplete",
-      "stage": "editorial_selection_reviewed_collection_final_refresh",
-      "checked_at": "2026-12-18T18:08:42.543Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-18T18:11:49.923Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "timing": {
         "editorial_trigger_at": "2026-12-18T16:17:04.900Z",
         "slot_paris": "2026-12-18 16:00 Europe/Paris",
@@ -28213,7 +28253,7 @@
         "publication_before_slot": false
       },
       "research_audit": {
-        "status": "three_reviewed_projects_pending_publication",
+        "status": "completed_with_exact_public_proof",
         "checked_at": "2026-12-18T18:08:42.543Z",
         "selection": "Yethu18/20, Metropolis Revival17/20 et Great Dreams15/20 ; alternance C/S/C. Images :14 planches Yethu toutes vues et quatre couvertures, sept planches Helena désormais toutes vues et quatre couvertures identiques, huit photos de performance Metropolis plus portrait interviewés. Pas écoute ou film continu revendiqués.",
         "other_candidates": [
@@ -28243,21 +28283,226 @@
             "evidence": "Article public relu, daté17 dans page actuelle contre18 dans repérage antérieur ; détail Bow à comparer à documentation de printemps, film toujours non revu."
           }
         ],
-        "theory": "AGENTS, barèmes et base DA lus. Block/Barnwell pour Yethu, Howard/Landis pour Metropolis, cadrage/hors-champ pour Helena. Aucun livre Drive intégralement lu revendiqué."
+        "theory": "AGENTS, barèmes et base DA lus. Block/Barnwell pour Yethu, Howard/Landis pour Metropolis, cadrage/hors-champ pour Helena. Aucun livre Drive intégralement lu revendiqué.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=O3_pwg3hqEw",
+            "status": "opened",
+            "checked_at": "2026-12-18T18:09:58.045Z",
+            "locator": "Vidéo officielle Behindwoods du 18 décembre à 11:30:22 UTC,236s ; description complète et crédits lus,14 planches L3 à2s toutes vues et quatre couvertures comparées. Crédits de film, sans attribution exclusive de chaque plan."
+          },
+          {
+            "url": "https://arrcollectors.com/news/moonwalk-every-song-trailer-interview-and-video",
+            "status": "opened",
+            "checked_at": "2026-12-18T18:09:58.045Z",
+            "locator": "Rubrique Music : Yethu (Tamil), vidéo officielle Behindwoods publiée le 18 décembre ; distinguer la chanson et les autres versions. Hub entièrement accessible, section musique lue."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/O3_pwg3hqEw/maxres3.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-18T18:09:58.045Z",
+            "locator": "Couverture originale ouverte et vue, provenance et crédit consignés."
+          },
+          {
+            "url": "https://www.ccm.gov.mo/en/othershow/76035",
+            "status": "opened",
+            "checked_at": "2026-12-18T18:09:58.045Z",
+            "locator": "Page officielle CCM ouverte : Own Theatre, Box II, deux séances19décembre2026 à14:45 et19:45, durée60minutes. Aucun spectacle du19 prétendu déjà observé."
+          },
+          {
+            "url": "https://macaupostdaily.com/news/30320",
+            "status": "opened",
+            "checked_at": "2026-12-18T18:09:58.045Z",
+            "locator": "Entretien de Rui Pastorin publié18décembre : Benson Kuong et Bobo Leong expliquent création selon aptitudes des interprètes, récit sans parole et première version longue annoncée19. Huit photos de performance fournies par Own Theatre vues, dates de prise de vue non précisées ; pas photos des séances19."
+          },
+          {
+            "url": "https://macaupostdaily.com/attachment/images/2026/12/18/image_1797532140_Mvqe1z40.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-18T18:09:58.045Z",
+            "locator": "Couverture originale ouverte et vue, provenance et crédit consignés."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Y69B1vUH_bI",
+            "status": "opened",
+            "checked_at": "2026-12-18T18:09:58.045Z",
+            "locator": "Chaîne officielle Helena Deland,16décembre05:01:33UTC,303s ; description entière lue, sept planches toutes examinées après reprise des trois manquantes. Quatre couvertures originales comparées, même cadrage. Aucun réalisateur attribué faute de crédit spécifique."
+          },
+          {
+            "url": "https://lecargo.org/clip-helena-deland-great-dreams/",
+            "status": "opened",
+            "checked_at": "2026-12-18T18:09:58.045Z",
+            "locator": "Article16décembre entièrement lu : couple où les pieds nus reposent sur les chaussures du partenaire ; distingue clip et visualiseur. Le communiqué Killbeat16 recoupe propos sur grandeur projetée sur moment fugace."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/Y69B1vUH_bI/maxresdefault.jpg",
+            "status": "opened",
+            "checked_at": "2026-12-18T18:09:58.045Z",
+            "locator": "Couverture originale ouverte et vue, provenance et crédit consignés."
+          }
+        ]
       },
       "resume_plan": {
         "slot": "2026-12-18-16h",
-        "first_step": "publish_three_editorial_files_then_verify_exact_public_artifact"
+        "first_step": "completed",
+        "completed_at": "2026-12-18T18:10:36.694Z"
       },
-      "notes": "Déclenchement tardif et recherche prolongée ; même créneau16 conservé. Anciens incomplets16décembre et14décembre séparés. NPC déjà repris à midi et non retenu, Helena repris et angle précisé. Aucun créneau historique clos."
+      "notes": "Trois fiches alternées C/S/C vérifiées dans la preuve exacte du commit, les trois JSON publics comparés et les trois captures plus flux réellement vues. Créneau16 retardé, pas nouvelle validation initiale ni ponctualité prétendue. 20h reste à venir.",
+      "collection": {
+        "wave_id": "local-2026-12-18-16h-final-refresh",
+        "fresh": true,
+        "coherent": true,
+        "coverage_checked_at": "2026-12-18T18:07:57.178271+00:00",
+        "inspection_updated_at": "2026-12-18T18:08:13.645676+00:00",
+        "brief_prepared_at": "2026-12-18T18:08:20.597053+00:00",
+        "rss_collected_at": "2026-12-18T18:07:57.200213+00:00",
+        "sources_attempted": 182,
+        "sources_opened": 161,
+        "source_failures": 21,
+        "target_met": true,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "image_candidates": 103,
+        "brief_unapproved": 34,
+        "rss_attempted": 43,
+        "rss_parsed": 39,
+        "rss_failed": 4,
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "VMSD",
+            "url": "https://vmsd.com/feed",
+            "error": "The read operation timed out"
+          },
+          {
+            "source": "Étapes",
+            "url": "https://etapes.com/feed",
+            "error": "The read operation timed out"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "collection_commit": "adf7d3cd75cd99a6e98d1ce1d956f664b757b9c9",
+        "workflow_dispatches": 0,
+        "credential_access": false,
+        "note": "Aucun collecteur actif au démarrage puis avant rafraîchissement final. Connecteur sans workflow_dispatch et gh absent ; pas extraction d’identifiant ni requête authentifiée revendiquée. Repli local des deux groupes, second rafraîchissement car première collecte devenue ancienne pendant recherche. 182 tentatives mécaniques, pas182 lectures éditoriales.34 titres brief et53 RSS lus, nouvelles pistes Don Toliver/Keg à inspecter séparément."
+      },
+      "publication": {
+        "id": "2026-12-18-16h",
+        "slot": "2026-12-18-16h",
+        "status": "public_verified",
+        "projects": [
+          "moonwalk-yethu-vedette-monument-groupe-2026",
+          "metropolis-revival-corps-machine-reflets-2026",
+          "helena-deland-great-dreams-appui-hors-champ-2026"
+        ],
+        "count": 3,
+        "publication_commit": "6765d53d5c0d776e3d483f7cb37596f07f49d248",
+        "trigger": "delayed_scheduled_editorial_wave",
+        "feed_count": 372,
+        "verified_at": "2026-12-18T18:10:36.694Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50357284456",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50357285437",
+        "artifact_id": 17252269315,
+        "artifact_sha256": "0671454ef2ed049698102ee8d5d50b7ee1c8c4525dd0a9db5d00c47024d0054e",
+        "proof_head": "6765d53d5c0d776e3d483f7cb37596f07f49d248",
+        "proof_base": "adf7d3cd75cd99a6e98d1ce1d956f664b757b9c9",
+        "verified_new_projects": [
+          "moonwalk-yethu-vedette-monument-groupe-2026",
+          "metropolis-revival-corps-machine-reflets-2026",
+          "helena-deland-great-dreams-appui-hors-champ-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "moonwalk-yethu-vedette-monument-groupe-2026",
+            "text": "La hiérarchie est inscrite dans le décor, ce qui laisse davantage de liberté au groupe."
+          },
+          {
+            "project_id": "metropolis-revival-corps-machine-reflets-2026",
+            "text": "La machine existe dans la relation entre les corps, autant que dans leur apparence."
+          },
+          {
+            "project_id": "helena-deland-great-dreams-appui-hors-champ-2026",
+            "text": "Le détail choisi montre ce que les deux corps font l’un pour l’autre."
+          }
+        ]
+      },
+      "publication_recovery": {
+        "pushed_with_pre_push_hook": true,
+        "no_force_push": true,
+        "no_duplicate_publication": true,
+        "validation_radar_passed": true,
+        "validation_publication_passed": true
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 50357284456,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "6765d53d5c0d776e3d483f7cb37596f07f49d248"
+        },
+        "chromium": {
+          "run_id": 50357285437,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "6765d53d5c0d776e3d483f7cb37596f07f49d248"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-18T18:11:49.923Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 50357285437,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "moonwalk-yethu-vedette-monument-groupe-2026",
+          "metropolis-revival-corps-machine-reflets-2026",
+          "helena-deland-great-dreams-appui-hors-champ-2026"
+        ],
+        "result": "Trois captures de fiches et flux ouverts et examinés. Images authentiques chargées, décryptages ouverts et surlignage visible. Yethu : portrait sobre devant enseigne et gradins ; effigie géante analysée dans film, non visible sur couverture. Metropolis : formation argentée et public latéral lisibles. Helena : couverture officielle montre jambes et verres, pieds nus en partie masqués ; le geste décrit repose sur sept planches, pas cette seule image. Bandeau fixe masque toujours une partie supérieure des décryptages sur captures longues. Pas correction d’interface revendiquée.",
+        "capture_limit": "Bandeau fixe recouvrant une partie supérieure des décryptages dans les captures longues. Yethu : effigie géante non visible dans la couverture portrait retenue. Helena : pieds nus partiellement masqués dans vignette originale, démonstration appuyée sur sept planches. Images chargées et captures effectivement vues ; aucune garantie de cadrage intégral."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-18-16h",
-    "previous_slot": "2026-12-18-12h",
-    "checked_at": "2026-12-18T13:26:11.782Z",
-    "status": "noon_verified_reports_stale_refresh_before_afternoon_wave",
+    "slot": "2026-12-18-20h",
+    "previous_slot": "2026-12-18-16h",
+    "checked_at": "2026-12-18T18:12:32.489Z",
+    "status": "afternoon_complete_evening_preparation_pending",
     "candidate_handoff": [
+      {
+        "project": "Don Toliver — Let’s Get Back",
+        "url": "https://www.promonews.tv/videos/2026/12/18/don-toliver-let%E2%80%99s-get-back-jordan-hemingway/97310",
+        "status": "new_article_read_primary_date_frames_pending",
+        "pending": "Texte et crédits18 entièrement lus : Jordan Hemingway/DIVISION, fonderie, tenue blanche, étincelles, Eponine Momenceau image. Film primaire, date réelle et nouveauté par rapport à articles antérieurs à vérifier, visuels non vus. Ne pas déduire une analyse du résumé ni republier Don Toliver Party With The Boys déjà traité."
+      },
+      {
+        "project": "Keg — Call Me Satan",
+        "url": "https://www.promonews.tv/videos/2026/12/18/keg-call-me-satan-asa-gartland/97303",
+        "status": "new_directors_notes_read_old_film_fresh_revelation_pending",
+        "pending": "Texte18 entièrement lu : Asa Gartland explique caméra VHS comme preuve familiale puis changement d’auteur quand enfant filme les dormeurs. Film déjà nommé aux UKMVA octobre ; ne pas le dater18. Vérifier antériorité de cette explication et primaire, observer deux scènes et couverture. Aucun plan vu pendant ce passage."
+      },
+      {
+        "project": "Jules Wileman / Tenalach — Thurlestone",
+        "url": "https://www.promonews.tv/interviews/my-2026-jules-wileman/97226",
+        "status": "new_interview_read_fresh_da_information_pending",
+        "pending": "Entretien18 entièrement lu, caméra full-spectrum Sony Venice mise au point par Jack Edwards mentionnée. Film ancien début année ; vérifier vraie nouveauté de ce détail, pertinence et visuels avant sélection."
+      },
       {
         "project": "Dora Paphides / Sekou — Dangerous Lover",
         "url": "https://www.promonews.tv/interviews/my-2026-dora-paphides/97265",
@@ -28269,12 +28514,6 @@
         "url": "https://distortedsoundmag.com/serenity-release-new-music-video-for-lucretias-fall/",
         "status": "recent_articles_primary_visual_review_pending",
         "pending": "Sources indépendantes 16/17 lues, film annoncé le 16 ; thème Dürer/Lucrèce documenté, mais primaire, plans et couvertures non examinés. Ne pas déduire une DA forte de la seule référence picturale ; éviter couverture trop dénudée si le film reprend le tableau."
-      },
-      {
-        "project": "Helena Deland — Great Dreams",
-        "url": "https://www.youtube.com/watch?v=Y69B1vUH_bI",
-        "status": "fresh_primary_limited_frames_angle_not_selected",
-        "pending": "Vrai film16à05:01:33UTC,303s.7planches téléchargées, seulement0,2,4,6 vues, cadrage sur pieds et bas du corps, verres au sol. Éventuelle poursuite si un mécanismeDA se précise; trois autres planches et couvertures à examiner, description complète à lire. Pas fiche prête, pas film en continu ou écoute prétendus."
       },
       {
         "project": "Coi Leray ft Lucky Daye — Milk N Cookies",
@@ -28289,7 +28528,10 @@
       "harusaruhi-imperfect-machine-scene-anneaux-2026",
       "baby-dont-cry-daybreak-visages-couleurs-collectif-2026",
       "phoebe-bridgers-electric-lady-soliste-collectif-2026",
-      "tryouts-day-off-metiers-accessoires-cadrage-2026"
+      "tryouts-day-off-metiers-accessoires-cadrage-2026",
+      "moonwalk-yethu-vedette-monument-groupe-2026",
+      "metropolis-revival-corps-machine-reflets-2026",
+      "helena-deland-great-dreams-appui-hors-champ-2026"
     ],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
@@ -28313,7 +28555,9 @@
       "0TaX6R1CIKc",
       "dgHR8dGahJQ",
       "KaCFGSQCz_w",
-      "yAc5GpvMVx4"
+      "yAc5GpvMVx4",
+      "O3_pwg3hqEw",
+      "Y69B1vUH_bI"
     ],
     "excluded_stale_or_existing_candidates": [
       {
@@ -28407,14 +28651,22 @@
       {
         "project": "Baby Berserk — French Manicure",
         "reason": "Déjà documenté en novembre ; la reprise du titre par un agrégateur le 17 ne rend pas le film récent."
+      },
+      {
+        "project": "Yethu / Metropolis Revival / Great Dreams",
+        "reason": "Désormais publiés et vérifiés au16h du18, ne pas republier par autre URL/image. Metropolis information nouvelle18, séances19 futures et dates exactes des photos inconnues."
+      },
+      {
+        "project": "Meg Washington / Dancing Plague / Storm",
+        "reason": "Films plus anciens, reprise d’articles18/17 ne crée pas une sortie nouvelle. Dream On3décembre confirmé ; aucun des visuels téléchargés de Dream On vu."
       }
     ],
     "historical_resume_priority": "2026-12-16-06h",
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Traiter le créneau de 16 h dès son échéance, ou le préparer dans les cinq minutes précédentes. Recontrôler fraîcheur et collecteurs avant toute relance, prospecter clips et shows avec plusieurs preuves, sans doublon des six projets du jour. Les pistes ci-dessus demandent une véritable relecture ; rattrapages historiques séparés.",
-    "visual_quality_handoff": "Trois cartes et flux Chromium de midi réellement vus et chargés. DAYBREAK : la bannière coupe une partie du visage à gauche, costumes et mains visibles ; pas quatre visages intégraux prétendus. Electric Lady et Day Off conservent leurs bandes latérales d’origine. Bandeau fixe encore superposé à une bande des captures longues ; limitation visuelle préservée.",
-    "proof_recovery_handoff": "Preuve exacte de midi head fe3298f, trois identités vérifiées, Pages et Chromium réussis, digest et trois JSON publics comparés. Ne pas compter les déploiements de registre/collecte comme de nouvelles vagues.",
+    "next_action": "Préparer le créneau20h avec rapports frais, vérifier collecteurs avant relance. Pistes Don/Keg/Jules lues mais aucune fiche prête. Conserver les historiques incomplets séparément.",
+    "visual_quality_handoff": "Trois captures de fiches et flux ouverts et examinés. Images authentiques chargées, décryptages ouverts et surlignage visible. Yethu : portrait sobre devant enseigne et gradins ; effigie géante analysée dans film, non visible sur couverture. Metropolis : formation argentée et public latéral lisibles. Helena : couverture officielle montre jambes et verres, pieds nus en partie masqués ; le geste décrit repose sur sept planches, pas cette seule image. Bandeau fixe masque toujours une partie supérieure des décryptages sur captures longues. Pas correction d’interface revendiquée.",
+    "proof_recovery_handoff": "Preuve exacte6765d53, Pages50357284456 et Chromium50357285437 réussis, artefact17252269315 lu directement dans ZIP et empreinte recoupée. Trois captures et flux vus. Aucun déploiement de registre ou collecte compté comme vague.",
     "user_action_required": false,
     "previous_day_published": [
       "nick-cave-o-children-polaroids-hors-cadre-2026",
@@ -28432,20 +28684,15 @@
       "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
     ],
     "last_followup_checked_at": "2026-12-18T13:26:11.782Z",
-    "collection_refresh_required": true,
+    "collection_refresh_required": false,
     "followup_collection_handoff": {
-      "checked_at": "2026-12-18T13:26:11.782Z",
-      "fresh": false,
-      "coherent": true,
-      "active_collectors": [],
-      "refresh_required": [
-        "sources",
-        "rss"
-      ],
-      "next_action": "Recontrôler la fraîcheur et les collecteurs puis rafraîchir les deux groupes avant la sélection de 16 h. Aucun collecteur relancé pendant le suivi."
+      "checked_at": "2026-12-18T18:12:32.489Z",
+      "fresh_at_publication": true,
+      "source_execution": "local",
+      "rss_execution": "local"
     }
   },
-  "updated_at": "2026-12-18T18:08:42.543Z",
+  "updated_at": "2026-12-18T18:12:32.489Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -29063,26 +29310,25 @@
       }
     },
     "2026-12-18": {
-      "checked_at": "2026-12-18T13:26:11.782Z",
+      "checked_at": "2026-12-18T18:11:49.923Z",
       "verified_slots": [
         "2026-12-18-06h",
-        "2026-12-18-12h"
-      ],
-      "verified_new_projects": 6,
-      "incomplete_slots": [
+        "2026-12-18-12h",
         "2026-12-18-16h"
       ],
+      "verified_new_projects": 9,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-18-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-18-16h",
+      "resume_priority": null,
       "historical_resume_priority": "2026-12-16-06h",
       "last_followup_checked_at": "2026-12-18T13:26:11.782Z",
       "last_followup_slot": "2026-12-18-12h",
       "last_followup_status": "healthy_publication_verified_reports_stale_before_next_wave",
-      "notes": "Deux vagues du 18 et six nouvelles identités vérifiées. Suivi de midi trente retardé à 14 h 22 Paris : preuve exacte et données publiques conformes. Rapports désormais anciens à actualiser avant 16 h, aucune nouvelle publication pendant le suivi. 16 h et 20 h restent à venir ; retard du matin et rattrapages historiques conservés.",
+      "notes": "Trois vagues du18 et neuf nouvelles identités vérifiées. 6h et16h retardés ;16h publication contrôlée à19h10 Paris.20h à venir, historiques séparés.",
       "last_followup_resolution": {
         "resolved_at": "2026-12-18T08:44:35.642Z",
         "original_followup_checked_at": "2026-12-18T08:23:45.931Z",
@@ -29446,8 +29692,8 @@
   },
   "followup_recovery": {
     "checked_at": "2026-12-18T13:26:11.782Z",
-    "slot": "2026-12-18-12h",
-    "priority": "2026-12-18-16h",
+    "slot": "2026-12-18-16h",
+    "priority": "2026-12-18-20h",
     "other_incomplete_slots": [
       "2026-12-14-06h",
       "2026-12-09-12h",
@@ -29458,15 +29704,15 @@
       "2026-12-16-16h",
       "2026-12-18-06h"
     ],
-    "next_action": "recheck_collectors_and_refresh_sources_rss_before_2026_12_18_16h_editorial_wave",
+    "next_action": "Poursuivre au20h avec sélection propre au créneau et preuve publique exacte.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "healthy_publication_verified_reports_stale_before_next_wave",
-    "last_verified_publication_commit": "fe3298f9f1a8d8564036c3b6cf9e1fd6eb7069a8",
+    "status": "current_slot_resolved_next_slot_upcoming",
+    "last_verified_publication_commit": "6765d53d5c0d776e3d483f7cb37596f07f49d248",
     "last_verified_publication_count": 3,
-    "collection_refresh_required": true,
+    "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi de midi trente reçu à 14 h 22 Paris : même créneau de midi contrôlé. Les trois nouvelles identités sont confirmées dans le commit des trois JSON et dans verification.json relu directement dans l’archive Chromium ; empreinte comparée aux métadonnées GitHub fraîches. Pages et Chromium réussis, trois JSON publics conformes au commit éditorial. Les captures ont été vues à la publication, sans nouvelle capture pendant cette alerte ; limites de cadrage et de bandeau conservées. Déploiement 22ac0ce limité au registre et exclu du décompte. Deux vagues et six identités du 18 vérifiées. Rapports cohérents mais désormais âgés de plus de deux heures : recontrôler et actualiser les deux groupes avant la prochaine vague de 16 h. Aucun collecteur actif parmi les vingt derniers runs, aucune relance ou publication pendant cette alerte. Retard du 6 h et rattrapages historiques conservés.",
+    "note": "Reprise du16h achevée après recherche prolongée et nouveau rafraîchissement. Déclenchement tardif conservé, pas quatre vagues journalières complètes.",
     "resolution": {
       "resolved_at": "2026-12-18T08:44:35.642Z",
       "original_followup_checked_at": "2026-12-18T08:23:45.931Z",
@@ -29485,18 +29731,18 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-18-12h",
-      "publication_commit": "fe3298f9f1a8d8564036c3b6cf9e1fd6eb7069a8",
+      "slot": "2026-12-18-16h",
+      "publication_commit": "6765d53d5c0d776e3d483f7cb37596f07f49d248",
       "projects": [
-        "baby-dont-cry-daybreak-visages-couleurs-collectif-2026",
-        "phoebe-bridgers-electric-lady-soliste-collectif-2026",
-        "tryouts-day-off-metiers-accessoires-cadrage-2026"
+        "moonwalk-yethu-vedette-monument-groupe-2026",
+        "metropolis-revival-corps-machine-reflets-2026",
+        "helena-deland-great-dreams-appui-hors-champ-2026"
       ],
-      "verified_at": "2026-12-18T11:12:58.800Z",
-      "render_run": 50283215164,
-      "artifact_id": 17219817786,
+      "verified_at": "2026-12-18T18:10:36.694Z",
+      "render_run": 50357285437,
+      "artifact_id": 17252269315,
       "publicly_verified_new_projects": 3,
-      "note": "Trois captures publiques et flux vus avec preuve exacte. Deux vagues et six identités du 18, 16 h/20 h à venir. Dernière alerte de 6 h conservée comme observation historique résolue ; aucun nouveau suivi de 12 h 30 prétendu."
+      "note": "Trois vagues et neuf identités du18, initiale validation historique inchangée.16h tardif. Dernière alerte midi conservée, son besoin de fraîcheur traité par collectes locales, pas nouvelle alerte prétendue."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -31359,7 +31605,7 @@
       "older_historical_priority": "2026-12-14-06h",
       "note": "Suivi de midi trente reçu à 14 h 22 Paris : même créneau de midi contrôlé. Les trois nouvelles identités sont confirmées dans le commit des trois JSON et dans verification.json relu directement dans l’archive Chromium ; empreinte comparée aux métadonnées GitHub fraîches. Pages et Chromium réussis, trois JSON publics conformes au commit éditorial. Les captures ont été vues à la publication, sans nouvelle capture pendant cette alerte ; limites de cadrage et de bandeau conservées. Déploiement 22ac0ce limité au registre et exclu du décompte. Deux vagues et six identités du 18 vérifiées. Rapports cohérents mais désormais âgés de plus de deux heures : recontrôler et actualiser les deux groupes avant la prochaine vague de 16 h. Aucun collecteur actif parmi les vingt derniers runs, aucune relance ou publication pendant cette alerte. Retard du 6 h et rattrapages historiques conservés."
     },
-    "last_editorial_update_at": "2026-12-18T11:15:35.424Z"
+    "last_editorial_update_at": "2026-12-18T18:12:32.489Z"
   },
   "next_wave_preparation_history": [
     {
@@ -32558,6 +32804,199 @@
         "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
       ],
       "last_followup_checked_at": "2026-12-18T08:23:45.931Z"
+    },
+    {
+      "slot": "2026-12-18-16h",
+      "previous_slot": "2026-12-18-12h",
+      "checked_at": "2026-12-18T13:26:11.782Z",
+      "status": "noon_verified_reports_stale_refresh_before_afternoon_wave",
+      "candidate_handoff": [
+        {
+          "project": "Dora Paphides / Sekou — Dangerous Lover",
+          "url": "https://www.promonews.tv/interviews/my-2026-dora-paphides/97265",
+          "status": "fresh_interview_film_and_prior_disclosure_pending",
+          "pending": "Entretien du 18 entièrement lu, HTTP 200 après erreur interne web. Elle dit avoir reconstitué Meatpacking District dans une zone industrielle de Bow pendant un orage. Pas de film ou couverture vus. Vérifier si révélation de conception nouvelle, trouver primaire et comparer au moins deux états pertinents ; pas publier pour une phrase de bilan annuel."
+        },
+        {
+          "project": "Serenity — Lucretia’s Fall",
+          "url": "https://distortedsoundmag.com/serenity-release-new-music-video-for-lucretias-fall/",
+          "status": "recent_articles_primary_visual_review_pending",
+          "pending": "Sources indépendantes 16/17 lues, film annoncé le 16 ; thème Dürer/Lucrèce documenté, mais primaire, plans et couvertures non examinés. Ne pas déduire une DA forte de la seule référence picturale ; éviter couverture trop dénudée si le film reprend le tableau."
+        },
+        {
+          "project": "Helena Deland — Great Dreams",
+          "url": "https://www.youtube.com/watch?v=Y69B1vUH_bI",
+          "status": "fresh_primary_limited_frames_angle_not_selected",
+          "pending": "Vrai film16à05:01:33UTC,303s.7planches téléchargées, seulement0,2,4,6 vues, cadrage sur pieds et bas du corps, verres au sol. Éventuelle poursuite si un mécanismeDA se précise; trois autres planches et couvertures à examiner, description complète à lire. Pas fiche prête, pas film en continu ou écoute prétendus."
+        },
+        {
+          "project": "Coi Leray ft Lucky Daye — Milk N Cookies",
+          "url": "https://www.youtube.com/watch?v=xA7po2VU4IU",
+          "status": "fresh_video_partially_reviewed_not_approved",
+          "pending": "Film16à18:00:29UTC165s ; description complète lue,10 planches téléchargées et seulement0/3/6/9 examinées. Restaurant de fête, tenues ivoire, fenêtre neige/ville. Angle encore ordinaire ; six autres planches et couvertures à examiner, aucun intérêt DA validé. Pas publication pour remplir."
+        }
+      ],
+      "already_published_today": [
+        "tee-grizzley-merry-christmas-foyer-seuil-menace-2026",
+        "rent-san-francisco-costumes-motifs-collectif-2026",
+        "harusaruhi-imperfect-machine-scene-anneaux-2026",
+        "baby-dont-cry-daybreak-visages-couleurs-collectif-2026",
+        "phoebe-bridgers-electric-lady-soliste-collectif-2026",
+        "tryouts-day-off-metiers-accessoires-cadrage-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "HtWjEHbl0Q4",
+        "RsyyuwIL3j4",
+        "H46cu415aR4",
+        "Xlc4NiN3ZKk",
+        "CV7a2in2a4c",
+        "GvOp-cXRNEQ",
+        "mSeXTKI8Dzs",
+        "WLtF7_i_O70",
+        "HdtL2i06VVc",
+        "9ngaKRBp7ts",
+        "JlzY6KjIV34",
+        "yiCVIT5q3Uw",
+        "iG6w8ybce6I",
+        "NlR5SLvu1mI",
+        "g3uqE1JHlNU",
+        "4Fjzr5C92Jk",
+        "vrZnOs7whlA",
+        "u-TzjtCCrOU",
+        "0TaX6R1CIKc",
+        "dgHR8dGahJQ",
+        "KaCFGSQCz_w",
+        "yAc5GpvMVx4"
+      ],
+      "excluded_stale_or_existing_candidates": [
+        {
+          "project": "Boviy / Superhuman / Lambrini Girls",
+          "reason": "Articles récents mais vrais films11décembre/27novembre/1erdécembre, aucune nouvelle informationDA substantielle retenue. Planches téléchargées non vues."
+        },
+        {
+          "project": "The Hellflowers / Treasure Island",
+          "reason": "Films de septembre/novembre et informations scéniques déjà publiques10/11décembre; pas sorties16."
+        },
+        {
+          "project": "Chloe Qisha — Mama!",
+          "reason": "Déjà publié. HeLikesBoys est désormais également publié pour révélations du16 : pas nouvelle fiche par changementURL ou nouvelle image."
+        },
+        {
+          "project": "Air Supply — Civic15",
+          "reason": "Photos exactes du concert vues mais angle trop générique non retenu. Six téléchargées,cinq examinées; photo25nonvue."
+        },
+        {
+          "project": "Rsko / Park Ji Hyeon",
+          "reason": "Toutes les planches examinées le15; angles encore trop génériques, pas fiches prêtes ni couvertures validées."
+        },
+        {
+          "project": "The Secret Garden / O Children / Mean Again",
+          "reason": "Désormais publiés et vérifiés au6h du17; ne pas republier ces œuvres avec une autre image ouURL."
+        },
+        {
+          "project": "Olivia Rodrigo — cigarette smoke",
+          "reason": "Trois planches seulement vues sur9 : silhouette et éclairage stables, angleDA non retenu. Vrai nouveau film16, aucune couverture ou totalité du spectacle examinées."
+        },
+        {
+          "project": "South Arcade — Splitscreen",
+          "reason": "Nouvel article16 avec primairej94gkmLLy08 déjà traité14; identité dédoublonnée."
+        },
+        {
+          "project": "Shared Reality Nutcracker / Dance Magazine",
+          "reason": "HTTP403 le17, ne pas contourner ni prétendre avoir consulté texte/photos."
+        },
+        {
+          "project": "Stray Kids — Irreplaceable / Cirque Alice London / Jōhatsu / The Bear and the Piano RSC",
+          "reason": "Les quatre œuvres sont désormais publiées et vérifiées au12h du17. Pas nouvellesfiches viaunautrearticle/image. CirqueAlicechangementdeproductionLondon déjàtraité, BearPianoétatscompletsdeproduction16 déjàtraités."
+        },
+        {
+          "project": "Bella Kay — Like a Dog",
+          "reason": "Vrai clip15,10planches et4couvertures toutes vues, description/crédits lus.13/20; analogiechien/texturecheveux/manteau encoreen surface, pas enseignementDAassezspécifique. Ne pas publierpourremplir."
+        },
+        {
+          "project": "Scrooge! Cirque Extravaganza — Derby",
+          "reason": "Relecture du primaire à16h : tournée de même production déjà jouée en2025, procédés Fezziwig/acrobates/fonds animés déjà décrits dans avis officiel de2025. Date Derby15–16 et revue16 ne suffisent pas à une nouvelle révélation DA. Bandes-annonces mélangent artistes passés/présents, pas preuve de cast2026."
+        },
+        {
+          "project": "Face Check / African Baddie / Astral Twin",
+          "reason": "Publiés et vérifiés au16h du17. Astral Twin est la version OFFF d’avril et une explication publiée16, pas une nouvelle représentation. Ne pas republier ces œuvres via autre source ou image."
+        },
+        {
+          "project": "AK Patterson / The Snowman / DIALOGUE+",
+          "reason": "Publiés et vérifiés au20h du17. Nouvelles explications17/16 pour AK et Snowman, vrai film16 pour DIALOGUE+. Pas doublon par autre image/article."
+        },
+        {
+          "project": "Olivia Rodrigo — The Book of Love",
+          "reason": "FEMMUSIC et nouvel upload17 trompeurs sur la nouveauté : même film documenté enmars/avril2026 et récompensé avant.15planches toutes vues, pas nouvelle information DA17. Archive éventuelle seulement."
+        },
+        {
+          "project": "League of Distortion — This Ship’s A Wreck",
+          "reason": "11planches toutes vues,13/20 ; angle de silhouette/fond trop générique. Vrai nouveau film17 mais pas publication de remplissage."
+        },
+        {
+          "project": "Keli Holiday / The Adding Machine / Vaundy Fest",
+          "reason": "Sources récentes sur projets anciens ou reprise future. Nouveauté DA dans72h non établie, pas fiches prêtes ; détails dans audit20h."
+        },
+        {
+          "project": "Tee Grizzley / RENT San Francisco / Harusaruhi imperfect",
+          "reason": "Trois projets désormais publiés et vérifiés au 6 h du 18 ; aucun doublon via autre article/image. RENT ETC Santa Barbara est une autre production déjà traitée avec un autre angle, ne pas les confondre."
+        },
+        {
+          "project": "Ann my Guard / CALLEN / TODAY / Automobile / Celine",
+          "reason": "Angles non retenus ou revue partielle, détails dans audit du 6 h. Pas de score élevé automatique pour couleur, surimpression ou campagne musicale. Aucun de ces projets n’est une fiche prête."
+        },
+        {
+          "project": "DAYBREAK / Electric Lady / Day Off",
+          "reason": "Désormais publiés et vérifiés au midi du 18. DAYBREAK n’est plus une piste future ; Electric Lady est une seule session pour les trois titres. Pas doublon par autre image ou upload."
+        },
+        {
+          "project": "NPC",
+          "reason": "Quinze planches désormais toutes vues, description entière relue, mécanisme DA spécifique encore insuffisant. Pas couverture vue ou méthode d’animation attestée ; pas fiche prête."
+        },
+        {
+          "project": "MEXODUS A.R.T.",
+          "reason": "Huit nouvelles photos toutes vues et page officielle lue. Galerie datée du 17 mais spectacle depuis le 4, opening le 9, design déjà présent dans productions 2024/25 ; nouvelle révélation DA dans 72 h non établie. Ne pas antidater ni republier automatiquement une galerie."
+        },
+        {
+          "project": "Baby Berserk — French Manicure",
+          "reason": "Déjà documenté en novembre ; la reprise du titre par un agrégateur le 17 ne rend pas le film récent."
+        }
+      ],
+      "historical_resume_priority": "2026-12-16-06h",
+      "other_incomplete_today": [],
+      "older_historical_resume_priority": "2026-12-14-06h",
+      "next_action": "Traiter le créneau de 16 h dès son échéance, ou le préparer dans les cinq minutes précédentes. Recontrôler fraîcheur et collecteurs avant toute relance, prospecter clips et shows avec plusieurs preuves, sans doublon des six projets du jour. Les pistes ci-dessus demandent une véritable relecture ; rattrapages historiques séparés.",
+      "visual_quality_handoff": "Trois cartes et flux Chromium de midi réellement vus et chargés. DAYBREAK : la bannière coupe une partie du visage à gauche, costumes et mains visibles ; pas quatre visages intégraux prétendus. Electric Lady et Day Off conservent leurs bandes latérales d’origine. Bandeau fixe encore superposé à une bande des captures longues ; limitation visuelle préservée.",
+      "proof_recovery_handoff": "Preuve exacte de midi head fe3298f, trois identités vérifiées, Pages et Chromium réussis, digest et trois JSON publics comparés. Ne pas compter les déploiements de registre/collecte comme de nouvelles vagues.",
+      "user_action_required": false,
+      "previous_day_published": [
+        "nick-cave-o-children-polaroids-hors-cadre-2026",
+        "secret-garden-signature-portraits-corps-portes-2026",
+        "hot-joy-mean-again-ring-place-du-regard-2026",
+        "stray-kids-irreplaceable-seuils-souvenir-2026",
+        "cirque-alice-londres-piste-spectateur-echelle-2026",
+        "city-gates-johatsu-visage-ville-effacement-2026",
+        "bear-piano-rsc-matiere-costume-famille-celebrite-2026",
+        "super-junior-de-face-check-objets-echelles-noir-blanc-2026",
+        "astral-twin-offf-faces-ecran-present-memoire-2026",
+        "tiwa-savage-african-baddie-architecture-portraits-collectif-2026",
+        "ak-patterson-still-here-tissu-proximite-separation-2026",
+        "snowman-peacock-geste-accessoire-image-continue-2026",
+        "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
+      ],
+      "last_followup_checked_at": "2026-12-18T13:26:11.782Z",
+      "collection_refresh_required": true,
+      "followup_collection_handoff": {
+        "checked_at": "2026-12-18T13:26:11.782Z",
+        "fresh": false,
+        "coherent": true,
+        "active_collectors": [],
+        "refresh_required": [
+          "sources",
+          "rss"
+        ],
+        "next_action": "Recontrôler la fraîcheur et les collecteurs puis rafraîchir les deux groupes avant la sélection de 16 h. Aucun collecteur relancé pendant le suivi."
+      }
     }
   ]
 }
