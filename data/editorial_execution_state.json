@@ -28476,14 +28476,157 @@
         ],
         "result": "Trois captures de fiches et flux ouverts et examinés. Images authentiques chargées, décryptages ouverts et surlignage visible. Yethu : portrait sobre devant enseigne et gradins ; effigie géante analysée dans film, non visible sur couverture. Metropolis : formation argentée et public latéral lisibles. Helena : couverture officielle montre jambes et verres, pieds nus en partie masqués ; le geste décrit repose sur sept planches, pas cette seule image. Bandeau fixe masque toujours une partie supérieure des décryptages sur captures longues. Pas correction d’interface revendiquée.",
         "capture_limit": "Bandeau fixe recouvrant une partie supérieure des décryptages dans les captures longues. Yethu : effigie géante non visible dans la couverture portrait retenue. Helena : pieds nus partiellement masqués dans vignette originale, démonstration appuyée sur sept planches. Images chargées et captures effectivement vues ; aucune garantie de cadrage intégral."
+      },
+      "followup": {
+        "checked_at": "2026-12-18T18:14:08.946Z",
+        "scheduled_checkin_at": "2026-12-18T18:13:23.363Z",
+        "intended_check_at": "2026-12-18T15:30:00Z",
+        "slot": "2026-12-18-16h",
+        "status": "healthy_exact_publication_verified_reports_fresh",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "6765d53d5c0d776e3d483f7cb37596f07f49d248",
+        "projects": [
+          "moonwalk-yethu-vedette-monument-groupe-2026",
+          "metropolis-revival-corps-machine-reflets-2026",
+          "helena-deland-great-dreams-appui-hors-champ-2026"
+        ],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "local-2026-12-18-16h-final-refresh",
+          "report_dates": {
+            "coverage": "2026-12-18T18:07:57.178271+00:00",
+            "inspection": "2026-12-18T18:08:13.645676+00:00",
+            "brief": "2026-12-18T18:08:20.597053+00:00",
+            "rss": "2026-12-18T18:07:57.200213+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 372,
+            "inspection": 355,
+            "brief": 348,
+            "rss": 372
+          },
+          "sources_attempted": 182,
+          "sources_opened": 161,
+          "source_failures": 21,
+          "target_met": true,
+          "inspections_attempted": 160,
+          "inspections_opened": 158,
+          "image_candidates": 103,
+          "brief_unapproved": 34,
+          "rss_attempted": 43,
+          "rss_parsed": 39,
+          "rss_failed": 4,
+          "rss_failures": [
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "VMSD",
+              "url": "https://vmsd.com/feed",
+              "error": "The read operation timed out"
+            },
+            {
+              "source": "Étapes",
+              "url": "https://etapes.com/feed",
+              "error": "The read operation timed out"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "source_execution": "local",
+          "rss_execution": "local",
+          "collection_commit": "adf7d3cd75cd99a6e98d1ce1d956f664b757b9c9",
+          "active_collectors": [],
+          "latest_github_collectors": [
+            {
+              "id": 50279313429,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-18T10:47:28Z"
+            },
+            {
+              "id": 50277969961,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-18T10:39:06Z"
+            },
+            {
+              "id": 50277950252,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-18T10:38:58Z"
+            },
+            {
+              "id": 50275998627,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-18T10:26:51Z"
+            }
+          ],
+          "refreshed_during_alert": false,
+          "refresh_required": [],
+          "note": "Repli local réalisé pendant le passage éditorial et second rafraîchissement final. Aucun workflow_dispatch ou nouvel accès à un identifiant pendant cette alerte. Les anciens collecteurs GitHub ne sont pas présentés comme la provenance des rapports locaux."
+        },
+        "verification": {
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 17252269315,
+          "artifact_sha256": "0671454ef2ed049698102ee8d5d50b7ee1c8c4525dd0a9db5d00c47024d0054e",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 50357284456,
+          "pages_status": "success",
+          "render_run": 50357285437,
+          "render_status": "success",
+          "proof_checked_at": "2026-12-18T18:10:36.694Z",
+          "original_public_visual_review_at": "2026-12-18T18:11:49.923Z",
+          "new_screenshot_review_during_alert": false,
+          "public_three_json_equal_editorial_commit": true,
+          "preserved_visual_limits": "Bandeau fixe recouvrant une partie supérieure des décryptages dans les captures longues. Yethu : effigie géante non visible dans la couverture portrait retenue. Helena : pieds nus partiellement masqués dans vignette originale, démonstration appuyée sur sept planches. Images chargées et captures effectivement vues ; aucune garantie de cadrage intégral."
+        },
+        "technical_deployment": {
+          "run_id": 50357869954,
+          "head": "c4f57fbe188bd86eb7bdddd415d17ec67b30a0f9",
+          "status": "success",
+          "changed_files": [
+            "data/editorial_execution_state.json"
+          ],
+          "new_editorial_publication": false
+        },
+        "triggered_before_followup_time": false,
+        "delayed_trigger": true,
+        "resume_required": false,
+        "notification_required": false,
+        "user_action_required": false,
+        "next_editorial_slot": "2026-12-18-20h",
+        "historical_priority": "2026-12-16-06h",
+        "older_historical_priority": "2026-12-14-06h",
+        "note": "Suivi de 16 h 30 reçu à 19 h 13 Paris : même créneau de 16 h contrôlé. Trois identités exactes dans le commit des trois JSON et dans verification.json relu directement depuis l’archive Chromium ; empreinte comparée aux métadonnées GitHub fraîches. Pages et Chromium réussis, trois JSON publics conformes au commit éditorial. Les captures ont été vues à la publication ; aucun nouvel examen visuel pendant cette alerte. Limites de bandeau et de couverture conservées. Déploiement c4f57fb limité au registre, exclu du décompte. Rapports locaux frais et cohérents, 161 ouvertures mécaniques sur 182 et 39 RSS sur 43 ; pas 182 lectures approfondies. Aucun collecteur actif parmi les vingt derniers runs. Trois vagues du 18 et neuf nouvelles identités restent vérifiées, 20 h à venir ; retards et rattrapages historiques conservés. Aucune publication ou collecte pendant cette alerte."
       }
     }
   },
   "next_wave_preparation": {
     "slot": "2026-12-18-20h",
     "previous_slot": "2026-12-18-16h",
-    "checked_at": "2026-12-18T18:12:32.489Z",
-    "status": "afternoon_complete_evening_preparation_pending",
+    "checked_at": "2026-12-18T18:14:08.946Z",
+    "status": "afternoon_followup_healthy_evening_preparation_pending",
     "candidate_handoff": [
       {
         "project": "Don Toliver — Let’s Get Back",
@@ -28683,16 +28826,20 @@
       "snowman-peacock-geste-accessoire-image-continue-2026",
       "dialogue-bloom-storm-portrait-sol-groupe-atelier-2026"
     ],
-    "last_followup_checked_at": "2026-12-18T13:26:11.782Z",
+    "last_followup_checked_at": "2026-12-18T18:14:08.946Z",
     "collection_refresh_required": false,
     "followup_collection_handoff": {
-      "checked_at": "2026-12-18T18:12:32.489Z",
-      "fresh_at_publication": true,
+      "checked_at": "2026-12-18T18:14:08.946Z",
+      "fresh": true,
+      "coherent": true,
       "source_execution": "local",
-      "rss_execution": "local"
+      "rss_execution": "local",
+      "active_collectors": [],
+      "refresh_required": [],
+      "next_action": "Recontrôler la fraîcheur au début du20h et les collecteurs avant toute relance éventuelle ; aucune collecte pendant cette alerte."
     }
   },
-  "updated_at": "2026-12-18T18:12:32.489Z",
+  "updated_at": "2026-12-18T18:14:08.946Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -29310,7 +29457,7 @@
       }
     },
     "2026-12-18": {
-      "checked_at": "2026-12-18T18:11:49.923Z",
+      "checked_at": "2026-12-18T18:14:08.946Z",
       "verified_slots": [
         "2026-12-18-06h",
         "2026-12-18-12h",
@@ -29325,10 +29472,10 @@
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-16-06h",
-      "last_followup_checked_at": "2026-12-18T13:26:11.782Z",
-      "last_followup_slot": "2026-12-18-12h",
-      "last_followup_status": "healthy_publication_verified_reports_stale_before_next_wave",
-      "notes": "Trois vagues du18 et neuf nouvelles identités vérifiées. 6h et16h retardés ;16h publication contrôlée à19h10 Paris.20h à venir, historiques séparés.",
+      "last_followup_checked_at": "2026-12-18T18:14:08.946Z",
+      "last_followup_slot": "2026-12-18-16h",
+      "last_followup_status": "healthy_exact_publication_verified_reports_fresh",
+      "notes": "Trois vagues du 18 et neuf nouvelles identités vérifiées. Suivi de 16 h 30 effectué après déclenchement à 19 h 13 Paris : preuve exacte et données publiques conformes, rapports locaux frais. 20 h reste à venir. Retards du matin et de 16 h conservés, historiques incomplets séparés.",
       "last_followup_resolution": {
         "resolved_at": "2026-12-18T08:44:35.642Z",
         "original_followup_checked_at": "2026-12-18T08:23:45.931Z",
@@ -29691,9 +29838,9 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-18T13:26:11.782Z",
+    "checked_at": "2026-12-18T18:14:08.946Z",
     "slot": "2026-12-18-16h",
-    "priority": "2026-12-18-20h",
+    "priority": null,
     "other_incomplete_slots": [
       "2026-12-14-06h",
       "2026-12-09-12h",
@@ -29704,15 +29851,15 @@
       "2026-12-16-16h",
       "2026-12-18-06h"
     ],
-    "next_action": "Poursuivre au20h avec sélection propre au créneau et preuve publique exacte.",
+    "next_action": "prepare_2026_12_18_20h_editorial_wave_and_recheck_report_freshness_at_start",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "current_slot_resolved_next_slot_upcoming",
+    "status": "healthy_exact_publication_verified_reports_fresh",
     "last_verified_publication_commit": "6765d53d5c0d776e3d483f7cb37596f07f49d248",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Reprise du16h achevée après recherche prolongée et nouveau rafraîchissement. Déclenchement tardif conservé, pas quatre vagues journalières complètes.",
+    "note": "Suivi de 16 h 30 reçu à 19 h 13 Paris : même créneau de 16 h contrôlé. Trois identités exactes dans le commit des trois JSON et dans verification.json relu directement depuis l’archive Chromium ; empreinte comparée aux métadonnées GitHub fraîches. Pages et Chromium réussis, trois JSON publics conformes au commit éditorial. Les captures ont été vues à la publication ; aucun nouvel examen visuel pendant cette alerte. Limites de bandeau et de couverture conservées. Déploiement c4f57fb limité au registre, exclu du décompte. Rapports locaux frais et cohérents, 161 ouvertures mécaniques sur 182 et 39 RSS sur 43 ; pas 182 lectures approfondies. Aucun collecteur actif parmi les vingt derniers runs. Trois vagues du 18 et neuf nouvelles identités restent vérifiées, 20 h à venir ; retards et rattrapages historiques conservés. Aucune publication ou collecte pendant cette alerte.",
     "resolution": {
       "resolved_at": "2026-12-18T08:44:35.642Z",
       "original_followup_checked_at": "2026-12-18T08:23:45.931Z",
@@ -31455,55 +31602,198 @@
           "artifact_id": 17208649181,
           "preserves_original_check": true
         }
+      },
+      {
+        "checked_at": "2026-12-18T13:26:11.782Z",
+        "scheduled_checkin_at": "2026-12-18T13:22:26.995Z",
+        "intended_check_at": "2026-12-18T11:30:00Z",
+        "slot": "2026-12-18-12h",
+        "status": "healthy_publication_verified_reports_stale_before_next_wave",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "fe3298f9f1a8d8564036c3b6cf9e1fd6eb7069a8",
+        "projects": [
+          "baby-dont-cry-daybreak-visages-couleurs-collectif-2026",
+          "phoebe-bridgers-electric-lady-soliste-collectif-2026",
+          "tryouts-day-off-metiers-accessoires-cadrage-2026"
+        ],
+        "collection": {
+          "fresh": false,
+          "coherent": true,
+          "wave_id": "github-50277969961",
+          "report_dates": {
+            "coverage": "2026-12-18T10:39:16.311870+00:00",
+            "inspection": "2026-12-18T10:39:33.892050+00:00",
+            "brief": "2026-12-18T10:39:43.588922+00:00",
+            "rss": "2026-12-18T10:47:55.881039+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 10015,
+            "inspection": 9998,
+            "brief": 9988,
+            "rss": 9496
+          },
+          "sources_attempted": 182,
+          "sources_opened": 154,
+          "source_failures": 28,
+          "target_met": true,
+          "inspections_attempted": 160,
+          "inspections_opened": 157,
+          "image_candidates": 104,
+          "brief_unapproved": 34,
+          "rss_attempted": 43,
+          "rss_parsed": 38,
+          "rss_failed": 5,
+          "rss_failures": [
+            {
+              "source": "Typewolf",
+              "url": "https://www.typewolf.com/feed",
+              "error": "<urlopen error timed out>"
+            },
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "VMSD",
+              "url": "https://vmsd.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "FRATERCINÉ",
+              "url": "https://www.fratercine.fr/feed",
+              "error": "<urlopen error timed out>"
+            }
+          ],
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 50279313429,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-18T10:47:28Z"
+            },
+            {
+              "id": 50277969961,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-18T10:39:06Z"
+            },
+            {
+              "id": 50277950252,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-18T10:38:58Z"
+            },
+            {
+              "id": 50275998627,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-18T10:26:51Z"
+            }
+          ],
+          "refreshed_during_alert": false,
+          "refresh_required": [
+            "sources",
+            "rss"
+          ],
+          "note": "Rapports frais à la publication de midi, désormais plus anciens que le seuil d’une heure. Cette observation ne retire pas la validation éditoriale de midi. Les échecs HTTP et délais des sources restent consignés ; contrôler les collecteurs et rafraîchir avant la vague de 16 h si nécessaire."
+        },
+        "verification": {
+          "exactly_three_editorial_files": true,
+          "registry_ids_match": true,
+          "new_feed_ids_match": true,
+          "verification_json_read_directly_from_zip": true,
+          "head_exact": true,
+          "verified_new_projects_exact": true,
+          "verified_cards_exact": true,
+          "generic_render_not_counted": true,
+          "artifact_id": 17219817786,
+          "artifact_sha256": "f887e713421cd174588ff6bf99d07fed6b9fdab75e2cd3cf234e1297cdf815b0",
+          "artifact_digest_matches_fresh_github": true,
+          "artifact_not_expired": true,
+          "pages_run": 50283213383,
+          "pages_status": "success",
+          "render_run": 50283215164,
+          "render_status": "success",
+          "proof_checked_at": "2026-12-18T11:12:58.800Z",
+          "original_public_visual_review_at": "2026-12-18T11:14:24.103Z",
+          "new_screenshot_review_during_alert": false,
+          "public_three_json_equal_editorial_commit": true,
+          "preserved_visual_limits": "Le bandeau fixe recouvre toujours une portion des captures longues. Sur DAYBREAK, la bannière coupe une partie du visage à gauche ; les costumes et les mains restent lisibles. Electric Lady et Day Off conservent les bandes latérales de leurs images d’origine. Aucun correctif d’interface ni garantie de capture sans recouvrement."
+        },
+        "technical_deployment": {
+          "run_id": 50283845479,
+          "head": "22ac0cee17bdeafa95486b67ec86b34d1f84d7ef",
+          "status": "success",
+          "changed_files": [
+            "data/editorial_execution_state.json"
+          ],
+          "new_editorial_publication": false
+        },
+        "triggered_before_followup_time": false,
+        "delayed_trigger": true,
+        "resume_required": false,
+        "notification_required": false,
+        "user_action_required": false,
+        "next_editorial_slot": "2026-12-18-16h",
+        "historical_priority": "2026-12-16-06h",
+        "older_historical_priority": "2026-12-14-06h",
+        "note": "Suivi de midi trente reçu à 14 h 22 Paris : même créneau de midi contrôlé. Les trois nouvelles identités sont confirmées dans le commit des trois JSON et dans verification.json relu directement dans l’archive Chromium ; empreinte comparée aux métadonnées GitHub fraîches. Pages et Chromium réussis, trois JSON publics conformes au commit éditorial. Les captures ont été vues à la publication, sans nouvelle capture pendant cette alerte ; limites de cadrage et de bandeau conservées. Déploiement 22ac0ce limité au registre et exclu du décompte. Deux vagues et six identités du 18 vérifiées. Rapports cohérents mais désormais âgés de plus de deux heures : recontrôler et actualiser les deux groupes avant la prochaine vague de 16 h. Aucun collecteur actif parmi les vingt derniers runs, aucune relance ou publication pendant cette alerte. Retard du 6 h et rattrapages historiques conservés."
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-18T13:26:11.782Z",
-      "scheduled_checkin_at": "2026-12-18T13:22:26.995Z",
-      "intended_check_at": "2026-12-18T11:30:00Z",
-      "slot": "2026-12-18-12h",
-      "status": "healthy_publication_verified_reports_stale_before_next_wave",
+      "checked_at": "2026-12-18T18:14:08.946Z",
+      "scheduled_checkin_at": "2026-12-18T18:13:23.363Z",
+      "intended_check_at": "2026-12-18T15:30:00Z",
+      "slot": "2026-12-18-16h",
+      "status": "healthy_exact_publication_verified_reports_fresh",
       "publications_during_alert": 0,
       "announced_publication_count": 3,
-      "publication_commit": "fe3298f9f1a8d8564036c3b6cf9e1fd6eb7069a8",
+      "publication_commit": "6765d53d5c0d776e3d483f7cb37596f07f49d248",
       "projects": [
-        "baby-dont-cry-daybreak-visages-couleurs-collectif-2026",
-        "phoebe-bridgers-electric-lady-soliste-collectif-2026",
-        "tryouts-day-off-metiers-accessoires-cadrage-2026"
+        "moonwalk-yethu-vedette-monument-groupe-2026",
+        "metropolis-revival-corps-machine-reflets-2026",
+        "helena-deland-great-dreams-appui-hors-champ-2026"
       ],
       "collection": {
-        "fresh": false,
+        "fresh": true,
         "coherent": true,
-        "wave_id": "github-50277969961",
+        "wave_id": "local-2026-12-18-16h-final-refresh",
         "report_dates": {
-          "coverage": "2026-12-18T10:39:16.311870+00:00",
-          "inspection": "2026-12-18T10:39:33.892050+00:00",
-          "brief": "2026-12-18T10:39:43.588922+00:00",
-          "rss": "2026-12-18T10:47:55.881039+00:00"
+          "coverage": "2026-12-18T18:07:57.178271+00:00",
+          "inspection": "2026-12-18T18:08:13.645676+00:00",
+          "brief": "2026-12-18T18:08:20.597053+00:00",
+          "rss": "2026-12-18T18:07:57.200213+00:00"
         },
         "report_age_seconds": {
-          "coverage": 10015,
-          "inspection": 9998,
-          "brief": 9988,
-          "rss": 9496
+          "coverage": 372,
+          "inspection": 355,
+          "brief": 348,
+          "rss": 372
         },
         "sources_attempted": 182,
-        "sources_opened": 154,
-        "source_failures": 28,
+        "sources_opened": 161,
+        "source_failures": 21,
         "target_met": true,
         "inspections_attempted": 160,
-        "inspections_opened": 157,
-        "image_candidates": 104,
+        "inspections_opened": 158,
+        "image_candidates": 103,
         "brief_unapproved": 34,
         "rss_attempted": 43,
-        "rss_parsed": 38,
-        "rss_failed": 5,
+        "rss_parsed": 39,
+        "rss_failed": 4,
         "rss_failures": [
-          {
-            "source": "Typewolf",
-            "url": "https://www.typewolf.com/feed",
-            "error": "<urlopen error timed out>"
-          },
           {
             "source": "Jack Morton",
             "url": "https://jackmorton.com/feed",
@@ -31512,21 +31802,24 @@
           {
             "source": "VMSD",
             "url": "https://vmsd.com/feed",
-            "error": "HTTP Error 403: Forbidden"
+            "error": "The read operation timed out"
+          },
+          {
+            "source": "Étapes",
+            "url": "https://etapes.com/feed",
+            "error": "The read operation timed out"
           },
           {
             "source": "BP&O",
             "url": "https://bpando.org/feed",
             "error": "HTTP Error 403: Forbidden"
-          },
-          {
-            "source": "FRATERCINÉ",
-            "url": "https://www.fratercine.fr/feed",
-            "error": "<urlopen error timed out>"
           }
         ],
+        "source_execution": "local",
+        "rss_execution": "local",
+        "collection_commit": "adf7d3cd75cd99a6e98d1ce1d956f664b757b9c9",
         "active_collectors": [],
-        "latest_collectors": [
+        "latest_github_collectors": [
           {
             "id": 50279313429,
             "name": "RADAR DA - collecte RSS et audit",
@@ -31557,11 +31850,8 @@
           }
         ],
         "refreshed_during_alert": false,
-        "refresh_required": [
-          "sources",
-          "rss"
-        ],
-        "note": "Rapports frais à la publication de midi, désormais plus anciens que le seuil d’une heure. Cette observation ne retire pas la validation éditoriale de midi. Les échecs HTTP et délais des sources restent consignés ; contrôler les collecteurs et rafraîchir avant la vague de 16 h si nécessaire."
+        "refresh_required": [],
+        "note": "Repli local réalisé pendant le passage éditorial et second rafraîchissement final. Aucun workflow_dispatch ou nouvel accès à un identifiant pendant cette alerte. Les anciens collecteurs GitHub ne sont pas présentés comme la provenance des rapports locaux."
       },
       "verification": {
         "exactly_three_editorial_files": true,
@@ -31572,23 +31862,23 @@
         "verified_new_projects_exact": true,
         "verified_cards_exact": true,
         "generic_render_not_counted": true,
-        "artifact_id": 17219817786,
-        "artifact_sha256": "f887e713421cd174588ff6bf99d07fed6b9fdab75e2cd3cf234e1297cdf815b0",
+        "artifact_id": 17252269315,
+        "artifact_sha256": "0671454ef2ed049698102ee8d5d50b7ee1c8c4525dd0a9db5d00c47024d0054e",
         "artifact_digest_matches_fresh_github": true,
         "artifact_not_expired": true,
-        "pages_run": 50283213383,
+        "pages_run": 50357284456,
         "pages_status": "success",
-        "render_run": 50283215164,
+        "render_run": 50357285437,
         "render_status": "success",
-        "proof_checked_at": "2026-12-18T11:12:58.800Z",
-        "original_public_visual_review_at": "2026-12-18T11:14:24.103Z",
+        "proof_checked_at": "2026-12-18T18:10:36.694Z",
+        "original_public_visual_review_at": "2026-12-18T18:11:49.923Z",
         "new_screenshot_review_during_alert": false,
         "public_three_json_equal_editorial_commit": true,
-        "preserved_visual_limits": "Le bandeau fixe recouvre toujours une portion des captures longues. Sur DAYBREAK, la bannière coupe une partie du visage à gauche ; les costumes et les mains restent lisibles. Electric Lady et Day Off conservent les bandes latérales de leurs images d’origine. Aucun correctif d’interface ni garantie de capture sans recouvrement."
+        "preserved_visual_limits": "Bandeau fixe recouvrant une partie supérieure des décryptages dans les captures longues. Yethu : effigie géante non visible dans la couverture portrait retenue. Helena : pieds nus partiellement masqués dans vignette originale, démonstration appuyée sur sept planches. Images chargées et captures effectivement vues ; aucune garantie de cadrage intégral."
       },
       "technical_deployment": {
-        "run_id": 50283845479,
-        "head": "22ac0cee17bdeafa95486b67ec86b34d1f84d7ef",
+        "run_id": 50357869954,
+        "head": "c4f57fbe188bd86eb7bdddd415d17ec67b30a0f9",
         "status": "success",
         "changed_files": [
           "data/editorial_execution_state.json"
@@ -31600,10 +31890,10 @@
       "resume_required": false,
       "notification_required": false,
       "user_action_required": false,
-      "next_editorial_slot": "2026-12-18-16h",
+      "next_editorial_slot": "2026-12-18-20h",
       "historical_priority": "2026-12-16-06h",
       "older_historical_priority": "2026-12-14-06h",
-      "note": "Suivi de midi trente reçu à 14 h 22 Paris : même créneau de midi contrôlé. Les trois nouvelles identités sont confirmées dans le commit des trois JSON et dans verification.json relu directement dans l’archive Chromium ; empreinte comparée aux métadonnées GitHub fraîches. Pages et Chromium réussis, trois JSON publics conformes au commit éditorial. Les captures ont été vues à la publication, sans nouvelle capture pendant cette alerte ; limites de cadrage et de bandeau conservées. Déploiement 22ac0ce limité au registre et exclu du décompte. Deux vagues et six identités du 18 vérifiées. Rapports cohérents mais désormais âgés de plus de deux heures : recontrôler et actualiser les deux groupes avant la prochaine vague de 16 h. Aucun collecteur actif parmi les vingt derniers runs, aucune relance ou publication pendant cette alerte. Retard du 6 h et rattrapages historiques conservés."
+      "note": "Suivi de 16 h 30 reçu à 19 h 13 Paris : même créneau de 16 h contrôlé. Trois identités exactes dans le commit des trois JSON et dans verification.json relu directement depuis l’archive Chromium ; empreinte comparée aux métadonnées GitHub fraîches. Pages et Chromium réussis, trois JSON publics conformes au commit éditorial. Les captures ont été vues à la publication ; aucun nouvel examen visuel pendant cette alerte. Limites de bandeau et de couverture conservées. Déploiement c4f57fb limité au registre, exclu du décompte. Rapports locaux frais et cohérents, 161 ouvertures mécaniques sur 182 et 39 RSS sur 43 ; pas 182 lectures approfondies. Aucun collecteur actif parmi les vingt derniers runs. Trois vagues du 18 et neuf nouvelles identités restent vérifiées, 20 h à venir ; retards et rattrapages historiques conservés. Aucune publication ou collecte pendant cette alerte."
     },
     "last_editorial_update_at": "2026-12-18T18:12:32.489Z"
   },
