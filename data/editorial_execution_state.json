@@ -28197,6 +28197,59 @@
         "older_historical_priority": "2026-12-14-06h",
         "note": "Suivi de midi trente reçu à 14 h 22 Paris : même créneau de midi contrôlé. Les trois nouvelles identités sont confirmées dans le commit des trois JSON et dans verification.json relu directement dans l’archive Chromium ; empreinte comparée aux métadonnées GitHub fraîches. Pages et Chromium réussis, trois JSON publics conformes au commit éditorial. Les captures ont été vues à la publication, sans nouvelle capture pendant cette alerte ; limites de cadrage et de bandeau conservées. Déploiement 22ac0ce limité au registre et exclu du décompte. Deux vagues et six identités du 18 vérifiées. Rapports cohérents mais désormais âgés de plus de deux heures : recontrôler et actualiser les deux groupes avant la prochaine vague de 16 h. Aucun collecteur actif parmi les vingt derniers runs, aucune relance ou publication pendant cette alerte. Retard du 6 h et rattrapages historiques conservés."
       }
+    },
+    "2026-12-18-16h": {
+      "id": "2026-12-18-16h",
+      "status": "incomplete",
+      "stage": "editorial_selection_reviewed_collection_final_refresh",
+      "checked_at": "2026-12-18T18:08:42.543Z",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "timing": {
+        "editorial_trigger_at": "2026-12-18T16:17:04.900Z",
+        "slot_paris": "2026-12-18 16:00 Europe/Paris",
+        "delayed_trigger": true,
+        "publication_before_slot": false
+      },
+      "research_audit": {
+        "status": "three_reviewed_projects_pending_publication",
+        "checked_at": "2026-12-18T18:08:42.543Z",
+        "selection": "Yethu18/20, Metropolis Revival17/20 et Great Dreams15/20 ; alternance C/S/C. Images :14 planches Yethu toutes vues et quatre couvertures, sept planches Helena désormais toutes vues et quatre couvertures identiques, huit photos de performance Metropolis plus portrait interviewés. Pas écoute ou film continu revendiqués.",
+        "other_candidates": [
+          {
+            "project": "Serenity — Lucretia’s Fall",
+            "status": "not_selected",
+            "evidence": "Primaire16 à15:00:10UTC,219s, description lue,13planches téléchargées, seulement0/3/6/9/12vues. Robe rouge/tissu/ruines, mécanisme encore trop générique ; pas couverture vue."
+          },
+          {
+            "project": "Suzuki — Fuerza Regida",
+            "status": "not_selected",
+            "evidence": "Vrai film17 à01:00:08UTC115s, description entière lue ;13planches téléchargées,0/3/6/9/12vues, néons/motos/club, angle trop ordinaire. Pas couverture vue ou technique numérique inventée."
+          },
+          {
+            "project": "Meg Washington / Dancing Plague / Storm",
+            "status": "rejected_stale",
+            "evidence": "Dream On primaire3décembre20:09:13UTC, pas18 ;15planches téléchargées non vues. Dancing Plague vidéo déjàdocumentée9, Storm clip2025 : articles18/17 ne suffisent pas. Aucun visuel de ces deux films vu."
+          },
+          {
+            "project": "GIRLS",
+            "status": "outside_primary_selection",
+            "evidence": "RevueAS18 entièrement lue, trois chambres à parois textiles et écoconception, exposition hors sélection principale ; aucun visuel inspecté."
+          },
+          {
+            "project": "Dora / Sekou",
+            "status": "historical_handoff_preserved",
+            "evidence": "Article public relu, daté17 dans page actuelle contre18 dans repérage antérieur ; détail Bow à comparer à documentation de printemps, film toujours non revu."
+          }
+        ],
+        "theory": "AGENTS, barèmes et base DA lus. Block/Barnwell pour Yethu, Howard/Landis pour Metropolis, cadrage/hors-champ pour Helena. Aucun livre Drive intégralement lu revendiqué."
+      },
+      "resume_plan": {
+        "slot": "2026-12-18-16h",
+        "first_step": "publish_three_editorial_files_then_verify_exact_public_artifact"
+      },
+      "notes": "Déclenchement tardif et recherche prolongée ; même créneau16 conservé. Anciens incomplets16décembre et14décembre séparés. NPC déjà repris à midi et non retenu, Helena repris et angle précisé. Aucun créneau historique clos."
     }
   },
   "next_wave_preparation": {
@@ -28392,7 +28445,7 @@
       "next_action": "Recontrôler la fraîcheur et les collecteurs puis rafraîchir les deux groupes avant la sélection de 16 h. Aucun collecteur relancé pendant le suivi."
     }
   },
-  "updated_at": "2026-12-18T13:26:11.782Z",
+  "updated_at": "2026-12-18T18:08:42.543Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -29016,14 +29069,15 @@
         "2026-12-18-12h"
       ],
       "verified_new_projects": 6,
-      "incomplete_slots": [],
+      "incomplete_slots": [
+        "2026-12-18-16h"
+      ],
       "upcoming_slots": [
-        "2026-12-18-16h",
         "2026-12-18-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": null,
+      "resume_priority": "2026-12-18-16h",
       "historical_resume_priority": "2026-12-16-06h",
       "last_followup_checked_at": "2026-12-18T13:26:11.782Z",
       "last_followup_slot": "2026-12-18-12h",
