@@ -4578,6 +4578,46 @@
             "text": "L’accessoire devient le moyen d’adresser la personne absente du cadre."
           }
         ]
+      },
+      {
+        "id": "2026-12-19-06h",
+        "slot": "2026-12-19-06h",
+        "status": "public_verified",
+        "projects": [
+          "ider-how-do-you-know-salon-temps-superposes-2026",
+          "soyeon-kbs-2026-costumes-collectif-choeur",
+          "rolling-stones-beautiful-delilah-duo-archives-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ba0189f77647857250d18f454e3428296c03ff09",
+        "trigger": "scheduled_editorial_wave_delayed",
+        "feed_count": 378,
+        "verified_at": "2026-12-19T20:56:29.041Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50538611740",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50538612966",
+        "artifact_id": 17329528417,
+        "artifact_sha256": "9fe0767e8b86fc6f2fd498bac7728d44c3d21df50d7040dca67a08a5e2521ce4",
+        "proof_head": "ba0189f77647857250d18f454e3428296c03ff09",
+        "proof_base": "98a2fbd839d0c48a523bd46b7c61b0ddf7834812",
+        "verified_new_projects": [
+          "ider-how-do-you-know-salon-temps-superposes-2026",
+          "soyeon-kbs-2026-costumes-collectif-choeur",
+          "rolling-stones-beautiful-delilah-duo-archives-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "ider-how-do-you-know-salon-temps-superposes-2026",
+            "text": "Le décor fixe permet de comparer des états, au lieu de raconter un changement de lieu."
+          },
+          {
+            "project_id": "soyeon-kbs-2026-costumes-collectif-choeur",
+            "text": "La différence entre le costume singulier et le groupe uniforme suffit à changer la place de l’interprète."
+          },
+          {
+            "project_id": "rolling-stones-beautiful-delilah-duo-archives-2026",
+            "text": "L’unité du film vient de ce que les personnes font ensemble, même quand les images changent de texture."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -29072,146 +29112,36 @@
     },
     "2026-12-19-06h": {
       "id": "2026-12-19-06h",
-      "status": "incomplete",
-      "stage": "editorial_pass_not_recorded_and_reports_stale",
-      "checked_at": "2026-12-19T07:00:59.081Z",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-19T20:58:07.522Z",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "collection": {
-        "fresh": false,
+        "wave_id": "local-20261219T205342Z",
+        "coverage_checked_at": "2026-12-19T20:53:42.751668+00:00",
+        "inspection_updated_at": "2026-12-19T20:53:58.875233+00:00",
+        "brief_prepared_at": "2026-12-19T20:54:06.837215+00:00",
+        "rss_collected_at": "2026-12-19T20:54:07.080354+00:00",
+        "fresh": true,
         "coherent": true,
-        "wave_id": "github-50366816476",
-        "report_dates": {
-          "coverage": "2026-12-18T19:01:50.947869+00:00",
-          "inspection": "2026-12-18T19:02:14.361507+00:00",
-          "brief": "2026-12-18T19:02:25.001292+00:00",
-          "rss": "2026-12-18T19:15:40.274069+00:00"
-        },
-        "report_age_seconds": {
-          "coverage": 43148,
-          "inspection": 43125,
-          "brief": 43114,
-          "rss": 42319
-        },
-        "stale_reports": [
-          "coverage",
-          "inspection",
-          "brief",
-          "rss"
-        ],
         "sources_attempted": 182,
-        "sources_opened": 158,
-        "source_failures": 24,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "image_candidates": 102,
+        "brief_unapproved": 32,
         "rss_attempted": 43,
-        "rss_parsed": 40,
-        "rss_failed": 3,
-        "source_execution": "github_previous_day",
-        "rss_execution": "github_previous_day",
-        "brief_unapproved": 34,
-        "active_collectors": [],
-        "latest_github_collectors": [
-          {
-            "id": 50369349774,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "event": "schedule",
-            "created_at": "2026-12-18T19:15:32Z",
-            "head": "c9424ce417aa90eb6ff7d779c0deb14858352dc3"
-          },
-          {
-            "id": 50366831180,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "event": "schedule",
-            "created_at": "2026-12-18T19:01:44Z",
-            "head": "c359356f440a0a4239af123b93801656a6430792"
-          },
-          {
-            "id": 50366816476,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "event": "schedule",
-            "created_at": "2026-12-18T19:01:39Z",
-            "head": "c359356f440a0a4239af123b93801656a6430792"
-          },
-          {
-            "id": 50363601263,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "event": "schedule",
-            "created_at": "2026-12-18T18:43:46Z",
-            "head": "d8e31d9511b0d893cb673915997e0f7d064de13b"
-          },
-          {
-            "id": 50279313429,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "event": "schedule",
-            "created_at": "2026-12-18T10:47:28Z",
-            "head": "89b80b76b141e32242fa4b2b84d6bea7462161bd"
-          },
-          {
-            "id": 50277969961,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "event": "schedule",
-            "created_at": "2026-12-18T10:39:06Z",
-            "head": "d43225341975062cf9560fa0e7dacda4e36aec68"
-          },
-          {
-            "id": 50277950252,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "event": "schedule",
-            "created_at": "2026-12-18T10:38:58Z",
-            "head": "d43225341975062cf9560fa0e7dacda4e36aec68"
-          },
-          {
-            "id": 50275998627,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "event": "schedule",
-            "created_at": "2026-12-18T10:26:51Z",
-            "head": "5973518bbead1d8de41dd41915171a3c72c8e84a"
-          }
-        ],
-        "workflows": [
-          {
-            "id": 418107778,
-            "name": "RADAR DA - collecte RSS et audit",
-            "state": "active",
-            "path": ".github/workflows/radar-collect.yml"
-          },
-          {
-            "id": 418484956,
-            "name": "RADAR DA - collecte des sources (sans publication)",
-            "state": "active",
-            "path": ".github/workflows/radar-discovery.yml"
-          },
-          {
-            "id": 417586561,
-            "name": "RADAR DA — collecte des sources",
-            "state": "active",
-            "path": ".github/workflows/radar-source-collector.yml"
-          }
-        ],
-        "refreshed_during_alert": false,
-        "refresh_required": [
-          "source-coverage",
-          "project-inspections",
-          "editorial-brief",
-          "collection_report"
-        ],
-        "note": "Comptes des rapports du 18, pas collecte du 19 ou lectures approfondies. Aucun run actif parmi les quarante derniers ; recontrôler avant relance au passage éditorial."
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "source_execution": "local",
+        "rss_execution": "local",
+        "collection_commit": "de24fd24f925fd8cc3f17bc6c1cf56ef0555a22a",
+        "workflow_dispatches": 0,
+        "credential_access": false,
+        "note": "Repli public local : connecteur sansworkflow_dispatch, gh absent des emplacements standards ; aucun secret extrait ou refusGitHub inventé. Au démarrage, aucun collecteur actif parmi40runs. Premier repli07h03UTC puis second20h53UTC après expiration effective d’une heure. Collectes GitHub intermédiaires préservées dans historique et six rapports locaux plus frais intégrés avant publication. Ouvertures mécaniques distinctes des lectures approfondies."
       },
       "followup": {
         "checked_at": "2026-12-19T07:00:59.081Z",
@@ -29393,20 +29323,265 @@
       },
       "resume_plan": {
         "slot": "2026-12-19-06h",
-        "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
-        "next_step": "read_fresh_reports_then_resume_editorial_selection_and_exact_public_render_verification",
-        "no_duplicate_collector_dispatch": true,
-        "publish_only_in_editorial_pass": true,
-        "zero_publications_is_not_completed_editorial_review": true
+        "first_step": "completed",
+        "completed_at": "2026-12-19T20:56:29.041Z"
       },
-      "notes": "Suivi de 6 h 30 déclenché à 7 h 59 Paris le 19 : même créneau de 6 h conservé. Aucun passage éditorial ni projet de ce créneau enregistré ; zéro publication ne vaut pas revue terminée. Les quatre rapports du 18 sont périmés, collecteurs actifs mais aucun run de collecte du 19 visible parmi les quarante derniers. Garde-fou du matin échoué à la fraîcheur, validation des données réussie. Dernier HEAD limité au registre et Pages réussi : déploiement technique exclu du décompte. Trois JSON publics conformes au HEAD, aucun nouvel identifiant matinal au registre. Reprise au prochain passage éditorial : rafraîchir sources et RSS après contrôle des collecteurs, puis sélection et preuve Chromium exacte. Aucun collecteur relancé et aucune fiche publiée par cette alerte. Pas de demande utilisateur nécessaire."
+      "notes": "Trois projets du6h tardif publiquement vérifiés. Pages et Chromium exacts, vérificationJSON lue directement dans ZIP enUTF8, empreinte recoupée avecGitHub. Trois captures et flux vus. Aucune ponctualité ou résolution des autres créneaux revendiquée.",
+      "timing": {
+        "editorial_trigger_at": "2026-12-19T07:02:32.480Z",
+        "slot_paris": "2026-12-19 06:00 Europe/Paris",
+        "delayed_trigger": true,
+        "publication_before_slot": false,
+        "publication_prepared_at": "2026-12-19T20:55:09.751Z",
+        "note": "Même créneau6h repris après déclenchement8h02Paris. Exécution prolongée ; publication effective 2026-12-19T20:55:09.751Z ; aucun respect horaire prétendu.12/16/20h ne sont pas soldés par ces trois fiches."
+      },
+      "publication": {
+        "id": "2026-12-19-06h",
+        "slot": "2026-12-19-06h",
+        "status": "public_verified",
+        "projects": [
+          "ider-how-do-you-know-salon-temps-superposes-2026",
+          "soyeon-kbs-2026-costumes-collectif-choeur",
+          "rolling-stones-beautiful-delilah-duo-archives-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ba0189f77647857250d18f454e3428296c03ff09",
+        "trigger": "scheduled_editorial_wave_delayed",
+        "feed_count": 378,
+        "verified_at": "2026-12-19T20:56:29.041Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50538611740",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50538612966",
+        "artifact_id": 17329528417,
+        "artifact_sha256": "9fe0767e8b86fc6f2fd498bac7728d44c3d21df50d7040dca67a08a5e2521ce4",
+        "proof_head": "ba0189f77647857250d18f454e3428296c03ff09",
+        "proof_base": "98a2fbd839d0c48a523bd46b7c61b0ddf7834812",
+        "verified_new_projects": [
+          "ider-how-do-you-know-salon-temps-superposes-2026",
+          "soyeon-kbs-2026-costumes-collectif-choeur",
+          "rolling-stones-beautiful-delilah-duo-archives-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "ider-how-do-you-know-salon-temps-superposes-2026",
+            "text": "Le décor fixe permet de comparer des états, au lieu de raconter un changement de lieu."
+          },
+          {
+            "project_id": "soyeon-kbs-2026-costumes-collectif-choeur",
+            "text": "La différence entre le costume singulier et le groupe uniforme suffit à changer la place de l’interprète."
+          },
+          {
+            "project_id": "rolling-stones-beautiful-delilah-duo-archives-2026",
+            "text": "L’unité du film vient de ce que les personnes font ensemble, même quand les images changent de texture."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-19T20:55:58.147Z",
+        "selection": "Trois projets C/TV/C, chacun18/20. Dates primaires18 contrôlées indépendamment des articles.32éléments du brief frais relus, pistes externes enrichies. Tous les projets dédoublonnés dans les trois fichiers.",
+        "visuals": "IDER14/14planches, Stones13/13, Soyeon16/16 examinées ;4couvertures de chaque projet toutes vues. IDERportraitmaxres1 sobre, Soyeonvignetteoriginale avecchœur, Stonesduo au pupitre. Aucun schéma ou visuel généré.",
+        "theory": "AGENTS/barème/baseDA lus. Block : stabilité et variation dans salonIDER ; Howard/costume : deux organisations du groupeSoyeon ; composition et invariants relationnels des archivesStones. Pas nouvelle lecture de livresDrive prétendue.",
+        "other_candidates": [
+          {
+            "project": "HARRY-JUNE — CANDY BODY",
+            "url": "https://www.youtube.com/watch?v=zpThtuVqB30",
+            "status": "not_selected_partial_visual_review",
+            "evidence": "Primaire18décembre03:00:01UTC185s, description lue.11planches téléchargées, seulement0/5examinées ; angle plage/performance générique à ce stade. Pas couverture vue ou totalité du film revendiquée."
+          },
+          {
+            "project": "Suki Waterhouse — Weirdo",
+            "url": "https://www.youtube.com/watch?v=zNwXg79KafI",
+            "status": "not_selected_partial_visual_review",
+            "evidence": "Nouveau visualizer18décembre16:00:11UTC207s, SammiSmith créditée.12planches téléchargées, seulement0/5vues ; film de tournée/vie personnelle, angle spécifique insuffisant. Pas totalité ou couverture revue."
+          },
+          {
+            "project": "TARZZAN X Choi Ho Jong — Off da leash!",
+            "url": "https://www.youtube.com/watch?v=v4F4QkHWybc",
+            "status": "not_selected_partial_visual_review",
+            "evidence": "PrimaireKBS18décembre15:36:39UTC120s ;14planches téléchargées,0/4/8/12vues. Lasers/groupe/intérêtDA encoreinsuffisant, pas physique de filins inventée. MêmefestivalqueSoyeon, pas nouvellefichepourquota."
+          },
+          {
+            "project": "Sedona",
+            "status": "not_selected_audio_not_video",
+            "evidence": "ArticleFEMMUSIC18lu, embedp3MEC3if9v4listeOLAK = piste audio. Pas clip visuellement étudié."
+          },
+          {
+            "project": "Holiday Sauce",
+            "status": "historical_design_new_run_not_enough",
+            "evidence": "Sources17/18/15 et primaireSoho consultés en recherche ; costumes et tournée de production2017/antérieurs, pas conception nouvelle établie. Pas photo examinée ; pas nouveau spectacle inventé par reprise."
+          },
+          {
+            "project": "Historiques16décembre06/12/16 et14décembre06",
+            "status": "preserved_separately",
+            "evidence": "Registres et plans de reprise relus ; pistes Jules/Dora/Serenity conservées non approuvées, Serenity16 désormais hors72h à publication. Les trois nouvelles identités ne ferment aucun ancien créneau."
+          }
+        ],
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=yhVB_KzuOc8",
+            "checked_at": "2026-12-19T20:55:58.147Z",
+            "status": "opened",
+            "locator": "Primaire officiel IDER publié18décembre00:00:03UTC,233s. Description et crédits entièrement lus,14planches L3 à2s toutes vues. Direction créative/stylisme Lucy James, réalisation Angela Riccardi, décor Isabella Furness, photo George Beattie. Quatre couvertures originales examinées."
+          },
+          {
+            "url": "https://femmusic.com/2026/12/18/ider-how-do-you-know/",
+            "checked_at": "2026-12-19T20:55:58.147Z",
+            "status": "opened",
+            "locator": "Article du18 entièrement lu : nouveau titre et visualiser, album prévu2avril2027 ; solitude après séparation dans propos de présentation. Aucun détail de fabrication de superposition attribué à cette source."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/yhVB_KzuOc8/maxres1.jpg",
+            "checked_at": "2026-12-19T20:55:58.147Z",
+            "status": "opened",
+            "locator": "Couverture originale examinée, pas de réhébergement ou licence ouverte inventée."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=iXWsW5FPKp0",
+            "checked_at": "2026-12-19T20:55:58.147Z",
+            "status": "opened",
+            "locator": "Captation officielle KBS Kpop18décembre12:40:24UTC,280s ; description complète,16planches L3 à2s toutes vues et quatre couvertures comparées. Analyse de cette seule séquence, pas de l’ensemble du festival. Aucun examen sonore continu revendiqué."
+          },
+          {
+            "url": "https://www.soompi.com/article/1898493wpp/watch-performances-from-2026-kbs-song-festival",
+            "checked_at": "2026-12-19T20:55:58.147Z",
+            "status": "opened",
+            "locator": "Article entièrement lu via HTTP200 : festival18décembreKBS Arena, performance Soyeon et narration Kian84, liste des performances. Date du corps18 et rubrique19 distinguées. Aucun crédit de costumier ou scénographe donné."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/iXWsW5FPKp0/maxresdefault.jpg",
+            "checked_at": "2026-12-19T20:55:58.147Z",
+            "status": "opened",
+            "locator": "Couverture originale examinée, pas de réhébergement ou licence ouverte inventée."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7VRUFIcdvgs",
+            "checked_at": "2026-12-19T20:55:58.147Z",
+            "status": "opened",
+            "locator": "Film officielVEVO publié18décembre09:00:34UTC,216s, description entière lue ;13planches L3 à2s toutes vues,4couvertures comparées. CréditPromotone/Universal, aucun réalisateur nommé dans description. Aucun fichier d’archive isolé ou daté précisément par supposition."
+          },
+          {
+            "url": "https://www.pmstudio.com/music/20261219-29601",
+            "checked_at": "2026-12-19T20:55:58.147Z",
+            "status": "opened",
+            "locator": "Article19 entièrement lu : nouvelle vidéo18 pour anniversaire deKeith, studioMetropolis et archives de leur duo ; chanson suralbum de juillet distinguée du film nouveau. Citationduo/guitares ne vaut pas intentiondu réalisateur."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/7VRUFIcdvgs/maxresdefault.jpg",
+            "checked_at": "2026-12-19T20:55:58.147Z",
+            "status": "opened",
+            "locator": "Couverture originale examinée, pas de réhébergement ou licence ouverte inventée."
+          }
+        ]
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 50538611740,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "ba0189f77647857250d18f454e3428296c03ff09"
+        },
+        "chromium": {
+          "run_id": 50538612966,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "ba0189f77647857250d18f454e3428296c03ff09"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true,
+        "direct_zip_utf8_read": true,
+        "windows_stdout_encoding_issue_recovered": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-19T20:58:07.522Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 50538612966,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "ider-how-do-you-know-salon-temps-superposes-2026",
+          "soyeon-kbs-2026-costumes-collectif-choeur",
+          "rolling-stones-beautiful-delilah-duo-archives-2026"
+        ],
+        "result": "Trois captures publiques et flux réellement vus : images chargées, décryptages ouverts et surlignage visible. IDERportrait sobre agrandi, front/chevelure recadrés dans bannière, superpositions observées dans film et non dans couverture. Soyeonvisage/tenuefleurie etchœur visibles, texteoriginal etlogoKBS ; partie haute des têtes coupée. Stonesduoaupupitrevisible, marqueVEVOpartiellementcoupée. Bandeau fixe superposé au début des décryptages sur captures longues. Pas d’interface corrigée ou cadrage intégral garanti.",
+        "capture_limit": "Bandeau fixe superposé au début des décryptages dans les captures longues. IDERportrait, visage/chevelure recadrés dans bannière ; Soyeonvisage/tenuefleurie/chœur visibles avec texte etlogoKBS, parties hautes coupées ; Stonesduoaupupitrevisible, marqueVEVOpartiellementcoupée. Aucun correctif d’interface ni cadrage intégral garanti."
+      },
+      "followup_resolution": {
+        "resolved_at": "2026-12-19T20:58:52.650Z",
+        "original_followup_checked_at": "2026-12-19T07:00:59.081Z",
+        "status": "resolved_by_three_new_publicly_verified_cards",
+        "slot": "2026-12-19-06h",
+        "publication_commit": "ba0189f77647857250d18f454e3428296c03ff09",
+        "projects": [
+          "ider-how-do-you-know-salon-temps-superposes-2026",
+          "soyeon-kbs-2026-costumes-collectif-choeur",
+          "rolling-stones-beautiful-delilah-duo-archives-2026"
+        ],
+        "verified_at": "2026-12-19T20:56:29.041Z",
+        "render_run": 50538612966,
+        "artifact_id": 17329528417,
+        "preserves_original_missing_observation": true,
+        "user_action_required": false
+      }
+    },
+    "2026-12-19-12h": {
+      "id": "2026-12-19-12h",
+      "status": "incomplete",
+      "stage": "editorial_pass_not_recorded",
+      "checked_at": "2026-12-19T20:58:52.650Z",
+      "published_count": 0,
+      "publication_announced": false,
+      "public_render_verified": false,
+      "resume_required": true,
+      "resume_plan": {
+        "slot": "2026-12-19-12h",
+        "first_step": "inspect_latest_reports_and_resume_separate_editorial_selection",
+        "no_reuse_of_morning_publications": true
+      },
+      "notes": "Aucun commit éditorial attribué à ce créneau dans le registre au contrôle tardif du6h. À reprendre séparément ; les trois projets du6h ne sont pas décomptés ici."
+    },
+    "2026-12-19-16h": {
+      "id": "2026-12-19-16h",
+      "status": "incomplete",
+      "stage": "editorial_pass_not_recorded",
+      "checked_at": "2026-12-19T20:58:52.650Z",
+      "published_count": 0,
+      "publication_announced": false,
+      "public_render_verified": false,
+      "resume_required": true,
+      "resume_plan": {
+        "slot": "2026-12-19-16h",
+        "first_step": "inspect_latest_reports_and_resume_separate_editorial_selection",
+        "no_reuse_of_morning_publications": true
+      },
+      "notes": "Aucun commit éditorial attribué à ce créneau dans le registre au contrôle tardif du6h. À reprendre séparément ; les trois projets du6h ne sont pas décomptés ici."
+    },
+    "2026-12-19-20h": {
+      "id": "2026-12-19-20h",
+      "status": "incomplete",
+      "stage": "editorial_pass_not_recorded",
+      "checked_at": "2026-12-19T20:58:52.650Z",
+      "published_count": 0,
+      "publication_announced": false,
+      "public_render_verified": false,
+      "resume_required": true,
+      "resume_plan": {
+        "slot": "2026-12-19-20h",
+        "first_step": "inspect_latest_reports_and_resume_separate_editorial_selection",
+        "no_reuse_of_morning_publications": true
+      },
+      "notes": "Aucun commit éditorial attribué à ce créneau dans le registre au contrôle tardif du6h. À reprendre séparément ; les trois projets du6h ne sont pas décomptés ici."
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-19-06h",
-    "previous_slot": "2026-12-18-20h",
-    "checked_at": "2026-12-19T07:00:59.081Z",
-    "status": "morning_slot_unrecorded_stale_reports_resume_required",
+    "slot": "2026-12-19-12h",
+    "previous_slot": "2026-12-19-06h",
+    "checked_at": "2026-12-19T20:58:52.650Z",
+    "status": "morning_verified_later_due_slots_pending_recovery",
     "candidate_handoff": [
       {
         "project": "Jules Wileman / Tenalach — Thurlestone",
@@ -29419,15 +29594,13 @@
         "url": "https://www.promonews.tv/interviews/my-2026-dora-paphides/97265",
         "status": "new_interview_read_film_and_prior_disclosure_pending",
         "pending": "Page actuelle datée17 et non18 : détail MeatpackingDistrict reconstitué à Bow sous orage à confronter à anciennes sources. Ni film ni couverture vus ; pas fiche prête."
-      },
-      {
-        "project": "Serenity — Lucretia’s Fall",
-        "url": "https://www.youtube.com/watch?v=EB-L4PaaVro",
-        "status": "fresh_video_partially_reviewed_not_approved",
-        "pending": "Film16 à15:00:10UTC,219s, description entière lue ;13planches téléchargées, seulement0/3/6/9/12vues. Robe rouge/tissu/ruines, mécanismeDA insuffisant.8planches et couvertures non vues ; recontrôler fenêtre72h à toute reprise. Ne pas publier parce que thèmeDürer."
       }
     ],
-    "already_published_today": [],
+    "already_published_today": [
+      "ider-how-do-you-know-salon-temps-superposes-2026",
+      "soyeon-kbs-2026-costumes-collectif-choeur",
+      "rolling-stones-beautiful-delilah-duo-archives-2026"
+    ],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
       "RsyyuwIL3j4",
@@ -29454,7 +29627,10 @@
       "O3_pwg3hqEw",
       "Y69B1vUH_bI",
       "m4CjmCAUAtQ",
-      "jit2UPG844Y"
+      "jit2UPG844Y",
+      "yhVB_KzuOc8",
+      "iXWsW5FPKp0",
+      "7VRUFIcdvgs"
     ],
     "excluded_stale_or_existing_candidates": [
       {
@@ -29576,14 +29752,25 @@
       {
         "project": "The Choir of Man / Marble Arch",
         "reason": "Nouvelle revue18 lue, changement de lieu et format, mais mécanismebar ancien et pas nouveaupartiprisvisuelspécifique validé ; aucune photo examinée."
+      },
+      {
+        "project": "IDER / Soyeon KBS18 / Beautiful Delilah",
+        "reason": "Désormais publiés et vérifiés au6h tardif du19. Aucun doublon par autre image/article. Autres numéros KBS pas autorisation de morceler lefestival pourquota."
+      },
+      {
+        "project": "Serenity — Lucretia’s Fall",
+        "reason": "Primaire16à15h00UTC, au-delà de72h au contrôle tardif19. Revuepartielle5/13planches, aucune couverturevue ; pas référencequotidiennefuture approuvée."
       }
     ],
     "historical_resume_priority": "2026-12-16-06h",
-    "other_incomplete_today": [],
+    "other_incomplete_today": [
+      "2026-12-19-16h",
+      "2026-12-19-20h"
+    ],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Reprendre le créneau du 19 à 6 h au prochain passage éditorial ; contrôler les collecteurs avant rafraîchissement, lire les rapports frais puis sélectionner et vérifier les publications exactes.",
-    "visual_quality_handoff": "Trois captures publiques et flux Chromium ouverts et examinés. Images authentiques chargées, décryptages ouverts et surlignage visible. Keg : portrait original VHS et bandes latérales, haut du visage et marquageREC recadrés dans bannière. PrivateJones : troupe et hauteur du décor lisibles, partie supérieure recadrée, caisses de la démonstration visibles dans galerie source plutôt que sur cette couverture générale. Wonho : visage et deux fruits visibles, cheveux partiellement coupés par bannière. Bandeau fixe superposé au début des décryptages sur captures longues ; aucune correction d’interface revendiquée.",
-    "proof_recovery_handoff": "Preuve exacte58db867, Pages50367917747 et Chromium50367918537 réussis, artefact17258981064 lu directement dans ZIP et empreinte recoupée. Trois captures et flux vus. Aucun déploiement technique ou collecte compté comme vague.",
+    "next_action": "Reprendre les créneaux19décembre12/16/20 séparément, vérifier fraîcheur des rapports et collecteurs avant sélection ; historiques antérieurs inchangés.",
+    "visual_quality_handoff": "Trois captures publiques et flux réellement vus : images chargées, décryptages ouverts et surlignage visible. IDERportrait sobre agrandi, front/chevelure recadrés dans bannière, superpositions observées dans film et non dans couverture. Soyeonvisage/tenuefleurie etchœur visibles, texteoriginal etlogoKBS ; partie haute des têtes coupée. Stonesduoaupupitrevisible, marqueVEVOpartiellementcoupée. Bandeau fixe superposé au début des décryptages sur captures longues. Pas d’interface corrigée ou cadrage intégral garanti.",
+    "proof_recovery_handoff": "Preuve exacteba0189f, Pages50538611740 etChromium50538612966 réussis, artefact17329528417 lu directement dans ZIP enUTF8, empreinte recoupée avecGitHub. Trois captures et flux vus.",
     "user_action_required": false,
     "previous_day_published": [
       "tee-grizzley-merry-christmas-foyer-seuil-menace-2026",
@@ -29600,25 +29787,17 @@
       "wonho-blinded-yellow-fruit-adresse-camera-2026"
     ],
     "last_followup_checked_at": "2026-12-19T07:00:59.081Z",
-    "collection_refresh_required": true,
+    "collection_refresh_required": false,
     "followup_collection_handoff": {
-      "checked_at": "2026-12-19T07:00:59.081Z",
-      "fresh": false,
-      "coherent": true,
-      "active_collectors": [],
-      "refresh_required": [
-        "source-coverage",
-        "project-inspections",
-        "editorial-brief",
-        "collection_report"
-      ],
-      "source_execution": "github_previous_day",
-      "rss_execution": "github_previous_day",
-      "publish_only_in_editorial_pass": true
+      "checked_at": "2026-12-19T20:58:52.650Z",
+      "fresh_at_publication": true,
+      "source_execution": "local",
+      "rss_execution": "local",
+      "next_action": "Contrôler fraîcheur et collecteurs avant prochaine reprise ; les rapports locaux ne sont pas attribués aux collecteursGitHub."
     },
-    "resume_slot": "2026-12-19-06h"
+    "resume_slot": "2026-12-19-12h"
   },
-  "updated_at": "2026-12-19T07:00:59.081Z",
+  "updated_at": "2026-12-19T20:58:52.650Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -30273,25 +30452,42 @@
       }
     },
     "2026-12-19": {
-      "checked_at": "2026-12-19T07:00:59.081Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-19T20:58:07.522Z",
+      "verified_slots": [
         "2026-12-19-06h"
       ],
-      "upcoming_slots": [
+      "verified_new_projects": 3,
+      "incomplete_slots": [
         "2026-12-19-12h",
         "2026-12-19-16h",
         "2026-12-19-20h"
       ],
+      "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-19-06h",
+      "resume_priority": "2026-12-19-12h",
       "historical_resume_priority": "2026-12-16-06h",
       "last_followup_checked_at": "2026-12-19T07:00:59.081Z",
       "last_followup_slot": "2026-12-19-06h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
-      "notes": "Suivi de 6 h 30 déclenché à 7 h 59 Paris le 19 : même créneau de 6 h conservé. Aucun passage éditorial ni projet de ce créneau enregistré ; zéro publication ne vaut pas revue terminée. Les quatre rapports du 18 sont périmés, collecteurs actifs mais aucun run de collecte du 19 visible parmi les quarante derniers. Garde-fou du matin échoué à la fraîcheur, validation des données réussie. Dernier HEAD limité au registre et Pages réussi : déploiement technique exclu du décompte. Trois JSON publics conformes au HEAD, aucun nouvel identifiant matinal au registre. Reprise au prochain passage éditorial : rafraîchir sources et RSS après contrôle des collecteurs, puis sélection et preuve Chromium exacte. Aucun collecteur relancé et aucune fiche publiée par cette alerte. Pas de demande utilisateur nécessaire."
+      "notes": "Une vague du6h du19 et trois identités vérifiées tardivement. Publication 2026-12-19T20:55:09.751Z et preuve 2026-12-19T20:56:29.041Z. Créneaux12/16/20 échus et distincts, pas complétés par ces cartes ; historiques antérieurs conservés.",
+      "last_followup_resolution": {
+        "resolved_at": "2026-12-19T20:58:52.650Z",
+        "original_followup_checked_at": "2026-12-19T07:00:59.081Z",
+        "status": "resolved_by_three_new_publicly_verified_cards",
+        "slot": "2026-12-19-06h",
+        "publication_commit": "ba0189f77647857250d18f454e3428296c03ff09",
+        "projects": [
+          "ider-how-do-you-know-salon-temps-superposes-2026",
+          "soyeon-kbs-2026-costumes-collectif-choeur",
+          "rolling-stones-beautiful-delilah-duo-archives-2026"
+        ],
+        "verified_at": "2026-12-19T20:56:29.041Z",
+        "render_run": 50538612966,
+        "artifact_id": 17329528417,
+        "preserves_original_missing_observation": true,
+        "user_action_required": false
+      }
     }
   },
   "public_render_format_recovery": {
@@ -30639,7 +30835,7 @@
   "followup_recovery": {
     "checked_at": "2026-12-19T07:00:59.081Z",
     "slot": "2026-12-19-06h",
-    "priority": "2026-12-19-06h",
+    "priority": "2026-12-19-12h",
     "other_incomplete_slots": [
       "2026-12-14-06h",
       "2026-12-09-12h",
@@ -30650,45 +30846,45 @@
       "2026-12-16-16h",
       "2026-12-18-06h"
     ],
-    "next_action": "resume_same_2026_12_19_06h_slot_in_next_editorial_pass_refresh_reports_then_editorial_review",
+    "next_action": "Reprendre les créneaux19décembre12/16/20 séparément, vérifier fraîcheur des rapports et collecteurs avant sélection ; historiques antérieurs inchangés.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "editorial_pass_not_recorded_and_reports_stale",
-    "last_verified_publication_commit": "58db86707c12752376255f002dd6bfd4153e193a",
+    "status": "morning_slot_resolved_later_slots_require_separate_recovery",
+    "last_verified_publication_commit": "ba0189f77647857250d18f454e3428296c03ff09",
     "last_verified_publication_count": 3,
-    "collection_refresh_required": true,
+    "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi de 6 h 30 déclenché à 7 h 59 Paris le 19 : même créneau de 6 h conservé. Aucun passage éditorial ni projet de ce créneau enregistré ; zéro publication ne vaut pas revue terminée. Les quatre rapports du 18 sont périmés, collecteurs actifs mais aucun run de collecte du 19 visible parmi les quarante derniers. Garde-fou du matin échoué à la fraîcheur, validation des données réussie. Dernier HEAD limité au registre et Pages réussi : déploiement technique exclu du décompte. Trois JSON publics conformes au HEAD, aucun nouvel identifiant matinal au registre. Reprise au prochain passage éditorial : rafraîchir sources et RSS après contrôle des collecteurs, puis sélection et preuve Chromium exacte. Aucun collecteur relancé et aucune fiche publiée par cette alerte. Pas de demande utilisateur nécessaire.",
+    "note": "Une vague du6h du19 et trois identités vérifiées tardivement. Publication 2026-12-19T20:55:09.751Z et preuve 2026-12-19T20:56:29.041Z. Créneaux12/16/20 échus et distincts, pas complétés par ces cartes ; historiques antérieurs conservés.",
     "resolution": {
-      "resolved_at": "2026-12-18T08:44:35.642Z",
-      "original_followup_checked_at": "2026-12-18T08:23:45.931Z",
+      "resolved_at": "2026-12-19T20:58:52.650Z",
+      "original_followup_checked_at": "2026-12-19T07:00:59.081Z",
       "status": "resolved_by_three_new_publicly_verified_cards",
-      "slot": "2026-12-18-06h",
-      "publication_commit": "3702c6cdd233c3136ae931be7d39c224a522923b",
+      "slot": "2026-12-19-06h",
+      "publication_commit": "ba0189f77647857250d18f454e3428296c03ff09",
       "projects": [
-        "tee-grizzley-merry-christmas-foyer-seuil-menace-2026",
-        "rent-san-francisco-costumes-motifs-collectif-2026",
-        "harusaruhi-imperfect-machine-scene-anneaux-2026"
+        "ider-how-do-you-know-salon-temps-superposes-2026",
+        "soyeon-kbs-2026-costumes-collectif-choeur",
+        "rolling-stones-beautiful-delilah-duo-archives-2026"
       ],
-      "verified_at": "2026-12-18T08:42:11.231Z",
-      "render_run": 50259005024,
-      "artifact_id": 17208649181,
+      "verified_at": "2026-12-19T20:56:29.041Z",
+      "render_run": 50538612966,
+      "artifact_id": 17329528417,
       "preserves_original_missing_observation": true,
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-18-20h",
-      "publication_commit": "58db86707c12752376255f002dd6bfd4153e193a",
+      "slot": "2026-12-19-06h",
+      "publication_commit": "ba0189f77647857250d18f454e3428296c03ff09",
       "projects": [
-        "keg-call-me-satan-camera-preuve-pouvoir-2026",
-        "private-jones-southwark-caisses-echelle-intime-2026",
-        "wonho-blinded-yellow-fruit-adresse-camera-2026"
+        "ider-how-do-you-know-salon-temps-superposes-2026",
+        "soyeon-kbs-2026-costumes-collectif-choeur",
+        "rolling-stones-beautiful-delilah-duo-archives-2026"
       ],
-      "verified_at": "2026-12-18T19:08:49.289Z",
-      "render_run": 50367918537,
-      "artifact_id": 17258981064,
+      "verified_at": "2026-12-19T20:56:29.041Z",
+      "render_run": 50538612966,
+      "artifact_id": 17329528417,
       "publicly_verified_new_projects": 3,
-      "note": "Quatre vagues et12identités du18 vérifiées. Retards6h/16h conservés ;20h déclenché20h00 et contrôle20h08. Dernier suivi16h conservé, pas nouvelle alerte20h30 prétendue."
+      "note": "Une seule vague tardive du19 vérifiée ; aucun déploiement technique ou autre créneau compté."
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -30756,6 +30952,23 @@
         "verified_at": "2026-12-17T16:36:29.321Z",
         "render_run": 50102842705,
         "artifact_id": 17140330435,
+        "preserves_original_missing_observation": true,
+        "user_action_required": false
+      },
+      {
+        "resolved_at": "2026-12-18T08:44:35.642Z",
+        "original_followup_checked_at": "2026-12-18T08:23:45.931Z",
+        "status": "resolved_by_three_new_publicly_verified_cards",
+        "slot": "2026-12-18-06h",
+        "publication_commit": "3702c6cdd233c3136ae931be7d39c224a522923b",
+        "projects": [
+          "tee-grizzley-merry-christmas-foyer-seuil-menace-2026",
+          "rent-san-francisco-costumes-motifs-collectif-2026",
+          "harusaruhi-imperfect-machine-scene-anneaux-2026"
+        ],
+        "verified_at": "2026-12-18T08:42:11.231Z",
+        "render_run": 50259005024,
+        "artifact_id": 17208649181,
         "preserves_original_missing_observation": true,
         "user_action_required": false
       }
@@ -33012,7 +33225,7 @@
       "older_historical_priority": "2026-12-14-06h",
       "note": "Suivi de 6 h 30 déclenché à 7 h 59 Paris le 19 : même créneau de 6 h conservé. Aucun passage éditorial ni projet de ce créneau enregistré ; zéro publication ne vaut pas revue terminée. Les quatre rapports du 18 sont périmés, collecteurs actifs mais aucun run de collecte du 19 visible parmi les quarante derniers. Garde-fou du matin échoué à la fraîcheur, validation des données réussie. Dernier HEAD limité au registre et Pages réussi : déploiement technique exclu du décompte. Trois JSON publics conformes au HEAD, aucun nouvel identifiant matinal au registre. Reprise au prochain passage éditorial : rafraîchir sources et RSS après contrôle des collecteurs, puis sélection et preuve Chromium exacte. Aucun collecteur relancé et aucune fiche publiée par cette alerte. Pas de demande utilisateur nécessaire."
     },
-    "last_editorial_update_at": "2026-12-18T19:11:01.949Z"
+    "last_editorial_update_at": "2026-12-19T20:58:52.650Z"
   },
   "next_wave_preparation_history": [
     {
@@ -34621,6 +34834,222 @@
         "refresh_required": [],
         "next_action": "Recontrôler la fraîcheur au début du20h et les collecteurs avant toute relance éventuelle ; aucune collecte pendant cette alerte."
       }
+    },
+    {
+      "slot": "2026-12-19-06h",
+      "previous_slot": "2026-12-18-20h",
+      "checked_at": "2026-12-19T07:00:59.081Z",
+      "status": "morning_slot_unrecorded_stale_reports_resume_required",
+      "candidate_handoff": [
+        {
+          "project": "Jules Wileman / Tenalach — Thurlestone",
+          "url": "https://www.promonews.tv/interviews/my-2026-jules-wileman/97226",
+          "status": "new_interview_read_fresh_da_information_pending",
+          "pending": "Entretien18 lu : caméra full-spectrum Sony Venice mise au point par Jack Edwards. Film ancien début année ; vérifier vraie nouveauté de ce détail et intérêt, puis plusieurs preuves et couverture. Aucun film ou image revu ici."
+        },
+        {
+          "project": "Dora Paphides / Sekou — Dangerous Lover",
+          "url": "https://www.promonews.tv/interviews/my-2026-dora-paphides/97265",
+          "status": "new_interview_read_film_and_prior_disclosure_pending",
+          "pending": "Page actuelle datée17 et non18 : détail MeatpackingDistrict reconstitué à Bow sous orage à confronter à anciennes sources. Ni film ni couverture vus ; pas fiche prête."
+        },
+        {
+          "project": "Serenity — Lucretia’s Fall",
+          "url": "https://www.youtube.com/watch?v=EB-L4PaaVro",
+          "status": "fresh_video_partially_reviewed_not_approved",
+          "pending": "Film16 à15:00:10UTC,219s, description entière lue ;13planches téléchargées, seulement0/3/6/9/12vues. Robe rouge/tissu/ruines, mécanismeDA insuffisant.8planches et couvertures non vues ; recontrôler fenêtre72h à toute reprise. Ne pas publier parce que thèmeDürer."
+        }
+      ],
+      "already_published_today": [],
+      "excluded_existing_primary_ids": [
+        "HtWjEHbl0Q4",
+        "RsyyuwIL3j4",
+        "H46cu415aR4",
+        "Xlc4NiN3ZKk",
+        "CV7a2in2a4c",
+        "GvOp-cXRNEQ",
+        "mSeXTKI8Dzs",
+        "WLtF7_i_O70",
+        "HdtL2i06VVc",
+        "9ngaKRBp7ts",
+        "JlzY6KjIV34",
+        "yiCVIT5q3Uw",
+        "iG6w8ybce6I",
+        "NlR5SLvu1mI",
+        "g3uqE1JHlNU",
+        "4Fjzr5C92Jk",
+        "vrZnOs7whlA",
+        "u-TzjtCCrOU",
+        "0TaX6R1CIKc",
+        "dgHR8dGahJQ",
+        "KaCFGSQCz_w",
+        "yAc5GpvMVx4",
+        "O3_pwg3hqEw",
+        "Y69B1vUH_bI",
+        "m4CjmCAUAtQ",
+        "jit2UPG844Y"
+      ],
+      "excluded_stale_or_existing_candidates": [
+        {
+          "project": "Boviy / Superhuman / Lambrini Girls",
+          "reason": "Articles récents mais vrais films11décembre/27novembre/1erdécembre, aucune nouvelle informationDA substantielle retenue. Planches téléchargées non vues."
+        },
+        {
+          "project": "The Hellflowers / Treasure Island",
+          "reason": "Films de septembre/novembre et informations scéniques déjà publiques10/11décembre; pas sorties16."
+        },
+        {
+          "project": "Chloe Qisha — Mama!",
+          "reason": "Déjà publié. HeLikesBoys est désormais également publié pour révélations du16 : pas nouvelle fiche par changementURL ou nouvelle image."
+        },
+        {
+          "project": "Air Supply — Civic15",
+          "reason": "Photos exactes du concert vues mais angle trop générique non retenu. Six téléchargées,cinq examinées; photo25nonvue."
+        },
+        {
+          "project": "Rsko / Park Ji Hyeon",
+          "reason": "Toutes les planches examinées le15; angles encore trop génériques, pas fiches prêtes ni couvertures validées."
+        },
+        {
+          "project": "The Secret Garden / O Children / Mean Again",
+          "reason": "Désormais publiés et vérifiés au6h du17; ne pas republier ces œuvres avec une autre image ouURL."
+        },
+        {
+          "project": "Olivia Rodrigo — cigarette smoke",
+          "reason": "Trois planches seulement vues sur9 : silhouette et éclairage stables, angleDA non retenu. Vrai nouveau film16, aucune couverture ou totalité du spectacle examinées."
+        },
+        {
+          "project": "South Arcade — Splitscreen",
+          "reason": "Nouvel article16 avec primairej94gkmLLy08 déjà traité14; identité dédoublonnée."
+        },
+        {
+          "project": "Shared Reality Nutcracker / Dance Magazine",
+          "reason": "HTTP403 le17, ne pas contourner ni prétendre avoir consulté texte/photos."
+        },
+        {
+          "project": "Stray Kids — Irreplaceable / Cirque Alice London / Jōhatsu / The Bear and the Piano RSC",
+          "reason": "Les quatre œuvres sont désormais publiées et vérifiées au12h du17. Pas nouvellesfiches viaunautrearticle/image. CirqueAlicechangementdeproductionLondon déjàtraité, BearPianoétatscompletsdeproduction16 déjàtraités."
+        },
+        {
+          "project": "Bella Kay — Like a Dog",
+          "reason": "Vrai clip15,10planches et4couvertures toutes vues, description/crédits lus.13/20; analogiechien/texturecheveux/manteau encoreen surface, pas enseignementDAassezspécifique. Ne pas publierpourremplir."
+        },
+        {
+          "project": "Scrooge! Cirque Extravaganza — Derby",
+          "reason": "Relecture du primaire à16h : tournée de même production déjà jouée en2025, procédés Fezziwig/acrobates/fonds animés déjà décrits dans avis officiel de2025. Date Derby15–16 et revue16 ne suffisent pas à une nouvelle révélation DA. Bandes-annonces mélangent artistes passés/présents, pas preuve de cast2026."
+        },
+        {
+          "project": "Face Check / African Baddie / Astral Twin",
+          "reason": "Publiés et vérifiés au16h du17. Astral Twin est la version OFFF d’avril et une explication publiée16, pas une nouvelle représentation. Ne pas republier ces œuvres via autre source ou image."
+        },
+        {
+          "project": "AK Patterson / The Snowman / DIALOGUE+",
+          "reason": "Publiés et vérifiés au20h du17. Nouvelles explications17/16 pour AK et Snowman, vrai film16 pour DIALOGUE+. Pas doublon par autre image/article."
+        },
+        {
+          "project": "Olivia Rodrigo — The Book of Love",
+          "reason": "FEMMUSIC et nouvel upload17 trompeurs sur la nouveauté : même film documenté enmars/avril2026 et récompensé avant.15planches toutes vues, pas nouvelle information DA17. Archive éventuelle seulement."
+        },
+        {
+          "project": "League of Distortion — This Ship’s A Wreck",
+          "reason": "11planches toutes vues,13/20 ; angle de silhouette/fond trop générique. Vrai nouveau film17 mais pas publication de remplissage."
+        },
+        {
+          "project": "Keli Holiday / The Adding Machine / Vaundy Fest",
+          "reason": "Sources récentes sur projets anciens ou reprise future. Nouveauté DA dans72h non établie, pas fiches prêtes ; détails dans audit20h."
+        },
+        {
+          "project": "Tee Grizzley / RENT San Francisco / Harusaruhi imperfect",
+          "reason": "Trois projets désormais publiés et vérifiés au 6 h du 18 ; aucun doublon via autre article/image. RENT ETC Santa Barbara est une autre production déjà traitée avec un autre angle, ne pas les confondre."
+        },
+        {
+          "project": "Ann my Guard / CALLEN / TODAY / Automobile / Celine",
+          "reason": "Angles non retenus ou revue partielle, détails dans audit du 6 h. Pas de score élevé automatique pour couleur, surimpression ou campagne musicale. Aucun de ces projets n’est une fiche prête."
+        },
+        {
+          "project": "DAYBREAK / Electric Lady / Day Off",
+          "reason": "Désormais publiés et vérifiés au midi du 18. DAYBREAK n’est plus une piste future ; Electric Lady est une seule session pour les trois titres. Pas doublon par autre image ou upload."
+        },
+        {
+          "project": "NPC",
+          "reason": "Quinze planches désormais toutes vues, description entière relue, mécanisme DA spécifique encore insuffisant. Pas couverture vue ou méthode d’animation attestée ; pas fiche prête."
+        },
+        {
+          "project": "MEXODUS A.R.T.",
+          "reason": "Huit nouvelles photos toutes vues et page officielle lue. Galerie datée du 17 mais spectacle depuis le 4, opening le 9, design déjà présent dans productions 2024/25 ; nouvelle révélation DA dans 72 h non établie. Ne pas antidater ni republier automatiquement une galerie."
+        },
+        {
+          "project": "Baby Berserk — French Manicure",
+          "reason": "Déjà documenté en novembre ; la reprise du titre par un agrégateur le 17 ne rend pas le film récent."
+        },
+        {
+          "project": "Yethu / Metropolis Revival / Great Dreams",
+          "reason": "Désormais publiés et vérifiés au16h du18, ne pas republier par autre URL/image. Metropolis information nouvelle18, séances19 futures et dates exactes des photos inconnues."
+        },
+        {
+          "project": "Meg Washington / Dancing Plague / Storm",
+          "reason": "Films plus anciens, reprise d’articles18/17 ne crée pas une sortie nouvelle. Dream On3décembre confirmé ; aucun des visuels téléchargés de Dream On vu."
+        },
+        {
+          "project": "Keg / Private Jones / Wonho",
+          "reason": "Désormais publiés et vérifiés au20h du18, ne pas republier par autre URL/image. Keg ancien film28octobre avec notesDA18, PrivateJones plateau londonienphotos17, Wonho vrai film18."
+        },
+        {
+          "project": "Don Toliver — Let’s Get Back",
+          "reason": "Primaire4décembre05:00:33UTC confirmé, source18 sans nouvelle révélationDA substantielle retenue ;8planches téléchargées non vues."
+        },
+        {
+          "project": "Coi Leray ft Lucky Daye — Milk N Cookies",
+          "reason": "Revue des10planches désormais complète, six manquantes vues au20h. AngleDA encore trop générique, pas nouvelle publication pour remplir ; aucune couverture examinée."
+        },
+        {
+          "project": "The King’s Ransom / Penelope",
+          "reason": "Dédoublonnés dans les trois fichiers ; revues17/18 ne créent pas nouvelle identité."
+        },
+        {
+          "project": "The Choir of Man / Marble Arch",
+          "reason": "Nouvelle revue18 lue, changement de lieu et format, mais mécanismebar ancien et pas nouveaupartiprisvisuelspécifique validé ; aucune photo examinée."
+        }
+      ],
+      "historical_resume_priority": "2026-12-16-06h",
+      "other_incomplete_today": [],
+      "older_historical_resume_priority": "2026-12-14-06h",
+      "next_action": "Reprendre le créneau du 19 à 6 h au prochain passage éditorial ; contrôler les collecteurs avant rafraîchissement, lire les rapports frais puis sélectionner et vérifier les publications exactes.",
+      "visual_quality_handoff": "Trois captures publiques et flux Chromium ouverts et examinés. Images authentiques chargées, décryptages ouverts et surlignage visible. Keg : portrait original VHS et bandes latérales, haut du visage et marquageREC recadrés dans bannière. PrivateJones : troupe et hauteur du décor lisibles, partie supérieure recadrée, caisses de la démonstration visibles dans galerie source plutôt que sur cette couverture générale. Wonho : visage et deux fruits visibles, cheveux partiellement coupés par bannière. Bandeau fixe superposé au début des décryptages sur captures longues ; aucune correction d’interface revendiquée.",
+      "proof_recovery_handoff": "Preuve exacte58db867, Pages50367917747 et Chromium50367918537 réussis, artefact17258981064 lu directement dans ZIP et empreinte recoupée. Trois captures et flux vus. Aucun déploiement technique ou collecte compté comme vague.",
+      "user_action_required": false,
+      "previous_day_published": [
+        "tee-grizzley-merry-christmas-foyer-seuil-menace-2026",
+        "rent-san-francisco-costumes-motifs-collectif-2026",
+        "harusaruhi-imperfect-machine-scene-anneaux-2026",
+        "baby-dont-cry-daybreak-visages-couleurs-collectif-2026",
+        "phoebe-bridgers-electric-lady-soliste-collectif-2026",
+        "tryouts-day-off-metiers-accessoires-cadrage-2026",
+        "moonwalk-yethu-vedette-monument-groupe-2026",
+        "metropolis-revival-corps-machine-reflets-2026",
+        "helena-deland-great-dreams-appui-hors-champ-2026",
+        "keg-call-me-satan-camera-preuve-pouvoir-2026",
+        "private-jones-southwark-caisses-echelle-intime-2026",
+        "wonho-blinded-yellow-fruit-adresse-camera-2026"
+      ],
+      "last_followup_checked_at": "2026-12-19T07:00:59.081Z",
+      "collection_refresh_required": true,
+      "followup_collection_handoff": {
+        "checked_at": "2026-12-19T07:00:59.081Z",
+        "fresh": false,
+        "coherent": true,
+        "active_collectors": [],
+        "refresh_required": [
+          "source-coverage",
+          "project-inspections",
+          "editorial-brief",
+          "collection_report"
+        ],
+        "source_execution": "github_previous_day",
+        "rss_execution": "github_previous_day",
+        "publish_only_in_editorial_pass": true
+      },
+      "resume_slot": "2026-12-19-06h"
     }
   ]
 }
