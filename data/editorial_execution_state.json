@@ -32037,11 +32037,14 @@
         "note": "La seconde tentative du contrôle original a fini par charger la même photographie de Liepāja et les trois décryptages. Aucun changement de visuel, proxy, accès protégé contourné ou republication des fiches. Les artefacts de tentative1 et2 ont le même nom : utiliser exclusivement l’identifiant17382962562 et son horodatage19h20 pour la validation après correction."
       },
       "public_image_monitoring": {
-        "status": "currently_verified_external_host_intermittent",
+        "status": "rechecked_success_no_decode_failure_prior_intermittence_preserved",
         "url": "https://liepajasteatris.lv/wp-content/uploads/2026/09/Tas_kas_tumsa_laistas_MartaKSproge-13.jpg",
-        "last_successful_browser_decode": "2026-12-20T19:20:46.581Z",
-        "next_followup_at": "2026-12-20T19:30:00Z",
-        "note": "Le site distant a renvoyé un contenu indécodable au navigateur pendant plusieurs essais, puis l’image a chargé et a été effectivement vue dans la preuve exacte. Recontrôler spécialement ce visuel au suivi de20h30 ; ne pas assimiler le succès final à une garantie de disponibilité permanente."
+        "last_successful_browser_decode": "2026-12-20T19:30:54.984Z",
+        "next_followup_at": "2026-12-21T05:30:00Z",
+        "note": "Contrôle ciblé20h30 réussi dès la première vérification : décodage effectif et nouvelle capture de la même photo de Liepāja. Les anciens incidentsORB restent consignés ; aucune image ou source remplacée. Recontrôler au prochain suivi régulier, sans nouvelle publication.",
+        "checked_at": "2026-12-20T19:33:41.240Z",
+        "last_followup_artifact": 17382794417,
+        "last_followup_artifact_sha256": "d83cbd0c3e6892318f1b34baba051664dcd3a64fbd4642c6b0a4fbbe8889838e"
       },
       "latest_collection_snapshot": {
         "fresh": true,
@@ -32082,8 +32085,199 @@
         "active_collectors_at_check": [],
         "refresh_during_this_pass": true,
         "refresh_required": [],
-        "note": "Copie locale15h04 périmée ; récupération18a870d a trouvé les collectes GitHub15h43/50également périmées, aucun collecteur actif parmi20runs. Connecteur sansworkflow_dispatch, gh indisponible : reprise locale existante exécutée une seule fois, six rapports publiés ensemble. Fraîcheur et cohérence recontrôlées avant publication. Aucun secret extrait ni accès protégé contourné.161ouvertures mécaniques ne valent pas182lectures éditoriales.",
-        "checked_at": "2026-12-20T19:23:50.325Z"
+        "note": "Les quatre rapports de19h00UTC sont frais et cohérents. Ils proviennent de la reprise locale autorisée du passage20h, pas des dernières collectes GitHub de15h43/50. Aucun collecteur actif au contrôle.161ouvertures mécaniques sur182tentatives,21échecs ;31candidats de brief non approuvés.43RSS dont41parsés, deux403 JackMorton/BP&O conservés sans contournement. Aucune collecte ni nouvelle fiche pendant cette alerte.",
+        "checked_at": "2026-12-20T19:33:41.240Z",
+        "fresh_now": true,
+        "fresh_at_editorial_publication": true,
+        "report_age_seconds": {
+          "coverage": 1909,
+          "inspection": 1893,
+          "brief": 1886,
+          "rss": 1886
+        },
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 50646251233,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-20T15:50:06Z"
+          },
+          {
+            "id": 50645526643,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-20T15:43:10Z"
+          },
+          {
+            "id": 50645523150,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-20T15:43:08Z"
+          },
+          {
+            "id": 50644885755,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-20T15:37:06Z"
+          }
+        ],
+        "refreshed_during_alert": false
+      },
+      "followup": {
+        "checked_at": "2026-12-20T19:33:41.240Z",
+        "scheduled_checkin_at": "2026-12-20T19:27:53.003Z",
+        "intended_check_at": "2026-12-20T19:30:00Z",
+        "early_trigger": true,
+        "waited_until_due": true,
+        "slot": "2026-12-20-20h",
+        "status": "public_verified_fresh_reports_image_rechecked",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+        "projects": [
+          "kamisai-99-etoile-decor-tournant-presence-2026",
+          "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+          "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
+        ],
+        "verification": {
+          "publication_commit": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+          "proof_base": "ea7e8c1e532ffec5d4262626ece4530a80dd6be0",
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 17382794417,
+          "artifact_sha256": "d83cbd0c3e6892318f1b34baba051664dcd3a64fbd4642c6b0a4fbbe8889838e",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 50667818525,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+              "attempt": 1
+            },
+            {
+              "id": 50667819682,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+              "attempt": 3
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head": "7bf1004012f7ab1fa216c63036f71224037eecf4",
+          "current_head_three_json_equal_editorial_commit": true,
+          "original_proof_checked_at": "2026-12-20T19:20:46.581Z",
+          "original_artifact_preserved": 17382962562,
+          "followup_proof_checked_at": "2026-12-20T19:30:54.984Z",
+          "prior_visual_review_preserved": true,
+          "new_visual_review_during_alert": true,
+          "new_render_during_alert": true,
+          "image_layout_repair_public": true,
+          "repair_pages_run": 50668216985
+        },
+        "visual_review": {
+          "checked_at": "2026-12-20T19:33:41.240Z",
+          "run_id": 50667819682,
+          "attempt": 3,
+          "job_id": 156351240122,
+          "rerun_previous_job": 156346553919,
+          "screenshots_viewed": 3,
+          "flux_screenshots_viewed": 1,
+          "decode_failures": 0,
+          "result": "Nouvelles captures fiche1, fiche2, fiche3 et flux toutes réellement ouvertes et examinées. Étoile et lit-nuage Kamisai entiers, photo de Liepāja correctement chargée et intégrale, portrait Butcher Babies complet. Décryptages et surlignages présents. La correction des proportions est toujours déployée. Le bandeau fixe recouvre encore une bande dans les captures longues ; cette limite n’est pas déclarée corrigée."
+        },
+        "collection": {
+          "fresh_now": true,
+          "fresh_at_editorial_publication": true,
+          "coherent": true,
+          "report_dates": {
+            "coverage": "2026-12-20T19:00:36.342506+00:00",
+            "inspection": "2026-12-20T19:00:51.991512+00:00",
+            "brief": "2026-12-20T19:00:58.870689+00:00",
+            "rss": "2026-12-20T19:00:58.995645+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1909,
+            "inspection": 1893,
+            "brief": 1886,
+            "rss": 1886
+          },
+          "sources_attempted": 182,
+          "sources_opened": 161,
+          "source_failures": 21,
+          "brief_unapproved": 31,
+          "rss_attempted": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_failures": [
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 50646251233,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T15:50:06Z"
+            },
+            {
+              "id": 50645526643,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T15:43:10Z"
+            },
+            {
+              "id": 50645523150,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T15:43:08Z"
+            },
+            {
+              "id": 50644885755,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T15:37:06Z"
+            }
+          ],
+          "refresh_required": [],
+          "refreshed_during_alert": false,
+          "source_execution": "authorized_existing_local_fallback_completed",
+          "rss_execution": "authorized_existing_local_fallback_completed",
+          "reports_commit": "ea7e8c1e532ffec5d4262626ece4530a80dd6be0",
+          "note": "Les quatre rapports de19h00UTC sont frais et cohérents. Ils proviennent de la reprise locale autorisée du passage20h, pas des dernières collectes GitHub de15h43/50. Aucun collecteur actif au contrôle.161ouvertures mécaniques sur182tentatives,21échecs ;31candidats de brief non approuvés.43RSS dont41parsés, deux403 JackMorton/BP&O conservés sans contournement. Aucune collecte ni nouvelle fiche pendant cette alerte."
+        },
+        "public_render_verified": true,
+        "resume_editorial_slot": "2026-12-21-06h",
+        "historical_slots_preserved": [
+          "2026-12-19-12h",
+          "2026-12-19-16h"
+        ],
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi20h30 préparé à20h27Paris puis contrôle original relancé après20h30. Commitd8cf75c : exactement les trois fichiers éditoriaux et les trois nouveautés Kamisai/Liepāja/Butcher Babies. Pages éditorial et Pages de correction réussis ; Chromium original50667819682 tentative3 réussi à20h30:54Paris, sans erreur de décodage. Nouvelle preuve relue directement dansZIPUTF8, empreinte GitHub concordante, trois identifiants nouveaux exacts, données publiques etHEAD7bf1004 égaux au commit. Ancienne preuve finale de19h20 conservée. Le visuel de Liepāja charge à nouveau après son intermittence antérieure ; aucune garantie de disponibilité permanente d’un serveur tiers. Aucun changement de fiche ou nouvelle vague :91vagues régulières, quatre créneaux du20 et douze nouvelles identités, essai initial inchangé."
       }
     }
   },
@@ -32357,7 +32551,7 @@
     "older_historical_resume_priority": "2026-12-14-06h",
     "next_action": "Préparer le21à6h : vérifier les collecteurs actifs, récupérer les rapports distants puis rafraîchir seulement les manquants ou périmés. Rechercher des sorties réellement nouvelles et des spectacles documentés. Choisir3–7fiches alternées, puis preuve exacte et revue de toutes les captures. Les douze publications du20 sont dédoublonnées ; les rattrapages historiques restent distincts.",
     "visual_quality_handoff": "Après correction, étoile et lit-nuage Kamisai entièrement visibles dans la carte large et le flux, avec marges latérales sombres ; aucune moitié de personnage coupée. Photo de Liepāja intégrale dans le cadre mobile : silhouettes, sièges et barres du tramway lisibles. Portrait Butcher Babies complet avec son format large et bandes d’origine. Trois titres, accrochesDA, surlignages et leçons présents ; décryptages ouverts et boutons de conservation visibles. Les quatre nouvelles captures fiche1/2/3/flux ont toutes été effectivement vues. Bandeau fixe encore superposé dans les captures longues, masquant une partie du début des analyses ; cette limite n’est pas déclarée corrigée. Aucun visuel de substitution, aucune nudité.",
-    "proof_recovery_handoff": "Commit éditoriald8cf75c exact, trois fichiers éditoriaux seuls. Correction de rendu6fee27b déployée. Contrôle original50667819682 tentative2 réussi, artefact17382962562 de19h20 lu directement dansZIPUTF8, empreinte concordante et trois identifiants nouveaux exacts. TroisJSONpublics égaux au commit ; trois décryptages et flux revus après correction. Ancien artefact17383027332 de19h12 non retenu comme preuve finale. Recontrôler Liepāja au suivi20h30, hébergeur externe intermittent.",
+    "proof_recovery_handoff": "Commit éditoriald8cf75c exact, trois fichiers éditoriaux seuls. Correction de rendu6fee27b déployée. Contrôle original50667819682 tentative2 réussi, artefact17382962562 de19h20 lu directement dansZIPUTF8, empreinte concordante et trois identifiants nouveaux exacts. TroisJSONpublics égaux au commit ; trois décryptages et flux revus après correction. Ancien artefact17383027332 de19h12 non retenu comme preuve finale. Recontrôler Liepāja au suivi20h30, hébergeur externe intermittent. Suivi20h30 réussi : tentative3 du même contrôle exact, nouvelle preuve17382794417 à19h30:54UTC, trois décryptages et flux revus, aucun échec de décodage. Preuve éditoriale originale17382962562 préservée ; aucun double comptage.",
     "user_action_required": false,
     "previous_day_published": [
       "kylie-hot-in-december-sapins-costumes-decor-2026",
@@ -32373,10 +32567,10 @@
       "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
       "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
     ],
-    "last_followup_checked_at": "2026-12-20T15:30:27.284Z",
+    "last_followup_checked_at": "2026-12-20T19:33:41.240Z",
     "collection_refresh_required": true,
     "followup_collection_handoff": {
-      "checked_at": "2026-12-20T15:30:27.284Z",
+      "checked_at": "2026-12-20T19:33:41.240Z",
       "fresh": true,
       "fresh_at_previous_publication": true,
       "coherent": true,
@@ -32386,14 +32580,14 @@
       "publish_only_in_editorial_pass": true
     },
     "resume_slot": "2026-12-21-06h",
-    "last_followup_slot": "2026-12-20-16h",
-    "followup_resume_slot": "2026-12-20-20h",
+    "last_followup_slot": "2026-12-20-20h",
+    "followup_resume_slot": "2026-12-21-06h",
     "previous_day_incomplete_slots": [
       "2026-12-19-12h",
       "2026-12-19-16h"
     ]
   },
-  "updated_at": "2026-12-20T19:23:50.325Z",
+  "updated_at": "2026-12-20T19:33:41.240Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -33081,7 +33275,7 @@
       }
     },
     "2026-12-20": {
-      "checked_at": "2026-12-20T19:22:37.505Z",
+      "checked_at": "2026-12-20T19:33:41.240Z",
       "verified_slots": [
         "2026-12-20-06h",
         "2026-12-20-12h",
@@ -33095,9 +33289,9 @@
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-19-12h",
-      "last_followup_checked_at": "2026-12-20T15:30:27.284Z",
-      "last_followup_slot": "2026-12-20-16h",
-      "last_followup_status": "public_verified_fresh_reports",
+      "last_followup_checked_at": "2026-12-20T19:33:41.240Z",
+      "last_followup_slot": "2026-12-20-20h",
+      "last_followup_status": "public_verified_fresh_reports_image_rechecked",
       "notes": "Les quatre créneaux du20 sont désormais vérifiés, douze nouvelles identités uniques. Vague6h tardive et déclenchements12h04/16h03Paris ;20h préparé8savant puis publié après échéance, reprise visuelle achevée20h20. Aucune ponctualité parfaite déclarée. Les rattrapages historiques19à12/16etantérieurs restent distincts et incomplets. Essaiinitial3/9 déjà validé préservé ; aucune nouvelle notification de validation déclenchée par le seul totaldujour.",
       "last_followup_resolution": {
         "resolved_at": "2026-12-20T09:49:38.888Z",
@@ -33477,9 +33671,9 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-20T15:30:27.284Z",
-    "slot": "2026-12-20-16h",
-    "priority": "2026-12-20-20h",
+    "checked_at": "2026-12-20T19:33:41.240Z",
+    "slot": "2026-12-20-20h",
+    "priority": "2026-12-21-06h",
     "other_incomplete_slots": [
       "2026-12-14-06h",
       "2026-12-09-12h",
@@ -33490,15 +33684,15 @@
       "2026-12-16-16h",
       "2026-12-18-06h"
     ],
-    "next_action": "Suivi20h30 : relire la preuve exacte17382962562, contrôler spécialement le chargement de Liepāja après intermittenceORB. Les quatre créneaux du20 sont vérifiés,12nouvelles fiches ; prochaine veille régulière21à6h, fraîcheur à recalculer. Rattrapages historiques séparés.",
+    "next_action": "Veille régulière du21à6h : vérifier collecteurs actifs puis fraîcheur des quatre rapports ; rafraîchir seulement si nécessaire.20h du20 terminé et recontrôlé à20h30, image de Liepāja chargée sans nouvelle erreur. Garder les rattrapages historiques séparés.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "public_verified_fresh_reports",
+    "status": "public_verified_fresh_reports_image_rechecked",
     "last_verified_publication_commit": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi16h30 déclenché tôt à16h25Paris : préparation puis vérification finale après16h30, même vague16h. Commit4b8be0f ajoute exactementSKRYU/Hairspray/AXELdans les trois fichiers éditoriaux ; Pages50642520189 et Chromium50642521256 réussis. verification.json relu directement dansZIPUTF8, empreinte recoupée avecGitHub, trois nouvelles identités exactes. Données publiques etHEAD1b6a1a5 égales au commit. Relecture visuelle des trois décryptages et du flux de16h conservée, sans nouveau visionnage prétendu pendant l’alerte. Compte inchangé : trois vagues du20, neuf nouvelles fiches,90vagues régulières ; essaiinitial déjàvalidé inchangé. Pas nouvelle publication par la collecte ou le registre. Aucun blocage nécessitant l’utilisateur.",
+    "note": "Suivi20h30 préparé à20h27Paris puis contrôle original relancé après20h30. Commitd8cf75c : exactement les trois fichiers éditoriaux et les trois nouveautés Kamisai/Liepāja/Butcher Babies. Pages éditorial et Pages de correction réussis ; Chromium original50667819682 tentative3 réussi à20h30:54Paris, sans erreur de décodage. Nouvelle preuve relue directement dansZIPUTF8, empreinte GitHub concordante, trois identifiants nouveaux exacts, données publiques etHEAD7bf1004 égaux au commit. Ancienne preuve finale de19h20 conservée. Le visuel de Liepāja charge à nouveau après son intermittence antérieure ; aucune garantie de disponibilité permanente d’un serveur tiers. Aucun changement de fiche ou nouvelle vague :91vagues régulières, quatre créneaux du20 et douze nouvelles identités, essai initial inchangé.",
     "resolution": {
       "resolved_at": "2026-12-20T09:49:38.888Z",
       "original_followup_checked_at": "2026-12-20T09:36:43.186Z",
@@ -36356,77 +36550,228 @@
         "user_action_required": false,
         "notification_required": false,
         "note": "Suivi12h30 déclenché12h31Paris : même créneau de midi contrôlé. Commit éditorial a962ef6 et ses trois nouveautés réels, Pages et Chromium réussis, verification.json relu directement depuis ZIP et empreinte recoupée avec GitHub. Les trois données publiques et celles du HEAD62fbe91 égalent le commit éditorial ; aucune collecte ou simple commit de registre assimilé à une nouvelle vague. Compte inchangé : deux vagues du20, six nouvelles fiches ;89vagues régulières au total. Captures déjà vues pendant le passage éditorial conservées sans prétendre une nouvelle revue visuelle ici."
+      },
+      {
+        "checked_at": "2026-12-20T15:30:27.284Z",
+        "scheduled_checkin_at": "2026-12-20T15:25:48.700Z",
+        "intended_check_at": "2026-12-20T15:30:00Z",
+        "early_trigger": true,
+        "waited_until_due": true,
+        "slot": "2026-12-20-16h",
+        "status": "public_verified_fresh_reports",
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "4b8be0f976f679938ea56e9e800c133a2267f8c1",
+        "projects": [
+          "skryu-melancholic-pierrot-rue-boucles-regard-2026",
+          "hairspray-music-theater-works-cadre-tv-contestation-2026",
+          "oddre-axel-echelle-jouet-mondes-2026"
+        ],
+        "verification": {
+          "publication_commit": "4b8be0f976f679938ea56e9e800c133a2267f8c1",
+          "proof_base": "96ffbf7a4688f051a239cf8f963c071eff8b767b",
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 17372677862,
+          "artifact_sha256": "71608615c723a48de506ac65ef8e1e1d03ebc2cc35a624b887932c5de22b0390",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 50642520189,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "4b8be0f976f679938ea56e9e800c133a2267f8c1"
+            },
+            {
+              "id": 50642521256,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "4b8be0f976f679938ea56e9e800c133a2267f8c1"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head": "1b6a1a5840c582307f7136a05fcc985fc4455132",
+          "current_head_three_json_equal_editorial_commit": true,
+          "original_proof_checked_at": "2026-12-20T15:16:29.749Z",
+          "prior_visual_review_preserved": true,
+          "new_visual_review_during_alert": false
+        },
+        "collection": {
+          "fresh_now": true,
+          "fresh_at_editorial_publication": true,
+          "coherent": true,
+          "report_dates": {
+            "coverage": "2026-12-20T15:04:09.205936+00:00",
+            "inspection": "2026-12-20T15:04:26.242607+00:00",
+            "brief": "2026-12-20T15:04:34.455129+00:00",
+            "rss": "2026-12-20T15:04:34.584515+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1578,
+            "inspection": 1561,
+            "brief": 1553,
+            "rss": 1552
+          },
+          "sources_attempted": 182,
+          "sources_opened": 162,
+          "source_failures": 20,
+          "brief_unapproved": 31,
+          "rss_attempted": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_failures": [
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 50613022145,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T10:24:00Z"
+            },
+            {
+              "id": 50612096608,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T10:14:40Z"
+            },
+            {
+              "id": 50612093402,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T10:14:38Z"
+            },
+            {
+              "id": 50610605624,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T09:59:52Z"
+            }
+          ],
+          "refresh_required": [],
+          "refreshed_during_alert": false,
+          "source_execution": "authorized_existing_local_fallback_completed",
+          "rss_execution": "authorized_existing_local_fallback_completed",
+          "reports_commit": "96ffbf7a4688f051a239cf8f963c071eff8b767b",
+          "note": "Les quatre rapports locaux de15h04UTC sont frais et cohérents, produits puis publiés par la reprise locale autorisée lors du passage16h. Les dernières collectes GitHub du matin ne sont pas assimilées à cette collecte fraîche ; aucun collecteur actif au contrôle.182tentatives dont162ouvertures mécaniques,20échecs ;31pistes debrief non approuvées.43RSS dont41parsés, JackMorton/BP&O403 non contournés. Aucune relance ni nouvelle fiche pendant cette alerte. Recalculer la fraîcheur avant20h."
+        },
+        "public_render_verified": true,
+        "resume_editorial_slot": "2026-12-20-20h",
+        "historical_slots_preserved": [
+          "2026-12-19-12h",
+          "2026-12-19-16h"
+        ],
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi16h30 déclenché tôt à16h25Paris : préparation puis vérification finale après16h30, même vague16h. Commit4b8be0f ajoute exactementSKRYU/Hairspray/AXELdans les trois fichiers éditoriaux ; Pages50642520189 et Chromium50642521256 réussis. verification.json relu directement dansZIPUTF8, empreinte recoupée avecGitHub, trois nouvelles identités exactes. Données publiques etHEAD1b6a1a5 égales au commit. Relecture visuelle des trois décryptages et du flux de16h conservée, sans nouveau visionnage prétendu pendant l’alerte. Compte inchangé : trois vagues du20, neuf nouvelles fiches,90vagues régulières ; essaiinitial déjàvalidé inchangé. Pas nouvelle publication par la collecte ou le registre. Aucun blocage nécessitant l’utilisateur."
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-20T15:30:27.284Z",
-      "scheduled_checkin_at": "2026-12-20T15:25:48.700Z",
-      "intended_check_at": "2026-12-20T15:30:00Z",
+      "checked_at": "2026-12-20T19:33:41.240Z",
+      "scheduled_checkin_at": "2026-12-20T19:27:53.003Z",
+      "intended_check_at": "2026-12-20T19:30:00Z",
       "early_trigger": true,
       "waited_until_due": true,
-      "slot": "2026-12-20-16h",
-      "status": "public_verified_fresh_reports",
+      "slot": "2026-12-20-20h",
+      "status": "public_verified_fresh_reports_image_rechecked",
       "publications_during_alert": 0,
       "announced_publication_count": 3,
-      "publication_commit": "4b8be0f976f679938ea56e9e800c133a2267f8c1",
+      "publication_commit": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
       "projects": [
-        "skryu-melancholic-pierrot-rue-boucles-regard-2026",
-        "hairspray-music-theater-works-cadre-tv-contestation-2026",
-        "oddre-axel-echelle-jouet-mondes-2026"
+        "kamisai-99-etoile-decor-tournant-presence-2026",
+        "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+        "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
       ],
       "verification": {
-        "publication_commit": "4b8be0f976f679938ea56e9e800c133a2267f8c1",
-        "proof_base": "96ffbf7a4688f051a239cf8f963c071eff8b767b",
+        "publication_commit": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+        "proof_base": "ea7e8c1e532ffec5d4262626ece4530a80dd6be0",
         "commit_exactly_three_editorial_files": true,
         "registry_wave_exact": true,
         "unique_registration": true,
         "verification_json_read_directly_from_zip": true,
-        "artifact_id": 17372677862,
-        "artifact_sha256": "71608615c723a48de506ac65ef8e1e1d03ebc2cc35a624b887932c5de22b0390",
+        "artifact_id": 17382794417,
+        "artifact_sha256": "d83cbd0c3e6892318f1b34baba051664dcd3a64fbd4642c6b0a4fbbe8889838e",
         "artifact_digest_matches_github": true,
         "exact_verified_new_projects": true,
         "runs": [
           {
-            "id": 50642520189,
+            "id": 50667818525,
             "name": "pages build and deployment",
             "status": "completed",
             "conclusion": "success",
-            "head": "4b8be0f976f679938ea56e9e800c133a2267f8c1"
+            "head": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+            "attempt": 1
           },
           {
-            "id": 50642521256,
+            "id": 50667819682,
             "name": "RADAR DA — rendu public",
             "status": "completed",
             "conclusion": "success",
-            "head": "4b8be0f976f679938ea56e9e800c133a2267f8c1"
+            "head": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+            "attempt": 3
           }
         ],
         "public_three_json_equal_editorial_commit": true,
-        "current_head": "1b6a1a5840c582307f7136a05fcc985fc4455132",
+        "current_head": "7bf1004012f7ab1fa216c63036f71224037eecf4",
         "current_head_three_json_equal_editorial_commit": true,
-        "original_proof_checked_at": "2026-12-20T15:16:29.749Z",
+        "original_proof_checked_at": "2026-12-20T19:20:46.581Z",
+        "original_artifact_preserved": 17382962562,
+        "followup_proof_checked_at": "2026-12-20T19:30:54.984Z",
         "prior_visual_review_preserved": true,
-        "new_visual_review_during_alert": false
+        "new_visual_review_during_alert": true,
+        "new_render_during_alert": true,
+        "image_layout_repair_public": true,
+        "repair_pages_run": 50668216985
+      },
+      "visual_review": {
+        "checked_at": "2026-12-20T19:33:41.240Z",
+        "run_id": 50667819682,
+        "attempt": 3,
+        "job_id": 156351240122,
+        "rerun_previous_job": 156346553919,
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "decode_failures": 0,
+        "result": "Nouvelles captures fiche1, fiche2, fiche3 et flux toutes réellement ouvertes et examinées. Étoile et lit-nuage Kamisai entiers, photo de Liepāja correctement chargée et intégrale, portrait Butcher Babies complet. Décryptages et surlignages présents. La correction des proportions est toujours déployée. Le bandeau fixe recouvre encore une bande dans les captures longues ; cette limite n’est pas déclarée corrigée."
       },
       "collection": {
         "fresh_now": true,
         "fresh_at_editorial_publication": true,
         "coherent": true,
         "report_dates": {
-          "coverage": "2026-12-20T15:04:09.205936+00:00",
-          "inspection": "2026-12-20T15:04:26.242607+00:00",
-          "brief": "2026-12-20T15:04:34.455129+00:00",
-          "rss": "2026-12-20T15:04:34.584515+00:00"
+          "coverage": "2026-12-20T19:00:36.342506+00:00",
+          "inspection": "2026-12-20T19:00:51.991512+00:00",
+          "brief": "2026-12-20T19:00:58.870689+00:00",
+          "rss": "2026-12-20T19:00:58.995645+00:00"
         },
         "report_age_seconds": {
-          "coverage": 1578,
-          "inspection": 1561,
-          "brief": 1553,
-          "rss": 1552
+          "coverage": 1909,
+          "inspection": 1893,
+          "brief": 1886,
+          "rss": 1886
         },
         "sources_attempted": 182,
-        "sources_opened": 162,
-        "source_failures": 20,
+        "sources_opened": 161,
+        "source_failures": 21,
         "brief_unapproved": 31,
         "rss_attempted": 43,
         "rss_parsed": 41,
@@ -36446,50 +36791,50 @@
         "active_collectors": [],
         "latest_collectors": [
           {
-            "id": 50613022145,
+            "id": 50646251233,
             "name": "RADAR DA - collecte RSS et audit",
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-20T10:24:00Z"
+            "created_at": "2026-12-20T15:50:06Z"
           },
           {
-            "id": 50612096608,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-20T10:14:40Z"
-          },
-          {
-            "id": 50612093402,
+            "id": 50645526643,
             "name": "RADAR DA - collecte RSS et audit",
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-20T10:14:38Z"
+            "created_at": "2026-12-20T15:43:10Z"
           },
           {
-            "id": 50610605624,
+            "id": 50645523150,
             "name": "RADAR DA — collecte des sources",
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-20T09:59:52Z"
+            "created_at": "2026-12-20T15:43:08Z"
+          },
+          {
+            "id": 50644885755,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-20T15:37:06Z"
           }
         ],
         "refresh_required": [],
         "refreshed_during_alert": false,
         "source_execution": "authorized_existing_local_fallback_completed",
         "rss_execution": "authorized_existing_local_fallback_completed",
-        "reports_commit": "96ffbf7a4688f051a239cf8f963c071eff8b767b",
-        "note": "Les quatre rapports locaux de15h04UTC sont frais et cohérents, produits puis publiés par la reprise locale autorisée lors du passage16h. Les dernières collectes GitHub du matin ne sont pas assimilées à cette collecte fraîche ; aucun collecteur actif au contrôle.182tentatives dont162ouvertures mécaniques,20échecs ;31pistes debrief non approuvées.43RSS dont41parsés, JackMorton/BP&O403 non contournés. Aucune relance ni nouvelle fiche pendant cette alerte. Recalculer la fraîcheur avant20h."
+        "reports_commit": "ea7e8c1e532ffec5d4262626ece4530a80dd6be0",
+        "note": "Les quatre rapports de19h00UTC sont frais et cohérents. Ils proviennent de la reprise locale autorisée du passage20h, pas des dernières collectes GitHub de15h43/50. Aucun collecteur actif au contrôle.161ouvertures mécaniques sur182tentatives,21échecs ;31candidats de brief non approuvés.43RSS dont41parsés, deux403 JackMorton/BP&O conservés sans contournement. Aucune collecte ni nouvelle fiche pendant cette alerte."
       },
       "public_render_verified": true,
-      "resume_editorial_slot": "2026-12-20-20h",
+      "resume_editorial_slot": "2026-12-21-06h",
       "historical_slots_preserved": [
         "2026-12-19-12h",
         "2026-12-19-16h"
       ],
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi16h30 déclenché tôt à16h25Paris : préparation puis vérification finale après16h30, même vague16h. Commit4b8be0f ajoute exactementSKRYU/Hairspray/AXELdans les trois fichiers éditoriaux ; Pages50642520189 et Chromium50642521256 réussis. verification.json relu directement dansZIPUTF8, empreinte recoupée avecGitHub, trois nouvelles identités exactes. Données publiques etHEAD1b6a1a5 égales au commit. Relecture visuelle des trois décryptages et du flux de16h conservée, sans nouveau visionnage prétendu pendant l’alerte. Compte inchangé : trois vagues du20, neuf nouvelles fiches,90vagues régulières ; essaiinitial déjàvalidé inchangé. Pas nouvelle publication par la collecte ou le registre. Aucun blocage nécessitant l’utilisateur."
+      "note": "Suivi20h30 préparé à20h27Paris puis contrôle original relancé après20h30. Commitd8cf75c : exactement les trois fichiers éditoriaux et les trois nouveautés Kamisai/Liepāja/Butcher Babies. Pages éditorial et Pages de correction réussis ; Chromium original50667819682 tentative3 réussi à20h30:54Paris, sans erreur de décodage. Nouvelle preuve relue directement dansZIPUTF8, empreinte GitHub concordante, trois identifiants nouveaux exacts, données publiques etHEAD7bf1004 égaux au commit. Ancienne preuve finale de19h20 conservée. Le visuel de Liepāja charge à nouveau après son intermittence antérieure ; aucune garantie de disponibilité permanente d’un serveur tiers. Aucun changement de fiche ou nouvelle vague :91vagues régulières, quatre créneaux du20 et douze nouvelles identités, essai initial inchangé."
     },
     "last_editorial_update_at": "2026-12-20T19:23:50.325Z"
   },
