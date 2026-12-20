@@ -4778,6 +4778,46 @@
             "text": "Le changement de monde reste lisible parce que le rapport entre le corps, l’objet et le regard sert de fil conducteur."
           }
         ]
+      },
+      {
+        "id": "2026-12-20-20h",
+        "slot": "2026-12-20-20h",
+        "status": "public_verified",
+        "projects": [
+          "kamisai-99-etoile-decor-tournant-presence-2026",
+          "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+          "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
+        ],
+        "count": 3,
+        "publication_commit": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 393,
+        "verified_at": "2026-12-20T19:20:46.581Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50667818525",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50667819682",
+        "artifact_id": 17382962562,
+        "artifact_sha256": "034029d546a6e72e762c540a291160994ce4c2d5aa0fde13e3d4859b7a0fb551",
+        "proof_head": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+        "proof_base": "ea7e8c1e532ffec5d4262626ece4530a80dd6be0",
+        "verified_new_projects": [
+          "kamisai-99-etoile-decor-tournant-presence-2026",
+          "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+          "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "kamisai-99-etoile-decor-tournant-presence-2026",
+            "text": "La stabilité du personnage rend possible la variation du décor sans transformer chaque changement en événement."
+          },
+          {
+            "project_id": "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+            "text": "Le lieu qui rassemble les inconnus peut aussi devenir celui où un groupe se reconnaît."
+          },
+          {
+            "project_id": "butcher-babies-black-clouds-georgia-habitacle-seuil-2026",
+            "text": "La portière donne alors une forme concrète à la possibilité de quitter la scène."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -31645,13 +31685,413 @@
         "notification_required": false,
         "note": "Suivi16h30 déclenché tôt à16h25Paris : préparation puis vérification finale après16h30, même vague16h. Commit4b8be0f ajoute exactementSKRYU/Hairspray/AXELdans les trois fichiers éditoriaux ; Pages50642520189 et Chromium50642521256 réussis. verification.json relu directement dansZIPUTF8, empreinte recoupée avecGitHub, trois nouvelles identités exactes. Données publiques etHEAD1b6a1a5 égales au commit. Relecture visuelle des trois décryptages et du flux de16h conservée, sans nouveau visionnage prétendu pendant l’alerte. Compte inchangé : trois vagues du20, neuf nouvelles fiches,90vagues régulières ; essaiinitial déjàvalidé inchangé. Pas nouvelle publication par la collecte ou le registre. Aucun blocage nécessitant l’utilisateur."
       }
+    },
+    "2026-12-20-20h": {
+      "id": "2026-12-20-20h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-20T19:22:37.505Z",
+      "published_count": 3,
+      "publication_announced": false,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "scheduled_at": "2026-12-20T19:00:00Z",
+        "triggered_at": "2026-12-20T18:59:52.120Z",
+        "timezone": "Europe/Paris",
+        "slot": "2026-12-20-20h",
+        "is_delayed": false,
+        "early_trigger": true,
+        "actual_publication_at": "2026-12-20T19:10:25.981Z",
+        "note": "Préparation du créneau imminent de20h déclenchée8savant, premières vérifications à20h00Paris. Publication après échéance ; le créneau de16h déjà fini n’a pas remplacé celui de20h."
+      },
+      "collection": {
+        "fresh": true,
+        "coherent": true,
+        "wave_id": "local-20261220T190036Z",
+        "report_dates": {
+          "coverage": "2026-12-20T19:00:36.342506+00:00",
+          "inspection": "2026-12-20T19:00:51.991512+00:00",
+          "brief": "2026-12-20T19:00:58.870689+00:00",
+          "rss": "2026-12-20T19:00:58.995645+00:00"
+        },
+        "catalogue_total": 182,
+        "sources_attempted": 182,
+        "sources_opened": 161,
+        "source_failures": 21,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "image_candidates": 103,
+        "brief_unapproved": 31,
+        "rss_attempted": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "authorized_existing_local_fallback_completed",
+        "rss_execution": "authorized_existing_local_fallback_completed",
+        "reports_commit": "ea7e8c1e532ffec5d4262626ece4530a80dd6be0",
+        "active_collectors_at_check": [],
+        "refresh_during_this_pass": true,
+        "refresh_required": [],
+        "note": "Copie locale15h04 périmée ; récupération18a870d a trouvé les collectes GitHub15h43/50également périmées, aucun collecteur actif parmi20runs. Connecteur sansworkflow_dispatch, gh indisponible : reprise locale existante exécutée une seule fois, six rapports publiés ensemble. Fraîcheur et cohérence recontrôlées avant publication. Aucun secret extrait ni accès protégé contourné.161ouvertures mécaniques ne valent pas182lectures éditoriales."
+      },
+      "publication": {
+        "id": "2026-12-20-20h",
+        "slot": "2026-12-20-20h",
+        "status": "public_verified",
+        "projects": [
+          "kamisai-99-etoile-decor-tournant-presence-2026",
+          "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+          "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
+        ],
+        "count": 3,
+        "publication_commit": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 393,
+        "verified_at": "2026-12-20T19:20:46.581Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50667818525",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50667819682",
+        "artifact_id": 17382962562,
+        "artifact_sha256": "034029d546a6e72e762c540a291160994ce4c2d5aa0fde13e3d4859b7a0fb551",
+        "proof_head": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+        "proof_base": "ea7e8c1e532ffec5d4262626ece4530a80dd6be0",
+        "verified_new_projects": [
+          "kamisai-99-etoile-decor-tournant-presence-2026",
+          "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+          "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "kamisai-99-etoile-decor-tournant-presence-2026",
+            "text": "La stabilité du personnage rend possible la variation du décor sans transformer chaque changement en événement."
+          },
+          {
+            "project_id": "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+            "text": "Le lieu qui rassemble les inconnus peut aussi devenir celui où un groupe se reconnaît."
+          },
+          {
+            "project_id": "butcher-babies-black-clouds-georgia-habitacle-seuil-2026",
+            "text": "La portière donne alors une forme concrète à la possibilité de quitter la scène."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-20T19:12:22.835Z",
+        "selection": "Trois fiches alternées C/S/C18/17/16. Kamisai vrai nouveau film19sur morceau11novembre. Liepāja vraie création18, annonce16distinguée de sa date de première. Butcher Babies vrai nouveau film18sur album2octobre, ancienne lyricvideo distincte. Déduplication contre flux/analyses/registre : identifiantsvidéo, titreletton etURLprimaire absents.",
+        "visuals": "Kamisai14/81planchesL3à10s effectivement vues :0/1/2/8/16/24/32/40/48/56/64/72/79/80 ; couverturedefault officielle vue, maxres1/2/3téléchargées seulement. Pas deux heures vues en continu. Liepāja6/6photos originales de production toutes vues, variantes300x300noncomptées ; créditMartaKalēja–Sproģe/OHM.LV explicite sur primaire. Couverturephoto13vue. Butcher15/15planchesL3à2stoutes vues,128images disponibles, couverturesdefault/maxres1vues, maxres2/3seulementtéléchargées ; defaultportrait sobre retenu. Aucun schéma de substitution, aucune nudité, aucune écoute prétendue.",
+        "theory": "AGENTS,barème etBASE_ANALYSE_DA relus. KamisaiBlock/Barnwell : constance centrale et variation périphérique dans décorlongue durée. LiepājaHoward/Landis : structureouverte et placesdescorps, manteauxquotidiens puis tenuesdefête, progression2actesdocumentée. ButcherBarnwell : habitacle qui impose des places puis seuil de sortie ; effetdécor/corps, pas seulementpluieémotionnelle. Aucune nouvelle lecture intégrale des livres Drive prétendue.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=-MVXaXO7PxI",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "opened",
+            "locator": "Primaire officiel de神はサイコロを振らない, publication19décembre13:00:19UTC,7251s. Description et crédits entièrement lus. ÉchantillonnageL3 à10s :14planches effectivement examinées sur81disponibles, indices0/1/2/8/16/24/32/40/48/56/64/72/79/80. Pas visionnage continu de2h ni écoute prétendus."
+          },
+          {
+            "url": "https://www.en.skream.jp/news/2026/12/kamisai_99_mv.php",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "opened_or_full_search_text_read",
+            "locator": "Article du19décembre22hJST intégralement lu : étoile en céramique deSHIINESHIRAUO, lit-nuage, décor deYohakuHoshino tourné à la main, réalisationMasanoriTanimoto. Intention documentée de compagnie nocturne et format2h. Recoupé avec BARKS20etRealSound19."
+          },
+          {
+            "url": "https://barks.jp/?p=1111304",
+            "locator": "Texte complet20décembre luHTTP200, processus et crédits confirmés.",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "text_read"
+          },
+          {
+            "url": "https://realsound.jp/2026/12/post-2620643.html",
+            "locator": "Texte19décembre intégralement lu dans résultat de recherche : intention, fabrication et horaire22hJST confirmés.",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "text_read"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/-MVXaXO7PxI/maxresdefault.jpg",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Image originale directement ouverteHTTP200 et vue ; crédit et provenance enregistrés, pas de licence ouverte inventée."
+          },
+          {
+            "url": "https://liepajasteatris.lv/izrade/tas-kas-tumsa-laistas/",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "opened",
+            "locator": "Page officielle entièrement lue hors débogage technique de billetterie : première18décembre2026, concert2actes,2h15 ; mise en scènePaulaPļavniece, décorAurikaFeldmane, costumesKristīneBernarde, lumièreViestursAndersons, dramaturgieRasaBugavičute-Pēce, chorégraphieKristīneBrīniņa, directionmusicaleNormundsKalniņš. Six photos originales de la galerie toutes vues, crédit expliciteMartaKalēja–Sproģe/OHM.LV. Répertoire et billetterie première19hlocale recoupés."
+          },
+          {
+            "url": "https://liepajasteatris.lv/ziemassvetki-liepajas-teatri-tas-kas-tumsa-laistas/",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "opened_or_full_search_text_read",
+            "locator": "Communiqué officiel16décembre intégralement lu : création18décembre, deux actes, voyage en tramway, arrêts comme scènes de rencontre ; PaulaPļavniece décrit passage du quotidien à une fête commune. Cette annonce précède la création fraîche du18, elle n’est pas antidatée."
+          },
+          {
+            "url": "https://www.bilesuparadize.lv/lv/event/178710",
+            "locator": "Billetterie officielle ouverte : première vendredi18décembre19h, série jusqu’au30 ; année2026 recoupée avec répertoire officiel.",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "text_read"
+          },
+          {
+            "url": "https://www.liepajniekiem.lv/zinas/kulturvide/kultura/liepajas-teatri-izskanes-ziemassvetku-koncerts-tas-kas-tumsa-laistas/",
+            "locator": "Annonce locale16décembre intégralement lue, confirme équipe et conception du trajet à arrêts.",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "text_read"
+          },
+          {
+            "url": "https://liepajasteatris.lv/wp-content/uploads/2026/09/Tas_kas_tumsa_laistas_MartaKSproge-13.jpg",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Image originale directement ouverteHTTP200 et vue ; crédit et provenance enregistrés, pas de licence ouverte inventée."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=lFEDT5dLbCc",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "opened",
+            "locator": "Film officiel18décembre14:00UTC,252s, chaîneButcherBabies. Description et crédits intégralement lus : réalisation/imageDannyShepherd, production/montageHeidiShepherd etDannyShepherd, ReiaPosselli/JesseShepherd/HenryFlury/HeidiShepherd.15/15planchesL3à2s toutes vues (128images disponibles). Ancienne lyricvideoj93Mk_98RNw d’octobre distincte, pas assimilée à la nouveauté."
+          },
+          {
+            "url": "https://themosh.net/butcher-babies-black-clouds-over-georgia-video/",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "opened_or_full_search_text_read",
+            "locator": "Article19décembre intégralement luHTTP200 : nouveau filmDannyShepherd, déclarationHeidiShepherd sur divorce et honte sociale, comédiensReiaPosselli/JesseShepherd interprétant son histoire. Paraphrase de l’expérience personnelle, pas diagnostic psychologique ou intention formelle attribuée au réalisateur."
+          },
+          {
+            "url": "https://www.rockline.si/butcher-babies-predstavljajo-video-black-clouds-over-georgia/",
+            "locator": "Texte19décembre intégralement luHTTP200, crédits du nouveau film et album2octobre confirmés. Photo de groupe2024 non utilisée comme si elle provenait du clip.",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "text_read"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/lFEDT5dLbCc/maxresdefault.jpg",
+            "checked_at": "2026-12-20T19:12:22.835Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Image originale directement ouverteHTTP200 et vue ; crédit et provenance enregistrés, pas de licence ouverte inventée."
+          }
+        ],
+        "other_candidates": [
+          {
+            "project": "GOOD BYE APRIL — Tiny Ocean",
+            "url": "https://www.youtube.com/watch?v=XwWLYByA4Kw",
+            "status": "partially_reviewed_not_approved",
+            "evidence": "Date primaire18décembre10:00:09UTC,192s, réalisation/imageSATO BernardShinya etvignetteAyaneEnomoto lus. ArticleKyodo1534757completluHTTP200, imagecollaboration3pays.11planchesL3téléchargées, seulement0/5/9vues : studio, rues, chanteuseeninsert survuesurbaines.Huitplanchesrestentnonvues. Pas angleDAassezenrichissant validé ni couvertureexaminée."
+          },
+          {
+            "project": "SWEET STEADY — Snow Sparkle",
+            "url": "https://www.youtube.com/watch?v=yKv6tiAk-YA",
+            "status": "partially_reviewed_not_approved",
+            "evidence": "Dateprimaire18décembre12:00:27UTC,222s, créditsréalisation/CGKASICO,artYukinaEchizen lus.13planches téléchargées,0à9toutesvues,10/11/12nonvues. Portraitsindividuelsrueilluminée etgroupechorégraphiéuniversblanc ; angleintimité/bokehd’hiver encoretropgénéral, pascouverturevue. ArticleRealSound20lu, datepubli18distincte."
+          },
+          {
+            "project": "Christmas Carol Goes Wrong — Sydney",
+            "url": "https://suzygoessee.com/2026/12/18/review-christmas-carol-goes-wrong-sydney-opera-house/",
+            "status": "new_design_information_not_established_not_approved",
+            "evidence": "CritiquesSuzy18,TheatreNow19etSOHprimaire entièrement lues.19photosRavynaJassanioriginales téléchargées, aucuneexaminée. Leprimaire avertitque sespropresimages représententcastUK2025/26, nepasmélanger aveccastSydney. Pièceetmécaniques scénographiquesdéjàconnuesUK ; nouvelapportDA substantielSydney nonétabli. Pasficheniimage choisie."
+          },
+          {
+            "project": "Tornar — Mambo Project",
+            "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/mambo-99400790518",
+            "status": "promotional_visual_seen_finished_stage_pending",
+            "evidence": "Primaireactualisé avecéquipecompletlu :LauraClosscénographie, ErolIleriaudiovisuel/caméraendirect, PauletteSanMartíncostumes. Unephotoanalogiquepromotionnelle effectivementvue, familleautourd’unetableavecgrand-mèredeboutdessus. Pasphotodeplateaufini, créditexactdececlichénonattribué ; photographesSílviaPoch/SandraPraténumérésmaisnonsuffisantpourattribuerunimageprécis. Mamboproject.catéchecrésea uetpageco/projects/tornar404. ImagegénériqueIAdeDiariCatalunyatoujoursexclue. Premièrepresse18/public19confirmée, angleprêt nonprétendu."
+          },
+          {
+            "project": "PP Krit / Falcon King / créneaux historiques",
+            "status": "prior_handoffs_preserved",
+            "evidence": "RecherchePPcomplémentairecalendrier,billetterie,comptespublics : aucunnouveaumédiadeplateaueffectivementvu,40spreview5planchesdumatinstatutconservé. FalconKing3/6photosvuesà16hetlimitenouveautéconservées, pasdevisuelsadditionnels vusici. Historiques19à12/16etantérieurs nonclosparlaprésentevague."
+          },
+          {
+            "project": "ZICO / Lilas — DUET",
+            "url": "https://stupiddope.com/2026/12/zico-and-lilas-turn-a-tokyo-street-into-a-dance-floor-on-duet/",
+            "status": "rejected_stale_primary_year_mismatch",
+            "evidence": "Article20décembre2026récemmentrelayé maisfilmsssoyDLFPWEdu19décembre2025 : teaser1nFGsr35anU,Chosun18déc2025,Bugs etAppleMusic2025confirmés. Aucun nouveaudétailDA2026. Nodearticle307etwebtextecompletlu ; aucunvisueldufilmexaminé."
+          },
+          {
+            "project": "Noo Phước Thịnh — Mò Kim Đáy Bể",
+            "url": "https://www.youtube.com/watch?v=IHB9wW-fxQA",
+            "status": "rejected_outside_72h_without_new_da_information",
+            "evidence": "Primaire17décembreUTCpour18à00hVietnam selonannonceVTV18etmétadonnéesindexées ; à20hParis20plusde74h. RelaisReadmach20nechange pasdate, nouveauDA substantielnonconfirmé. CréditsBIGBENZ/HavyNguyenlus,indexés, aucunvisuelvu."
+          },
+          {
+            "project": "Phantom Siita — Horror Queen",
+            "url": "https://www.youtube.com/watch?v=X7Ht9CULonY",
+            "status": "rejected_stale_primary",
+            "evidence": "Pageaggrégateurnewslapse20trompeusesuractualité : filmofficiel5juin2026 etBillboard6juin162233confirmés ; ni nouvelleinformation DA ni imagesvues."
+          },
+          {
+            "project": "Davido — ORIADÉ residency",
+            "url": "https://www.channelstv.com/2026/12/19/photos-detty-december-davido-odumodublvck-chike-young-jonn-others-wow-fans-at-oriade-concert/",
+            "status": "not_approved_visuals_unreviewed_access_limit",
+            "evidence": "Concerts17–19décembre,galerieChannels19texteetcréditsindexéslus. AccèsdirectHTTP403, aucuncontournement, aucunphotogrammeouphotographieexaminé. ReprisesQNC/Naija/DancehallMagdateslues ; pasangleDAniimagevalidés."
+          },
+          {
+            "project": "Wild Rose / The Conversation / Frozen Algonquin",
+            "status": "existing_or_stale_information_excluded",
+            "evidence": "WildRosearticletrailer18lu, œuvreNYTWdéjàpubliéeIDwild-rose-nytw-club-glasgow-reve-country-2026 ; pasnouvelleidentité. Conversationpremièresphotos30novembreetouverture7décembre, pasnouvelleDAconfirmée. Frozenphotoarticle17sansheure, actualité<=72à20nonétablie etaucunvisuelvu."
+          }
+        ],
+        "limits": "Aucune donnée de réception dans la salle ou synchronisation musicale déduite des photos/planches. Liepāja : date de création18confirmée, dateexactedesphotographiesnondéduitedudossierURLseptembre. Les72h sontcalculées sursortieouinformationnouvelle, pasdatederelais. Rate-limitimage_search429rencontrée, aucunrésultatimageobtenuparcettevoie, recherchetexteetsourcesofficielles utilisées. Billetterie BilesuParadize : texte public complet lu dans la recherche ; requête directe ultérieureHTTP403, aucun contournement. Date première confirmée directement dans le primaire du théâtre. Skream : requête directeHTTP200 recoupée."
+      },
+      "notes": "Vague20h du20 : trois nouvelles fiches C/S/C18/17/16, commitd8cf75c limité aux trois fichiers éditoriaux. Premier contrôle19h12techniquement réussi mais étoile recadrée : vague non comptée. Correction de rendu6fee27b affichant les visuels entiers, Pages50668216985réussi ; reprise du job exact original156344817086viaGitHub, tentative2 réussie. Nouvelle preuve19h20 : verification.json lu dansZIPUTF8, empreinte GitHub concordante, trois identifiants nouveaux exacts, troisJSONpublics égaux au commitd8cf75c. Trois décryptages et flux revus après correction. Le contrôle générique6fee27b, en échec sur imageORB, ne compte pas comme preuve de publication. Les reprises du contrôle exact ont permis un chargement effectif de cette même image sans changement ni contournement.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 50667818525,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2"
+        },
+        "chromium": {
+          "run_id": 50667819682,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true,
+        "render_repair_pages": {
+          "run_id": 50668216985,
+          "head": "6fee27b2bfaade6906c48c79b6b3a27e910d3d30",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        "render_attempt": 2
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-20T19:22:37.505Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 50667819682,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "kamisai-99-etoile-decor-tournant-presence-2026",
+          "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+          "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
+        ],
+        "result": "Après correction, étoile et lit-nuage Kamisai entièrement visibles dans la carte large et le flux, avec marges latérales sombres ; aucune moitié de personnage coupée. Photo de Liepāja intégrale dans le cadre mobile : silhouettes, sièges et barres du tramway lisibles. Portrait Butcher Babies complet avec son format large et bandes d’origine. Trois titres, accrochesDA, surlignages et leçons présents ; décryptages ouverts et boutons de conservation visibles. Les quatre nouvelles captures fiche1/2/3/flux ont toutes été effectivement vues. Bandeau fixe encore superposé dans les captures longues, masquant une partie du début des analyses ; cette limite n’est pas déclarée corrigée. Aucun visuel de substitution, aucune nudité.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues ; cette limite demeure. Le recadrage des images de cartes a été corrigé : les proportions d’origine sont conservées dans le cadre, avec marges sombres si nécessaire."
+      },
+      "resume_plan": {
+        "slot": "2026-12-20-20h",
+        "first_step": "completed",
+        "completed_at": "2026-12-20T19:20:46.581Z"
+      },
+      "render_repair": {
+        "status": "resolved_and_visually_reverified",
+        "checked_at": "2026-12-20T19:23:50.325Z",
+        "commit": "6fee27b2bfaade6906c48c79b6b3a27e910d3d30",
+        "files": [
+          "index.html"
+        ],
+        "change": "Dans les cartes du flux, afficher chaque visuel entier avec object-fit:contain au lieu de cover. Aucun texte, identité ou URL image modifié.",
+        "pages": {
+          "run_id": 50668216985,
+          "head": "6fee27b2bfaade6906c48c79b6b3a27e910d3d30",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        "public_css_checked": true,
+        "generic_render": {
+          "run_id": 50668218243,
+          "status": "completed",
+          "conclusion": "failure",
+          "reason": "Image de Liepāja indécodable, net::ERR_BLOCKED_BY_ORB ; cette exécution n’est pas utilisée pour valider la vague."
+        },
+        "exact_original_render": {
+          "run_id": 50667819682,
+          "attempt": 2,
+          "rerun_original_job": 156344817086,
+          "completed_job": 156346553919,
+          "head": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+          "status": "completed",
+          "conclusion": "success",
+          "decode_failures_before_success": 7,
+          "successful_at": "2026-12-20T19:20:46.581Z",
+          "artifact_id": 17382962562,
+          "artifact_sha256": "034029d546a6e72e762c540a291160994ce4c2d5aa0fde13e3d4859b7a0fb551"
+        },
+        "original_visual_rejection": {
+          "checked_at": "2026-12-20T19:14:39.850Z",
+          "initial_artifact": 17383027332,
+          "initial_artifact_sha256": "ebb323755e326d96787d9bd7f282f14205134e98c1cdcdfb489ea53f9b4d2d3c",
+          "initial_render_run": 50667819682,
+          "verification_json_valid": true,
+          "initial_screenshots_viewed": 3,
+          "initial_flux_viewed": true,
+          "issue": "Le chargement des trois images et des décryptages est confirmé, mais le recadrage cover coupe la moitié inférieure de l’étoile de Kamisai dans la carte large. Vague non comptée avant correction et nouvelle preuve visuelle.",
+          "repair": "Afficher les visuels entiers dans leur cadre avec object-fit:contain, sur le flux. Même image, mêmes textes et identités. Relancer le job original du commit éditorial après déploiement de la correction de rendu.",
+          "counted_as_verified_wave": false
+        },
+        "note": "La seconde tentative du contrôle original a fini par charger la même photographie de Liepāja et les trois décryptages. Aucun changement de visuel, proxy, accès protégé contourné ou republication des fiches. Les artefacts de tentative1 et2 ont le même nom : utiliser exclusivement l’identifiant17382962562 et son horodatage19h20 pour la validation après correction."
+      },
+      "public_image_monitoring": {
+        "status": "currently_verified_external_host_intermittent",
+        "url": "https://liepajasteatris.lv/wp-content/uploads/2026/09/Tas_kas_tumsa_laistas_MartaKSproge-13.jpg",
+        "last_successful_browser_decode": "2026-12-20T19:20:46.581Z",
+        "next_followup_at": "2026-12-20T19:30:00Z",
+        "note": "Le site distant a renvoyé un contenu indécodable au navigateur pendant plusieurs essais, puis l’image a chargé et a été effectivement vue dans la preuve exacte. Recontrôler spécialement ce visuel au suivi de20h30 ; ne pas assimiler le succès final à une garantie de disponibilité permanente."
+      },
+      "latest_collection_snapshot": {
+        "fresh": true,
+        "coherent": true,
+        "wave_id": "local-20261220T190036Z",
+        "report_dates": {
+          "coverage": "2026-12-20T19:00:36.342506+00:00",
+          "inspection": "2026-12-20T19:00:51.991512+00:00",
+          "brief": "2026-12-20T19:00:58.870689+00:00",
+          "rss": "2026-12-20T19:00:58.995645+00:00"
+        },
+        "catalogue_total": 182,
+        "sources_attempted": 182,
+        "sources_opened": 161,
+        "source_failures": 21,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "image_candidates": 103,
+        "brief_unapproved": 31,
+        "rss_attempted": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "authorized_existing_local_fallback_completed",
+        "rss_execution": "authorized_existing_local_fallback_completed",
+        "reports_commit": "ea7e8c1e532ffec5d4262626ece4530a80dd6be0",
+        "active_collectors_at_check": [],
+        "refresh_during_this_pass": true,
+        "refresh_required": [],
+        "note": "Copie locale15h04 périmée ; récupération18a870d a trouvé les collectes GitHub15h43/50également périmées, aucun collecteur actif parmi20runs. Connecteur sansworkflow_dispatch, gh indisponible : reprise locale existante exécutée une seule fois, six rapports publiés ensemble. Fraîcheur et cohérence recontrôlées avant publication. Aucun secret extrait ni accès protégé contourné.161ouvertures mécaniques ne valent pas182lectures éditoriales.",
+        "checked_at": "2026-12-20T19:23:50.325Z"
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-20-20h",
-    "previous_slot": "2026-12-20-16h",
-    "checked_at": "2026-12-20T15:18:31.914Z",
-    "status": "16h_complete_next_20h_pending",
+    "slot": "2026-12-21-06h",
+    "previous_slot": "2026-12-20-20h",
+    "checked_at": "2026-12-20T19:23:50.325Z",
+    "status": "20h_complete_next_day_06h_pending",
     "candidate_handoff": [
       {
         "project": "PP Krit — Between My Lips",
@@ -31662,8 +32102,8 @@
       {
         "project": "Tornar / Mambo Project",
         "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/mambo-99400790518",
-        "status": "finished_stage_visuals_pending_not_approved",
-        "pending": "Première presse 18, public 19 ; décor Laura Clos distinct de scénographie festival Carles Piera. Photo analogique promotionnelle identifiée mais non vue ; aucun rendu de plateau fini examiné. Image générique IA de Diari Catalunya exclue."
+        "status": "promotional_visual_seen_finished_stage_pending",
+        "pending": "Mise à jour20h : primaire et équipe complète lus, une photo analogique promotionnelle réellement vue (famille à table, grand-mère debout dessus). Pas de photo de plateau fini ; crédit exact du cliché non établi, deux photographes indiqués dans la fiche artistique ne suffisent pas à l’attribuer. Laura Clos décor distinct de Carles Piera festival. Image IA DiariCatalunya exclue. Site mamboproject.co, piste /projects/tornar/404 ; mamboproject.cat échec réseau."
       },
       {
         "project": "The Falcon King",
@@ -31684,21 +32124,17 @@
       {
         "project": "GOODBYE APRIL — Tiny Ocean",
         "url": "https://www.youtube.com/watch?v=XwWLYByA4Kw",
-        "status": "discovered_not_reviewed_or_approved",
-        "pending": "Nouveau film18décembre10UTC selon repérage, articleKyodo1534757du18lu ; footageJapon/Taïwan/Corée annoncé, réalisateurSatoBernardShinya. Primaire et images non encore inspectés, pas fiche prête."
+        "status": "partially_reviewed_not_approved",
+        "pending": "Primaire confirmé18décembre10:00:09UTC,192s, réalisateur/imageSATO BernardShinya, vignetteAyaneEnmoto. Crédits et articleKyodo1534757complets lus.11planches téléchargées, seulement0/5/9vues : studio, rues, chanteuse en insert sur vues urbaines. Huit planches non vues, aucune couverture examinée, angle encore insuffisant ; pas candidat approuvé."
+      },
+      {
+        "project": "SWEET STEADY — Snow Sparkle",
+        "url": "https://www.youtube.com/watch?v=yKv6tiAk-YA",
+        "status": "partially_reviewed_not_approved",
+        "pending": "Primaire18décembre12:00:27UTC,222s, réalisation/CGKASICO, artYukinaEchizen ; description/crédits lus.13planches téléchargées,0à9vues,10/11/12nonvues. Portraits dans rue illuminée et chorégraphie dans espace blanc ; intimité/bokeh encore trop génériques, pas de couverture vue."
       }
     ],
-    "already_published_today": [
-      "kylie-hot-in-december-sapins-costumes-decor-2026",
-      "mary-poppins-phoenix-cuisine-magie-reversible-2026",
-      "joo-woojae-photographer-camera-regard-partage-2026",
-      "super-dragon-star-maison-pouvoirs-quotidien-2026",
-      "mirror-bronx-reflets-roles-surface-2026",
-      "jamie-miller-babydoll-decor-parcours-choregraphie-2026",
-      "skryu-melancholic-pierrot-rue-boucles-regard-2026",
-      "hairspray-music-theater-works-cadre-tv-contestation-2026",
-      "oddre-axel-echelle-jouet-mondes-2026"
-    ],
+    "already_published_today": [],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
       "RsyyuwIL3j4",
@@ -31738,7 +32174,9 @@
       "ONkfxGQw6sU",
       "HQoB61gvVOw",
       "xYyGle2FDxM",
-      "Qc1agw_5MNk"
+      "Qc1agw_5MNk",
+      "-MVXaXO7PxI",
+      "lFEDT5dLbCc"
     ],
     "excluded_stale_or_existing_candidates": [
       {
@@ -31896,22 +32334,44 @@
       {
         "project": "Humbert Humbert — 夢は終わらない",
         "reason": "Primaire et annonce officielle11décembre, relaisrécent ne donne pas une nouvelle date de film. Aucune image examinée."
+      },
+      {
+        "project": "Kamisai — 99 / Tas, kas tumsā laistās — Liepāja / Butcher Babies — Black Clouds Over Georgia",
+        "reason": "Trois fiches publiées et vérifiées au20h du20 ; pas de doublon via autre source ou image. Kamisai nouveau film19sur ancien morceau11novembre, Butcher nouveau film18sur album2octobre, Liepāja vraie création18. Le commit de cadrage6fee27b ne crée aucune fiche."
+      },
+      {
+        "project": "ZICO/Lilas — DUET / Phantom Siita — Horror Queen / Noo Phước Thịnh — Mò Kim Đáy Bể",
+        "reason": "Dates réelles19décembre2025 /5juin2026 /17décembreUTC respectivement. Relais récents trompeurs ; aucune nouvelle informationDA substantielle confirmée dans72h. Aucun visuel examiné de ces trois projets."
+      },
+      {
+        "project": "Wild Rose — NYTW",
+        "reason": "Nouveau trailer18 mais œuvre déjà publiée ; aucune nouvelle identité à créer."
+      },
+      {
+        "project": "Christmas Carol Goes Wrong — Sydney",
+        "reason": "Deux critiques fraîches et sourceSOH lues,19photosRavynaJassani téléchargées mais aucune vue. Images du primaireSOH explicitementUK2025/26 ; nouveau détailDA substantiel Sydney non établi, pas candidat prêt."
       }
     ],
     "historical_resume_priority": "2026-12-16-06h",
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Préparer20h : vérifier collecteurs actifs puis fraîcheur des quatre rapports, rafraîchir seulement les manquants/périmés sans doublon. Rechercher prioritairement des spectacles nouveaux et approfondir les clips en attente. Choisir3–7fiches alternées ; contrôler le commit exact dans Chromium et ouvrir toutes les captures. Ne pas republier SKRYU, Hairspray ou AXEL. Rattrapages historiques séparés.",
-    "visual_quality_handoff": "Les trois visuels authentiques chargent et correspondent aux projets. SKRYU : façades, costume et mouvement de pose lisibles, titre rose de la vignette recadré en partie au bord supérieur ; pas d’image manquante. Hairspray : ligne de pancartes et encadrement télévisuel visibles, écran d’archive supérieur partiellement rogné par le cadrage de bannière. AXEL : trois personnages rouge/bleu/vert et titre visibles dans la photo extérieure, sans nudité. Titres, accrochesDA, surlignages et leçons présents ; boutons de décryptage et de conservation visibles. Bandeau fixe superposé dans les captures longues : masque une partie du début des analyses, ce qui limite ces captures ; aucune réparation d’interface prétendue. Fiche1,fiche2,fiche3 etflux effectivement ouverts et vus.",
-    "proof_recovery_handoff": "Commit4b8be0f exact, Pages50642520189 et Chromium50642521256 réussis. Artefact17372677862 lu directement dansZIPUTF8, empreinte concordante. Trois nouvelles identités exactes, troisJSONpublics égaux au commit, trois décryptages et flux réellement vus.",
+    "next_action": "Préparer le21à6h : vérifier les collecteurs actifs, récupérer les rapports distants puis rafraîchir seulement les manquants ou périmés. Rechercher des sorties réellement nouvelles et des spectacles documentés. Choisir3–7fiches alternées, puis preuve exacte et revue de toutes les captures. Les douze publications du20 sont dédoublonnées ; les rattrapages historiques restent distincts.",
+    "visual_quality_handoff": "Après correction, étoile et lit-nuage Kamisai entièrement visibles dans la carte large et le flux, avec marges latérales sombres ; aucune moitié de personnage coupée. Photo de Liepāja intégrale dans le cadre mobile : silhouettes, sièges et barres du tramway lisibles. Portrait Butcher Babies complet avec son format large et bandes d’origine. Trois titres, accrochesDA, surlignages et leçons présents ; décryptages ouverts et boutons de conservation visibles. Les quatre nouvelles captures fiche1/2/3/flux ont toutes été effectivement vues. Bandeau fixe encore superposé dans les captures longues, masquant une partie du début des analyses ; cette limite n’est pas déclarée corrigée. Aucun visuel de substitution, aucune nudité.",
+    "proof_recovery_handoff": "Commit éditoriald8cf75c exact, trois fichiers éditoriaux seuls. Correction de rendu6fee27b déployée. Contrôle original50667819682 tentative2 réussi, artefact17382962562 de19h20 lu directement dansZIPUTF8, empreinte concordante et trois identifiants nouveaux exacts. TroisJSONpublics égaux au commit ; trois décryptages et flux revus après correction. Ancien artefact17383027332 de19h12 non retenu comme preuve finale. Recontrôler Liepāja au suivi20h30, hébergeur externe intermittent.",
     "user_action_required": false,
     "previous_day_published": [
-      "ider-how-do-you-know-salon-temps-superposes-2026",
-      "soyeon-kbs-2026-costumes-collectif-choeur",
-      "rolling-stones-beautiful-delilah-duo-archives-2026",
-      "omega-sapien-celeb-life-pluie-costume-lumiere-2026",
-      "animals-come-table-vitrines-corps-voix-2026",
-      "dean-xoxo-pieces-detachees-reflets-espace-2026"
+      "kylie-hot-in-december-sapins-costumes-decor-2026",
+      "mary-poppins-phoenix-cuisine-magie-reversible-2026",
+      "joo-woojae-photographer-camera-regard-partage-2026",
+      "super-dragon-star-maison-pouvoirs-quotidien-2026",
+      "mirror-bronx-reflets-roles-surface-2026",
+      "jamie-miller-babydoll-decor-parcours-choregraphie-2026",
+      "skryu-melancholic-pierrot-rue-boucles-regard-2026",
+      "hairspray-music-theater-works-cadre-tv-contestation-2026",
+      "oddre-axel-echelle-jouet-mondes-2026",
+      "kamisai-99-etoile-decor-tournant-presence-2026",
+      "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+      "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
     ],
     "last_followup_checked_at": "2026-12-20T15:30:27.284Z",
     "collection_refresh_required": true,
@@ -31925,7 +32385,7 @@
       "recheck_freshness_at_next_editorial": true,
       "publish_only_in_editorial_pass": true
     },
-    "resume_slot": "2026-12-20-20h",
+    "resume_slot": "2026-12-21-06h",
     "last_followup_slot": "2026-12-20-16h",
     "followup_resume_slot": "2026-12-20-20h",
     "previous_day_incomplete_slots": [
@@ -31933,7 +32393,7 @@
       "2026-12-19-16h"
     ]
   },
-  "updated_at": "2026-12-20T15:30:27.284Z",
+  "updated_at": "2026-12-20T19:23:50.325Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -32621,25 +33081,24 @@
       }
     },
     "2026-12-20": {
-      "checked_at": "2026-12-20T15:30:27.284Z",
+      "checked_at": "2026-12-20T19:22:37.505Z",
       "verified_slots": [
         "2026-12-20-06h",
         "2026-12-20-12h",
-        "2026-12-20-16h"
-      ],
-      "verified_new_projects": 9,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+        "2026-12-20-16h",
         "2026-12-20-20h"
       ],
-      "all_four_daily_slots_complete": false,
+      "verified_new_projects": 12,
+      "incomplete_slots": [],
+      "upcoming_slots": [],
+      "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "historical_resume_priority": "2026-12-19-12h",
       "last_followup_checked_at": "2026-12-20T15:30:27.284Z",
       "last_followup_slot": "2026-12-20-16h",
       "last_followup_status": "public_verified_fresh_reports",
-      "notes": "Trois vagues du20 vérifiées, neuf nouvelles identités uniques. Vague6h tardive et déclenchements12h04/16h03Paris ; pas de ponctualité parfaite déclarée. Créneau20h encore à traiter. Les rattrapages historiques19à12/16etantérieurs restent distincts. L’essai initial3/9, déjà validé auparavant, reste inchangé ; la neuvième fiche du jour ne crée pas une nouvelle notification de validation.",
+      "notes": "Les quatre créneaux du20 sont désormais vérifiés, douze nouvelles identités uniques. Vague6h tardive et déclenchements12h04/16h03Paris ;20h préparé8savant puis publié après échéance, reprise visuelle achevée20h20. Aucune ponctualité parfaite déclarée. Les rattrapages historiques19à12/16etantérieurs restent distincts et incomplets. Essaiinitial3/9 déjà validé préservé ; aucune nouvelle notification de validation déclenchée par le seul totaldujour.",
       "last_followup_resolution": {
         "resolved_at": "2026-12-20T09:49:38.888Z",
         "original_followup_checked_at": "2026-12-20T09:36:43.186Z",
@@ -32657,6 +33116,22 @@
         "preserves_original_missing_observation": true,
         "user_action_required": false
       }
+    },
+    "2026-12-21": {
+      "checked_at": "2026-12-20T19:23:50.325Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [],
+      "upcoming_slots": [
+        "2026-12-21-06h",
+        "2026-12-21-12h",
+        "2026-12-21-16h",
+        "2026-12-21-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": null,
+      "notes": "Préparation du lendemain uniquement ; aucun créneau encore échu, aucune publication attribuée au21. Vérifier collectes et sources fraîches au prochain passage."
     }
   },
   "public_render_format_recovery": {
@@ -33015,11 +33490,11 @@
       "2026-12-16-16h",
       "2026-12-18-06h"
     ],
-    "next_action": "Veille20h au passage éditorial : vérifier collecteurs actifs puis fraîcheur des quatre rapports ; rafraîchir seulement si nécessaire.16h terminé et vérifié, aucune fiche pendant cette alerte ; rattrapages historiques séparés.",
+    "next_action": "Suivi20h30 : relire la preuve exacte17382962562, contrôler spécialement le chargement de Liepāja après intermittenceORB. Les quatre créneaux du20 sont vérifiés,12nouvelles fiches ; prochaine veille régulière21à6h, fraîcheur à recalculer. Rattrapages historiques séparés.",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "public_verified_fresh_reports",
-    "last_verified_publication_commit": "4b8be0f976f679938ea56e9e800c133a2267f8c1",
+    "last_verified_publication_commit": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
@@ -33042,42 +33517,42 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "id": "2026-12-20-16h",
-      "slot": "2026-12-20-16h",
+      "id": "2026-12-20-20h",
+      "slot": "2026-12-20-20h",
       "status": "public_verified",
       "projects": [
-        "skryu-melancholic-pierrot-rue-boucles-regard-2026",
-        "hairspray-music-theater-works-cadre-tv-contestation-2026",
-        "oddre-axel-echelle-jouet-mondes-2026"
+        "kamisai-99-etoile-decor-tournant-presence-2026",
+        "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+        "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
       ],
       "count": 3,
-      "publication_commit": "4b8be0f976f679938ea56e9e800c133a2267f8c1",
-      "trigger": "scheduled_editorial_wave_delayed",
-      "feed_count": 390,
-      "verified_at": "2026-12-20T15:16:29.749Z",
-      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50642520189",
-      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50642521256",
-      "artifact_id": 17372677862,
-      "artifact_sha256": "71608615c723a48de506ac65ef8e1e1d03ebc2cc35a624b887932c5de22b0390",
-      "proof_head": "4b8be0f976f679938ea56e9e800c133a2267f8c1",
-      "proof_base": "96ffbf7a4688f051a239cf8f963c071eff8b767b",
+      "publication_commit": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+      "trigger": "scheduled_editorial_wave",
+      "feed_count": 393,
+      "verified_at": "2026-12-20T19:20:46.581Z",
+      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50667818525",
+      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50667819682",
+      "artifact_id": 17382962562,
+      "artifact_sha256": "034029d546a6e72e762c540a291160994ce4c2d5aa0fde13e3d4859b7a0fb551",
+      "proof_head": "d8cf75c3b6f8687e398a6ce4d93c6e82536e40e2",
+      "proof_base": "ea7e8c1e532ffec5d4262626ece4530a80dd6be0",
       "verified_new_projects": [
-        "skryu-melancholic-pierrot-rue-boucles-regard-2026",
-        "hairspray-music-theater-works-cadre-tv-contestation-2026",
-        "oddre-axel-echelle-jouet-mondes-2026"
+        "kamisai-99-etoile-decor-tournant-presence-2026",
+        "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+        "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
       ],
       "verified_editorial_interest": [
         {
-          "project_id": "skryu-melancholic-pierrot-rue-boucles-regard-2026",
-          "text": "Le décor devient une mémoire de la scène précédente."
+          "project_id": "kamisai-99-etoile-decor-tournant-presence-2026",
+          "text": "La stabilité du personnage rend possible la variation du décor sans transformer chaque changement en événement."
         },
         {
-          "project_id": "hairspray-music-theater-works-cadre-tv-contestation-2026",
-          "text": "Le contenant reste reconnaissable, mais ce qu’il donne à voir change de sens."
+          "project_id": "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+          "text": "Le lieu qui rassemble les inconnus peut aussi devenir celui où un groupe se reconnaît."
         },
         {
-          "project_id": "oddre-axel-echelle-jouet-mondes-2026",
-          "text": "Le changement de monde reste lisible parce que le rapport entre le corps, l’objet et le regard sert de fil conducteur."
+          "project_id": "butcher-babies-black-clouds-georgia-habitacle-seuil-2026",
+          "text": "La portière donne alors une forme concrète à la possibilité de quitter la scène."
         }
       ]
     },
@@ -36016,7 +36491,7 @@
       "notification_required": false,
       "note": "Suivi16h30 déclenché tôt à16h25Paris : préparation puis vérification finale après16h30, même vague16h. Commit4b8be0f ajoute exactementSKRYU/Hairspray/AXELdans les trois fichiers éditoriaux ; Pages50642520189 et Chromium50642521256 réussis. verification.json relu directement dansZIPUTF8, empreinte recoupée avecGitHub, trois nouvelles identités exactes. Données publiques etHEAD1b6a1a5 égales au commit. Relecture visuelle des trois décryptages et du flux de16h conservée, sans nouveau visionnage prétendu pendant l’alerte. Compte inchangé : trois vagues du20, neuf nouvelles fiches,90vagues régulières ; essaiinitial déjàvalidé inchangé. Pas nouvelle publication par la collecte ou le registre. Aucun blocage nécessitant l’utilisateur."
     },
-    "last_editorial_update_at": "2026-12-20T15:18:31.914Z"
+    "last_editorial_update_at": "2026-12-20T19:23:50.325Z"
   },
   "next_wave_preparation_history": [
     {
@@ -38862,6 +39337,315 @@
         "2026-12-19-16h"
       ],
       "archived_at": "2026-12-20T15:18:31.914Z"
+    },
+    {
+      "slot": "2026-12-20-20h",
+      "previous_slot": "2026-12-20-16h",
+      "checked_at": "2026-12-20T15:18:31.914Z",
+      "status": "20h_published_waiting_exact_public_proof",
+      "candidate_handoff": [
+        {
+          "project": "PP Krit — Between My Lips",
+          "url": "https://www.youtube.com/watch?v=nvBN8Vvgh-o",
+          "status": "short_official_preview_seen_not_approved",
+          "pending": "Primaire du 19, 40 s, cinq planches toutes vues. Angle de corps groupés et écran encore trop fragile, pas de couverture validée. Chercher vues complémentaires officielles du show, pas photocard/merch. Calendrier 19/20 et annonce ancienne du I-runway ne valent pas nouvelle révélation."
+        },
+        {
+          "project": "Tornar / Mambo Project",
+          "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/mambo-99400790518",
+          "status": "promotional_visual_seen_finished_stage_pending",
+          "pending": "Mise à jour20h : primaire et équipe complète lus, une photo analogique promotionnelle réellement vue (famille à table, grand-mère debout dessus). Pas de photo de plateau fini ; crédit exact du cliché non établi, deux photographes indiqués dans la fiche artistique ne suffisent pas à l’attribuer. Laura Clos décor distinct de Carles Piera festival. Image IA DiariCatalunya exclue. Site mamboproject.co, piste /projects/tornar/404 ; mamboproject.cat échec réseau."
+        },
+        {
+          "project": "The Falcon King",
+          "url": "https://www.broadwayworld.com/off-off-broadway/article/Photos-THE-FALCON-KING-to-Make-World-Premiere-at-TheatreLAB-in-New-York-20261218",
+          "status": "partially_reviewed_novelty_pending",
+          "pending": "Mise à jour16h : trois photos originales0/1/2sur6 effectivement vues,3/4/5nonvues. CréditRichardTermine ; marionnettes papier/journal/cône, eau tissu bleu, kraft, manipulateurs visibles. Comparer aux détails déjà annoncés24novembre : série3–13terminée, nouveauté substantielle18non établie."
+        },
+        {
+          "project": "Jules Wileman / Dora Paphides",
+          "status": "historical_handoffs_preserved_not_approved",
+          "pending": "Revoir film et anciennes divulgations pour établir une véritable information DA nouvelle ; détails des sources dans les préparations archivées. Aucun projet prêt."
+        },
+        {
+          "project": "INI — Present / CRYXIS — melancholia / Chisa — Drugz in love",
+          "status": "partially_reviewed_not_approved",
+          "pending": "Dates primaires confirmées : CRYXIS18à11UTC199s, Chisa19à18:06UTC207s, INI19à12UTC197s. Douze planches téléchargées pour chacun, seulement0/4/8examinées pour chacun. Aucun angle encore assez enrichissant, aucune couverture vue. CRYXIS : abstractions/portraits monochromes, ne pas projeter l’histoire promotionnelle apocalypse/ongles dans le film. Chisa : noir/rouge/colonnes encore générique ; réalisateurAntoineHosselet selon crédits primaires. INI : nouveauHolidaySpecialClip sur chanson2025, convivialitéNoël insuffisante seule. Reprendre les neuf planches non vues de chaque film si pertinent."
+        },
+        {
+          "project": "GOODBYE APRIL — Tiny Ocean",
+          "url": "https://www.youtube.com/watch?v=XwWLYByA4Kw",
+          "status": "partially_reviewed_not_approved",
+          "pending": "Primaire confirmé18décembre10:00:09UTC,192s, réalisateur/imageSATO BernardShinya, vignetteAyaneEnmoto. Crédits et articleKyodo1534757complets lus.11planches téléchargées, seulement0/5/9vues : studio, rues, chanteuse en insert sur vues urbaines. Huit planches non vues, aucune couverture examinée, angle encore insuffisant ; pas candidat approuvé."
+        },
+        {
+          "project": "SWEET STEADY — Snow Sparkle",
+          "url": "https://www.youtube.com/watch?v=yKv6tiAk-YA",
+          "status": "partially_reviewed_not_approved",
+          "pending": "Primaire18décembre12:00:27UTC,222s, réalisation/CGKASICO, artYukinaEchizen ; description/crédits lus.13planches téléchargées,0à9vues,10/11/12nonvues. Portraits dans rue illuminée et chorégraphie dans espace blanc ; intimité/bokeh encore trop génériques, pas de couverture vue."
+        }
+      ],
+      "already_published_today": [
+        "kylie-hot-in-december-sapins-costumes-decor-2026",
+        "mary-poppins-phoenix-cuisine-magie-reversible-2026",
+        "joo-woojae-photographer-camera-regard-partage-2026",
+        "super-dragon-star-maison-pouvoirs-quotidien-2026",
+        "mirror-bronx-reflets-roles-surface-2026",
+        "jamie-miller-babydoll-decor-parcours-choregraphie-2026",
+        "skryu-melancholic-pierrot-rue-boucles-regard-2026",
+        "hairspray-music-theater-works-cadre-tv-contestation-2026",
+        "oddre-axel-echelle-jouet-mondes-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "HtWjEHbl0Q4",
+        "RsyyuwIL3j4",
+        "H46cu415aR4",
+        "Xlc4NiN3ZKk",
+        "CV7a2in2a4c",
+        "GvOp-cXRNEQ",
+        "mSeXTKI8Dzs",
+        "WLtF7_i_O70",
+        "HdtL2i06VVc",
+        "9ngaKRBp7ts",
+        "JlzY6KjIV34",
+        "yiCVIT5q3Uw",
+        "iG6w8ybce6I",
+        "NlR5SLvu1mI",
+        "g3uqE1JHlNU",
+        "4Fjzr5C92Jk",
+        "vrZnOs7whlA",
+        "u-TzjtCCrOU",
+        "0TaX6R1CIKc",
+        "dgHR8dGahJQ",
+        "KaCFGSQCz_w",
+        "yAc5GpvMVx4",
+        "O3_pwg3hqEw",
+        "Y69B1vUH_bI",
+        "m4CjmCAUAtQ",
+        "jit2UPG844Y",
+        "yhVB_KzuOc8",
+        "iXWsW5FPKp0",
+        "7VRUFIcdvgs",
+        "8WP3cnsPNIg",
+        "awgAOiRIbuY",
+        "SLW7zmhjPh4",
+        "4KMDHNj3tW4",
+        "szh1enR_KqA",
+        "NCRfS_-HUfY",
+        "ONkfxGQw6sU",
+        "HQoB61gvVOw",
+        "xYyGle2FDxM",
+        "Qc1agw_5MNk"
+      ],
+      "excluded_stale_or_existing_candidates": [
+        {
+          "project": "Boviy / Superhuman / Lambrini Girls",
+          "reason": "Articles récents mais vrais films11décembre/27novembre/1erdécembre, aucune nouvelle informationDA substantielle retenue. Planches téléchargées non vues."
+        },
+        {
+          "project": "The Hellflowers / Treasure Island",
+          "reason": "Films de septembre/novembre et informations scéniques déjà publiques10/11décembre; pas sorties16."
+        },
+        {
+          "project": "Chloe Qisha — Mama!",
+          "reason": "Déjà publié. HeLikesBoys est désormais également publié pour révélations du16 : pas nouvelle fiche par changementURL ou nouvelle image."
+        },
+        {
+          "project": "Air Supply — Civic15",
+          "reason": "Photos exactes du concert vues mais angle trop générique non retenu. Six téléchargées,cinq examinées; photo25nonvue."
+        },
+        {
+          "project": "Rsko / Park Ji Hyeon",
+          "reason": "Toutes les planches examinées le15; angles encore trop génériques, pas fiches prêtes ni couvertures validées."
+        },
+        {
+          "project": "The Secret Garden / O Children / Mean Again",
+          "reason": "Désormais publiés et vérifiés au6h du17; ne pas republier ces œuvres avec une autre image ouURL."
+        },
+        {
+          "project": "Olivia Rodrigo — cigarette smoke",
+          "reason": "Trois planches seulement vues sur9 : silhouette et éclairage stables, angleDA non retenu. Vrai nouveau film16, aucune couverture ou totalité du spectacle examinées."
+        },
+        {
+          "project": "South Arcade — Splitscreen",
+          "reason": "Nouvel article16 avec primairej94gkmLLy08 déjà traité14; identité dédoublonnée."
+        },
+        {
+          "project": "Shared Reality Nutcracker / Dance Magazine",
+          "reason": "HTTP403 le17, ne pas contourner ni prétendre avoir consulté texte/photos."
+        },
+        {
+          "project": "Stray Kids — Irreplaceable / Cirque Alice London / Jōhatsu / The Bear and the Piano RSC",
+          "reason": "Les quatre œuvres sont désormais publiées et vérifiées au12h du17. Pas nouvellesfiches viaunautrearticle/image. CirqueAlicechangementdeproductionLondon déjàtraité, BearPianoétatscompletsdeproduction16 déjàtraités."
+        },
+        {
+          "project": "Bella Kay — Like a Dog",
+          "reason": "Vrai clip15,10planches et4couvertures toutes vues, description/crédits lus.13/20; analogiechien/texturecheveux/manteau encoreen surface, pas enseignementDAassezspécifique. Ne pas publierpourremplir."
+        },
+        {
+          "project": "Scrooge! Cirque Extravaganza — Derby",
+          "reason": "Relecture du primaire à16h : tournée de même production déjà jouée en2025, procédés Fezziwig/acrobates/fonds animés déjà décrits dans avis officiel de2025. Date Derby15–16 et revue16 ne suffisent pas à une nouvelle révélation DA. Bandes-annonces mélangent artistes passés/présents, pas preuve de cast2026."
+        },
+        {
+          "project": "Face Check / African Baddie / Astral Twin",
+          "reason": "Publiés et vérifiés au16h du17. Astral Twin est la version OFFF d’avril et une explication publiée16, pas une nouvelle représentation. Ne pas republier ces œuvres via autre source ou image."
+        },
+        {
+          "project": "AK Patterson / The Snowman / DIALOGUE+",
+          "reason": "Publiés et vérifiés au20h du17. Nouvelles explications17/16 pour AK et Snowman, vrai film16 pour DIALOGUE+. Pas doublon par autre image/article."
+        },
+        {
+          "project": "Olivia Rodrigo — The Book of Love",
+          "reason": "FEMMUSIC et nouvel upload17 trompeurs sur la nouveauté : même film documenté enmars/avril2026 et récompensé avant.15planches toutes vues, pas nouvelle information DA17. Archive éventuelle seulement."
+        },
+        {
+          "project": "League of Distortion — This Ship’s A Wreck",
+          "reason": "11planches toutes vues,13/20 ; angle de silhouette/fond trop générique. Vrai nouveau film17 mais pas publication de remplissage."
+        },
+        {
+          "project": "Keli Holiday / The Adding Machine / Vaundy Fest",
+          "reason": "Sources récentes sur projets anciens ou reprise future. Nouveauté DA dans72h non établie, pas fiches prêtes ; détails dans audit20h."
+        },
+        {
+          "project": "Tee Grizzley / RENT San Francisco / Harusaruhi imperfect",
+          "reason": "Trois projets désormais publiés et vérifiés au 6 h du 18 ; aucun doublon via autre article/image. RENT ETC Santa Barbara est une autre production déjà traitée avec un autre angle, ne pas les confondre."
+        },
+        {
+          "project": "Ann my Guard / CALLEN / TODAY / Automobile / Celine",
+          "reason": "Angles non retenus ou revue partielle, détails dans audit du 6 h. Pas de score élevé automatique pour couleur, surimpression ou campagne musicale. Aucun de ces projets n’est une fiche prête."
+        },
+        {
+          "project": "DAYBREAK / Electric Lady / Day Off",
+          "reason": "Désormais publiés et vérifiés au midi du 18. DAYBREAK n’est plus une piste future ; Electric Lady est une seule session pour les trois titres. Pas doublon par autre image ou upload."
+        },
+        {
+          "project": "NPC",
+          "reason": "Quinze planches désormais toutes vues, description entière relue, mécanisme DA spécifique encore insuffisant. Pas couverture vue ou méthode d’animation attestée ; pas fiche prête."
+        },
+        {
+          "project": "MEXODUS A.R.T.",
+          "reason": "Huit nouvelles photos toutes vues et page officielle lue. Galerie datée du 17 mais spectacle depuis le 4, opening le 9, design déjà présent dans productions 2024/25 ; nouvelle révélation DA dans 72 h non établie. Ne pas antidater ni republier automatiquement une galerie."
+        },
+        {
+          "project": "Baby Berserk — French Manicure",
+          "reason": "Déjà documenté en novembre ; la reprise du titre par un agrégateur le 17 ne rend pas le film récent."
+        },
+        {
+          "project": "Yethu / Metropolis Revival / Great Dreams",
+          "reason": "Désormais publiés et vérifiés au16h du18, ne pas republier par autre URL/image. Metropolis information nouvelle18, séances19 futures et dates exactes des photos inconnues."
+        },
+        {
+          "project": "Meg Washington / Dancing Plague / Storm",
+          "reason": "Films plus anciens, reprise d’articles18/17 ne crée pas une sortie nouvelle. Dream On3décembre confirmé ; aucun des visuels téléchargés de Dream On vu."
+        },
+        {
+          "project": "Keg / Private Jones / Wonho",
+          "reason": "Désormais publiés et vérifiés au20h du18, ne pas republier par autre URL/image. Keg ancien film28octobre avec notesDA18, PrivateJones plateau londonienphotos17, Wonho vrai film18."
+        },
+        {
+          "project": "Don Toliver — Let’s Get Back",
+          "reason": "Primaire4décembre05:00:33UTC confirmé, source18 sans nouvelle révélationDA substantielle retenue ;8planches téléchargées non vues."
+        },
+        {
+          "project": "Coi Leray ft Lucky Daye — Milk N Cookies",
+          "reason": "Revue des10planches désormais complète, six manquantes vues au20h. AngleDA encore trop générique, pas nouvelle publication pour remplir ; aucune couverture examinée."
+        },
+        {
+          "project": "The King’s Ransom / Penelope",
+          "reason": "Dédoublonnés dans les trois fichiers ; revues17/18 ne créent pas nouvelle identité."
+        },
+        {
+          "project": "The Choir of Man / Marble Arch",
+          "reason": "Nouvelle revue18 lue, changement de lieu et format, mais mécanismebar ancien et pas nouveaupartiprisvisuelspécifique validé ; aucune photo examinée."
+        },
+        {
+          "project": "IDER / Soyeon KBS18 / Beautiful Delilah",
+          "reason": "Désormais publiés et vérifiés au6h tardif du19. Aucun doublon par autre image/article. Autres numéros KBS pas autorisation de morceler lefestival pourquota."
+        },
+        {
+          "project": "Serenity — Lucretia’s Fall",
+          "reason": "Primaire16à15h00UTC, au-delà de72h au contrôle tardif19. Revuepartielle5/13planches, aucune couverturevue ; pas référencequotidiennefuture approuvée."
+        },
+        {
+          "project": "Celeb life / The Animals Come to the Table / XOXO",
+          "reason": "Publiés et vérifiés au20h du19. Pasdoublon parautreimage/article. Animalsnouvelledocumentation18, pas nouvellecréation19."
+        },
+        {
+          "project": "HistoricHaunts / AStarintheTrees / WildRose",
+          "reason": "HistoricHauntsaucunshowprécis ; AStarphotos2021repostées ; WildRose déjàpublié. Pas sujetsquotidiens neufs."
+        },
+        {
+          "project": "STAR / MIRROR / Babydoll",
+          "reason": "Désormais publiés et vérifiés au midi du20. Babydoll est une information de fabrication nouvelle18 sur film25novembre, pas nouvelle identité à créer via le clip original. MIRROR calendrier révisé distingué de l’ancien SetA."
+        },
+        {
+          "project": "Suki Waterhouse — Weirdo",
+          "reason": "Douze planches toutes vues,13/20 ; journal intime/caméscope/jeu de rôle trop générique, pas couverture vue. Pas publication de remplissage."
+        },
+        {
+          "project": "LNGSHOT — Wanna Go / Fcukers — lucky2 / Clara Ysé — Utopia",
+          "reason": "Reprises récentes mais films du10/1/16décembre respectivement ; hors72h et aucune nouvelle informationDA substantielle confirmée. Aucune image vue."
+        },
+        {
+          "project": "SKRYU — Melancholic Pierrot / Hairspray — Music Theater Works / OddRe: — AXEL",
+          "reason": "Désormais publiés et vérifiés au16h du20 : pas nouvelles identités via autre source ou image. SKRYU chanson16maisfilm18, AXEL chanson31octobremaisfilm18 ; Hairspray photos de plateau18distinctes portraitspréproduction."
+        },
+        {
+          "project": "Humbert Humbert — 夢は終わらない",
+          "reason": "Primaire et annonce officielle11décembre, relaisrécent ne donne pas une nouvelle date de film. Aucune image examinée."
+        },
+        {
+          "project": "Kamisai — 99 / Tas, kas tumsā laistās — Liepāja / Butcher Babies — Black Clouds Over Georgia",
+          "reason": "Trois fiches publiées et vérifiées au20h du20 ; pas de doublon via autre source ou image. Kamisai nouveau film19sur ancien morceau11novembre, Butcher nouveau film18sur album2octobre, Liepāja vraie création18. Le commit de cadrage6fee27b ne crée aucune fiche."
+        },
+        {
+          "project": "ZICO/Lilas — DUET / Phantom Siita — Horror Queen / Noo Phước Thịnh — Mò Kim Đáy Bể",
+          "reason": "Dates réelles19décembre2025 /5juin2026 /17décembreUTC respectivement. Relais récents trompeurs ; aucune nouvelle informationDA substantielle confirmée dans72h. Aucun visuel examiné de ces trois projets."
+        },
+        {
+          "project": "Wild Rose — NYTW",
+          "reason": "Nouveau trailer18 mais œuvre déjà publiée ; aucune nouvelle identité à créer."
+        },
+        {
+          "project": "Christmas Carol Goes Wrong — Sydney",
+          "reason": "Deux critiques fraîches et sourceSOH lues,19photosRavynaJassani téléchargées mais aucune vue. Images du primaireSOH explicitementUK2025/26 ; nouveau détailDA substantiel Sydney non établi, pas candidat prêt."
+        }
+      ],
+      "historical_resume_priority": "2026-12-16-06h",
+      "other_incomplete_today": [],
+      "older_historical_resume_priority": "2026-12-14-06h",
+      "next_action": "Contrôler la preuve exacte du commitd8cf75c et les trois captures avant de compter20h.",
+      "visual_quality_handoff": "Les trois visuels authentiques chargent et correspondent aux projets. SKRYU : façades, costume et mouvement de pose lisibles, titre rose de la vignette recadré en partie au bord supérieur ; pas d’image manquante. Hairspray : ligne de pancartes et encadrement télévisuel visibles, écran d’archive supérieur partiellement rogné par le cadrage de bannière. AXEL : trois personnages rouge/bleu/vert et titre visibles dans la photo extérieure, sans nudité. Titres, accrochesDA, surlignages et leçons présents ; boutons de décryptage et de conservation visibles. Bandeau fixe superposé dans les captures longues : masque une partie du début des analyses, ce qui limite ces captures ; aucune réparation d’interface prétendue. Fiche1,fiche2,fiche3 etflux effectivement ouverts et vus.",
+      "proof_recovery_handoff": "Commit4b8be0f exact, Pages50642520189 et Chromium50642521256 réussis. Artefact17372677862 lu directement dansZIPUTF8, empreinte concordante. Trois nouvelles identités exactes, troisJSONpublics égaux au commit, trois décryptages et flux réellement vus.",
+      "user_action_required": false,
+      "previous_day_published": [
+        "ider-how-do-you-know-salon-temps-superposes-2026",
+        "soyeon-kbs-2026-costumes-collectif-choeur",
+        "rolling-stones-beautiful-delilah-duo-archives-2026",
+        "omega-sapien-celeb-life-pluie-costume-lumiere-2026",
+        "animals-come-table-vitrines-corps-voix-2026",
+        "dean-xoxo-pieces-detachees-reflets-espace-2026"
+      ],
+      "last_followup_checked_at": "2026-12-20T15:30:27.284Z",
+      "collection_refresh_required": true,
+      "followup_collection_handoff": {
+        "checked_at": "2026-12-20T15:30:27.284Z",
+        "fresh": true,
+        "fresh_at_previous_publication": true,
+        "coherent": true,
+        "active_collectors": [],
+        "refresh_required": [],
+        "recheck_freshness_at_next_editorial": true,
+        "publish_only_in_editorial_pass": true
+      },
+      "resume_slot": "2026-12-20-20h",
+      "last_followup_slot": "2026-12-20-16h",
+      "followup_resume_slot": "2026-12-20-20h",
+      "previous_day_incomplete_slots": [
+        "2026-12-19-12h",
+        "2026-12-19-16h"
+      ],
+      "archived_at": "2026-12-20T19:23:50.325Z"
     }
   ]
 }
