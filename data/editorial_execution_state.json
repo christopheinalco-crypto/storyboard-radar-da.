@@ -30006,13 +30006,313 @@
         "preserves_original_missing_observation": true,
         "user_action_required": false
       }
+    },
+    "2026-12-20-06h": {
+      "id": "2026-12-20-06h",
+      "status": "incomplete",
+      "stage": "editorial_pass_not_recorded_and_reports_stale",
+      "checked_at": "2026-12-20T09:36:43.186Z",
+      "published_count": 0,
+      "publication_announced": false,
+      "public_render_verified": false,
+      "resume_required": true,
+      "collection": {
+        "fresh": false,
+        "coherent": true,
+        "wave_id": "github-50541996736",
+        "report_dates": {
+          "coverage": "2026-12-19T21:29:05.331021+00:00",
+          "inspection": "2026-12-19T21:29:22.531522+00:00",
+          "brief": "2026-12-19T21:29:31.713997+00:00",
+          "rss": "2026-12-19T21:40:31.247878+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 43658,
+          "inspection": 43641,
+          "brief": 43631,
+          "rss": 42972
+        },
+        "sources_attempted": 182,
+        "sources_opened": 154,
+        "source_failures": 28,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "image_candidates": 104,
+        "brief_unapproved": 34,
+        "rss_attempted": 43,
+        "rss_parsed": 38,
+        "rss_failed": 5,
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "Effie Worldwide",
+            "url": "https://www.effie.org/feed",
+            "error": "mismatched tag: line 93, column 2"
+          },
+          {
+            "source": "FRATERCINÉ",
+            "url": "https://www.fratercine.fr/feed",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "source": "Grand Visual",
+            "url": "https://grandvisual.com/feed",
+            "error": "mismatched tag: line 93, column 2"
+          }
+        ],
+        "source_execution": "github_previous_day",
+        "rss_execution": "github_previous_day",
+        "active_collectors": [],
+        "latest_github_collectors": [
+          {
+            "id": 50543125414,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T21:40:11Z"
+          },
+          {
+            "id": 50542009295,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T21:29:05Z"
+          },
+          {
+            "id": 50541996736,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T21:28:57Z"
+          },
+          {
+            "id": 50539867460,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T21:07:48Z"
+          },
+          {
+            "id": 50505742827,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T15:35:45Z"
+          },
+          {
+            "id": 50505133632,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T15:30:01Z"
+          }
+        ],
+        "refreshed_during_alert": false,
+        "refresh_required": [
+          "source-coverage",
+          "project-inspections",
+          "editorial-brief",
+          "collection_report"
+        ],
+        "note": "Comptes mécaniques154/182et38/43 du19, pascollecteou lecturesdu20. Recontrôlerlesruns avantrelance ; aucun workflowdispatch pendant cettealerte."
+      },
+      "followup": {
+        "checked_at": "2026-12-20T09:36:43.186Z",
+        "scheduled_checkin_at": "2026-12-20T09:35:43.550Z",
+        "intended_check_at": "2026-12-20T05:30:00Z",
+        "slot": "2026-12-20-06h",
+        "status": "editorial_pass_not_recorded_and_reports_stale",
+        "publications_during_alert": 0,
+        "announced_publication_count": 0,
+        "publication_commit": null,
+        "projects": [],
+        "collection": {
+          "fresh": false,
+          "coherent": true,
+          "wave_id": "github-50541996736",
+          "report_dates": {
+            "coverage": "2026-12-19T21:29:05.331021+00:00",
+            "inspection": "2026-12-19T21:29:22.531522+00:00",
+            "brief": "2026-12-19T21:29:31.713997+00:00",
+            "rss": "2026-12-19T21:40:31.247878+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 43658,
+            "inspection": 43641,
+            "brief": 43631,
+            "rss": 42972
+          },
+          "sources_attempted": 182,
+          "sources_opened": 154,
+          "source_failures": 28,
+          "inspections_attempted": 160,
+          "inspections_opened": 158,
+          "image_candidates": 104,
+          "brief_unapproved": 34,
+          "rss_attempted": 43,
+          "rss_parsed": 38,
+          "rss_failed": 5,
+          "rss_failures": [
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "Effie Worldwide",
+              "url": "https://www.effie.org/feed",
+              "error": "mismatched tag: line 93, column 2"
+            },
+            {
+              "source": "FRATERCINÉ",
+              "url": "https://www.fratercine.fr/feed",
+              "error": "<urlopen error timed out>"
+            },
+            {
+              "source": "Grand Visual",
+              "url": "https://grandvisual.com/feed",
+              "error": "mismatched tag: line 93, column 2"
+            }
+          ],
+          "source_execution": "github_previous_day",
+          "rss_execution": "github_previous_day",
+          "active_collectors": [],
+          "latest_github_collectors": [
+            {
+              "id": 50543125414,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-19T21:40:11Z"
+            },
+            {
+              "id": 50542009295,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-19T21:29:05Z"
+            },
+            {
+              "id": 50541996736,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-19T21:28:57Z"
+            },
+            {
+              "id": 50539867460,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-19T21:07:48Z"
+            },
+            {
+              "id": 50505742827,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-19T15:35:45Z"
+            },
+            {
+              "id": 50505133632,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-19T15:30:01Z"
+            }
+          ],
+          "refreshed_during_alert": false,
+          "refresh_required": [
+            "source-coverage",
+            "project-inspections",
+            "editorial-brief",
+            "collection_report"
+          ],
+          "note": "Comptes mécaniques154/182et38/43 du19, pascollecteou lecturesdu20. Recontrôlerlesruns avantrelance ; aucun workflowdispatch pendant cettealerte."
+        },
+        "previous_guard_runs": [
+          {
+            "id": 50543705286,
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T21:46:01Z"
+          },
+          {
+            "id": 50505921127,
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T15:37:32Z"
+          }
+        ],
+        "verification": {
+          "current_slot_publication_announced": false,
+          "current_slot_registry_projects": 0,
+          "new_wave_artifact_expected": false,
+          "generic_render_not_counted": true,
+          "previous_day_proof_not_reused_for_current_slot": true,
+          "previous_day_artifact_not_revalidated_during_this_alert": true,
+          "new_screenshot_review_during_alert": false
+        },
+        "technical_deployment": {
+          "head": "0102f4f36beeedce81c5f722c3265bf70908ab31",
+          "pages": {
+            "id": 50543257862,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          "changes_since_previous_editorial_state_commit": [
+            "data/collection_report.json",
+            "data/editorial-brief.json",
+            "data/editorial-shortlist.json",
+            "data/project-inspections.json",
+            "data/source-coverage.json",
+            "data/source-discoveries.json"
+          ],
+          "public_three_json_equal_head": true,
+          "new_editorial_publication": false
+        },
+        "delayed_trigger": true,
+        "resume_required": true,
+        "notification_required": false,
+        "user_action_required": false,
+        "resume_slot": "2026-12-20-06h",
+        "other_incomplete_previous_day": [
+          "2026-12-19-12h",
+          "2026-12-19-16h"
+        ],
+        "note": "Suivi de6h30 déclenché à10h35Paris le20 : même créneau6h contrôlé. Aucun passage éditorial ni commit attribué àcecréneau ; zérofiche ne constitue pas unerevue terminée. Lesquatrerapports du19 sont périmés ; aucuncollecteur actif parmi40runs etaucunerunmatinale visible. Lesréussites decollecteetdegarde-fou du19 ne valentpas contrôlefrais du20. HEAD0102f4f etsesprédécesseurs depuis9c59b74 ne changentque sixrapports, pasles troisfichiers éditoriaux ; Pagesréussi ettroisJSONpublics conformes, sansnouvelleveille. Reprise au prochainpassageéditorial : recontrôlercollecteurs puis rafraîchirsources/RSS, sélectionneretvérifier rendu exact. 19décembre12/16 etautreshistoriques restent séparés. Aucune collecte nipublication pendantcettealerte, aucuneactionutilisateur nécessaire."
+      },
+      "resume_plan": {
+        "slot": "2026-12-20-06h",
+        "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
+        "next_step": "read_fresh_reports_then_resume_editorial_selection_and_exact_public_render_verification",
+        "no_duplicate_collector_dispatch": true,
+        "publish_only_in_editorial_pass": true,
+        "zero_publications_is_not_completed_editorial_review": true
+      },
+      "notes": "Suivi de6h30 déclenché à10h35Paris le20 : même créneau6h contrôlé. Aucun passage éditorial ni commit attribué àcecréneau ; zérofiche ne constitue pas unerevue terminée. Lesquatrerapports du19 sont périmés ; aucuncollecteur actif parmi40runs etaucunerunmatinale visible. Lesréussites decollecteetdegarde-fou du19 ne valentpas contrôlefrais du20. HEAD0102f4f etsesprédécesseurs depuis9c59b74 ne changentque sixrapports, pasles troisfichiers éditoriaux ; Pagesréussi ettroisJSONpublics conformes, sansnouvelleveille. Reprise au prochainpassageéditorial : recontrôlercollecteurs puis rafraîchirsources/RSS, sélectionneretvérifier rendu exact. 19décembre12/16 etautreshistoriques restent séparés. Aucune collecte nipublication pendantcettealerte, aucuneactionutilisateur nécessaire."
     }
   },
   "next_wave_preparation": {
     "slot": "2026-12-20-06h",
     "previous_slot": "2026-12-19-20h",
-    "checked_at": "2026-12-19T21:11:53.116Z",
-    "status": "evening_verified_next_morning_preparation_pending",
+    "checked_at": "2026-12-20T09:36:43.186Z",
+    "status": "morning_slot_unrecorded_stale_reports_resume_required",
     "candidate_handoff": [
       {
         "project": "Jules Wileman / Tenalach — Thurlestone",
@@ -30213,7 +30513,7 @@
     "historical_resume_priority": "2026-12-16-06h",
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Préparer20décembre6h avecrapportsfrais et reprendre lescréneaux19décembre12/16 séparément. Historiques antérieurs conservés.",
+    "next_action": "Reprendrele20à6h au prochainpassageéditorial : vérifierlesruns puisrapportsfrais, sélectionetpreuvepubliqueexacte. Rattrapages19à12/16distincts.",
     "visual_quality_handoff": "Trois captures publiques et flux réellement vus : images chargées, décryptages ouverts et surlignage visible. Omega visage/hautcostume/pluie lisibles maischevelureetbrasrecadrés. Animalsvitrineléopardetinterprètes visibles, basdescorpsrecadré. XOXOsphères/jantes/interprètes visibles, piedsrecadrés. Bandeau fixe superposé au début des décryptages surcaptureslongues. Aucun changementd’interfaceougarantiedecadrageintégral.",
     "proof_recovery_handoff": "Preuveexacte3d0077f, Pages50539899120réussiattempt2 aprèsannulation etrelancejob, Chromium50539900173réussi, artefact17330990409 lu directementZIPUTF8 etempreinte recoupée. Troiscapturesetfluxvus. Aucunecarte republiée.",
     "user_action_required": false,
@@ -30225,24 +30525,32 @@
       "animals-come-table-vitrines-corps-voix-2026",
       "dean-xoxo-pieces-detachees-reflets-espace-2026"
     ],
-    "last_followup_checked_at": "2026-12-19T21:00:53.702Z",
-    "collection_refresh_required": false,
+    "last_followup_checked_at": "2026-12-20T09:36:43.186Z",
+    "collection_refresh_required": true,
     "followup_collection_handoff": {
-      "checked_at": "2026-12-19T21:11:53.116Z",
-      "fresh_at_publication": true,
-      "source_execution": "github_latest_after_local_publication",
-      "rss_execution": "local",
-      "next_action": "Recontrôlerfraîcheuretrunsactifs au débutduprochainpassage. Ne pas attribuerRSSlocalàGitHub ni nouvellesouvertures156aux162locales."
+      "checked_at": "2026-12-20T09:36:43.186Z",
+      "fresh": false,
+      "coherent": true,
+      "source_execution": "github_previous_day",
+      "rss_execution": "github_previous_day",
+      "active_collectors": [],
+      "refresh_required": [
+        "source-coverage",
+        "project-inspections",
+        "editorial-brief",
+        "collection_report"
+      ],
+      "publish_only_in_editorial_pass": true
     },
-    "resume_slot": "2026-12-19-12h",
-    "last_followup_slot": "2026-12-19-20h",
-    "followup_resume_slot": "2026-12-19-20h",
+    "resume_slot": "2026-12-20-06h",
+    "last_followup_slot": "2026-12-20-06h",
+    "followup_resume_slot": "2026-12-20-06h",
     "previous_day_incomplete_slots": [
       "2026-12-19-12h",
       "2026-12-19-16h"
     ]
   },
-  "updated_at": "2026-12-19T21:11:53.116Z",
+  "updated_at": "2026-12-20T09:36:43.186Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -30933,6 +31241,27 @@
         "preserves_original_missing_observation": true,
         "user_action_required": false
       }
+    },
+    "2026-12-20": {
+      "checked_at": "2026-12-20T09:36:43.186Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-20-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-20-12h",
+        "2026-12-20-16h",
+        "2026-12-20-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": "2026-12-20-06h",
+      "historical_resume_priority": "2026-12-19-12h",
+      "last_followup_checked_at": "2026-12-20T09:36:43.186Z",
+      "last_followup_slot": "2026-12-20-06h",
+      "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
+      "notes": "Suivi de6h30 déclenché à10h35Paris le20 : même créneau6h contrôlé. Aucun passage éditorial ni commit attribué àcecréneau ; zérofiche ne constitue pas unerevue terminée. Lesquatrerapports du19 sont périmés ; aucuncollecteur actif parmi40runs etaucunerunmatinale visible. Lesréussites decollecteetdegarde-fou du19 ne valentpas contrôlefrais du20. HEAD0102f4f etsesprédécesseurs depuis9c59b74 ne changentque sixrapports, pasles troisfichiers éditoriaux ; Pagesréussi ettroisJSONpublics conformes, sansnouvelleveille. Reprise au prochainpassageéditorial : recontrôlercollecteurs puis rafraîchirsources/RSS, sélectionneretvérifier rendu exact. 19décembre12/16 etautreshistoriques restent séparés. Aucune collecte nipublication pendantcettealerte, aucuneactionutilisateur nécessaire."
     }
   },
   "public_render_format_recovery": {
@@ -31278,9 +31607,9 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-19T21:00:53.702Z",
-    "slot": "2026-12-19-20h",
-    "priority": "2026-12-19-12h",
+    "checked_at": "2026-12-20T09:36:43.186Z",
+    "slot": "2026-12-20-06h",
+    "priority": "2026-12-20-06h",
     "other_incomplete_slots": [
       "2026-12-14-06h",
       "2026-12-09-12h",
@@ -31291,15 +31620,15 @@
       "2026-12-16-16h",
       "2026-12-18-06h"
     ],
-    "next_action": "Préparer20décembre6h avecrapportsfrais et reprendre lescréneaux19décembre12/16 séparément. Historiques antérieurs conservés.",
+    "next_action": "resume_same_2026_12_20_06h_slot_in_next_editorial_pass_refresh_reports_then_editorial_review",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "evening_slot_resolved_two_other_daily_slots_pending",
+    "status": "editorial_pass_not_recorded_and_reports_stale",
     "last_verified_publication_commit": "3d0077f8c28507e4e989b07a363c61379a3e58ef",
     "last_verified_publication_count": 3,
-    "collection_refresh_required": false,
+    "collection_refresh_required": true,
     "user_action_required": false,
-    "note": "Deux vagues du19,6h et20h tardives, six nouvelles identités vérifiées.12h et16h restent incomplets etdistincts. Validation initiale historique inchangée, pas trois vagues nouvelles revendiquées.",
+    "note": "Suivi de6h30 déclenché à10h35Paris le20 : même créneau6h contrôlé. Aucun passage éditorial ni commit attribué àcecréneau ; zérofiche ne constitue pas unerevue terminée. Lesquatrerapports du19 sont périmés ; aucuncollecteur actif parmi40runs etaucunerunmatinale visible. Lesréussites decollecteetdegarde-fou du19 ne valentpas contrôlefrais du20. HEAD0102f4f etsesprédécesseurs depuis9c59b74 ne changentque sixrapports, pasles troisfichiers éditoriaux ; Pagesréussi ettroisJSONpublics conformes, sansnouvelleveille. Reprise au prochainpassageéditorial : recontrôlercollecteurs puis rafraîchirsources/RSS, sélectionneretvérifier rendu exact. 19décembre12/16 etautreshistoriques restent séparés. Aucune collecte nipublication pendantcettealerte, aucuneactionutilisateur nécessaire.",
     "resolution": {
       "resolved_at": "2026-12-19T21:11:53.116Z",
       "original_followup_checked_at": "2026-12-19T21:00:53.702Z",
@@ -33685,49 +34014,225 @@
         "historical_priority": "2026-12-16-06h",
         "older_historical_priority": "2026-12-14-06h",
         "note": "Suivi de 6 h 30 déclenché à 7 h 59 Paris le 19 : même créneau de 6 h conservé. Aucun passage éditorial ni projet de ce créneau enregistré ; zéro publication ne vaut pas revue terminée. Les quatre rapports du 18 sont périmés, collecteurs actifs mais aucun run de collecte du 19 visible parmi les quarante derniers. Garde-fou du matin échoué à la fraîcheur, validation des données réussie. Dernier HEAD limité au registre et Pages réussi : déploiement technique exclu du décompte. Trois JSON publics conformes au HEAD, aucun nouvel identifiant matinal au registre. Reprise au prochain passage éditorial : rafraîchir sources et RSS après contrôle des collecteurs, puis sélection et preuve Chromium exacte. Aucun collecteur relancé et aucune fiche publiée par cette alerte. Pas de demande utilisateur nécessaire."
+      },
+      {
+        "checked_at": "2026-12-19T21:00:53.702Z",
+        "scheduled_checkin_at": "2026-12-19T20:59:47.147Z",
+        "intended_check_at": "2026-12-19T19:30:00Z",
+        "slot": "2026-12-19-20h",
+        "status": "editorial_pass_not_recorded_reports_fresh",
+        "publications_during_alert": 0,
+        "announced_publication_count": 0,
+        "publication_commit": null,
+        "projects": [],
+        "collection": {
+          "fresh": true,
+          "coherent": true,
+          "wave_id": "local-20261219T205342Z",
+          "report_dates": {
+            "coverage": "2026-12-19T20:53:42.751668+00:00",
+            "inspection": "2026-12-19T20:53:58.875233+00:00",
+            "brief": "2026-12-19T20:54:06.837215+00:00",
+            "rss": "2026-12-19T20:54:07.080354+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 431,
+            "inspection": 415,
+            "brief": 407,
+            "rss": 407
+          },
+          "sources_attempted": 182,
+          "sources_opened": 162,
+          "source_failures": 20,
+          "inspections_attempted": 160,
+          "inspections_opened": 157,
+          "image_candidates": 102,
+          "brief_unapproved": 32,
+          "rss_attempted": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "source_execution": "local",
+          "rss_execution": "local",
+          "collection_commit": "de24fd24f925fd8cc3f17bc6c1cf56ef0555a22a",
+          "active_collectors": [],
+          "latest_github_collectors": [
+            {
+              "id": 50505742827,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-19T15:35:45Z"
+            },
+            {
+              "id": 50505133632,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-19T15:30:01Z"
+            },
+            {
+              "id": 50505121288,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-19T15:29:54Z"
+            },
+            {
+              "id": 50504739999,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-19T15:25:56Z"
+            }
+          ],
+          "refreshed_during_alert": false,
+          "refresh_required": [],
+          "note": "Repli local réalisé pendant le passage éditorial du6h tardif, pas attribué aux collecteursGitHub. Aucun workflow relancé par cette alerte."
+        },
+        "verification": {
+          "current_slot_publication_announced": false,
+          "current_slot_registry_projects": 0,
+          "new_wave_artifact_expected": false,
+          "generic_render_not_counted": true,
+          "previous_slot_proof": {
+            "slot": "2026-12-19-06h",
+            "head": "ba0189f77647857250d18f454e3428296c03ff09",
+            "base": "98a2fbd839d0c48a523bd46b7c61b0ddf7834812",
+            "projects": [
+              "ider-how-do-you-know-salon-temps-superposes-2026",
+              "soyeon-kbs-2026-costumes-collectif-choeur",
+              "rolling-stones-beautiful-delilah-duo-archives-2026"
+            ],
+            "checked_at": "2026-12-19T20:56:29.041Z",
+            "artifact": 17329528417,
+            "digest": "9fe0767e8b86fc6f2fd498bac7728d44c3d21df50d7040dca67a08a5e2521ce4",
+            "pages": 50538611740,
+            "render": 50538612966,
+            "direct_zip_utf8": true,
+            "public_three_json_equal": true,
+            "not_reused_as_current_slot": true
+          },
+          "previous_public_visual_review_at": "2026-12-19T20:58:07.522Z",
+          "new_screenshot_review_during_alert": false,
+          "preserved_visual_limits": "Bandeau fixe superposé au début des décryptages dans les captures longues. IDERportrait, visage/chevelure recadrés dans bannière ; Soyeonvisage/tenuefleurie/chœur visibles avec texte etlogoKBS, parties hautes coupées ; Stonesduoaupupitrevisible, marqueVEVOpartiellementcoupée. Aucun correctif d’interface ni cadrage intégral garanti."
+        },
+        "technical_deployment": {
+          "id": 50538952974,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "12cb77881b8d5eecb8638465da13abaaaf97c779",
+          "changed_files": [
+            "data/editorial_execution_state.json"
+          ],
+          "new_editorial_publication": false
+        },
+        "delayed_trigger": true,
+        "resume_required": true,
+        "notification_required": false,
+        "user_action_required": false,
+        "resume_slot": "2026-12-19-20h",
+        "other_incomplete_today": [
+          "2026-12-19-12h",
+          "2026-12-19-16h"
+        ],
+        "note": "Suivi de20h30 déclenché à21h59Paris : créneau20h contrôlé. Aucun passage éditorial ni commit attribué à20h ; zéro publication ne vaut pas revue terminée. Les trois fiches récemment visibles appartiennent uniquement au6h tardif. Leur commit des trois JSON, preuveChromium exacte lue directement dansZIP enUTF8, empreinte et données publiques recoupés ; aucun décompte supplémentaire. HEAD12cb778 limité au registre etPages réussi, pas une nouvelle veille. Rapports locaux frais et cohérents,162ouvertures mécaniques sur182 et41RSS sur43 ; pas lectures approfondies. Aucun collecteur actif parmi40runs. Reprendre20h au prochain passage éditorial ;12h/16h et historiques antérieurs conservés séparément. Aucune collecte ni publication par cette alerte."
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-19T21:00:53.702Z",
-      "scheduled_checkin_at": "2026-12-19T20:59:47.147Z",
-      "intended_check_at": "2026-12-19T19:30:00Z",
-      "slot": "2026-12-19-20h",
-      "status": "editorial_pass_not_recorded_reports_fresh",
+      "checked_at": "2026-12-20T09:36:43.186Z",
+      "scheduled_checkin_at": "2026-12-20T09:35:43.550Z",
+      "intended_check_at": "2026-12-20T05:30:00Z",
+      "slot": "2026-12-20-06h",
+      "status": "editorial_pass_not_recorded_and_reports_stale",
       "publications_during_alert": 0,
       "announced_publication_count": 0,
       "publication_commit": null,
       "projects": [],
       "collection": {
-        "fresh": true,
+        "fresh": false,
         "coherent": true,
-        "wave_id": "local-20261219T205342Z",
+        "wave_id": "github-50541996736",
         "report_dates": {
-          "coverage": "2026-12-19T20:53:42.751668+00:00",
-          "inspection": "2026-12-19T20:53:58.875233+00:00",
-          "brief": "2026-12-19T20:54:06.837215+00:00",
-          "rss": "2026-12-19T20:54:07.080354+00:00"
+          "coverage": "2026-12-19T21:29:05.331021+00:00",
+          "inspection": "2026-12-19T21:29:22.531522+00:00",
+          "brief": "2026-12-19T21:29:31.713997+00:00",
+          "rss": "2026-12-19T21:40:31.247878+00:00"
         },
         "report_age_seconds": {
-          "coverage": 431,
-          "inspection": 415,
-          "brief": 407,
-          "rss": 407
+          "coverage": 43658,
+          "inspection": 43641,
+          "brief": 43631,
+          "rss": 42972
         },
         "sources_attempted": 182,
-        "sources_opened": 162,
-        "source_failures": 20,
+        "sources_opened": 154,
+        "source_failures": 28,
         "inspections_attempted": 160,
-        "inspections_opened": 157,
-        "image_candidates": 102,
-        "brief_unapproved": 32,
+        "inspections_opened": 158,
+        "image_candidates": 104,
+        "brief_unapproved": 34,
         "rss_attempted": 43,
-        "rss_parsed": 41,
-        "rss_failed": 2,
-        "source_execution": "local",
-        "rss_execution": "local",
-        "collection_commit": "de24fd24f925fd8cc3f17bc6c1cf56ef0555a22a",
+        "rss_parsed": 38,
+        "rss_failed": 5,
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "Effie Worldwide",
+            "url": "https://www.effie.org/feed",
+            "error": "mismatched tag: line 93, column 2"
+          },
+          {
+            "source": "FRATERCINÉ",
+            "url": "https://www.fratercine.fr/feed",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "source": "Grand Visual",
+            "url": "https://grandvisual.com/feed",
+            "error": "mismatched tag: line 93, column 2"
+          }
+        ],
+        "source_execution": "github_previous_day",
+        "rss_execution": "github_previous_day",
         "active_collectors": [],
         "latest_github_collectors": [
+          {
+            "id": 50543125414,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T21:40:11Z"
+          },
+          {
+            "id": 50542009295,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T21:29:05Z"
+          },
+          {
+            "id": 50541996736,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T21:28:57Z"
+          },
+          {
+            "id": 50539867460,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-19T21:07:48Z"
+          },
           {
             "id": 50505742827,
             "name": "RADAR DA - collecte RSS et audit",
@@ -33741,73 +34246,69 @@
             "status": "completed",
             "conclusion": "success",
             "created_at": "2026-12-19T15:30:01Z"
-          },
-          {
-            "id": 50505121288,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-19T15:29:54Z"
-          },
-          {
-            "id": 50504739999,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-19T15:25:56Z"
           }
         ],
         "refreshed_during_alert": false,
-        "refresh_required": [],
-        "note": "Repli local réalisé pendant le passage éditorial du6h tardif, pas attribué aux collecteursGitHub. Aucun workflow relancé par cette alerte."
+        "refresh_required": [
+          "source-coverage",
+          "project-inspections",
+          "editorial-brief",
+          "collection_report"
+        ],
+        "note": "Comptes mécaniques154/182et38/43 du19, pascollecteou lecturesdu20. Recontrôlerlesruns avantrelance ; aucun workflowdispatch pendant cettealerte."
       },
+      "previous_guard_runs": [
+        {
+          "id": 50543705286,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-19T21:46:01Z"
+        },
+        {
+          "id": 50505921127,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-19T15:37:32Z"
+        }
+      ],
       "verification": {
         "current_slot_publication_announced": false,
         "current_slot_registry_projects": 0,
         "new_wave_artifact_expected": false,
         "generic_render_not_counted": true,
-        "previous_slot_proof": {
-          "slot": "2026-12-19-06h",
-          "head": "ba0189f77647857250d18f454e3428296c03ff09",
-          "base": "98a2fbd839d0c48a523bd46b7c61b0ddf7834812",
-          "projects": [
-            "ider-how-do-you-know-salon-temps-superposes-2026",
-            "soyeon-kbs-2026-costumes-collectif-choeur",
-            "rolling-stones-beautiful-delilah-duo-archives-2026"
-          ],
-          "checked_at": "2026-12-19T20:56:29.041Z",
-          "artifact": 17329528417,
-          "digest": "9fe0767e8b86fc6f2fd498bac7728d44c3d21df50d7040dca67a08a5e2521ce4",
-          "pages": 50538611740,
-          "render": 50538612966,
-          "direct_zip_utf8": true,
-          "public_three_json_equal": true,
-          "not_reused_as_current_slot": true
-        },
-        "previous_public_visual_review_at": "2026-12-19T20:58:07.522Z",
-        "new_screenshot_review_during_alert": false,
-        "preserved_visual_limits": "Bandeau fixe superposé au début des décryptages dans les captures longues. IDERportrait, visage/chevelure recadrés dans bannière ; Soyeonvisage/tenuefleurie/chœur visibles avec texte etlogoKBS, parties hautes coupées ; Stonesduoaupupitrevisible, marqueVEVOpartiellementcoupée. Aucun correctif d’interface ni cadrage intégral garanti."
+        "previous_day_proof_not_reused_for_current_slot": true,
+        "previous_day_artifact_not_revalidated_during_this_alert": true,
+        "new_screenshot_review_during_alert": false
       },
       "technical_deployment": {
-        "id": 50538952974,
-        "status": "completed",
-        "conclusion": "success",
-        "head": "12cb77881b8d5eecb8638465da13abaaaf97c779",
-        "changed_files": [
-          "data/editorial_execution_state.json"
+        "head": "0102f4f36beeedce81c5f722c3265bf70908ab31",
+        "pages": {
+          "id": 50543257862,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        "changes_since_previous_editorial_state_commit": [
+          "data/collection_report.json",
+          "data/editorial-brief.json",
+          "data/editorial-shortlist.json",
+          "data/project-inspections.json",
+          "data/source-coverage.json",
+          "data/source-discoveries.json"
         ],
+        "public_three_json_equal_head": true,
         "new_editorial_publication": false
       },
       "delayed_trigger": true,
       "resume_required": true,
       "notification_required": false,
       "user_action_required": false,
-      "resume_slot": "2026-12-19-20h",
-      "other_incomplete_today": [
+      "resume_slot": "2026-12-20-06h",
+      "other_incomplete_previous_day": [
         "2026-12-19-12h",
         "2026-12-19-16h"
       ],
-      "note": "Suivi de20h30 déclenché à21h59Paris : créneau20h contrôlé. Aucun passage éditorial ni commit attribué à20h ; zéro publication ne vaut pas revue terminée. Les trois fiches récemment visibles appartiennent uniquement au6h tardif. Leur commit des trois JSON, preuveChromium exacte lue directement dansZIP enUTF8, empreinte et données publiques recoupés ; aucun décompte supplémentaire. HEAD12cb778 limité au registre etPages réussi, pas une nouvelle veille. Rapports locaux frais et cohérents,162ouvertures mécaniques sur182 et41RSS sur43 ; pas lectures approfondies. Aucun collecteur actif parmi40runs. Reprendre20h au prochain passage éditorial ;12h/16h et historiques antérieurs conservés séparément. Aucune collecte ni publication par cette alerte."
+      "note": "Suivi de6h30 déclenché à10h35Paris le20 : même créneau6h contrôlé. Aucun passage éditorial ni commit attribué àcecréneau ; zérofiche ne constitue pas unerevue terminée. Lesquatrerapports du19 sont périmés ; aucuncollecteur actif parmi40runs etaucunerunmatinale visible. Lesréussites decollecteetdegarde-fou du19 ne valentpas contrôlefrais du20. HEAD0102f4f etsesprédécesseurs depuis9c59b74 ne changentque sixrapports, pasles troisfichiers éditoriaux ; Pagesréussi ettroisJSONpublics conformes, sansnouvelleveille. Reprise au prochainpassageéditorial : recontrôlercollecteurs puis rafraîchirsources/RSS, sélectionneretvérifier rendu exact. 19décembre12/16 etautreshistoriques restent séparés. Aucune collecte nipublication pendantcettealerte, aucuneactionutilisateur nécessaire."
     },
     "last_editorial_update_at": "2026-12-19T21:11:53.116Z"
   },
