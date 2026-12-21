@@ -33100,6 +33100,246 @@
         "slot": "2026-12-21-12h",
         "first_step": "completed",
         "completed_at": "2026-12-21T11:08:16.277Z"
+      },
+      "followup": {
+        "checked_at": "2026-12-21T11:32:43.359Z",
+        "scheduled_checkin_at": "2026-12-21T11:31:22.338Z",
+        "intended_check_at": "2026-12-21T11:30:00Z",
+        "early_trigger": false,
+        "is_delayed": true,
+        "slot": "2026-12-21-12h",
+        "status": "public_verified_fresh_reports",
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
+        "projects": [
+          "sweet-steady-snow-sparkle-echelle-souvenir-2026",
+          "mambo-tornar-tapis-memoire-temps-2026",
+          "jyt-this-christmas-cadeaux-distance-public-2026"
+        ],
+        "verification": {
+          "publication_commit": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
+          "proof_base": "9ab6f72908ef3ddc6b9e77106da14fd7e12059ff",
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 17431413966,
+          "artifact_sha256": "e467ee2d97d9efc5b813e2c116df91110a59724f901c77e11ac45380098899a1",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 50786921367,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a"
+            },
+            {
+              "id": 50786921912,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head": "890763b13ed9edd3dab99ecd934761bb0d5cfbde",
+          "current_head_three_json_equal_editorial_commit": true,
+          "original_proof_checked_at": "2026-12-21T11:08:16.277Z",
+          "prior_visual_review_preserved": true,
+          "new_visual_review_during_alert": false,
+          "new_render_during_alert": false
+        },
+        "collection": {
+          "fresh_now": true,
+          "fresh_at_editorial_publication": true,
+          "coherent": true,
+          "report_dates": {
+            "coverage": "2026-12-21T10:59:09.747142+00:00",
+            "inspection": "2026-12-21T10:59:25.220832+00:00",
+            "brief": "2026-12-21T10:59:32.217653+00:00",
+            "rss": "2026-12-21T10:59:32.337231+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1965,
+            "inspection": 1950,
+            "brief": 1943,
+            "rss": 1943
+          },
+          "sources_attempted": 182,
+          "sources_opened": 162,
+          "source_failures": 20,
+          "brief_unapproved": 31,
+          "rss_attempted": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_failures": [
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 50685062500,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T21:54:44Z"
+            },
+            {
+              "id": 50684144936,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T21:45:48Z"
+            },
+            {
+              "id": 50684134590,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T21:45:42Z"
+            },
+            {
+              "id": 50681851666,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T21:24:04Z"
+            }
+          ],
+          "refresh_required": [],
+          "refreshed_during_alert": false,
+          "source_execution": "authorized_existing_local_fallback_completed",
+          "rss_execution": "authorized_existing_local_fallback_completed",
+          "reports_commit": "9ab6f72908ef3ddc6b9e77106da14fd7e12059ff",
+          "note": "Les quatre rapports locaux de10h59UTC sont frais et cohérents, produits puis publiés par la reprise autorisée du passage12h au commit9ab6f72.182tentatives,162ouvertures mécaniques,20échecs ;156inspections,31pistes non approuvées ;43RSS dont41parsés. Les deux403 RSS JackMorton/BP&O restent consignés. Aucun collecteur actif ni relance nécessaire ; les derniers runs GitHub du20 ne sont pas assimilés à cette reprise locale."
+        },
+        "public_render_verified": true,
+        "resume_editorial_slot": "2026-12-21-16h",
+        "historical_slots_preserved": [
+          "2026-11-26-20h",
+          "2026-11-29-20h",
+          "2026-11-30-12h",
+          "2026-12-02-06h",
+          "2026-12-03-06h",
+          "2026-12-03-12h",
+          "2026-12-03-16h",
+          "2026-12-04-20h",
+          "2026-12-05-06h",
+          "2026-12-05-12h",
+          "2026-12-05-16h",
+          "2026-12-05-20h",
+          "2026-12-09-12h",
+          "2026-12-10-12h",
+          "2026-12-10-16h",
+          "2026-12-14-06h",
+          "2026-12-16-06h",
+          "2026-12-16-12h",
+          "2026-12-16-16h",
+          "2026-12-19-12h",
+          "2026-12-19-16h"
+        ],
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi12h30 déclenché à12h31Paris, même vague12h : exactement trois nouveaux projets SnowSparkle/Tornar/JYT au commita2ea1e9, exactement les trois fichiers éditoriaux. Pages50786921367 et Chromium50786921912 réussis ; artefact17431413966 existant relu directement dansZIPUTF8, empreinte recoupée avecGitHub, head/base et trois identités exactes. PublicJSON et HEAD890763b égaux au commit. Relecture visuelle des quatre captures faite au passage éditorial et conservée : aucun nouveau rendu ou visionnage prétendu pendant cette alerte. Photo de festival explicitement contextuelle pour Tornar ; bandeau fixe dans les captures longues et ancien suivi d’imageLiepāja conservés. Deux vagues et six nouveaux projets pour le21,93vagues régulières, essaiinitial inchangé. Aucune fiche publiée ni nombre de vagues augmenté pendant le suivi."
+      },
+      "latest_collection_snapshot": {
+        "fresh": true,
+        "coherent": true,
+        "wave_id": "local-20261221T105909Z",
+        "report_dates": {
+          "coverage": "2026-12-21T10:59:09.747142+00:00",
+          "inspection": "2026-12-21T10:59:25.220832+00:00",
+          "brief": "2026-12-21T10:59:32.217653+00:00",
+          "rss": "2026-12-21T10:59:32.337231+00:00"
+        },
+        "catalogue_total": 182,
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "image_candidates": 102,
+        "brief_unapproved": 31,
+        "rss_attempted": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "authorized_existing_local_fallback_completed",
+        "rss_execution": "authorized_existing_local_fallback_completed",
+        "reports_commit": "9ab6f72908ef3ddc6b9e77106da14fd7e12059ff",
+        "active_collectors_at_check": [],
+        "refresh_during_this_pass": true,
+        "note": "Les quatre rapports locaux de10h59UTC sont frais et cohérents, produits puis publiés par la reprise autorisée du passage12h au commit9ab6f72.182tentatives,162ouvertures mécaniques,20échecs ;156inspections,31pistes non approuvées ;43RSS dont41parsés. Les deux403 RSS JackMorton/BP&O restent consignés. Aucun collecteur actif ni relance nécessaire ; les derniers runs GitHub du20 ne sont pas assimilés à cette reprise locale.",
+        "checked_at": "2026-12-21T11:32:43.359Z",
+        "fresh_now": true,
+        "fresh_at_editorial_publication": true,
+        "report_age_seconds": {
+          "coverage": 1965,
+          "inspection": 1950,
+          "brief": 1943,
+          "rss": 1943
+        },
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 50685062500,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-20T21:54:44Z"
+          },
+          {
+            "id": 50684144936,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-20T21:45:48Z"
+          },
+          {
+            "id": 50684134590,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-20T21:45:42Z"
+          },
+          {
+            "id": 50681851666,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-20T21:24:04Z"
+          }
+        ],
+        "refresh_required": [],
+        "refreshed_during_alert": false
       }
     }
   },
@@ -33402,10 +33642,10 @@
       "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
       "butcher-babies-black-clouds-georgia-habitacle-seuil-2026"
     ],
-    "last_followup_checked_at": "2026-12-21T06:12:54.216Z",
+    "last_followup_checked_at": "2026-12-21T11:32:43.359Z",
     "collection_refresh_required": true,
     "followup_collection_handoff": {
-      "checked_at": "2026-12-21T06:12:54.216Z",
+      "checked_at": "2026-12-21T11:32:43.359Z",
       "fresh": true,
       "fresh_at_previous_publication": true,
       "coherent": true,
@@ -33415,14 +33655,14 @@
       "publish_only_in_editorial_pass": true
     },
     "resume_slot": "2026-12-21-06h",
-    "last_followup_slot": "2026-12-21-06h",
-    "followup_resume_slot": "2026-12-21-12h",
+    "last_followup_slot": "2026-12-21-12h",
+    "followup_resume_slot": "2026-12-21-16h",
     "previous_day_incomplete_slots": [
       "2026-12-19-12h",
       "2026-12-19-16h"
     ]
   },
-  "updated_at": "2026-12-21T11:11:22.108Z",
+  "updated_at": "2026-12-21T11:32:43.359Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -34147,7 +34387,7 @@
       }
     },
     "2026-12-21": {
-      "checked_at": "2026-12-21T11:10:38.652Z",
+      "checked_at": "2026-12-21T11:32:43.359Z",
       "verified_slots": [
         "2026-12-21-06h",
         "2026-12-21-12h"
@@ -34162,8 +34402,8 @@
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
       "notes": "Deux vagues du21 vérifiées :06h et12h, six projets uniques au total. Vague de midi publiée après préparation anticipée, contrôle exact à12h08Paris.16h/20h restent à faire ; matin retardé et journée complète non déclarée.",
-      "last_followup_checked_at": "2026-12-21T06:12:54.216Z",
-      "last_followup_slot": "2026-12-21-06h",
+      "last_followup_checked_at": "2026-12-21T11:32:43.359Z",
+      "last_followup_slot": "2026-12-21-12h",
       "last_followup_status": "public_verified_fresh_reports"
     }
   },
@@ -34510,9 +34750,9 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-21T06:12:54.216Z",
-    "slot": "2026-12-21-06h",
-    "priority": "2026-12-21-12h",
+    "checked_at": "2026-12-21T11:32:43.359Z",
+    "slot": "2026-12-21-12h",
+    "priority": "2026-12-21-16h",
     "other_incomplete_slots": [
       "2026-11-26-20h",
       "2026-11-29-20h",
@@ -34536,15 +34776,15 @@
       "2026-12-19-12h",
       "2026-12-19-16h"
     ],
-    "next_action": "Veille12h : recalculer la fraîcheur, rechercher les nouveautés et reprendre les pistes consignées.06h du21 est déjà vérifiée. Suivi suivant : recontrôler au besoin la photoLiepāja en navigateur, HTTP200seul insuffisant. Les historiques restent séparés.",
+    "next_action": "Veille16h : recalculer la fraîcheur, rechercher les nouveautés et reprendre les pistes consignées.12h du21 est déjà vérifiée. Le suivi ancien du décodageLiepāja reste séparé, HTTP200ne garantit pas l’absence du précédentORB en Chromium. Les historiques restent séparés.",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "public_verified_fresh_reports",
-    "last_verified_publication_commit": "2cc715cbc4d021ce42de41b136e47b4007a7825c",
+    "last_verified_publication_commit": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi06h30 déclenché tardivement à07h10Paris, contrôle du même créneau06h : trois nouvelles fiches TinyOcean/Odyssey/Baal au commit2cc715c, exactement les trois fichiers éditoriaux. Pages50739550824 et Chromium50739553034 réussis ; artefact17412132339 existant relu directement dansZIPUTF8, empreinte recoupée avecGitHub, head/base et trois identités exactes. PublicJSON et HEADfc41618 égaux au commit. Relecture visuelle des quatre captures faite au passage éditorial et conservée : aucun nouveau rendu ou visionnage prétendu pendant cette alerte. Bandeau fixe dans les captures longues et antécédentORB Liepāja conservés. Une vague et trois nouveaux projets pour le21,92vagues régulières, essai initial inchangé. Aucune fiche publiée ni nombre de vagues augmenté pendant le suivi.",
+    "note": "Suivi12h30 déclenché à12h31Paris, même vague12h : exactement trois nouveaux projets SnowSparkle/Tornar/JYT au commita2ea1e9, exactement les trois fichiers éditoriaux. Pages50786921367 et Chromium50786921912 réussis ; artefact17431413966 existant relu directement dansZIPUTF8, empreinte recoupée avecGitHub, head/base et trois identités exactes. PublicJSON et HEAD890763b égaux au commit. Relecture visuelle des quatre captures faite au passage éditorial et conservée : aucun nouveau rendu ou visionnage prétendu pendant cette alerte. Photo de festival explicitement contextuelle pour Tornar ; bandeau fixe dans les captures longues et ancien suivi d’imageLiepāja conservés. Deux vagues et six nouveaux projets pour le21,93vagues régulières, essaiinitial inchangé. Aucune fiche publiée ni nombre de vagues augmenté pendant le suivi.",
     "resolution": {
       "resolved_at": "2026-12-20T09:49:38.888Z",
       "original_followup_checked_at": "2026-12-20T09:36:43.186Z",
@@ -34563,10 +34803,10 @@
       "user_action_required": false
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-21-06h",
-      "publication_commit": "2cc715cbc4d021ce42de41b136e47b4007a7825c",
+      "slot": "2026-12-21-12h",
+      "publication_commit": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
       "count": 3,
-      "verified_at": "2026-12-21T06:05:00.991Z"
+      "verified_at": "2026-12-21T11:08:16.277Z"
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -37652,15 +37892,181 @@
         "user_action_required": false,
         "notification_required": false,
         "note": "Suivi20h30 préparé à20h27Paris puis contrôle original relancé après20h30. Commitd8cf75c : exactement les trois fichiers éditoriaux et les trois nouveautés Kamisai/Liepāja/Butcher Babies. Pages éditorial et Pages de correction réussis ; Chromium original50667819682 tentative3 réussi à20h30:54Paris, sans erreur de décodage. Nouvelle preuve relue directement dansZIPUTF8, empreinte GitHub concordante, trois identifiants nouveaux exacts, données publiques etHEAD7bf1004 égaux au commit. Ancienne preuve finale de19h20 conservée. Le visuel de Liepāja charge à nouveau après son intermittence antérieure ; aucune garantie de disponibilité permanente d’un serveur tiers. Aucun changement de fiche ou nouvelle vague :91vagues régulières, quatre créneaux du20 et douze nouvelles identités, essai initial inchangé."
+      },
+      {
+        "checked_at": "2026-12-21T06:12:54.216Z",
+        "scheduled_checkin_at": "2026-12-21T06:10:13.369Z",
+        "intended_check_at": "2026-12-21T05:30:00Z",
+        "early_trigger": false,
+        "is_delayed": true,
+        "slot": "2026-12-21-06h",
+        "status": "public_verified_fresh_reports",
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "publications_during_alert": 0,
+        "announced_publication_count": 3,
+        "publication_commit": "2cc715cbc4d021ce42de41b136e47b4007a7825c",
+        "projects": [
+          "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
+          "odyssey-wno-plateau-outils-voyage-2026",
+          "balagim-baal-cabinet-masque-emprise-2026"
+        ],
+        "verification": {
+          "publication_commit": "2cc715cbc4d021ce42de41b136e47b4007a7825c",
+          "proof_base": "e8218c386329bcac3bc3753983a46d1eae36f24c",
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 17412132339,
+          "artifact_sha256": "a54b4c774d02a7f6ed5d5669854be8ff0cc7ce402ba569ee448f7a6644e10e1a",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 50739550824,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "2cc715cbc4d021ce42de41b136e47b4007a7825c"
+            },
+            {
+              "id": 50739553034,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "2cc715cbc4d021ce42de41b136e47b4007a7825c"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head": "fc41618f387871f40d7eba0c3043841a38307bb8",
+          "current_head_three_json_equal_editorial_commit": true,
+          "original_proof_checked_at": "2026-12-21T06:05:00.991Z",
+          "prior_visual_review_preserved": true,
+          "new_visual_review_during_alert": false,
+          "new_render_during_alert": false
+        },
+        "collection": {
+          "fresh_now": true,
+          "fresh_at_editorial_publication": true,
+          "coherent": true,
+          "report_dates": {
+            "coverage": "2026-12-21T05:52:28.984034+00:00",
+            "inspection": "2026-12-21T05:52:45.002034+00:00",
+            "brief": "2026-12-21T05:52:52.113012+00:00",
+            "rss": "2026-12-21T05:52:52.225278+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1146,
+            "inspection": 1130,
+            "brief": 1123,
+            "rss": 1123
+          },
+          "sources_attempted": 182,
+          "sources_opened": 160,
+          "source_failures": 22,
+          "brief_unapproved": 31,
+          "rss_attempted": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_failures": [
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 50685062500,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T21:54:44Z"
+            },
+            {
+              "id": 50684144936,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T21:45:48Z"
+            },
+            {
+              "id": 50684134590,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T21:45:42Z"
+            },
+            {
+              "id": 50681851666,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-20T21:24:04Z"
+            }
+          ],
+          "refresh_required": [],
+          "refreshed_during_alert": false,
+          "source_execution": "authorized_existing_local_fallback_completed",
+          "rss_execution": "authorized_existing_local_fallback_completed",
+          "reports_commit": "e8218c386329bcac3bc3753983a46d1eae36f24c",
+          "note": "Les rapports locaux de05h52UTC, publiés au commit e8218c3, sont frais et cohérents.182tentatives,160ouvertures mécaniques,22échecs ;156inspections,31pistes non approuvées ;43RSS dont41parsés. Les deux403 RSS JackMorton/BP&O restent consignés. Aucune collecte active ni relance nécessaire ; les derniers runs GitHub du20 ne sont pas assimilés à cette reprise locale."
+        },
+        "public_render_verified": true,
+        "resume_editorial_slot": "2026-12-21-12h",
+        "historical_slots_preserved": [
+          "2026-11-26-20h",
+          "2026-11-29-20h",
+          "2026-11-30-12h",
+          "2026-12-02-06h",
+          "2026-12-03-06h",
+          "2026-12-03-12h",
+          "2026-12-03-16h",
+          "2026-12-04-20h",
+          "2026-12-05-06h",
+          "2026-12-05-12h",
+          "2026-12-05-16h",
+          "2026-12-05-20h",
+          "2026-12-09-12h",
+          "2026-12-10-12h",
+          "2026-12-10-16h",
+          "2026-12-14-06h",
+          "2026-12-16-06h",
+          "2026-12-16-12h",
+          "2026-12-16-16h",
+          "2026-12-19-12h",
+          "2026-12-19-16h"
+        ],
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi06h30 déclenché tardivement à07h10Paris, contrôle du même créneau06h : trois nouvelles fiches TinyOcean/Odyssey/Baal au commit2cc715c, exactement les trois fichiers éditoriaux. Pages50739550824 et Chromium50739553034 réussis ; artefact17412132339 existant relu directement dansZIPUTF8, empreinte recoupée avecGitHub, head/base et trois identités exactes. PublicJSON et HEADfc41618 égaux au commit. Relecture visuelle des quatre captures faite au passage éditorial et conservée : aucun nouveau rendu ou visionnage prétendu pendant cette alerte. Bandeau fixe dans les captures longues et antécédentORB Liepāja conservés. Une vague et trois nouveaux projets pour le21,92vagues régulières, essai initial inchangé. Aucune fiche publiée ni nombre de vagues augmenté pendant le suivi.",
+        "older_image_http_check": {
+          "checked_at": "2026-12-21T06:12:07.873Z",
+          "url": "https://liepajasteatris.lv/wp-content/uploads/2026/09/Tas_kas_tumsa_laistas_MartaKSproge-13.jpg",
+          "status": 200,
+          "content_type": "image/jpeg",
+          "bytes": 295633,
+          "browser_decode_test": false
+        }
       }
     ],
     "latest_check": {
-      "checked_at": "2026-12-21T06:12:54.216Z",
-      "scheduled_checkin_at": "2026-12-21T06:10:13.369Z",
-      "intended_check_at": "2026-12-21T05:30:00Z",
+      "checked_at": "2026-12-21T11:32:43.359Z",
+      "scheduled_checkin_at": "2026-12-21T11:31:22.338Z",
+      "intended_check_at": "2026-12-21T11:30:00Z",
       "early_trigger": false,
       "is_delayed": true,
-      "slot": "2026-12-21-06h",
+      "slot": "2026-12-21-12h",
       "status": "public_verified_fresh_reports",
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
@@ -37669,43 +38075,43 @@
       },
       "publications_during_alert": 0,
       "announced_publication_count": 3,
-      "publication_commit": "2cc715cbc4d021ce42de41b136e47b4007a7825c",
+      "publication_commit": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
       "projects": [
-        "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
-        "odyssey-wno-plateau-outils-voyage-2026",
-        "balagim-baal-cabinet-masque-emprise-2026"
+        "sweet-steady-snow-sparkle-echelle-souvenir-2026",
+        "mambo-tornar-tapis-memoire-temps-2026",
+        "jyt-this-christmas-cadeaux-distance-public-2026"
       ],
       "verification": {
-        "publication_commit": "2cc715cbc4d021ce42de41b136e47b4007a7825c",
-        "proof_base": "e8218c386329bcac3bc3753983a46d1eae36f24c",
+        "publication_commit": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
+        "proof_base": "9ab6f72908ef3ddc6b9e77106da14fd7e12059ff",
         "commit_exactly_three_editorial_files": true,
         "registry_wave_exact": true,
         "unique_registration": true,
         "verification_json_read_directly_from_zip": true,
-        "artifact_id": 17412132339,
-        "artifact_sha256": "a54b4c774d02a7f6ed5d5669854be8ff0cc7ce402ba569ee448f7a6644e10e1a",
+        "artifact_id": 17431413966,
+        "artifact_sha256": "e467ee2d97d9efc5b813e2c116df91110a59724f901c77e11ac45380098899a1",
         "artifact_digest_matches_github": true,
         "exact_verified_new_projects": true,
         "runs": [
           {
-            "id": 50739550824,
+            "id": 50786921367,
             "name": "pages build and deployment",
             "status": "completed",
             "conclusion": "success",
-            "head": "2cc715cbc4d021ce42de41b136e47b4007a7825c"
+            "head": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a"
           },
           {
-            "id": 50739553034,
+            "id": 50786921912,
             "name": "RADAR DA — rendu public",
             "status": "completed",
             "conclusion": "success",
-            "head": "2cc715cbc4d021ce42de41b136e47b4007a7825c"
+            "head": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a"
           }
         ],
         "public_three_json_equal_editorial_commit": true,
-        "current_head": "fc41618f387871f40d7eba0c3043841a38307bb8",
+        "current_head": "890763b13ed9edd3dab99ecd934761bb0d5cfbde",
         "current_head_three_json_equal_editorial_commit": true,
-        "original_proof_checked_at": "2026-12-21T06:05:00.991Z",
+        "original_proof_checked_at": "2026-12-21T11:08:16.277Z",
         "prior_visual_review_preserved": true,
         "new_visual_review_during_alert": false,
         "new_render_during_alert": false
@@ -37715,20 +38121,20 @@
         "fresh_at_editorial_publication": true,
         "coherent": true,
         "report_dates": {
-          "coverage": "2026-12-21T05:52:28.984034+00:00",
-          "inspection": "2026-12-21T05:52:45.002034+00:00",
-          "brief": "2026-12-21T05:52:52.113012+00:00",
-          "rss": "2026-12-21T05:52:52.225278+00:00"
+          "coverage": "2026-12-21T10:59:09.747142+00:00",
+          "inspection": "2026-12-21T10:59:25.220832+00:00",
+          "brief": "2026-12-21T10:59:32.217653+00:00",
+          "rss": "2026-12-21T10:59:32.337231+00:00"
         },
         "report_age_seconds": {
-          "coverage": 1146,
-          "inspection": 1130,
-          "brief": 1123,
-          "rss": 1123
+          "coverage": 1965,
+          "inspection": 1950,
+          "brief": 1943,
+          "rss": 1943
         },
         "sources_attempted": 182,
-        "sources_opened": 160,
-        "source_failures": 22,
+        "sources_opened": 162,
+        "source_failures": 20,
         "brief_unapproved": 31,
         "rss_attempted": 43,
         "rss_parsed": 41,
@@ -37780,11 +38186,11 @@
         "refreshed_during_alert": false,
         "source_execution": "authorized_existing_local_fallback_completed",
         "rss_execution": "authorized_existing_local_fallback_completed",
-        "reports_commit": "e8218c386329bcac3bc3753983a46d1eae36f24c",
-        "note": "Les rapports locaux de05h52UTC, publiés au commit e8218c3, sont frais et cohérents.182tentatives,160ouvertures mécaniques,22échecs ;156inspections,31pistes non approuvées ;43RSS dont41parsés. Les deux403 RSS JackMorton/BP&O restent consignés. Aucune collecte active ni relance nécessaire ; les derniers runs GitHub du20 ne sont pas assimilés à cette reprise locale."
+        "reports_commit": "9ab6f72908ef3ddc6b9e77106da14fd7e12059ff",
+        "note": "Les quatre rapports locaux de10h59UTC sont frais et cohérents, produits puis publiés par la reprise autorisée du passage12h au commit9ab6f72.182tentatives,162ouvertures mécaniques,20échecs ;156inspections,31pistes non approuvées ;43RSS dont41parsés. Les deux403 RSS JackMorton/BP&O restent consignés. Aucun collecteur actif ni relance nécessaire ; les derniers runs GitHub du20 ne sont pas assimilés à cette reprise locale."
       },
       "public_render_verified": true,
-      "resume_editorial_slot": "2026-12-21-12h",
+      "resume_editorial_slot": "2026-12-21-16h",
       "historical_slots_preserved": [
         "2026-11-26-20h",
         "2026-11-29-20h",
@@ -37810,15 +38216,7 @@
       ],
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi06h30 déclenché tardivement à07h10Paris, contrôle du même créneau06h : trois nouvelles fiches TinyOcean/Odyssey/Baal au commit2cc715c, exactement les trois fichiers éditoriaux. Pages50739550824 et Chromium50739553034 réussis ; artefact17412132339 existant relu directement dansZIPUTF8, empreinte recoupée avecGitHub, head/base et trois identités exactes. PublicJSON et HEADfc41618 égaux au commit. Relecture visuelle des quatre captures faite au passage éditorial et conservée : aucun nouveau rendu ou visionnage prétendu pendant cette alerte. Bandeau fixe dans les captures longues et antécédentORB Liepāja conservés. Une vague et trois nouveaux projets pour le21,92vagues régulières, essai initial inchangé. Aucune fiche publiée ni nombre de vagues augmenté pendant le suivi.",
-      "older_image_http_check": {
-        "checked_at": "2026-12-21T06:12:07.873Z",
-        "url": "https://liepajasteatris.lv/wp-content/uploads/2026/09/Tas_kas_tumsa_laistas_MartaKSproge-13.jpg",
-        "status": 200,
-        "content_type": "image/jpeg",
-        "bytes": 295633,
-        "browser_decode_test": false
-      }
+      "note": "Suivi12h30 déclenché à12h31Paris, même vague12h : exactement trois nouveaux projets SnowSparkle/Tornar/JYT au commita2ea1e9, exactement les trois fichiers éditoriaux. Pages50786921367 et Chromium50786921912 réussis ; artefact17431413966 existant relu directement dansZIPUTF8, empreinte recoupée avecGitHub, head/base et trois identités exactes. PublicJSON et HEAD890763b égaux au commit. Relecture visuelle des quatre captures faite au passage éditorial et conservée : aucun nouveau rendu ou visionnage prétendu pendant cette alerte. Photo de festival explicitement contextuelle pour Tornar ; bandeau fixe dans les captures longues et ancien suivi d’imageLiepāja conservés. Deux vagues et six nouveaux projets pour le21,93vagues régulières, essaiinitial inchangé. Aucune fiche publiée ni nombre de vagues augmenté pendant le suivi."
     },
     "last_editorial_update_at": "2026-12-21T11:11:22.108Z"
   },
