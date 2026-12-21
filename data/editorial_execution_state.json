@@ -4858,6 +4858,46 @@
             "text": "L’emprise se lit dans la différence entre un corps qui subit le lieu et un autre qui l’occupe."
           }
         ]
+      },
+      {
+        "id": "2026-12-21-12h",
+        "slot": "2026-12-21-12h",
+        "status": "public_verified",
+        "projects": [
+          "sweet-steady-snow-sparkle-echelle-souvenir-2026",
+          "mambo-tornar-tapis-memoire-temps-2026",
+          "jyt-this-christmas-cadeaux-distance-public-2026"
+        ],
+        "count": 3,
+        "publication_commit": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 399,
+        "verified_at": "2026-12-21T11:08:16.277Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50786921367",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50786921912",
+        "artifact_id": 17431413966,
+        "artifact_sha256": "e467ee2d97d9efc5b813e2c116df91110a59724f901c77e11ac45380098899a1",
+        "proof_head": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
+        "proof_base": "9ab6f72908ef3ddc6b9e77106da14fd7e12059ff",
+        "verified_new_projects": [
+          "sweet-steady-snow-sparkle-echelle-souvenir-2026",
+          "mambo-tornar-tapis-memoire-temps-2026",
+          "jyt-this-christmas-cadeaux-distance-public-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "sweet-steady-snow-sparkle-echelle-souvenir-2026",
+            "text": "Le changement d’échelle donne une fonction aux détails d’hiver : ils composent le contenu d’un objet à conserver."
+          },
+          {
+            "project_id": "mambo-tornar-tapis-memoire-temps-2026",
+            "text": "Une mécanique durable peut relier des souvenirs différents sans demander un nouveau décor pour chacun."
+          },
+          {
+            "project_id": "jyt-this-christmas-cadeaux-distance-public-2026",
+            "text": "La proximité vient du changement de relation : admirer un artiste et recevoir son attention n’occupent pas le même espace."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -32818,25 +32858,262 @@
         "refresh_required": [],
         "refreshed_during_alert": false
       }
+    },
+    "2026-12-21-12h": {
+      "id": "2026-12-21-12h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-21T11:10:38.652Z",
+      "published_count": 3,
+      "publication_announced": false,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "scheduled_at": "2026-12-21T11:00:00Z",
+        "triggered_at": "2026-12-21T10:58:17.651Z",
+        "timezone": "Europe/Paris",
+        "slot": "2026-12-21-12h",
+        "is_delayed": false,
+        "early_trigger": true,
+        "actual_publication_at": "2026-12-21T11:06:53.172Z",
+        "note": "Préparation du créneau imminent12h commencée à11h58Paris ; collecte et prospection, publication seulement après12h. Le06h terminé n’a pas remplacé cette vague."
+      },
+      "collection": {
+        "fresh": true,
+        "coherent": true,
+        "wave_id": "local-20261221T105909Z",
+        "report_dates": {
+          "coverage": "2026-12-21T10:59:09.747142+00:00",
+          "inspection": "2026-12-21T10:59:25.220832+00:00",
+          "brief": "2026-12-21T10:59:32.217653+00:00",
+          "rss": "2026-12-21T10:59:32.337231+00:00"
+        },
+        "catalogue_total": 182,
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "image_candidates": 102,
+        "brief_unapproved": 31,
+        "rss_attempted": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "authorized_existing_local_fallback_completed",
+        "rss_execution": "authorized_existing_local_fallback_completed",
+        "reports_commit": "9ab6f72908ef3ddc6b9e77106da14fd7e12059ff",
+        "active_collectors_at_check": [],
+        "refresh_during_this_pass": true,
+        "note": "Rapports05h52UTC périmés, fetch/FFsans nouveau rapport distant ; aucun collecteur actif parmi20runs. Derniers collecteursGitHub20à21h45/54 nonassimilés àcollecte fraîche. Repli local existant exécuté une fois, six rapports cohérents frais publiés au commit9ab6f72.162ouvertures mécaniques sur182ne valent pas lectures éditoriales complètes. IdentitéGitHub exacte et ID1449156184 confirmés par connecteur."
+      },
+      "publication": {
+        "id": "2026-12-21-12h",
+        "slot": "2026-12-21-12h",
+        "status": "public_verified",
+        "projects": [
+          "sweet-steady-snow-sparkle-echelle-souvenir-2026",
+          "mambo-tornar-tapis-memoire-temps-2026",
+          "jyt-this-christmas-cadeaux-distance-public-2026"
+        ],
+        "count": 3,
+        "publication_commit": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 399,
+        "verified_at": "2026-12-21T11:08:16.277Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50786921367",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50786921912",
+        "artifact_id": 17431413966,
+        "artifact_sha256": "e467ee2d97d9efc5b813e2c116df91110a59724f901c77e11ac45380098899a1",
+        "proof_head": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
+        "proof_base": "9ab6f72908ef3ddc6b9e77106da14fd7e12059ff",
+        "verified_new_projects": [
+          "sweet-steady-snow-sparkle-echelle-souvenir-2026",
+          "mambo-tornar-tapis-memoire-temps-2026",
+          "jyt-this-christmas-cadeaux-distance-public-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "sweet-steady-snow-sparkle-echelle-souvenir-2026",
+            "text": "Le changement d’échelle donne une fonction aux détails d’hiver : ils composent le contenu d’un objet à conserver."
+          },
+          {
+            "project_id": "mambo-tornar-tapis-memoire-temps-2026",
+            "text": "Une mécanique durable peut relier des souvenirs différents sans demander un nouveau décor pour chacun."
+          },
+          {
+            "project_id": "jyt-this-christmas-cadeaux-distance-public-2026",
+            "text": "La proximité vient du changement de relation : admirer un artiste et recevoir son attention n’occupent pas le même espace."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-21T11:08:04.706Z",
+        "selection": "Trois fiches alternées C/S/C17/16/16 après prospection élargie. SnowSparkle vraiMV18sur chanson13novembre, reprise de piste après découverte finale de boule à neige. Tornar nouveau renseignementDA20(convoyeur15m) recoupé avec primaire ; imagecontextuelle du même festival honnêtement identifiée. JYTvraiMV19sur morceau4novembre, concept et crédits confirmés. Déduplication contre flux396/analyses410/registre : nouvellesidentités ; MIRROR déjà20exclu. Pas remplissage pour atteindre5.",
+        "visuals": "SnowSparkle13/13planchesL3à2s112images vues cumulativement20/21, ouverture0revue et couverturemaxres vue au présent passage. JYT11/11planchesL3à2s96images et couverturemaxres toutes vues ici. Tornar deuxphotographies betevé et une miniature publique Kaltura effectivement vues : miniature identique au planlarge, donc2vues distinctes, pas3. Planlarge festival authentique contextuel retenu ; photo des claviéristes nonretenue car identificationambiguë. Aucun détail du mouvement du tapis prétendu vu, aucune vidéo39s du reportage visionnée. Le précédent clichépromotionneld’intérieur ne devient pas preuve du plateau. Aucun schéma de substitution, aucune imageIA, aucune nudité.",
+        "theory": "AGENTS,barème etBASE_ANALYSE_DA relus. SnowBarnwell/Block pour contenant et changementd’échelle ; TornarHoward/Barnwell pour règlematérielle liant mémoire et espace ; JYTHoward/Auslander pour place descorps et relation filmée artiste/public. Aucune écoute ou nouvellelecture intégrale desouvragesDrive prétendue.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=yKv6tiAk-YA",
+            "checked_at": "2026-12-21T11:08:04.706Z",
+            "status": "opened_or_previously_downloaded_primary_reread",
+            "locator": "Chaîne officielle SWEET STEADY, film publié18décembre12:00:27UTC,222s,112imagesL3à2s sur13planches toutes vues entre les20et21. Crédits entiers lus : réalisateur/CG KASICO, art YukinaEchizen, image YukiTanabe, costumes KazutoSuzuki/supervision MikiAizawa. Couverturemaxres ouverteHTTP200 et vue."
+          },
+          {
+            "url": "https://asobisystem.com/news/77848/",
+            "checked_at": "2026-12-21T11:08:04.706Z",
+            "status": "opened_or_full_public_text_read",
+            "locator": "Présentation officielle du16novembre lue intégralement : morceau sorti13novembre, thème hiver/amour/scintillement et instant précieux enfermé comme la neige d’une boule. Source de contexte et d’intention ancienne, jamais présentée comme révélation récente ; véritable nouveauMV18décembre confirmé par primaire."
+          },
+          {
+            "url": "https://realsound.jp/2026/12/post-2621523.html",
+            "locator": "Compte rendu de la finale du18 publié20décembre12:07JST, pageHTTP200 lue ; tournée et nouveauMV distingués. Les photos de concert de cette page ne sont pas utilisées comme preuves du clip.",
+            "checked_at": "2026-12-21T11:08:04.706Z",
+            "status": "opened"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/yKv6tiAk-YA/maxresdefault.jpg",
+            "checked_at": "2026-12-21T11:08:04.706Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Image authentique ouverteHTTP200 et examinée ; crédit et nature enregistrés, pas de licence ouverte inventée."
+          },
+          {
+            "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/mambo-99400790518",
+            "checked_at": "2026-12-21T11:08:04.706Z",
+            "status": "opened_or_previously_downloaded_primary_reread",
+            "locator": "Fiche officielle entière relue, accèspublic : récit du petit-fils absent au repas, durée40min jusqu’au30décembre20h sauf24, direction/dramaturgie NinaSolàCarbonell/JordiFontAlonso ; scénographie LauraClos, montage de la cinta MarcRenart/EnricPotrony ; vidéo/livecamera ErolIleri, costumes PauletteSanMartín. La date de flux correspond à la nouvelle informationDA du reportage20, pas à l’annonce du programme."
+          },
+          {
+            "url": "https://beteve.cat/cultura/tornar-espectacle-nocturn-festival-nadal-humor-emocio/",
+            "checked_at": "2026-12-21T11:08:04.706Z",
+            "status": "opened_or_full_public_text_read",
+            "locator": "Reportage public ClaraVeraColina/PabloMena, publié20décembre20:09:03CET, modifié20:49 : convoyeur15m présent durant toute l’œuvre et associé au passage du temps, mémoires d’enfance, citation deNinaSolà sur se retrouver. Métadonnées exactes lues. Annonce de première dimanche20 après annulation, en désaccord avec ancien agenda19 : ne pas inventer une date unique résolue."
+          },
+          {
+            "url": "https://img.beteve.cat/wp-content/uploads/2026/12/barcelona-festival-nadal-1-2026-12-20.jpg",
+            "checked_at": "2026-12-21T11:08:04.706Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Image authentique ouverteHTTP200 et examinée ; crédit et nature enregistrés, pas de licence ouverte inventée."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=ys8n9FlWjIQ",
+            "checked_at": "2026-12-21T11:08:04.706Z",
+            "status": "opened_or_previously_downloaded_primary_reread",
+            "locator": "Chaîne artiste officielleJYT : vraiMV19décembre18:15:08UTC,188s. Description/crédits lus : réalisateur FreddyWexler, concept BenWinston, image LoganMeis, montage JasonGroothuis ; HOUND/TheFreddyWexlerCompany.11/11planchesL3à2s96images vues et couverturemaxres vue."
+          },
+          {
+            "url": "https://www.universal-music.co.jp/jyt/news/2026-12-21/",
+            "checked_at": "2026-12-21T11:08:04.706Z",
+            "status": "opened_or_full_public_text_read",
+            "locator": "Actualité officielle du label21décembre entièrement lueHTTP200 : concept de cadeaux achetés puis remis à clients et employés pendant tournée des centres commerciaux, film19distinct de la chanson4novembre. L’affirmation de réaffectation du budget est le récit de campagne, pas un audit financier."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/ys8n9FlWjIQ/maxresdefault.jpg",
+            "checked_at": "2026-12-21T11:08:04.706Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Image authentique ouverteHTTP200 et examinée ; crédit et nature enregistrés, pas de licence ouverte inventée."
+          }
+        ],
+        "other_candidates": [
+          {
+            "project": "MIRROR — Open Hydrant",
+            "url": "https://www.broadwayworld.com/off-off-broadway/article/Photos-MIRROR-World-Premiere-at-Open-Hydrant-Theatre-20261218",
+            "status": "excluded_existing_project",
+            "evidence": "Photos18décembre21:07UTC. Treize photos JingWang téléchargées et huit vues0/1/2/3/4/5/6/9 avant constat du doublon canonique : IDmirror-bronx-reflets-roles-surface-2026 déjàpublié20à12h. Aucune nouvellefiche ni réécriture, cinqautresphotos nonvues."
+          },
+          {
+            "project": "MIKE / Max B — A Little More",
+            "url": "https://www.youtube.com/watch?v=ZPXogDWS1P8",
+            "status": "partially_reviewed_not_approved",
+            "evidence": "Primaire18décembre15:00:15UTC218s, descriptionetcrédits complets lus : NicholasStaffordBriggs/JeffClanet/twocaats.13planches téléchargées, seulement0/4/8/12vues,9nonvues ; villevoiture/tunnel/portraitsintérieurs/façade, cartonITGETSWORSE. Pas angleDAassezenrichissant, couverture nonvue. Relais affirme bureau10k sans preuvepersonnelle, nonrepris. StupiddopeHTTP307, textepublicindexé lu ; AllHipHop/MicCitytexteslus."
+          },
+          {
+            "project": "North Star — Bliss / ONF — NOCTURNE / ZEROBASEONE — Fine Control",
+            "status": "announcements_or_trailers_not_approved",
+            "evidence": "Recherche clips21 : BlissMV annoncé19hBangkok soit12UTC encorefuturàdébut, paspubliéparanticipation. ONF/ZB1seulementtrailers, nouveauxalbumsjanvier ; aucunvisuel examiné ni filmcompletréclamé."
+          },
+          {
+            "project": "ZICO/Lilas / Kylie / JYT chanson",
+            "status": "existing_or_stale_rediscovery_excluded",
+            "evidence": "DUETfilm2025 déjàexclu malgréarticle20 ; KylieHotInDecember déjàpubliée20à06h ; JYTsingle4novembre distinctnouveaufilm19. Pasvieillechansonannoncéecomme nouvelle."
+          },
+          {
+            "project": "PP Krit / Falcon King / Jules Wileman / Dora Paphides / INI / CRYXIS / Chisa",
+            "status": "prior_handoffs_preserved_pending",
+            "evidence": "Pistes relues dans registre et next_wave_preparation. PPclipofficiel40s insuffisant, pasnouvellesvuesici. FalconKingnouveauté18parrapport24novembre encore nonétablie. Autresaucunephotoadditionnellevue pendant ce passage, statutsnonapprouvésconservés. Créneauxhistoriques nonclospar12h21."
+          }
+        ],
+        "limits": "Tornar : premiers agendas18/19, compte rendu20parle de première20après annulation ; dateunique de première nonrésolue, nouvelapportDA20fait lafraîcheur. Photographiefestival contextuelle, aucun détailmécaniqueperceptif déduit du cliché. Vidéo39s publiquement signalée mais non visionnée, ne pas la déclarer vue. Snowdeadline72h21à12:00:27UTC contrôlée, passage publié avant ; ancien articleASOBI16nov source d’intention pas source de nouveauté. Aucune garantie deréception ou synchronisationmusicale."
+      },
+      "notes": "Créneau imminent12h préparé à11h58Paris puis trois fiches publiées après12h. C/S/C SnowSparkle/Tornar/JYT17/16/16, vrai nouveauMV18, nouvelleinformationDA20et vrai nouveauMV19. Commita2ea1e9 exactement les trois fichiers éditoriaux. Pages et Chromium originaux réussis, aucune erreur de décodage relevée. ZIPUTF8 relu directement, empreinte GitHub concordante, head/base et liste des trois nouveauxIDs exacts, troisJSONpublics identiques au commit. Les quatre captures ont toutes été réellement examinées. Deux vagues du21 et six nouveaux projets uniques, total93vagues régulières ; essaiinitial inchangé. Les limites de la photo contextuelle et des dates de première de Tornar sont explicites, les historiques restent séparés.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 50786921367,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a"
+        },
+        "chromium": {
+          "run_id": 50786921912,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
+          "job_id": 156727205212,
+          "attempt": 1,
+          "decode_failures": 0
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-21T11:10:38.652Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 50786921912,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "sweet-steady-snow-sparkle-echelle-souvenir-2026",
+          "mambo-tornar-tapis-memoire-temps-2026",
+          "jyt-this-christmas-cadeaux-distance-public-2026"
+        ],
+        "result": "Captures fiche1/2/3 et flux toutes ouvertes et vues. Portrait officiel SnowSparkle entier et lisible, vuecontextuelle authentique de la scène du festival de Barcelone entièrement chargée, étreinte JYT entière. Décryptages et surlignages présents ; intérêtDA des cartes correspond au texte des analyses. Aucune erreur de décodage signalée dans les logs. PhotoTornar liée au même festival et identifiéecontextuelle, pas prétendue preuve visuelle du convoyeur. Bandeau fixe recouvrant une bande des captures longues toujours présent, pas déclaré réparé.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues ; les décryptages ont été ouverts et leur texte contrôlé par Chromium. Ce défaut de capture n’est pas déclaré corrigé. Les trois images restent affichées entières ; la photographie du festival est explicitement contextuelle et ne prouve pas le mécanisme de Tornar. Aucun changement de l’interface pendant la veille."
+      },
+      "resume_plan": {
+        "slot": "2026-12-21-12h",
+        "first_step": "completed",
+        "completed_at": "2026-12-21T11:08:16.277Z"
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-21-12h",
-    "previous_slot": "2026-12-21-06h",
-    "checked_at": "2026-12-21T06:07:50.123Z",
-    "status": "06h_verified_12h_research_pending",
+    "slot": "2026-12-21-16h",
+    "previous_slot": "2026-12-21-12h",
+    "checked_at": "2026-12-21T11:11:22.108Z",
+    "status": "12h_verified_16h_research_pending",
     "candidate_handoff": [
       {
         "project": "PP Krit — Between My Lips",
         "url": "https://www.youtube.com/watch?v=nvBN8Vvgh-o",
         "status": "short_official_preview_seen_not_approved",
         "pending": "Primaire du 19, 40 s, cinq planches toutes vues. Angle de corps groupés et écran encore trop fragile, pas de couverture validée. Chercher vues complémentaires officielles du show, pas photocard/merch. Calendrier 19/20 et annonce ancienne du I-runway ne valent pas nouvelle révélation."
-      },
-      {
-        "project": "Tornar / Mambo Project",
-        "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/mambo-99400790518",
-        "status": "promotional_visual_seen_finished_stage_pending",
-        "pending": "Mise à jour20h : primaire et équipe complète lus, une photo analogique promotionnelle réellement vue (famille à table, grand-mère debout dessus). Pas de photo de plateau fini ; crédit exact du cliché non établi, deux photographes indiqués dans la fiche artistique ne suffisent pas à l’attribuer. Laura Clos décor distinct de Carles Piera festival. Image IA DiariCatalunya exclue. Site mamboproject.co, piste /projects/tornar/404 ; mamboproject.cat échec réseau."
       },
       {
         "project": "The Falcon King",
@@ -32855,16 +33132,25 @@
         "pending": "Dates primaires confirmées : CRYXIS18à11UTC199s, Chisa19à18:06UTC207s, INI19à12UTC197s. Douze planches téléchargées pour chacun, seulement0/4/8examinées pour chacun. Aucun angle encore assez enrichissant, aucune couverture vue. CRYXIS : abstractions/portraits monochromes, ne pas projeter l’histoire promotionnelle apocalypse/ongles dans le film. Chisa : noir/rouge/colonnes encore générique ; réalisateurAntoineHosselet selon crédits primaires. INI : nouveauHolidaySpecialClip sur chanson2025, convivialitéNoël insuffisante seule. Reprendre les neuf planches non vues de chaque film si pertinent."
       },
       {
-        "project": "SWEET STEADY — Snow Sparkle",
-        "url": "https://www.youtube.com/watch?v=yKv6tiAk-YA",
-        "status": "all_storyboards_reviewed_specific_angle_pending",
-        "pending": "Pendant attente du rendu : les3planches10/11/12restantes effectivement vues. Total13/13planchesL3à2s,112images disponibles, pas écoute. Fin vers3:18–3:36 : groupe costumé sur socle entouré de sapins, puis vue éloignée révélant une boule à neige sur table. Cette révélation d’échelle donne une piste plus précise que le simplebokeh : faire du plateau un objet miniature, à confronter à l’ouverture et aux portraits réels. Pas encore approuvé, couverture non vue. Film18décembre12:00:27UTC, échéance72h21décembre12:00:27UTC : peut être approfondi au12hParis seulement avant cette limite."
+        "project": "MIKE / Max B — A Little More",
+        "url": "https://www.youtube.com/watch?v=ZPXogDWS1P8",
+        "status": "partially_reviewed_not_approved_freshness_expiring",
+        "pending": "Film18décembre15:00:15UTC,218s,13planches téléchargées,0/4/8/12vues,9nonvues. Crédits NicholasStaffordBriggs/JeffClanet/twocaats lus. Ville/tunnel/portraits, pas angle encore assez enrichissant, aucune couverturevue. Limite72h21décembre15:00:15UTC : à16hParis plus que15s, ne pas miser sur cette piste pour remplir le créneau. Aucune nouvelle révélationDA20établie par relais."
+      },
+      {
+        "project": "North Star All Star — Bliss",
+        "url": "https://asiangl.com/actress-pairing-news/north-star-all-star-bliss-special-single-ginnyjayna-applemim-garnmie/",
+        "status": "full_video_announced_not_yet_reviewed",
+        "pending": "Article20lu : MV21à19hBangkok, soit12hUTC/13hParis, encore futur pendant préparation12h. Six artistes, conceptphotos/teaser19/20 ne prouvent pas le film complet. À16h vérifier publication primaire réelle et chercher un choixDA ; aucun visuel examiné ici, aucune approbation."
       }
     ],
     "already_published_today": [
       "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
       "odyssey-wno-plateau-outils-voyage-2026",
-      "balagim-baal-cabinet-masque-emprise-2026"
+      "balagim-baal-cabinet-masque-emprise-2026",
+      "sweet-steady-snow-sparkle-echelle-souvenir-2026",
+      "mambo-tornar-tapis-memoire-temps-2026",
+      "jyt-this-christmas-cadeaux-distance-public-2026"
     ],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
@@ -32909,7 +33195,9 @@
       "-MVXaXO7PxI",
       "lFEDT5dLbCc",
       "XwWLYByA4Kw",
-      "fljIF0MVc5Y"
+      "fljIF0MVc5Y",
+      "yKv6tiAk-YA",
+      "ys8n9FlWjIQ"
     ],
     "excluded_stale_or_existing_candidates": [
       {
@@ -33083,12 +33371,20 @@
       {
         "project": "Christmas Carol Goes Wrong — Sydney",
         "reason": "Deux critiques fraîches et sourceSOH lues,19photosRavynaJassani téléchargées mais aucune vue. Images du primaireSOH explicitementUK2025/26 ; nouveau détailDA substantiel Sydney non établi, pas candidat prêt."
+      },
+      {
+        "project": "MIRROR — Open Hydrant",
+        "reason": "Déjà publié20à12h IDmirror-bronx-reflets-roles-surface-2026. Redécouvert21à12h viagalerie18 ; treizephotos téléchargées, huit vues0/1/2/3/4/5/6/9, cinqautres nonvues. Aucune deuxièmefiche."
+      },
+      {
+        "project": "SnowSparkle / Tornar / JYT",
+        "reason": "Les trois œuvres sont désormais publiées et vérifiées au12h du21 ; ne pas les republier viaautrelien,image ou date de relais."
       }
     ],
     "historical_resume_priority": "2026-12-16-06h",
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "À12hParis, contrôler la fraîcheur des collectes et rechercher d’abord nouveautés24h, maximum72h. SnowSparkle13/13planches vues : approfondir la révélation de boule à neige en comparant l’ouverture, contrôler couverture et crédits, sans approuver par défaut. Limite de fraîcheur21décembre12:00:27UTC. TinyOcean/Odyssey/Baal sont publiés et vérifiés au06h, jamais nouvellesfiches viaunautrelien. Préserver les pistes historiques et leurs manques.",
+    "next_action": "À16hParis, contrôler la fraîcheur des collectes et chercher des nouveautés24h, maximum72h. Vérifier la sortie effective du MVBliss annoncé13hParis avant d’en analyser le dispositif. PP Krit et autres pistes restent nonapprouvés. MIKEexpire15:00:15UTC, CRYXIS18à11UTC désormais périmé sans nouvelleinfo substantielle ; ne pas masquer l’âge par les articles20. SnowSparkle/Tornar/JYT sont publiés et vérifiés au12h, pas nouvellesfiches viaunautrelien. Préserver les pistes historiques et leurs manques.",
     "visual_quality_handoff": "Après correction, étoile et lit-nuage Kamisai entièrement visibles dans la carte large et le flux, avec marges latérales sombres ; aucune moitié de personnage coupée. Photo de Liepāja intégrale dans le cadre mobile : silhouettes, sièges et barres du tramway lisibles. Portrait Butcher Babies complet avec son format large et bandes d’origine. Trois titres, accrochesDA, surlignages et leçons présents ; décryptages ouverts et boutons de conservation visibles. Les quatre nouvelles captures fiche1/2/3/flux ont toutes été effectivement vues. Bandeau fixe encore superposé dans les captures longues, masquant une partie du début des analyses ; cette limite n’est pas déclarée corrigée. Aucun visuel de substitution, aucune nudité.",
     "proof_recovery_handoff": "Commit éditoriald8cf75c exact, trois fichiers éditoriaux seuls. Correction de rendu6fee27b déployée. Contrôle original50667819682 tentative2 réussi, artefact17382962562 de19h20 lu directement dansZIPUTF8, empreinte concordante et trois identifiants nouveaux exacts. TroisJSONpublics égaux au commit ; trois décryptages et flux revus après correction. Ancien artefact17383027332 de19h12 non retenu comme preuve finale. Recontrôler Liepāja au suivi20h30, hébergeur externe intermittent. Suivi20h30 réussi : tentative3 du même contrôle exact, nouvelle preuve17382794417 à19h30:54UTC, trois décryptages et flux revus, aucun échec de décodage. Preuve éditoriale originale17382962562 préservée ; aucun double comptage.",
     "user_action_required": false,
@@ -33126,7 +33422,7 @@
       "2026-12-19-16h"
     ]
   },
-  "updated_at": "2026-12-21T06:12:54.216Z",
+  "updated_at": "2026-12-21T11:11:22.108Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -33851,21 +34147,21 @@
       }
     },
     "2026-12-21": {
-      "checked_at": "2026-12-21T06:12:54.216Z",
+      "checked_at": "2026-12-21T11:10:38.652Z",
       "verified_slots": [
-        "2026-12-21-06h"
+        "2026-12-21-06h",
+        "2026-12-21-12h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 6,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-21-12h",
         "2026-12-21-16h",
         "2026-12-21-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "notes": "Une vague régulière du21 vérifiée à07h05Paris : trois projets uniques, C/S/C et visuels authentiques.06h publiée tardivement après trigger06h51.12h/16h/20h restent à faire ; pas journée complète ni cadence à l’heure déclarées.",
+      "notes": "Deux vagues du21 vérifiées :06h et12h, six projets uniques au total. Vague de midi publiée après préparation anticipée, contrôle exact à12h08Paris.16h/20h restent à faire ; matin retardé et journée complète non déclarée.",
       "last_followup_checked_at": "2026-12-21T06:12:54.216Z",
       "last_followup_slot": "2026-12-21-06h",
       "last_followup_status": "public_verified_fresh_reports"
@@ -37524,7 +37820,7 @@
         "browser_decode_test": false
       }
     },
-    "last_editorial_update_at": "2026-12-21T06:07:50.123Z"
+    "last_editorial_update_at": "2026-12-21T11:11:22.108Z"
   },
   "next_wave_preparation_history": [
     {
