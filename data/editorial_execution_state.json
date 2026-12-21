@@ -4818,6 +4818,46 @@
             "text": "La portière donne alors une forme concrète à la possibilité de quitter la scène."
           }
         ]
+      },
+      {
+        "id": "2026-12-21-06h",
+        "slot": "2026-12-21-06h",
+        "status": "public_verified",
+        "projects": [
+          "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
+          "odyssey-wno-plateau-outils-voyage-2026",
+          "balagim-baal-cabinet-masque-emprise-2026"
+        ],
+        "count": 3,
+        "publication_commit": "2cc715cbc4d021ce42de41b136e47b4007a7825c",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 396,
+        "verified_at": "2026-12-21T06:05:00.991Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50739550824",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50739553034",
+        "artifact_id": 17412132339,
+        "artifact_sha256": "a54b4c774d02a7f6ed5d5669854be8ff0cc7ce402ba569ee448f7a6644e10e1a",
+        "proof_head": "2cc715cbc4d021ce42de41b136e47b4007a7825c",
+        "proof_base": "e8218c386329bcac3bc3753983a46d1eae36f24c",
+        "verified_new_projects": [
+          "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
+          "odyssey-wno-plateau-outils-voyage-2026",
+          "balagim-baal-cabinet-masque-emprise-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
+            "text": "Le cadre intérieur rapproche les artistes sans effacer la distance entre leurs lieux."
+          },
+          {
+            "project_id": "odyssey-wno-plateau-outils-voyage-2026",
+            "text": "Le lieu naît de ce que les interprètes peuvent y faire ensemble."
+          },
+          {
+            "project_id": "balagim-baal-cabinet-masque-emprise-2026",
+            "text": "L’emprise se lit dans la différence entre un corps qui subit le lieu et un autre qui l’occupe."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -32279,13 +32319,255 @@
         "notification_required": false,
         "note": "Suivi20h30 préparé à20h27Paris puis contrôle original relancé après20h30. Commitd8cf75c : exactement les trois fichiers éditoriaux et les trois nouveautés Kamisai/Liepāja/Butcher Babies. Pages éditorial et Pages de correction réussis ; Chromium original50667819682 tentative3 réussi à20h30:54Paris, sans erreur de décodage. Nouvelle preuve relue directement dansZIPUTF8, empreinte GitHub concordante, trois identifiants nouveaux exacts, données publiques etHEAD7bf1004 égaux au commit. Ancienne preuve finale de19h20 conservée. Le visuel de Liepāja charge à nouveau après son intermittence antérieure ; aucune garantie de disponibilité permanente d’un serveur tiers. Aucun changement de fiche ou nouvelle vague :91vagues régulières, quatre créneaux du20 et douze nouvelles identités, essai initial inchangé."
       }
+    },
+    "2026-12-21-06h": {
+      "id": "2026-12-21-06h",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-21T06:07:17.815Z",
+      "published_count": 3,
+      "publication_announced": false,
+      "public_render_verified": true,
+      "resume_required": false,
+      "timing": {
+        "scheduled_at": "2026-12-21T05:00:00Z",
+        "triggered_at": "2026-12-21T05:51:28.660Z",
+        "timezone": "Europe/Paris",
+        "slot": "2026-12-21-06h",
+        "is_delayed": true,
+        "early_trigger": false,
+        "actual_publication_at": "2026-12-21T06:00:43.471Z",
+        "note": "Déclenchement tardif à06h51Paris, reprise du créneau06h échu ; les publications ne sont pas attribuées au20ni à un rattrapage historique."
+      },
+      "collection": {
+        "fresh": true,
+        "coherent": true,
+        "wave_id": "local-20261221T055228Z",
+        "report_dates": {
+          "coverage": "2026-12-21T05:52:28.984034+00:00",
+          "inspection": "2026-12-21T05:52:45.002034+00:00",
+          "brief": "2026-12-21T05:52:52.113012+00:00",
+          "rss": "2026-12-21T05:52:52.225278+00:00"
+        },
+        "catalogue_total": 182,
+        "sources_attempted": 182,
+        "sources_opened": 160,
+        "source_failures": 22,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "brief_unapproved": 31,
+        "rss_attempted": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "source_execution": "authorized_existing_local_fallback_completed",
+        "rss_execution": "authorized_existing_local_fallback_completed",
+        "reports_commit": "e8218c386329bcac3bc3753983a46d1eae36f24c",
+        "active_collectors_at_check": [],
+        "refresh_during_this_pass": true,
+        "note": "Rapports locaux puis rapports distants21h45/54du20tous périmés. Fetch/FF57bfa37, métadonnées20runs relues sans collecteur actif : repli local existant une fois,6rapports cohérents et frais à05h52UTC,160sources ouvertes mécaniquement et156inspections ne valent pas182lectures éditoriales. IdentitéGitHub exacte et ID1449156184 confirmés par connecteur. Aucun secret extrait ni accès protégé contourné."
+      },
+      "publication": {
+        "id": "2026-12-21-06h",
+        "slot": "2026-12-21-06h",
+        "status": "public_verified",
+        "projects": [
+          "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
+          "odyssey-wno-plateau-outils-voyage-2026",
+          "balagim-baal-cabinet-masque-emprise-2026"
+        ],
+        "count": 3,
+        "publication_commit": "2cc715cbc4d021ce42de41b136e47b4007a7825c",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 396,
+        "verified_at": "2026-12-21T06:05:00.991Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50739550824",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50739553034",
+        "artifact_id": 17412132339,
+        "artifact_sha256": "a54b4c774d02a7f6ed5d5669854be8ff0cc7ce402ba569ee448f7a6644e10e1a",
+        "proof_head": "2cc715cbc4d021ce42de41b136e47b4007a7825c",
+        "proof_base": "e8218c386329bcac3bc3753983a46d1eae36f24c",
+        "verified_new_projects": [
+          "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
+          "odyssey-wno-plateau-outils-voyage-2026",
+          "balagim-baal-cabinet-masque-emprise-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
+            "text": "Le cadre intérieur rapproche les artistes sans effacer la distance entre leurs lieux."
+          },
+          {
+            "project_id": "odyssey-wno-plateau-outils-voyage-2026",
+            "text": "Le lieu naît de ce que les interprètes peuvent y faire ensemble."
+          },
+          {
+            "project_id": "balagim-baal-cabinet-masque-emprise-2026",
+            "text": "L’emprise se lit dans la différence entre un corps qui subit le lieu et un autre qui l’occupe."
+          }
+        ]
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-21T06:01:59.336Z",
+        "selection": "Trois fiches alternées C/S/C16/18/16 après prospection élargie ; aucun remplissage pour atteindre5. Déduplication contre flux393,analyses407et registre avant ajout, vidéoID et titres absents. TinyOcean véritable film18sur album2 ; Odyssey premièreWNO18/reprise2015 distincte ; Baal véritablefilm20distinct single18. Moins72h àpublication.",
+        "visuals": "TinyOcean :11/11planchesL3à2s97images toutes examinées, dont huit restantes reprises pendant ce passage ; couverture officiellemaxres vue, auteur vignetteAyaneEnmoto. Odyssey : trois fichiers de photographie vus dont petite vignette identique, donc2vues distinctes : équipage1600x1200 et montage1200x1200(monstre/héros/groupe), photosScottSuchman. Baal :16/16planchesL3à2s143images toutes vues, couverturemaxres vue, crédits de chaîneBalagim/SubliminaalRecords. Aucun schéma, aucun visuelIA ou de substitution, aucune nudité, aucune écoute ou vision continue prétendues.",
+        "theory": "AGENTS,barème etBASE_ANALYSE_DA relus. TinyOcean Block/Auslander pour composition et espaces de participation. Odyssey Howard pour fonctions d’une structure à partir des places et actions des corps. Baal Barnwell/Landis pour emprise incarnée par costume/place/posture, sans symbolique gratuite. Aucune nouvelle lecture intégrale des livres Drive prétendue.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=XwWLYByA4Kw",
+            "checked_at": "2026-12-21T06:01:59.336Z",
+            "status": "opened",
+            "locator": "Chaîne officielleGOOD BYE APRIL, publication18décembre10:00:09UTC ; 192s. Description/crédits lus : réalisation et imageSATO BernardShinya, vignetteAyaneEnmoto. Onze planchesL3à2s toutes examinées,97images disponibles ; aucune écoute ou vision continue prétendue."
+          },
+          {
+            "url": "https://tvfan.kyodo.co.jp/music/news-music/1534757",
+            "checked_at": "2026-12-21T06:01:59.336Z",
+            "status": "opened",
+            "locator": "Article du18décembre : collaboration avec林潔心(ddkogi88), participation deHughKeice, sortie duMV distincte de l’albumMOOOOD du2décembre."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/XwWLYByA4Kw/maxresdefault.jpg",
+            "checked_at": "2026-12-21T06:01:59.336Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Image authentique directement ouverteHTTP200 et vue ; crédit/provenance enregistrés, pas de licence ouverte inventée."
+          },
+          {
+            "url": "https://washnatopera.org/odyssey",
+            "checked_at": "2026-12-21T06:01:59.336Z",
+            "status": "opened",
+            "locator": "Page WNO entièrement lueHTTP200 : première18décembre17hWashington, cinq séances18–20auKreeger/ArenaStage,50minutes ; reprise de la productionGlimmerglass deFrancescaZambello. Reprise/mouvementsDylanCole, décorRyanMcGettigan, costumesErikTeague, lumièreA.J.Guban, sonMarkRivet."
+          },
+          {
+            "url": "https://mdtheatreguide.com/2026/12/theatre-review-the-odyssey-presented-by-the-washington-national-opera-at-arena-stage/",
+            "checked_at": "2026-12-21T06:01:59.336Z",
+            "status": "opened",
+            "locator": "Critique AlexanderFerguson du18décembre lue intégralement, légende ScottSuchman ; scène à chemins inclinés, bruitages de vent/tonnerre actionnés à vue par le chœur. Ne pas confondre compte rendu et écoute personnelle."
+          },
+          {
+            "url": "https://www.la-galerie-du-spectacle.fr/l-odyssee-familiale-de-la-wno-a-arena-est-un-delice-total/",
+            "locator": "Compte rendu du18décembre intégralement lu et photographies originales ScottSuchman vues ; attribution des plateformes successivement navire/îles/grotte/palais recoupée.",
+            "checked_at": "2026-12-21T06:01:59.336Z",
+            "status": "opened"
+          },
+          {
+            "url": "https://www.la-galerie-du-spectacle.fr/wp-content/uploads/2026/12/1797614341_29_L-Odyssee-familiale-de-la-WNO-a-Arena-est.jpg",
+            "checked_at": "2026-12-21T06:01:59.336Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Image authentique directement ouverteHTTP200 et vue ; crédit/provenance enregistrés, pas de licence ouverte inventée."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=fljIF0MVc5Y",
+            "checked_at": "2026-12-21T06:01:59.336Z",
+            "status": "opened",
+            "locator": "Chaîne officielle Balagim, vrai clip publié20décembre17:30:09UTC,283s. Description entière lue, dualité humaine/présence intérieure documentée, EP5mars2027. Seize planchesL3à2s toutes vues,143images disponibles. Aucun réalisateur attribué faute de crédit primaire."
+          },
+          {
+            "url": "https://suis-nous.com/balagim-devoile-baal-la-face-sombre-de-son-mini-album-seigneur-de-laube/",
+            "checked_at": "2026-12-21T06:01:59.336Z",
+            "status": "opened",
+            "locator": "Article Pierre du19décembre intégralement luHTTP200 : single18, film annoncé20à18h30France, dualité Baal/Agim ; ne pas dater le clip du18. L’ancien lien audio de l’article n’est pas utilisé comme film."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/fljIF0MVc5Y/maxresdefault.jpg",
+            "checked_at": "2026-12-21T06:01:59.336Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Image authentique directement ouverteHTTP200 et vue ; crédit/provenance enregistrés, pas de licence ouverte inventée."
+          }
+        ],
+        "other_candidates": [
+          {
+            "project": "SWEET STEADY — Snow Sparkle",
+            "url": "https://www.youtube.com/watch?v=yKv6tiAk-YA",
+            "status": "all_storyboards_reviewed_specific_angle_pending",
+            "evidence": "Pendant attente du rendu : les3planches10/11/12restantes effectivement vues. Total13/13planchesL3à2s,112images disponibles, pas écoute. Fin vers3:18–3:36 : groupe costumé sur socle entouré de sapins, puis vue éloignée révélant une boule à neige sur table. Cette révélation d’échelle donne une piste plus précise que le simplebokeh : faire du plateau un objet miniature, à confronter à l’ouverture et aux portraits réels. Pas encore approuvé, couverture non vue. Film18décembre12:00:27UTC, échéance72h21décembre12:00:27UTC : peut être approfondi au12hParis seulement avant cette limite."
+          },
+          {
+            "project": "INI / CRYXIS / Chisa",
+            "status": "prior_handoffs_preserved_not_approved",
+            "evidence": "Dates primaires et3/12planches chacun déjà lues, pas nouvelle observation visuelle pendant ce passage. Angles encore génériques, pas prêts."
+          },
+          {
+            "project": "Tornar / PP Krit / Falcon King / Jules Wileman / Dora Paphides",
+            "status": "historical_and_recent_handoffs_revisited_pending",
+            "evidence": "Relecture next_wave_preparation et scheduled_wave_recovery : aucune publication existante à recontrôler pour les21anciens créneaux incomplets. Reprises conservées séparées : Tornar seule photo promotionnelle et crédit exact encore nonétabli ; PP aperçu40s insuffisant, photocard et interview5novembre exclues ; FalconKing3/6photos vues avant passage, nouveauté18par rapport24novembre nonétablie. Historiques nonclos par la vague du21."
+          },
+          {
+            "project": "ZICO/Lilas — DUET / Phantom Siita / LNGSHOT / Noo Phước Thịnh",
+            "status": "stale_or_duplicate_rediscovery_excluded",
+            "evidence": "Recherche clips20/21retombe sur films déjà identifiés comme anciens : DUET2025,Phantom5juin,LNGSHOT10décembre,Noo17UTC. Aucun visuel additionnel examiné ni nouvel apportDA établi."
+          },
+          {
+            "project": "MIRROR — Open Hydrant / ANNA Rome / Charleston A Christmas Carol",
+            "status": "discovered_not_approved",
+            "evidence": "Recherche complémentaire show/productionphotos20renvoie MIRRORgalerie18(texte seul), ANNAannonce novembre19déc,CarolCharleston ouverture29nov. Aucun visuel de ces trois effectivement examiné ; nouvelapportDA nonétabli, pas remplissage."
+          }
+        ],
+        "limits": "Ordre fin des coupes et synchronisation sonore ne sont pas établis par les storyboards. Les photos de la reprise Odyssey soutiennent les comparaisons d’états ; pas vision continue ni réception public constatée. Les rattrapages historiques conservent leurs manques et ne sont pas comptés comme vagues du jour.",
+        "waiting_research_update_at": "2026-12-21T06:04:00.398Z"
+      },
+      "notes": "Créneau06h repris après déclenchement06h51Paris. Trois nouveautés C/S/C TinyOcean/Odyssey/Baal, scores16/18/16, commit exactement trois fichiers éditoriaux2cc715c. Pages et Chromium originaux réussis, aucune erreur de décodage relevée. verification.json relu directement dansZIPUTF8, SHA256GitHub concordant, head/base et liste exacte des trois nouveauxIDs concordants, troisJSONpublics identiques au commit. Trois captures de cartes et flux réellement vus : couvertures authentiques entières, photoOdyssey chargée, décryptages et surlignages présents. Première vague du21 vérifiée, total92vagues régulières ; essai initial inchangé. Le retard reste enregistré et les anciens manques ne sont pas clos.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 50739550824,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "2cc715cbc4d021ce42de41b136e47b4007a7825c"
+        },
+        "chromium": {
+          "run_id": 50739553034,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "2cc715cbc4d021ce42de41b136e47b4007a7825c",
+          "job_id": 156571336662,
+          "attempt": 1,
+          "decode_failures": 0
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-21T06:07:17.815Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 50739553034,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
+          "odyssey-wno-plateau-outils-voyage-2026",
+          "balagim-baal-cabinet-masque-emprise-2026"
+        ],
+        "result": "Les captures fiche1/2/3 et flux ont toutes été ouvertes et examinées. Vignette officielleTinyOcean entière avec images du studio et de la chanteuse ; photographieScottSuchman d’Odyssey entière, pas recadrée ; couverture officielleBaal entière et sobre. Décryptages et passages surlignés visibles, intérêtDA de carte comparé au texte par Chromium. Aucune erreur de décodage dans les logs. Limite toujours présente : bandeau fixe recouvrant une bande des captures longues, sans prétendre une correction.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues, dont une partie de L’essentiel ; les décryptages ont été ouverts et leur texte contrôlé par Chromium. Ce défaut de capture ne doit pas être déclaré corrigé. Les trois images restent affichées entières, source originale contrôlée. Pas de changement d’interface pendant la veille."
+      },
+      "resume_plan": {
+        "slot": "2026-12-21-06h",
+        "first_step": "completed",
+        "completed_at": "2026-12-21T06:05:00.991Z"
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-21-06h",
-    "previous_slot": "2026-12-20-20h",
-    "checked_at": "2026-12-20T19:23:50.325Z",
-    "status": "20h_complete_next_day_06h_pending",
+    "slot": "2026-12-21-12h",
+    "previous_slot": "2026-12-21-06h",
+    "checked_at": "2026-12-21T06:07:50.123Z",
+    "status": "06h_verified_12h_research_pending",
     "candidate_handoff": [
       {
         "project": "PP Krit — Between My Lips",
@@ -32316,19 +32598,17 @@
         "pending": "Dates primaires confirmées : CRYXIS18à11UTC199s, Chisa19à18:06UTC207s, INI19à12UTC197s. Douze planches téléchargées pour chacun, seulement0/4/8examinées pour chacun. Aucun angle encore assez enrichissant, aucune couverture vue. CRYXIS : abstractions/portraits monochromes, ne pas projeter l’histoire promotionnelle apocalypse/ongles dans le film. Chisa : noir/rouge/colonnes encore générique ; réalisateurAntoineHosselet selon crédits primaires. INI : nouveauHolidaySpecialClip sur chanson2025, convivialitéNoël insuffisante seule. Reprendre les neuf planches non vues de chaque film si pertinent."
       },
       {
-        "project": "GOODBYE APRIL — Tiny Ocean",
-        "url": "https://www.youtube.com/watch?v=XwWLYByA4Kw",
-        "status": "partially_reviewed_not_approved",
-        "pending": "Primaire confirmé18décembre10:00:09UTC,192s, réalisateur/imageSATO BernardShinya, vignetteAyaneEnmoto. Crédits et articleKyodo1534757complets lus.11planches téléchargées, seulement0/5/9vues : studio, rues, chanteuse en insert sur vues urbaines. Huit planches non vues, aucune couverture examinée, angle encore insuffisant ; pas candidat approuvé."
-      },
-      {
         "project": "SWEET STEADY — Snow Sparkle",
         "url": "https://www.youtube.com/watch?v=yKv6tiAk-YA",
-        "status": "partially_reviewed_not_approved",
-        "pending": "Primaire18décembre12:00:27UTC,222s, réalisation/CGKASICO, artYukinaEchizen ; description/crédits lus.13planches téléchargées,0à9vues,10/11/12nonvues. Portraits dans rue illuminée et chorégraphie dans espace blanc ; intimité/bokeh encore trop génériques, pas de couverture vue."
+        "status": "all_storyboards_reviewed_specific_angle_pending",
+        "pending": "Pendant attente du rendu : les3planches10/11/12restantes effectivement vues. Total13/13planchesL3à2s,112images disponibles, pas écoute. Fin vers3:18–3:36 : groupe costumé sur socle entouré de sapins, puis vue éloignée révélant une boule à neige sur table. Cette révélation d’échelle donne une piste plus précise que le simplebokeh : faire du plateau un objet miniature, à confronter à l’ouverture et aux portraits réels. Pas encore approuvé, couverture non vue. Film18décembre12:00:27UTC, échéance72h21décembre12:00:27UTC : peut être approfondi au12hParis seulement avant cette limite."
       }
     ],
-    "already_published_today": [],
+    "already_published_today": [
+      "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
+      "odyssey-wno-plateau-outils-voyage-2026",
+      "balagim-baal-cabinet-masque-emprise-2026"
+    ],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
       "RsyyuwIL3j4",
@@ -32370,7 +32650,9 @@
       "xYyGle2FDxM",
       "Qc1agw_5MNk",
       "-MVXaXO7PxI",
-      "lFEDT5dLbCc"
+      "lFEDT5dLbCc",
+      "XwWLYByA4Kw",
+      "fljIF0MVc5Y"
     ],
     "excluded_stale_or_existing_candidates": [
       {
@@ -32549,7 +32831,7 @@
     "historical_resume_priority": "2026-12-16-06h",
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Préparer le21à6h : vérifier les collecteurs actifs, récupérer les rapports distants puis rafraîchir seulement les manquants ou périmés. Rechercher des sorties réellement nouvelles et des spectacles documentés. Choisir3–7fiches alternées, puis preuve exacte et revue de toutes les captures. Les douze publications du20 sont dédoublonnées ; les rattrapages historiques restent distincts.",
+    "next_action": "À12hParis, contrôler la fraîcheur des collectes et rechercher d’abord nouveautés24h, maximum72h. SnowSparkle13/13planches vues : approfondir la révélation de boule à neige en comparant l’ouverture, contrôler couverture et crédits, sans approuver par défaut. Limite de fraîcheur21décembre12:00:27UTC. TinyOcean/Odyssey/Baal sont publiés et vérifiés au06h, jamais nouvellesfiches viaunautrelien. Préserver les pistes historiques et leurs manques.",
     "visual_quality_handoff": "Après correction, étoile et lit-nuage Kamisai entièrement visibles dans la carte large et le flux, avec marges latérales sombres ; aucune moitié de personnage coupée. Photo de Liepāja intégrale dans le cadre mobile : silhouettes, sièges et barres du tramway lisibles. Portrait Butcher Babies complet avec son format large et bandes d’origine. Trois titres, accrochesDA, surlignages et leçons présents ; décryptages ouverts et boutons de conservation visibles. Les quatre nouvelles captures fiche1/2/3/flux ont toutes été effectivement vues. Bandeau fixe encore superposé dans les captures longues, masquant une partie du début des analyses ; cette limite n’est pas déclarée corrigée. Aucun visuel de substitution, aucune nudité.",
     "proof_recovery_handoff": "Commit éditoriald8cf75c exact, trois fichiers éditoriaux seuls. Correction de rendu6fee27b déployée. Contrôle original50667819682 tentative2 réussi, artefact17382962562 de19h20 lu directement dansZIPUTF8, empreinte concordante et trois identifiants nouveaux exacts. TroisJSONpublics égaux au commit ; trois décryptages et flux revus après correction. Ancien artefact17383027332 de19h12 non retenu comme preuve finale. Recontrôler Liepāja au suivi20h30, hébergeur externe intermittent. Suivi20h30 réussi : tentative3 du même contrôle exact, nouvelle preuve17382794417 à19h30:54UTC, trois décryptages et flux revus, aucun échec de décodage. Preuve éditoriale originale17382962562 préservée ; aucun double comptage.",
     "user_action_required": false,
@@ -32587,7 +32869,7 @@
       "2026-12-19-16h"
     ]
   },
-  "updated_at": "2026-12-20T19:33:41.240Z",
+  "updated_at": "2026-12-21T06:07:50.123Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -33312,12 +33594,13 @@
       }
     },
     "2026-12-21": {
-      "checked_at": "2026-12-20T19:23:50.325Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
+      "checked_at": "2026-12-21T06:07:17.815Z",
+      "verified_slots": [
+        "2026-12-21-06h"
+      ],
+      "verified_new_projects": 3,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-21-06h",
         "2026-12-21-12h",
         "2026-12-21-16h",
         "2026-12-21-20h"
@@ -33325,7 +33608,7 @@
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "notes": "Préparation du lendemain uniquement ; aucun créneau encore échu, aucune publication attribuée au21. Vérifier collectes et sources fraîches au prochain passage."
+      "notes": "Une vague régulière du21 vérifiée à07h05Paris : trois projets uniques, C/S/C et visuels authentiques.06h publiée tardivement après trigger06h51.12h/16h/20h restent à faire ; pas journée complète ni cadence à l’heure déclarées."
     }
   },
   "public_render_format_recovery": {
@@ -36836,7 +37119,7 @@
       "notification_required": false,
       "note": "Suivi20h30 préparé à20h27Paris puis contrôle original relancé après20h30. Commitd8cf75c : exactement les trois fichiers éditoriaux et les trois nouveautés Kamisai/Liepāja/Butcher Babies. Pages éditorial et Pages de correction réussis ; Chromium original50667819682 tentative3 réussi à20h30:54Paris, sans erreur de décodage. Nouvelle preuve relue directement dansZIPUTF8, empreinte GitHub concordante, trois identifiants nouveaux exacts, données publiques etHEAD7bf1004 égaux au commit. Ancienne preuve finale de19h20 conservée. Le visuel de Liepāja charge à nouveau après son intermittence antérieure ; aucune garantie de disponibilité permanente d’un serveur tiers. Aucun changement de fiche ou nouvelle vague :91vagues régulières, quatre créneaux du20 et douze nouvelles identités, essai initial inchangé."
     },
-    "last_editorial_update_at": "2026-12-20T19:23:50.325Z"
+    "last_editorial_update_at": "2026-12-21T06:07:50.123Z"
   },
   "next_wave_preparation_history": [
     {
