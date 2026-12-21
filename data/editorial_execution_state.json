@@ -4898,6 +4898,46 @@
             "text": "La proximité vient du changement de relation : admirer un artiste et recevoir son attention n’occupent pas le même espace."
           }
         ]
+      },
+      {
+        "id": "2026-12-21-16h",
+        "slot": "2026-12-21-16h",
+        "status": "public_verified",
+        "projects": [
+          "north-star-bliss-etoile-fabriquee-ciel-2026",
+          "jisoo-click-npop-colonne-cercle-apparitions-2026",
+          "shiga-riko-guide-carte-carnet-identite-2026"
+        ],
+        "count": 3,
+        "publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 402,
+        "verified_at": "2026-12-21T16:22:42.936Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50844925637",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50844927068",
+        "artifact_id": 17457350966,
+        "artifact_sha256": "f45fad12e92f6f8a4c2e561e490a4e62583d32e79808d1a4125f78cfee78127f",
+        "proof_head": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
+        "proof_base": "5e6fa9b4b5005d403ff52230c4457b5f186d306f",
+        "verified_new_projects": [
+          "north-star-bliss-etoile-fabriquee-ciel-2026",
+          "jisoo-click-npop-colonne-cercle-apparitions-2026",
+          "shiga-riko-guide-carte-carnet-identite-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "north-star-bliss-etoile-fabriquee-ciel-2026",
+            "text": "Le même objet relie la fabrication du décor à sa transformation en paysage."
+          },
+          {
+            "project_id": "jisoo-click-npop-colonne-cercle-apparitions-2026",
+            "text": "Un repère stable permet de faire sentir les variations de présence autour de lui."
+          },
+          {
+            "project_id": "shiga-riko-guide-carte-carnet-identite-2026",
+            "text": "L’identité devient plus riche quand elle fournit les règles de composition, pas seulement la palette."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -33344,43 +33384,80 @@
     },
     "2026-12-21-16h": {
       "id": "2026-12-21-16h",
-      "status": "incomplete",
-      "stage": "editorial_pass_not_recorded_and_reports_stale",
-      "checked_at": "2026-12-21T16:16:09.776Z",
-      "published_count": 0,
-      "publication": null,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-21T16:24:06.419Z",
+      "published_count": 3,
+      "publication": {
+        "id": "2026-12-21-16h",
+        "slot": "2026-12-21-16h",
+        "status": "public_verified",
+        "projects": [
+          "north-star-bliss-etoile-fabriquee-ciel-2026",
+          "jisoo-click-npop-colonne-cercle-apparitions-2026",
+          "shiga-riko-guide-carte-carnet-identite-2026"
+        ],
+        "count": 3,
+        "publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 402,
+        "verified_at": "2026-12-21T16:22:42.936Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50844925637",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/50844927068",
+        "artifact_id": 17457350966,
+        "artifact_sha256": "f45fad12e92f6f8a4c2e561e490a4e62583d32e79808d1a4125f78cfee78127f",
+        "proof_head": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
+        "proof_base": "5e6fa9b4b5005d403ff52230c4457b5f186d306f",
+        "verified_new_projects": [
+          "north-star-bliss-etoile-fabriquee-ciel-2026",
+          "jisoo-click-npop-colonne-cercle-apparitions-2026",
+          "shiga-riko-guide-carte-carnet-identite-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "north-star-bliss-etoile-fabriquee-ciel-2026",
+            "text": "Le même objet relie la fabrication du décor à sa transformation en paysage."
+          },
+          {
+            "project_id": "jisoo-click-npop-colonne-cercle-apparitions-2026",
+            "text": "Un repère stable permet de faire sentir les variations de présence autour de lui."
+          },
+          {
+            "project_id": "shiga-riko-guide-carte-carnet-identite-2026",
+            "text": "L’identité devient plus riche quand elle fournit les règles de composition, pas seulement la palette."
+          }
+        ]
+      },
       "publication_announced": false,
-      "public_render_verified": false,
-      "resume_required": true,
-      "editorial_selection_status": "not_recorded_not_a_zero_subject_decision",
+      "public_render_verified": true,
+      "resume_required": false,
+      "editorial_selection_status": "three_reviewed_projects_publicly_verified",
       "timing": {
         "scheduled_at": "2026-12-21T15:00:00Z",
-        "followup_triggered_at": "2026-12-21T16:11:44.272Z",
+        "triggered_at": "2026-12-21T16:17:07.799Z",
         "timezone": "Europe/Paris",
-        "editorial_trigger_recorded": false,
-        "slot": "2026-12-21-16h"
+        "slot": "2026-12-21-16h",
+        "is_delayed": true,
+        "early_trigger": false,
+        "actual_publication_at": "2026-12-21T16:21:29.413Z",
+        "note": "Reprise du créneau16h échu après le suivi ayant constaté son absence. Pas attribution à20h ni rattrapagehistorique."
       },
       "collection": {
-        "fresh_now": false,
+        "fresh": true,
         "coherent": true,
+        "wave_id": "local-20261221T161757Z",
         "report_dates": {
-          "coverage": "2026-12-21T11:59:39.089895+00:00",
-          "inspection": "2026-12-21T11:59:55.520377+00:00",
-          "brief": "2026-12-21T12:00:05.571508+00:00",
-          "rss": "2026-12-21T12:19:51.926888+00:00"
+          "coverage": "2026-12-21T16:17:58.204546+00:00",
+          "inspection": "2026-12-21T16:18:20.737266+00:00",
+          "brief": "2026-12-21T16:18:29.312328+00:00",
+          "rss": "2026-12-21T16:18:29.422892+00:00"
         },
-        "report_age_seconds": {
-          "coverage": 15329,
-          "inspection": 15313,
-          "brief": 15303,
-          "rss": 14116
-        },
-        "wave_id": "github-50795686001",
+        "catalogue_total": 182,
         "sources_attempted": 182,
-        "sources_opened": 156,
-        "source_failures": 26,
+        "sources_opened": 162,
+        "source_failures": 20,
         "inspections_attempted": 160,
-        "inspections_opened": 157,
+        "inspections_opened": 156,
         "brief_unapproved": 32,
         "rss_attempted": 43,
         "rss_parsed": 41,
@@ -33397,48 +33474,12 @@
             "error": "HTTP Error 403: Forbidden"
           }
         ],
-        "active_collectors": [],
-        "latest_collectors": [
-          {
-            "id": 50799176101,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-21T12:19:42Z"
-          },
-          {
-            "id": 50795686572,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-21T11:59:27Z"
-          },
-          {
-            "id": 50795686001,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-21T11:59:27Z"
-          },
-          {
-            "id": 50792552927,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-21T11:40:04Z"
-          }
-        ],
-        "refresh_required": [
-          "coverage",
-          "inspection",
-          "brief",
-          "rss"
-        ],
-        "refreshed_during_alert": false,
-        "source_execution": "github_success_but_stale_at_followup",
-        "rss_execution": "github_success_but_stale_at_followup",
-        "latest_collection_commit": "e4739c1e01dd26f713e99237bc2d46e16e6f08a8",
-        "note": "Fetch4be5292vers e4739c1 : seuls les six rapports ont changé, aucune fiche. Dernière couverture11h59UTC, brief12h00, RSS12h19 ; tous dépassent une heure au suivi17h15Paris. Collecteurs réussis mais aucun actif. Un déploiementPages de rapports ne constitue pas une vague éditoriale. Rafraîchir les deux groupes au prochain passage éditorial, avec vérification des runs actifs avant relance. Aucun déclenchement de collecte ni fiche pendant cette alerte."
+        "source_execution": "authorized_existing_local_fallback_completed",
+        "rss_execution": "authorized_existing_local_fallback_completed",
+        "reports_commit": "5e6fa9b4b5005d403ff52230c4457b5f186d306f",
+        "active_collectors_at_check": [],
+        "refresh_during_this_pass": true,
+        "note": "Rapports11h59/12h19périmés, fetchsansnouvellecollecte ; aucun collecteur actif parmi20runs. Repli local existant une fois, six rapports frais cohérents au commit5e6fa9b.162ouvertures mécaniques ne valent pas182lectureséditoriales. IdentitéGitHubnomexactetID1449156184 confirmés par connecteur."
       },
       "followup": {
         "checked_at": "2026-12-21T16:16:09.776Z",
@@ -33589,22 +33630,299 @@
       },
       "resume_plan": {
         "slot": "2026-12-21-16h",
-        "first_step": "refresh_missing_or_stale_reports_after_checking_active_runs",
-        "next_steps": [
-          "Reprendre les pistes de next_wave_preparation et vérifier les dates primaires ; MIKE et CRYXIS sont périmés sans nouvelleinformationDA.",
-          "Vérifier la vraie sortie deBliss annoncée13hParis, puis choixDA et visuels ; ne pas approuver une annonce seule.",
-          "Dédoublonner, relire et publier seulement au passage éditorial, puis preuve exacte et contrôle visuel."
+        "first_step": "completed",
+        "completed_at": "2026-12-21T16:22:42.936Z"
+      },
+      "recovery_from_followup": {
+        "checked_at": "2026-12-21T16:16:09.776Z",
+        "stage": "editorial_pass_not_recorded_and_reports_stale",
+        "followup": {
+          "checked_at": "2026-12-21T16:16:09.776Z",
+          "scheduled_checkin_at": "2026-12-21T16:11:44.272Z",
+          "intended_check_at": "2026-12-21T15:30:00Z",
+          "early_trigger": false,
+          "is_delayed": true,
+          "slot": "2026-12-21-16h",
+          "status": "editorial_pass_not_recorded_and_reports_stale",
+          "repository_identity": {
+            "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+            "id": 1449156184,
+            "verified_by": "github_connector_get_repo"
+          },
+          "publications_during_alert": 0,
+          "announced_publication_count": 0,
+          "publication_commit": null,
+          "projects": [],
+          "public_render_verified": false,
+          "last_verified_publication": {
+            "slot": "2026-12-21-12h",
+            "publication_commit": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
+            "proof_base": "9ab6f72908ef3ddc6b9e77106da14fd7e12059ff",
+            "projects": [
+              "sweet-steady-snow-sparkle-echelle-souvenir-2026",
+              "mambo-tornar-tapis-memoire-temps-2026",
+              "jyt-this-christmas-cadeaux-distance-public-2026"
+            ],
+            "count": 3,
+            "feed_count": 399,
+            "commit_exactly_three_editorial_files": true,
+            "registry_wave_exact": true,
+            "unique_registration": true,
+            "verification_json_read_directly_from_zip": true,
+            "artifact_id": 17431413966,
+            "artifact_sha256": "e467ee2d97d9efc5b813e2c116df91110a59724f901c77e11ac45380098899a1",
+            "artifact_digest_matches_github": true,
+            "exact_verified_new_projects": true,
+            "runs": [
+              {
+                "id": 50786921367,
+                "name": "pages build and deployment",
+                "status": "completed",
+                "conclusion": "success",
+                "head": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a"
+              },
+              {
+                "id": 50786921912,
+                "name": "RADAR DA — rendu public",
+                "status": "completed",
+                "conclusion": "success",
+                "head": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a"
+              }
+            ],
+            "public_three_json_equal_editorial_commit": true,
+            "current_head": "e4739c1e01dd26f713e99237bc2d46e16e6f08a8",
+            "current_head_three_json_equal_editorial_commit": true,
+            "original_proof_checked_at": "2026-12-21T11:08:16.277Z",
+            "prior_visual_review_preserved": true,
+            "new_visual_review_during_alert": false,
+            "new_render_during_alert": false,
+            "reports_fresh_at_that_publication": true
+          },
+          "collection": {
+            "fresh_now": false,
+            "coherent": true,
+            "report_dates": {
+              "coverage": "2026-12-21T11:59:39.089895+00:00",
+              "inspection": "2026-12-21T11:59:55.520377+00:00",
+              "brief": "2026-12-21T12:00:05.571508+00:00",
+              "rss": "2026-12-21T12:19:51.926888+00:00"
+            },
+            "report_age_seconds": {
+              "coverage": 15329,
+              "inspection": 15313,
+              "brief": 15303,
+              "rss": 14116
+            },
+            "wave_id": "github-50795686001",
+            "sources_attempted": 182,
+            "sources_opened": 156,
+            "source_failures": 26,
+            "inspections_attempted": 160,
+            "inspections_opened": 157,
+            "brief_unapproved": 32,
+            "rss_attempted": 43,
+            "rss_parsed": 41,
+            "rss_failed": 2,
+            "rss_failures": [
+              {
+                "source": "Jack Morton",
+                "url": "https://jackmorton.com/feed",
+                "error": "HTTP Error 403: Forbidden"
+              },
+              {
+                "source": "BP&O",
+                "url": "https://bpando.org/feed",
+                "error": "HTTP Error 403: Forbidden"
+              }
+            ],
+            "active_collectors": [],
+            "latest_collectors": [
+              {
+                "id": 50799176101,
+                "name": "RADAR DA - collecte RSS et audit",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-21T12:19:42Z"
+              },
+              {
+                "id": 50795686572,
+                "name": "RADAR DA - collecte RSS et audit",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-21T11:59:27Z"
+              },
+              {
+                "id": 50795686001,
+                "name": "RADAR DA — collecte des sources",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-21T11:59:27Z"
+              },
+              {
+                "id": 50792552927,
+                "name": "RADAR DA — collecte des sources",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-21T11:40:04Z"
+              }
+            ],
+            "refresh_required": [
+              "coverage",
+              "inspection",
+              "brief",
+              "rss"
+            ],
+            "refreshed_during_alert": false,
+            "source_execution": "github_success_but_stale_at_followup",
+            "rss_execution": "github_success_but_stale_at_followup",
+            "latest_collection_commit": "e4739c1e01dd26f713e99237bc2d46e16e6f08a8",
+            "note": "Fetch4be5292vers e4739c1 : seuls les six rapports ont changé, aucune fiche. Dernière couverture11h59UTC, brief12h00, RSS12h19 ; tous dépassent une heure au suivi17h15Paris. Collecteurs réussis mais aucun actif. Un déploiementPages de rapports ne constitue pas une vague éditoriale. Rafraîchir les deux groupes au prochain passage éditorial, avec vérification des runs actifs avant relance. Aucun déclenchement de collecte ni fiche pendant cette alerte."
+          },
+          "resume_editorial_slot": "2026-12-21-16h",
+          "user_action_required": false,
+          "notification_required": false,
+          "note": "Suivi16h30 déclenché tardivement à17h11Paris. Aucun registre de vague16h ni projet de ce créneau dans le flux ou le registre, et aucune modification éditoriale depuis12h ; cette absence ne vaut pas décision éditoriale justifiée de zéro sujet. Les déploiements récents ne concernent que les collectes. La vraie dernière publication demeure12h a2ea1e9 : trois nouveauxIDs exacts, preuveZIPUTF8 et empreinteGitHub relues, Pages/Chromium réussis, publicJSON identiques au commit. Cette preuve ne valide pas16h. Rapports périmés et aucun collecteur actif. Reprendre16h au prochain passage éditorial, séparément de20h et des historiques. Aucune nouvelle fiche pendant l’alerte,93vagues et six projets vérifiés du21 inchangés."
+        }
+      },
+      "research_audit": {
+        "status": "completed_with_exact_public_proof",
+        "checked_at": "2026-12-21T16:22:15.039Z",
+        "selection": "Trois fiches alternées C/S/C17/17/16 : BlissvraiMV21à12UTC, JISOOnouvelleprestationNPOP21à04UTC, ShigaRikopremieroriginal21à10UTC. Déduplication contre flux399, analyses413etregistre, ycomprislesdeuxversionsNPOP/JISOOmêmeprojet. Tousdans24h. Pasquota5rempliavecdufaible.",
+        "visuals": "Bliss12/12planchesL3à2s104images et couverturemaxres toutes vues. NPOP10/10planchesL3à2s84imageset couverturemaxres vues ; doublonversionJISOO10planches téléchargées seulement, noncomptées. ShigaRiko14/14planchesL3à2s121imageset couverturemaxres toutes vues. Illustrationduclipattribuéeàseri etvidéo淘々, pasunémaartificielgénérédesubstitution. Aucune nudité ; aucune écoute ou vision continue prétendues.",
+        "theory": "BASE_ANALYSE_DA déjàluependantjournée, principes repris : BlissBarnwell objetqui changefonction ; JISOOHoward/Block/Auslander espacefixe/occupationsetlecturecaptation ; ShigaBarnwell/Block fonctiondesformatsgraphiques. AGENTSetbarèmerelus. PaslectureintégraleouvragesDriveprétendue.",
+        "sources_opened": [
+          {
+            "url": "https://www.youtube.com/watch?v=b9pBFb97w7s",
+            "checked_at": "2026-12-21T16:22:15.039Z",
+            "status": "opened",
+            "locator": "Chaîne officielle, dateprimaire 2026-12-21T12:00:07Z, description et crédits lus ; images originales du film examinées par planchesL3à2s, couverturemaxres ouverteHTTP200 et vue. Aucun extraitaudio analysé."
+          },
+          {
+            "url": "https://asiangl.com/actress-pairing-news/north-star-all-star-bliss-special-single-ginnyjayna-applemim-garnmie/",
+            "checked_at": "2026-12-21T16:22:15.039Z",
+            "status": "opened_or_full_public_text_read",
+            "locator": "Article20 intégralement lu : six artistes en trois duos et film prévu21à19hBangkok. Date effective21à12:00:07UTC vérifiée sur le vrai film, pas sur le teaser."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/b9pBFb97w7s/maxresdefault.jpg",
+            "checked_at": "2026-12-21T16:22:15.039Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Couverture originaleHTTP200 réellementvue ; créditenregistré, paslicenceouverteinventée."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=mqnm-bliL9g",
+            "checked_at": "2026-12-21T16:22:15.039Z",
+            "status": "opened",
+            "locator": "Chaîne officielle, dateprimaire 2026-12-21T04:00:36Z, description et crédits lus ; images originales du film examinées par planchesL3à2s, couverturemaxres ouverteHTTP200 et vue. Aucun extraitaudio analysé."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=V2HdYJVmepg",
+            "checked_at": "2026-12-21T16:22:15.039Z",
+            "status": "opened_or_full_public_text_read",
+            "locator": "Même prestation165s publiée sur chaîne officielleJISOO21à04:00:01UTC. Description et métadonnées lues, pas une deuxième identité. VersionNPOP4K21à04:00:36UTC retenue."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/mqnm-bliL9g/maxresdefault.jpg",
+            "checked_at": "2026-12-21T16:22:15.039Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Couverture originaleHTTP200 réellementvue ; créditenregistré, paslicenceouverteinventée."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=HoLgg_uEKuo",
+            "checked_at": "2026-12-21T16:22:15.039Z",
+            "status": "opened",
+            "locator": "Chaîne officielle, dateprimaire 2026-12-21T10:00:09Z, description et crédits lus ; images originales du film examinées par planchesL3à2s, couverturemaxres ouverteHTTP200 et vue. Aucun extraitaudio analysé."
+          },
+          {
+            "url": "https://vtubernow.net/en/topics/2026-12-19-shigariko/",
+            "checked_at": "2026-12-21T16:22:15.039Z",
+            "status": "opened_or_full_public_text_read",
+            "locator": "Actualité19 lue : premier original annoncé21à19hJST, WAKUTOmusique, seriillustration, 淘々vidéo. Première effective21à10:00:09UTC vérifiée sur primaire."
+          },
+          {
+            "url": "https://i.ytimg.com/vi/HoLgg_uEKuo/maxresdefault.jpg",
+            "checked_at": "2026-12-21T16:22:15.039Z",
+            "status": "opened_and_visually_reviewed",
+            "locator": "Couverture originaleHTTP200 réellementvue ; créditenregistré, paslicenceouverteinventée."
+          }
         ],
-        "historical_slots_separate": true,
-        "next_scheduled_slot": "2026-12-21-20h"
+        "other_candidates": [
+          {
+            "project": "KenshiYonezu — Harugatomori",
+            "status": "rejected_stale_primary",
+            "evidence": "Agrégateur21ditnouveau, maisBillboardJapon14décembre168430confirmeMVkhwBi-fJ1Woetfilm11. PasnouvelleinfoDAétablie, aucunvisuelvu."
+          },
+          {
+            "project": "MIKE / CRYXIS / SKRYU / A Sherlock Carol / AlmostMaine",
+            "status": "stale_or_existing_excluded",
+            "evidence": "MIKE18à15UTCetCRYXIS18à11désormais>72h. SKRYUdéjàpublié20à16h ; Sherlockphotos17etAlmostMainecritique16/visite10tropanciens. Aucune nouvellefiche."
+          },
+          {
+            "project": "PPKrit / FalconKing / Chisa / INI",
+            "status": "prior_handoffs_preserved_pending",
+            "evidence": "PPcomplémentderecherche21retrouvephotocard19etinterview5novembre, pasnouveauplateauvu. Autrespistesrelues, aucuneimageadditionnellevuedanscepassage ; nouveautéFalconKingtoujoursnonétablie. Historiquesconservésséparés."
+          }
+        ],
+        "limits": "Aucune synchronisation musicale déduite des planches. Créditstechniquesprécisnonattribuésfauteécritslisibles, saufseri/淘々explicitementdansdescription. EffetdelumièreBlissnonattribuéàprojectionpratiqueouVFX. DeuxversionsJISOO/NPOPuneidentité."
+      },
+      "notes": "Créneau16h repris tardivement après le suivi ayant constaté son absence. Trois nouvelles fiches C/S/C Bliss/JISOONPOP/ShigaRiko17/17/16, toutesréellementpubliées21. Commitdd83d72 exactement les trois fichierséditoriaux, rapports5e6fa9b frais avantpublication. Pages et Chromium originaux réussis ; ZIPUTF8 directementrelu, empreinteGitHub concordante, head/base et liste exacte des trois nouveauxIDs, troisJSONpublics identiquesaucommit. Capturesfiche1/2/3etflux toutesréellementvues, troisimages authentiquesentières, décryptages et surlignagesprésents. Troisvaguesdu21 et neufnouveauxprojetsuniques,94vaguesrégulières ; essaiinitial déjàvalidé inchangé, pasnouvelleannonce devalidationinitiale. Retard et anciennealertesontconservés,20h et historiquesrestentséparés.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 50844925637,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "dd83d72977ca3324077dd79b1132e87b6bc108ff"
+        },
+        "chromium": {
+          "run_id": 50844927068,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
+          "job_id": 156926540136,
+          "attempt": 1
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-21T16:24:06.419Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 50844927068,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "north-star-bliss-etoile-fabriquee-ciel-2026",
+          "jisoo-click-npop-colonne-cercle-apparitions-2026",
+          "shiga-riko-guide-carte-carnet-identite-2026"
+        ],
+        "result": "Les quatre capturesontétéouvertesetexaminées : photoofficielleBliss avec les sixinterprètes, portraitofficielNPOPdeJISOO, illustrationauthentiqueduclipShigaRikocréditéeseri. Imagesentières, textesetpassagessurlignésvisibles ; intérêtsDAcomparésparChromiumauxanalyses. Bandeaufixedanscaptureslonguestoujoursprésent, pasdéclaréréparé. Aucun schéma de substitution, l’illustration estl’œuvreoriginaleduclip.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues ; les décryptages ont été ouverts et leur texte contrôlé par Chromium. Ce défaut de capture n’est pas déclaré corrigé. Les trois couvertures authentiques sont affichées entières ; ShigaRiko utilise une illustration originale du clip et ses créateurs sont crédités. Aucun changement de l’interface pendant la veille."
+      },
+      "followup_resolution": {
+        "resolved_at": "2026-12-21T16:24:39.814Z",
+        "original_check_at": "2026-12-21T16:16:09.776Z",
+        "status": "resolved_by_three_new_publicly_verified_cards",
+        "publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
+        "artifact_id": 17457350966,
+        "projects": [
+          "north-star-bliss-etoile-fabriquee-ciel-2026",
+          "jisoo-click-npop-colonne-cercle-apparitions-2026",
+          "shiga-riko-guide-carte-carnet-identite-2026"
+        ],
+        "note": "L’alerte16h30nepubliaitrien ; repriseéditorialedistincte17h17, troisnouveautésvérifiées17h22. Anciennealerteconservée."
       }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-21-16h",
-    "previous_slot": "2026-12-21-12h",
-    "checked_at": "2026-12-21T16:16:09.776Z",
-    "status": "16h_overdue_editorial_recovery_required",
+    "slot": "2026-12-21-20h",
+    "previous_slot": "2026-12-21-16h",
+    "checked_at": "2026-12-21T16:24:39.814Z",
+    "status": "16h_recovery_verified_20h_research_pending",
     "candidate_handoff": [
       {
         "project": "PP Krit — Between My Lips",
@@ -33627,18 +33945,6 @@
         "project": "INI — Present / CRYXIS — melancholia / Chisa — Drugz in love",
         "status": "partially_reviewed_not_approved",
         "pending": "Dates primaires confirmées : CRYXIS18à11UTC199s, Chisa19à18:06UTC207s, INI19à12UTC197s. Douze planches téléchargées pour chacun, seulement0/4/8examinées pour chacun. Aucun angle encore assez enrichissant, aucune couverture vue. CRYXIS : abstractions/portraits monochromes, ne pas projeter l’histoire promotionnelle apocalypse/ongles dans le film. Chisa : noir/rouge/colonnes encore générique ; réalisateurAntoineHosselet selon crédits primaires. INI : nouveauHolidaySpecialClip sur chanson2025, convivialitéNoël insuffisante seule. Reprendre les neuf planches non vues de chaque film si pertinent."
-      },
-      {
-        "project": "MIKE / Max B — A Little More",
-        "url": "https://www.youtube.com/watch?v=ZPXogDWS1P8",
-        "status": "partially_reviewed_not_approved_freshness_expiring",
-        "pending": "Film18décembre15:00:15UTC,218s,13planches téléchargées,0/4/8/12vues,9nonvues. Crédits NicholasStaffordBriggs/JeffClanet/twocaats lus. Ville/tunnel/portraits, pas angle encore assez enrichissant, aucune couverturevue. Limite72h21décembre15:00:15UTC : à16hParis plus que15s, ne pas miser sur cette piste pour remplir le créneau. Aucune nouvelle révélationDA20établie par relais."
-      },
-      {
-        "project": "North Star All Star — Bliss",
-        "url": "https://asiangl.com/actress-pairing-news/north-star-all-star-bliss-special-single-ginnyjayna-applemim-garnmie/",
-        "status": "full_video_announced_not_yet_reviewed",
-        "pending": "Article20lu : MV21à19hBangkok, soit12hUTC/13hParis, encore futur pendant préparation12h. Six artistes, conceptphotos/teaser19/20 ne prouvent pas le film complet. À16h vérifier publication primaire réelle et chercher un choixDA ; aucun visuel examiné ici, aucune approbation."
       }
     ],
     "already_published_today": [
@@ -33647,7 +33953,10 @@
       "balagim-baal-cabinet-masque-emprise-2026",
       "sweet-steady-snow-sparkle-echelle-souvenir-2026",
       "mambo-tornar-tapis-memoire-temps-2026",
-      "jyt-this-christmas-cadeaux-distance-public-2026"
+      "jyt-this-christmas-cadeaux-distance-public-2026",
+      "north-star-bliss-etoile-fabriquee-ciel-2026",
+      "jisoo-click-npop-colonne-cercle-apparitions-2026",
+      "shiga-riko-guide-carte-carnet-identite-2026"
     ],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
@@ -33694,7 +34003,11 @@
       "XwWLYByA4Kw",
       "fljIF0MVc5Y",
       "yKv6tiAk-YA",
-      "ys8n9FlWjIQ"
+      "ys8n9FlWjIQ",
+      "b9pBFb97w7s",
+      "mqnm-bliL9g",
+      "V2HdYJVmepg",
+      "HoLgg_uEKuo"
     ],
     "excluded_stale_or_existing_candidates": [
       {
@@ -33876,12 +34189,20 @@
       {
         "project": "SnowSparkle / Tornar / JYT",
         "reason": "Les trois œuvres sont désormais publiées et vérifiées au12h du21 ; ne pas les republier viaautrelien,image ou date de relais."
+      },
+      {
+        "project": "Bliss / JISOO CLICK NPOP / Shiga Riko original",
+        "reason": "Désormais publiés et vérifiés au16h21. Les versionsNPOPmqnm-bliL9getJISOOV2HdYJVmepgsontlamêmeprestation, jamaisdeuxfiches."
+      },
+      {
+        "project": "Harugatomori / MIKE / CRYXIS",
+        "reason": "FilmKenshi14décembrepasnouveau21 ; MIKE18à15UTCetCRYXIS18à11>72h. PasnouvelleinfoDAétablie, paspublicationavecdatederelais."
       }
     ],
     "historical_resume_priority": "2026-12-16-06h",
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Reprendre16h au prochain passage éditorial : contrôler les runs actifs puis rafraîchir couverture/inspection/brief etRSS périmés, reprendre les pistes enregistrées avec dates réelles. Ne pas attribuer12h ou un commit de collecte à16h. Maintenir20h et les anciens rattrapages séparés.",
+    "next_action": "Veille20h : recontrôler collecteurs et fraîcheur, rechercher de nouvellesidentités.16h terminé aprèsreprise, ne pasrepublier les troisprojets. Suivi historique dephotoLiepāja et ancienscréneaux gardés séparés.",
     "visual_quality_handoff": "Après correction, étoile et lit-nuage Kamisai entièrement visibles dans la carte large et le flux, avec marges latérales sombres ; aucune moitié de personnage coupée. Photo de Liepāja intégrale dans le cadre mobile : silhouettes, sièges et barres du tramway lisibles. Portrait Butcher Babies complet avec son format large et bandes d’origine. Trois titres, accrochesDA, surlignages et leçons présents ; décryptages ouverts et boutons de conservation visibles. Les quatre nouvelles captures fiche1/2/3/flux ont toutes été effectivement vues. Bandeau fixe encore superposé dans les captures longues, masquant une partie du début des analyses ; cette limite n’est pas déclarée corrigée. Aucun visuel de substitution, aucune nudité.",
     "proof_recovery_handoff": "Commit éditoriald8cf75c exact, trois fichiers éditoriaux seuls. Correction de rendu6fee27b déployée. Contrôle original50667819682 tentative2 réussi, artefact17382962562 de19h20 lu directement dansZIPUTF8, empreinte concordante et trois identifiants nouveaux exacts. TroisJSONpublics égaux au commit ; trois décryptages et flux revus après correction. Ancien artefact17383027332 de19h12 non retenu comme preuve finale. Recontrôler Liepāja au suivi20h30, hébergeur externe intermittent. Suivi20h30 réussi : tentative3 du même contrôle exact, nouvelle preuve17382794417 à19h30:54UTC, trois décryptages et flux revus, aucun échec de décodage. Preuve éditoriale originale17382962562 préservée ; aucun double comptage.",
     "user_action_required": false,
@@ -33923,7 +34244,7 @@
       "2026-12-19-16h"
     ]
   },
-  "updated_at": "2026-12-21T16:16:09.776Z",
+  "updated_at": "2026-12-21T16:24:39.814Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -34648,22 +34969,21 @@
       }
     },
     "2026-12-21": {
-      "checked_at": "2026-12-21T16:16:09.776Z",
+      "checked_at": "2026-12-21T16:24:06.419Z",
       "verified_slots": [
         "2026-12-21-06h",
-        "2026-12-21-12h"
-      ],
-      "verified_new_projects": 6,
-      "incomplete_slots": [
+        "2026-12-21-12h",
         "2026-12-21-16h"
       ],
+      "verified_new_projects": 9,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-21-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-21-16h",
-      "notes": "06h/12h vérifiées, six nouveauxprojets. Au suivi16h30 retardé : aucune exécution éditoriale16h enregistrée, zéro nouvelleidentité de ce créneau, collectes périmées ; reprise16h requise.20h reste à venir. Les déploiements des rapports ne sont pas des publications.",
+      "resume_priority": null,
+      "notes": "06h/12h/16h désormaisvérifiées, neufnouvellesidentitésdu21.16h repriseaprèsconstatd’absenceausuivietdéclenchement17h17Paris, contrôleexact17h22:42Paris.20h resteàfaire, journéecomplèteetcadenceàl’heurenondéclarées.",
       "last_followup_checked_at": "2026-12-21T16:16:09.776Z",
       "last_followup_slot": "2026-12-21-16h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale"
@@ -35014,7 +35334,7 @@
   "followup_recovery": {
     "checked_at": "2026-12-21T16:16:09.776Z",
     "slot": "2026-12-21-16h",
-    "priority": "2026-12-21-16h",
+    "priority": "2026-12-21-20h",
     "other_incomplete_slots": [
       "2026-11-26-20h",
       "2026-11-29-20h",
@@ -35038,37 +35358,33 @@
       "2026-12-19-12h",
       "2026-12-19-16h"
     ],
-    "next_action": "Reprendre16h au prochain passage éditorial : contrôler les runs actifs puis rafraîchir couverture/inspection/brief etRSS périmés, reprendre les pistes enregistrées avec dates réelles. Ne pas attribuer12h ou un commit de collecte à16h. Maintenir20h et les anciens rattrapages séparés.",
+    "next_action": "Veille20h : recontrôler collecteurs et fraîcheur, rechercher de nouvellesidentités.16h terminé aprèsreprise, ne pasrepublier les troisprojets. Suivi historique dephotoLiepāja et ancienscréneaux gardés séparés.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "editorial_pass_not_recorded_and_reports_stale",
-    "last_verified_publication_commit": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
+    "status": "16h_missing_pass_resolved_by_editorial_publication",
+    "last_verified_publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
     "last_verified_publication_count": 3,
-    "collection_refresh_required": true,
+    "collection_refresh_required": false,
     "user_action_required": false,
     "note": "Suivi16h30 déclenché tardivement à17h11Paris. Aucun registre de vague16h ni projet de ce créneau dans le flux ou le registre, et aucune modification éditoriale depuis12h ; cette absence ne vaut pas décision éditoriale justifiée de zéro sujet. Les déploiements récents ne concernent que les collectes. La vraie dernière publication demeure12h a2ea1e9 : trois nouveauxIDs exacts, preuveZIPUTF8 et empreinteGitHub relues, Pages/Chromium réussis, publicJSON identiques au commit. Cette preuve ne valide pas16h. Rapports périmés et aucun collecteur actif. Reprendre16h au prochain passage éditorial, séparément de20h et des historiques. Aucune nouvelle fiche pendant l’alerte,93vagues et six projets vérifiés du21 inchangés.",
     "resolution": {
-      "resolved_at": "2026-12-20T09:49:38.888Z",
-      "original_followup_checked_at": "2026-12-20T09:36:43.186Z",
+      "resolved_at": "2026-12-21T16:24:39.814Z",
+      "original_check_at": "2026-12-21T16:16:09.776Z",
       "status": "resolved_by_three_new_publicly_verified_cards",
-      "slot": "2026-12-20-06h",
-      "publication_commit": "24387c2d157fcfa6b0a2ee198ef76c66aaf75675",
+      "publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
+      "artifact_id": 17457350966,
       "projects": [
-        "kylie-hot-in-december-sapins-costumes-decor-2026",
-        "mary-poppins-phoenix-cuisine-magie-reversible-2026",
-        "joo-woojae-photographer-camera-regard-partage-2026"
+        "north-star-bliss-etoile-fabriquee-ciel-2026",
+        "jisoo-click-npop-colonne-cercle-apparitions-2026",
+        "shiga-riko-guide-carte-carnet-identite-2026"
       ],
-      "verified_at": "2026-12-20T09:47:44.545Z",
-      "render_run": 50609401572,
-      "artifact_id": 17359043246,
-      "preserves_original_missing_observation": true,
-      "user_action_required": false
+      "note": "L’alerte16h30nepubliaitrien ; repriseéditorialedistincte17h17, troisnouveautésvérifiées17h22. Anciennealerteconservée."
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-21-12h",
-      "publication_commit": "a2ea1e9cd40e30ba9f6e9a6e46e439badd3bbb3a",
+      "slot": "2026-12-21-16h",
+      "publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
       "count": 3,
-      "verified_at": "2026-12-21T11:08:16.277Z"
+      "verified_at": "2026-12-21T16:22:42.936Z"
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -35189,6 +35505,19 @@
         "artifact_id": 17330990409,
         "preserves_original_missing_observation": true,
         "user_action_required": false
+      },
+      {
+        "resolved_at": "2026-12-21T16:24:39.814Z",
+        "original_check_at": "2026-12-21T16:16:09.776Z",
+        "status": "resolved_by_three_new_publicly_verified_cards",
+        "publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
+        "artifact_id": 17457350966,
+        "projects": [
+          "north-star-bliss-etoile-fabriquee-ciel-2026",
+          "jisoo-click-npop-colonne-cercle-apparitions-2026",
+          "shiga-riko-guide-carte-carnet-identite-2026"
+        ],
+        "note": "L’alerte16h30nepubliaitrien ; repriseéditorialedistincte17h17, troisnouveautésvérifiées17h22. Anciennealerteconservée."
       }
     ],
     "check_history": [
@@ -38627,7 +38956,7 @@
       "notification_required": false,
       "note": "Suivi16h30 déclenché tardivement à17h11Paris. Aucun registre de vague16h ni projet de ce créneau dans le flux ou le registre, et aucune modification éditoriale depuis12h ; cette absence ne vaut pas décision éditoriale justifiée de zéro sujet. Les déploiements récents ne concernent que les collectes. La vraie dernière publication demeure12h a2ea1e9 : trois nouveauxIDs exacts, preuveZIPUTF8 et empreinteGitHub relues, Pages/Chromium réussis, publicJSON identiques au commit. Cette preuve ne valide pas16h. Rapports périmés et aucun collecteur actif. Reprendre16h au prochain passage éditorial, séparément de20h et des historiques. Aucune nouvelle fiche pendant l’alerte,93vagues et six projets vérifiés du21 inchangés."
     },
-    "last_editorial_update_at": "2026-12-21T11:11:22.108Z"
+    "last_editorial_update_at": "2026-12-21T16:24:39.814Z"
   },
   "next_wave_preparation_history": [
     {
