@@ -1,21 +1,21 @@
 {
-  "wave_id": "github-50795686001",
-  "updated_at": "2026-12-21T11:59:55.351314+00:00",
+  "wave_id": "local-20261221T161757Z",
+  "updated_at": "2026-12-21T16:18:20.563395+00:00",
   "status": "selection_non_verifiee",
   "warning": "Scores = priorisation de liens, jamais validation editoriale, date ou droit image.",
   "total_discoveries": 3000,
-  "ranked": 432,
+  "ranked": 419,
   "shortlisted": 160,
   "by_category": {
     "14 Musique Clips": 55,
-    "01 Spectacle Concert": 32,
+    "01 Spectacle Concert": 30,
     "02 TV Broadcast": 21,
-    "15 Danse Performance": 1,
-    "09 France Pro": 43,
-    "08 Immersif CGI Motion": 4,
+    "15 Danse Performance": 4,
+    "09 France Pro": 39,
+    "08 Immersif CGI Motion": 7,
     "07 FOOH OOH DOOH": 2,
-    "11 Graphisme Expertise": 1,
-    "04 Pub Strategie": 1
+    "04 Pub Strategie": 1,
+    "03 DA Graphisme": 1
   },
   "items": [
     {
@@ -24,7 +24,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 31,
       "requirements": [
         "date_creation",
@@ -35,13 +35,13 @@
       ]
     },
     {
-      "url": "https://www.taittowers.com/work/warner-bros-studio-tour-tokyo-the-making-of-harry-potter",
-      "source": "TAIT",
+      "url": "https://luzstudio.com/en/expertises/video-content",
+      "source": "LUZ Studio",
       "source_category": "01 Spectacle Concert",
-      "priority": "P1",
+      "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 24,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 21,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -56,7 +56,7 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 21,
       "requirements": [
         "date_creation",
@@ -72,7 +72,7 @@
       "source_category": "15 Danse Performance",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 20,
       "requirements": [
         "date_creation",
@@ -88,7 +88,7 @@
       "source_category": "09 France Pro",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 24,
       "requirements": [
         "date_creation",
@@ -104,7 +104,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 28,
       "requirements": [
         "date_creation",
@@ -115,12 +115,12 @@
       ]
     },
     {
-      "url": "https://luzstudio.com/en/expertises/video-content",
+      "url": "https://luzstudio.com/en/projects/aerosmith-peace-out-tour",
       "source": "LUZ Studio",
       "source_category": "01 Spectacle Concert",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 21,
       "requirements": [
         "date_creation",
@@ -136,7 +136,7 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 21,
       "requirements": [
         "date_creation",
@@ -147,12 +147,28 @@
       ]
     },
     {
-      "url": "https://www.lightzoomlumiere.fr/annuaire-lumiere-eclairage-professionnel-france/formation-lumiere-eclairage-light-lighting-education/",
-      "source": "Light ZOOM Lumière",
-      "source_category": "09 France Pro",
+      "url": "https://www.thestage.co.uk/obituaries--archive/obituaries",
+      "source": "The Stage",
+      "source_category": "15 Danse Performance",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 11,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.lascene.com/index.php/decouvrir-nos-magazines/lettre-spectacle",
+      "source": "La Scène",
+      "source_category": "09 France Pro",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 18,
       "requirements": [
         "date_creation",
@@ -163,76 +179,12 @@
       ]
     },
     {
-      "url": "https://www.blogotheque.net/categories/live/",
-      "source": "La Blogothèque",
+      "url": "https://motionographer.com/2026/10/13/creative-must-win-the-belief-behind-revthinks-tim-thompson/",
+      "source": "Motionographer",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 22,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://luzstudio.com/en/projects/aerosmith-peace-out-tour",
-      "source": "LUZ Studio",
-      "source_category": "01 Spectacle Concert",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 21,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.dailymotion.com/video/x67wc0u",
-      "source": "Devlin Design Group",
-      "source_category": "02 TV Broadcast",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 20,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.seconde-design.com/index.php/portfolio/dario-della-noce-tour/",
-      "source": "Seconde Design",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 18,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.blogotheque.net/categories/take-away-shows/",
-      "source": "La Blogothèque",
-      "source_category": "14 Musique Clips",
-      "priority": "P1",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 22,
       "requirements": [
         "date_creation",
@@ -248,7 +200,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 21,
       "requirements": [
         "date_creation",
@@ -259,12 +211,12 @@
       ]
     },
     {
-      "url": "https://www.disguise.one/solutions/immersive-experiences",
-      "source": "disguise",
+      "url": "https://www.dailymotion.com/video/x67wc0u",
+      "source": "Devlin Design Group",
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 20,
       "requirements": [
         "date_creation",
@@ -275,12 +227,28 @@
       ]
     },
     {
-      "url": "https://www.seconde-design.com/index.php/portfolio/french79-teenagers-tour/",
-      "source": "Seconde Design",
+      "url": "https://www.thestage.co.uk/resources/first-night-diary",
+      "source": "The Stage",
+      "source_category": "15 Danse Performance",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 11,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.lascene.com/index.php/decouvrir-nos-magazines/theatres",
+      "source": "La Scène",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 18,
       "requirements": [
         "date_creation",
@@ -291,12 +259,12 @@
       ]
     },
     {
-      "url": "https://www.lesinrocks.com/hp/inrocksvideos",
-      "source": "Les Inrockuptibles",
+      "url": "https://www.blogotheque.net/categories/live/",
+      "source": "La Blogothèque",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 22,
       "requirements": [
         "date_creation",
@@ -312,7 +280,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P3",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 19,
       "requirements": [
         "date_creation",
@@ -323,12 +291,12 @@
       ]
     },
     {
-      "url": "https://www.disguise.one/solutions/live-entertainment",
+      "url": "https://www.disguise.one/solutions/immersive-experiences",
       "source": "disguise",
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 20,
       "requirements": [
         "date_creation",
@@ -339,12 +307,28 @@
       ]
     },
     {
-      "url": "https://www.seconde-design.com/index.php/portfolio/nto-live-session/",
-      "source": "Seconde Design",
-      "source_category": "09 France Pro",
-      "priority": "P2",
+      "url": "https://www.thestage.co.uk/resources/whats-on-in-the-west-end",
+      "source": "The Stage",
+      "source_category": "15 Danse Performance",
+      "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 11,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.lightzoomlumiere.fr/annuaire-lumiere-eclairage-professionnel-france/formation-lumiere-eclairage-light-lighting-education/",
+      "source": "Light ZOOM Lumière",
+      "source_category": "09 France Pro",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 18,
       "requirements": [
         "date_creation",
@@ -355,13 +339,13 @@
       ]
     },
     {
-      "url": "https://directorsnotes.com/2026/12/06/oscar-qualifying-short-films-that-deserve-a-wider-audience/",
-      "source": "Directors Notes",
+      "url": "https://www.blogotheque.net/categories/take-away-shows/",
+      "source": "La Blogothèque",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 19,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 22,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -376,8 +360,72 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P3",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 18,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.disguise.one/solutions/live-entertainment",
+      "source": "disguise",
+      "source_category": "02 TV Broadcast",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 20,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.seconde-design.com/index.php/portfolio/dario-della-noce-tour/",
+      "source": "Seconde Design",
+      "source_category": "09 France Pro",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 18,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.lesinrocks.com/hp/inrocksvideos",
+      "source": "Les Inrockuptibles",
+      "source_category": "14 Musique Clips",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 22,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://luzstudio.com/en/projects/billy-idol",
+      "source": "LUZ Studio",
+      "source_category": "01 Spectacle Concert",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 12,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -392,7 +440,7 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 17,
       "requirements": [
         "date_creation",
@@ -403,12 +451,12 @@
       ]
     },
     {
-      "url": "https://www.seconde-design.com/index.php/portfolio/zimmer-amour-tour/",
+      "url": "https://www.seconde-design.com/index.php/portfolio/french79-teenagers-tour/",
       "source": "Seconde Design",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 18,
       "requirements": [
         "date_creation",
@@ -424,71 +472,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 19,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://luzstudio.com/en/projects/billy-idol",
-      "source": "LUZ Studio",
-      "source_category": "01 Spectacle Concert",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 12,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.disguise.one/en/products/designer",
-      "source": "disguise",
-      "source_category": "02 TV Broadcast",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 15,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.lascene.com/decouvrir-nos-magazines/lettre-spectacle",
-      "source": "La Scène",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 17,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://directorsnotes.com/2026/12/08/plus-renaud-hallee/",
-      "source": "Directors Notes",
-      "source_category": "14 Musique Clips",
-      "priority": "P1",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 19,
       "requirements": [
         "date_creation",
@@ -504,7 +488,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -515,12 +499,12 @@
       ]
     },
     {
-      "url": "https://www.disguise.one/en/solutions/virtual-production",
+      "url": "https://www.disguise.one/en/products/designer",
       "source": "disguise",
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 15,
       "requirements": [
         "date_creation",
@@ -531,13 +515,13 @@
       ]
     },
     {
-      "url": "https://www.lascene.com/decouvrir-nos-magazines/theatres",
-      "source": "La Scène",
+      "url": "https://www.seconde-design.com/index.php/portfolio/nto-live-session/",
+      "source": "Seconde Design",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 17,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 18,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -547,12 +531,12 @@
       ]
     },
     {
-      "url": "https://directorsnotes.com/2026/12/09/alex-cox-dead-souls/",
+      "url": "https://directorsnotes.com/2026/12/08/plus-renaud-hallee/",
       "source": "Directors Notes",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 19,
       "requirements": [
         "date_creation",
@@ -568,7 +552,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -579,28 +563,12 @@
       ]
     },
     {
-      "url": "https://www.disguise.one/products/mapping-matter",
+      "url": "https://www.disguise.one/en/solutions/virtual-production",
       "source": "disguise",
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 14,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.revue-as.fr/2026/10/15/moliere-conjugue-a-lia/",
-      "source": "Revue AS",
-      "source_category": "09 France Pro",
-      "priority": "P1",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 15,
       "requirements": [
         "date_creation",
@@ -611,12 +579,28 @@
       ]
     },
     {
-      "url": "https://directorsnotes.com/2026/12/10/remi-r-m-moses-hindsight/",
+      "url": "https://www.seconde-design.com/index.php/portfolio/zimmer-amour-tour/",
+      "source": "Seconde Design",
+      "source_category": "09 France Pro",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 18,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://directorsnotes.com/2026/12/09/alex-cox-dead-souls/",
       "source": "Directors Notes",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 19,
       "requirements": [
         "date_creation",
@@ -632,7 +616,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -643,13 +627,13 @@
       ]
     },
     {
-      "url": "https://go.vizrt.com/l/428312/2018-11-14/5l5h5g",
-      "source": "Vizrt",
+      "url": "https://www.disguise.one/products/mapping-matter",
+      "source": "disguise",
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 13,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 14,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -659,13 +643,13 @@
       ]
     },
     {
-      "url": "https://www.revue-as.fr/2026/12/17/vanessa-bourgain-petit/",
-      "source": "Revue AS",
+      "url": "https://www.lascene.com/decouvrir-nos-magazines/lettre-spectacle",
+      "source": "La Scène",
       "source_category": "09 France Pro",
-      "priority": "P1",
+      "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 15,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 17,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -675,12 +659,12 @@
       ]
     },
     {
-      "url": "https://directorsnotes.com/2026/12/11/cass-virdee-the-wasp/",
+      "url": "https://directorsnotes.com/2026/12/10/remi-r-m-moses-hindsight/",
       "source": "Directors Notes",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 19,
       "requirements": [
         "date_creation",
@@ -696,7 +680,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -707,12 +691,12 @@
       ]
     },
     {
-      "url": "https://support.rossvideo.com/hc/en-us/requests/new/",
-      "source": "Ross Video",
+      "url": "https://go.vizrt.com/l/428312/2018-11-14/5l5h5g",
+      "source": "Vizrt",
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -723,13 +707,13 @@
       ]
     },
     {
-      "url": "https://www.revue-as.fr/2026/12/19/historic-haunts-et-son-grillage-a-poule-modele-a-la-main/",
-      "source": "Revue AS",
+      "url": "https://www.lascene.com/decouvrir-nos-magazines/theatres",
+      "source": "La Scène",
       "source_category": "09 France Pro",
-      "priority": "P1",
+      "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 15,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 17,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -739,12 +723,12 @@
       ]
     },
     {
-      "url": "https://directorsnotes.com/2026/12/14/gabriel-andreolli-mirrors-shatter-in-your-eyes/",
+      "url": "https://directorsnotes.com/2026/12/11/cass-virdee-the-wasp/",
       "source": "Directors Notes",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 19,
       "requirements": [
         "date_creation",
@@ -760,8 +744,56 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://support.rossvideo.com/hc/en-us/requests/new/",
+      "source": "Ross Video",
+      "source_category": "02 TV Broadcast",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 13,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.revue-as.fr/2026/10/15/moliere-conjugue-a-lia/",
+      "source": "Revue AS",
+      "source_category": "09 France Pro",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 15,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://directorsnotes.com/2026/12/14/gabriel-andreolli-mirrors-shatter-in-your-eyes/",
+      "source": "Directors Notes",
+      "source_category": "14 Musique Clips",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 19,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -776,7 +808,7 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -787,12 +819,12 @@
       ]
     },
     {
-      "url": "https://www.revue-as.fr/2026/12/21/la-free-party-est-en-train-de-mourir/",
+      "url": "https://www.revue-as.fr/2026/12/19/historic-haunts-et-son-grillage-a-poule-modele-a-la-main/",
       "source": "Revue AS",
       "source_category": "09 France Pro",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 15,
       "requirements": [
         "date_creation",
@@ -808,7 +840,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 19,
       "requirements": [
         "date_creation",
@@ -824,8 +856,40 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.revue-as.fr/2026/12/21/la-free-party-est-en-train-de-mourir/",
+      "source": "Revue AS",
+      "source_category": "09 France Pro",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 15,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://motionographer.com/2026/10/21/the-flowers-look-back-teamlab-at-offf-barcelona-2026/",
+      "source": "Motionographer",
+      "source_category": "14 Musique Clips",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 19,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -840,7 +904,7 @@
       "source_category": "09 France Pro",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -856,7 +920,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 19,
       "requirements": [
         "date_creation",
@@ -872,7 +936,7 @@
       "source_category": "09 France Pro",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -888,7 +952,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 19,
       "requirements": [
         "date_creation",
@@ -899,12 +963,12 @@
       ]
     },
     {
-      "url": "https://boutique.lascene.com/common/product-article/663",
+      "url": "https://www.lascene.com/index.php/decouvrir-nos-magazines/scene",
       "source": "La Scène",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -920,71 +984,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 19,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://boutique.lascene.com/common/product-article/664",
-      "source": "La Scène",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 9,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/",
-      "source": "Motionographer",
-      "source_category": "14 Musique Clips",
-      "priority": "P1",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 19,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://boutique.lascene.com/common/product-article/665",
-      "source": "La Scène",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 9,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://motionographer.com/2026/12/09/unsung-heroes-zelig-sound/",
-      "source": "Motionographer",
-      "source_category": "14 Musique Clips",
-      "priority": "P1",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 19,
       "requirements": [
         "date_creation",
@@ -1000,7 +1000,7 @@
       "source_category": "09 France Pro",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -1011,13 +1011,13 @@
       ]
     },
     {
-      "url": "https://www.promonews.tv/interviews/my-2026-dora-paphides/97265",
-      "source": "Promonews",
+      "url": "https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/",
+      "source": "Motionographer",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 18,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 19,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -1032,7 +1032,7 @@
       "source_category": "09 France Pro",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -1043,13 +1043,13 @@
       ]
     },
     {
-      "url": "https://www.promonews.tv/interviews/my-2026-jack-lightfoot/97219",
-      "source": "Promonews",
+      "url": "https://motionographer.com/2026/12/09/unsung-heroes-zelig-sound/",
+      "source": "Motionographer",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 18,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 19,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -1064,7 +1064,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1080,7 +1080,7 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1096,7 +1096,7 @@
       "source_category": "09 France Pro",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -1107,13 +1107,13 @@
       ]
     },
     {
-      "url": "https://shop.lesinrocks.com/magazines/les-inrockuptibles-n56-decembre-2026-janvier-2027/",
-      "source": "Les Inrockuptibles",
+      "url": "https://www.promonews.tv/interviews/my-2026-dora-paphides/97265",
+      "source": "Promonews",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 17,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 18,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -1128,7 +1128,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1144,7 +1144,7 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1160,7 +1160,7 @@
       "source_category": "09 France Pro",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -1171,13 +1171,13 @@
       ]
     },
     {
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfbuooQc5emS4G7EHQQY-16nFPq_y-f9pHmvOFFz1Cf-f-8RA/viewform",
+      "url": "https://www.promonews.tv/interviews/my-2026-jack-lightfoot/97219",
       "source": "Promonews",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 16,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 18,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -1192,7 +1192,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1208,7 +1208,7 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1224,7 +1224,7 @@
       "source_category": "09 France Pro",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -1235,13 +1235,13 @@
       ]
     },
     {
-      "url": "https://motionographer.com/2025/12/08/the-motion-awards-2025-winners/",
-      "source": "Motionographer",
+      "url": "https://shop.lesinrocks.com/magazines/les-inrockuptibles-n56-decembre-2026-janvier-2027/",
+      "source": "Les Inrockuptibles",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 15,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 17,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -1256,7 +1256,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1272,7 +1272,7 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1283,13 +1283,13 @@
       ]
     },
     {
-      "url": "https://admin.promonews.tv/ads/redirect/2ebf8d7a-629b-49ef-83f3-896a92e70215",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfbuooQc5emS4G7EHQQY-16nFPq_y-f9pHmvOFFz1Cf-f-8RA/viewform",
       "source": "Promonews",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 14,
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 16,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -1304,7 +1304,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1320,24 +1320,8 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://admin.promonews.tv/ads/redirect/4b0527be-dd2c-4d8d-aade-5a057b0110f5",
-      "source": "Promonews",
-      "source_category": "14 Musique Clips",
-      "priority": "P1",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 14,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -1352,7 +1336,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1368,7 +1352,7 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1379,60 +1363,12 @@
       ]
     },
     {
-      "url": "https://admin.promonews.tv/ads/redirect/5babbabf-6ee3-422b-88e1-c102f7ff0eec",
+      "url": "https://admin.promonews.tv/ads/redirect/19e98050-52ac-421d-8f46-6770a1ba1ac8",
       "source": "Promonews",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 14,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://stufish.com/project/benson-boone/",
-      "source": "STUFISH",
-      "source_category": "01 Spectacle Concert",
-      "priority": "P1",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 12,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.rossvideo.com/products/graphics-and-virtual/xpression/",
-      "source": "Ross Video",
-      "source_category": "02 TV Broadcast",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 12,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://admin.promonews.tv/ads/redirect/9b4da3dd-e935-4fdd-82b0-cb221505a0d1",
-      "source": "Promonews",
-      "source_category": "14 Musique Clips",
-      "priority": "P1",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 14,
       "requirements": [
         "date_creation",
@@ -1448,7 +1384,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1459,12 +1395,28 @@
       ]
     },
     {
-      "url": "https://admin.promonews.tv/ads/redirect/a00d6ab2-e0b6-4bf0-9cec-e1abf1bb59a3",
+      "url": "https://www.rossvideo.com/products/graphics-and-virtual/xpression/",
+      "source": "Ross Video",
+      "source_category": "02 TV Broadcast",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 12,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://admin.promonews.tv/ads/redirect/2ebf8d7a-629b-49ef-83f3-896a92e70215",
       "source": "Promonews",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 14,
       "requirements": [
         "date_creation",
@@ -1475,12 +1427,28 @@
       ]
     },
     {
-      "url": "https://admin.promonews.tv/ads/redirect/a1869320-e924-4889-a2d8-00e60a9539e6",
+      "url": "https://stufish.com/project/chappell-roan/",
+      "source": "STUFISH",
+      "source_category": "01 Spectacle Concert",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 12,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://admin.promonews.tv/ads/redirect/60161caf-e999-4295-bd93-3ac8966d616b",
       "source": "Promonews",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 14,
       "requirements": [
         "date_creation",
@@ -1491,12 +1459,12 @@
       ]
     },
     {
-      "url": "https://admin.promonews.tv/ads/redirect/d6139c50-aba6-4d94-a417-3cb994650f32",
+      "url": "https://admin.promonews.tv/ads/redirect/60d18d70-2b7e-4986-8000-5a6563ead99e",
       "source": "Promonews",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 14,
       "requirements": [
         "date_creation",
@@ -1507,12 +1475,12 @@
       ]
     },
     {
-      "url": "https://admin.promonews.tv/ads/redirect/db3e019f-89c2-4c21-bf28-25ca9e0f0534",
+      "url": "https://admin.promonews.tv/ads/redirect/66ab16c5-cdfc-4566-a8d7-861deed272a6",
       "source": "Promonews",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 14,
       "requirements": [
         "date_creation",
@@ -1523,12 +1491,28 @@
       ]
     },
     {
-      "url": "https://motionographer.com/articles/page/1/",
-      "source": "Motionographer",
+      "url": "https://admin.promonews.tv/ads/redirect/7fd4eecb-46bf-4716-9a02-08f2284537ae",
+      "source": "Promonews",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 14,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://admin.promonews.tv/ads/redirect/f74ff60c-264b-4e97-8c7b-139ffda34e47",
+      "source": "Promonews",
+      "source_category": "14 Musique Clips",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 14,
       "requirements": [
         "date_creation",
@@ -1544,7 +1528,7 @@
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -1555,12 +1539,12 @@
       ]
     },
     {
-      "url": "https://www.radiofrance.fr/politique/elections/presidentielle",
-      "source": "Mouv'",
+      "url": "https://admin.promonews.tv/ads/redirect/fdaad63f-0560-4e4f-a9c5-2d006fe3f7bb",
+      "source": "Promonews",
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 14,
       "requirements": [
         "date_creation",
@@ -1576,7 +1560,55 @@
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 9,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.seconde-design.com/index.php/portfolio/echoes-of-earth-festival/",
+      "source": "Seconde Design",
+      "source_category": "09 France Pro",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 9,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.radiofrance.fr/politique/elections/presidentielle",
+      "source": "Mouv'",
+      "source_category": "14 Musique Clips",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 14,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.seconde-design.com/index.php/portfolio/eternel-mucha-grand-palais-immersif/",
+      "source": "Seconde Design",
+      "source_category": "09 France Pro",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -1592,24 +1624,8 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.seconde-design.com/index.php/portfolio/echoes-of-earth-festival/",
-      "source": "Seconde Design",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 9,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -1624,24 +1640,8 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.seconde-design.com/index.php/portfolio/eternel-mucha-grand-palais-immersif/",
-      "source": "Seconde Design",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 9,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -1656,7 +1656,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -1672,7 +1672,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -1688,7 +1688,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -1704,7 +1704,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -1720,8 +1720,24 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.taittowers.com/work/luna-luna-forgotten-fantasy",
+      "source": "TAIT",
+      "source_category": "01 Spectacle Concert",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 12,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -1736,7 +1752,7 @@
       "source_category": "02 TV Broadcast",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 11,
       "requirements": [
         "date_creation",
@@ -1752,7 +1768,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -1763,12 +1779,12 @@
       ]
     },
     {
-      "url": "https://www.taittowers.com/work/bauart-a-bunch-of-stuff-johnny-depp",
+      "url": "https://www.taittowers.com/work/ufc-freedom-250",
       "source": "TAIT",
       "source_category": "01 Spectacle Concert",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 12,
       "requirements": [
         "date_creation",
@@ -1784,71 +1800,7 @@
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 8,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.taittowers.com/work/luna-luna-forgotten-fantasy",
-      "source": "TAIT",
-      "source_category": "01 Spectacle Concert",
-      "priority": "P1",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 12,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://studiocarlos.fr/projets/echo-42/",
-      "source": "Studio Carlos",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 8,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.taittowers.com/work/ufc-freedom-250",
-      "source": "TAIT",
-      "source_category": "01 Spectacle Concert",
-      "priority": "P1",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 12,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://studiocarlos.fr/projets/hermes-the-keys/",
-      "source": "Studio Carlos",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 8,
       "requirements": [
         "date_creation",
@@ -1864,7 +1816,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 11,
       "requirements": [
         "date_creation",
@@ -1875,12 +1827,12 @@
       ]
     },
     {
-      "url": "https://studiocarlos.fr/projets/hublot-digital-forge/",
+      "url": "https://studiocarlos.fr/projets/echo-42/",
       "source": "Studio Carlos",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 8,
       "requirements": [
         "date_creation",
@@ -1891,12 +1843,12 @@
       ]
     },
     {
-      "url": "https://studiocarlos.fr/projets/sephora-illumination/",
+      "url": "https://studiocarlos.fr/projets/hermes-the-keys/",
       "source": "Studio Carlos",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 8,
       "requirements": [
         "date_creation",
@@ -1912,7 +1864,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 11,
       "requirements": [
         "date_creation",
@@ -1923,12 +1875,12 @@
       ]
     },
     {
-      "url": "https://studiocarlos.fr/projets/virtual-graffiti/",
+      "url": "https://studiocarlos.fr/projets/hublot-digital-forge/",
       "source": "Studio Carlos",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 8,
       "requirements": [
         "date_creation",
@@ -1944,7 +1896,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 11,
       "requirements": [
         "date_creation",
@@ -1955,44 +1907,12 @@
       ]
     },
     {
-      "url": "https://www.d-labs.fr/projets/fally-ipupa",
-      "source": "D/LABS",
+      "url": "https://studiocarlos.fr/projets/sephora-illumination/",
+      "source": "Studio Carlos",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 8,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.etcconnect.com/About/About-ETC/",
-      "source": "ETC",
-      "source_category": "01 Spectacle Concert",
-      "priority": "P3",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 9,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.d-labs.fr/projets/mylene-farmer",
-      "source": "D/LABS",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 8,
       "requirements": [
         "date_creation",
@@ -2008,7 +1928,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P3",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -2019,12 +1939,12 @@
       ]
     },
     {
-      "url": "https://www.d-labs.fr/projets/ninho",
-      "source": "D/LABS",
+      "url": "https://studiocarlos.fr/projets/virtual-graffiti/",
+      "source": "Studio Carlos",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 8,
       "requirements": [
         "date_creation",
@@ -2040,7 +1960,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P3",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -2051,12 +1971,12 @@
       ]
     },
     {
-      "url": "https://www.ghs.fr/formation/lactualite-sociale/",
-      "source": "La Scène",
+      "url": "https://www.d-labs.fr/projets/fally-ipupa",
+      "source": "D/LABS",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 8,
       "requirements": [
         "date_creation",
@@ -2072,7 +1992,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P3",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -2083,12 +2003,12 @@
       ]
     },
     {
-      "url": "https://www.idlia.fr/360view/penseesdulys/?project=60c84cf152385",
-      "source": "IDlia Studio",
+      "url": "https://www.d-labs.fr/projets/mylene-farmer",
+      "source": "D/LABS",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 8,
       "requirements": [
         "date_creation",
@@ -2104,7 +2024,7 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P3",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
       "requirements": [
         "date_creation",
@@ -2115,12 +2035,12 @@
       ]
     },
     {
-      "url": "https://www.lascene.com/decouvrir-nos-magazines/jurisculture",
-      "source": "La Scène",
+      "url": "https://www.d-labs.fr/projets/ninho",
+      "source": "D/LABS",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 8,
       "requirements": [
         "date_creation",
@@ -2136,8 +2056,72 @@
       "source_category": "01 Spectacle Concert",
       "priority": "P3",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 9,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.ghs.fr/formation/lactualite-sociale/",
+      "source": "La Scène",
+      "source_category": "09 France Pro",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 8,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.etcconnect.com/Products/Distribution/",
+      "source": "ETC",
+      "source_category": "01 Spectacle Concert",
+      "priority": "P3",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 9,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.idlia.fr/360view/penseesdulys/?project=60c84cf152385",
+      "source": "IDlia Studio",
+      "source_category": "09 France Pro",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 8,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.lascene.com/decouvrir-nos-magazines/jurisculture",
+      "source": "La Scène",
+      "source_category": "09 France Pro",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 8,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -2152,55 +2136,7 @@
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 8,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.lascene.com/decouvrir-nos-magazines/lettre-musicien",
-      "source": "La Scène",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 8,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.lesinrocks.com/arts/expositions/",
-      "source": "Les Inrockuptibles",
-      "source_category": "14 Musique Clips",
-      "priority": "P1",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 13,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.lascene.com/decouvrir-nos-magazines/piccolo",
-      "source": "La Scène",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 8,
       "requirements": [
         "date_creation",
@@ -2216,7 +2152,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2227,12 +2163,12 @@
       ]
     },
     {
-      "url": "https://www.lascene.com/decouvrir-nos-magazines/scene",
+      "url": "https://www.lascene.com/decouvrir-nos-magazines/piccolo",
       "source": "La Scène",
       "source_category": "09 France Pro",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 8,
       "requirements": [
         "date_creation",
@@ -2248,24 +2184,8 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://www.lascene.com/decouvrir-nos-magazines/sceneplus",
-      "source": "La Scène",
-      "source_category": "09 France Pro",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 8,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -2280,7 +2200,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2296,7 +2216,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2312,7 +2232,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2328,7 +2248,23 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 13,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.lesinrocks.com/services/evenements",
+      "source": "Les Inrockuptibles",
+      "source_category": "14 Musique Clips",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2344,7 +2280,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2360,7 +2296,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2376,7 +2312,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2392,7 +2328,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2408,7 +2344,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2424,7 +2360,7 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2440,7 +2376,23 @@
       "source_category": "14 Musique Clips",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 13,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.nowness.com/films/sweet-talkin-guy-miss-dylan-spencer-wardwell/",
+      "source": "NOWNESS",
+      "source_category": "14 Musique Clips",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 13,
       "requirements": [
         "date_creation",
@@ -2456,7 +2408,7 @@
       "source_category": "08 Immersif CGI Motion",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 26,
       "requirements": [
         "date_creation",
@@ -2472,7 +2424,7 @@
       "source_category": "07 FOOH OOH DOOH",
       "priority": "P1",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 24,
       "requirements": [
         "date_creation",
@@ -2488,24 +2440,8 @@
       "source_category": "08 Immersif CGI Motion",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 22,
-      "requirements": [
-        "date_creation",
-        "choix_DA_observable",
-        "source_primaire",
-        "visuel_verifie_ou_exception_scorecard",
-        "doublon_identite"
-      ]
-    },
-    {
-      "url": "https://mindsparklemag.com/designs/rippling-contour-shapes-form-a-globe-in-spotifys-2026-wrapped-identity",
-      "source": "Mindsparkle Mag",
-      "source_category": "11 Graphisme Expertise",
-      "priority": "P2",
-      "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
-      "score": 20,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
@@ -2520,7 +2456,7 @@
       "source_category": "08 Immersif CGI Motion",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 20,
       "requirements": [
         "date_creation",
@@ -2536,7 +2472,7 @@
       "source_category": "04 Pub Strategie",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 18,
       "requirements": [
         "date_creation",
@@ -2552,7 +2488,7 @@
       "source_category": "07 FOOH OOH DOOH",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 17,
       "requirements": [
         "date_creation",
@@ -2568,8 +2504,72 @@
       "source_category": "08 Immersif CGI Motion",
       "priority": "P2",
       "status": "a_verifier",
-      "found_at": "2026-12-21T11:59:39.089895+00:00",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
       "score": 17,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.smode.io/en/solutions/solution-permanent-shows-fixed-installation",
+      "source": "Smode",
+      "source_category": "08 Immersif CGI Motion",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 17,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://www.superbien.studio/expertises/ai-video-production",
+      "source": "Superbien",
+      "source_category": "08 Immersif CGI Motion",
+      "priority": "P1",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 17,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://fontsinuse.com/in/1/topics/70/film-and-television",
+      "source": "Fonts In Use",
+      "source_category": "03 DA Graphisme",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 16,
+      "requirements": [
+        "date_creation",
+        "choix_DA_observable",
+        "source_primaire",
+        "visuel_verifie_ou_exception_scorecard",
+        "doublon_identite"
+      ]
+    },
+    {
+      "url": "https://marshmallowlaserfeast.com/project/poetics-of-soil-fly-agaric-i-video-installation/",
+      "source": "Marshmallow Laser Feast",
+      "source_category": "08 Immersif CGI Motion",
+      "priority": "P2",
+      "status": "a_verifier",
+      "found_at": "2026-12-21T16:17:58.204546+00:00",
+      "score": 16,
       "requirements": [
         "date_creation",
         "choix_DA_observable",
