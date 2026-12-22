@@ -5058,6 +5058,46 @@
             "text": "L’imaginaire paraît appartenir au personnage parce que ses traces existaient avant le voyage."
           }
         ]
+      },
+      {
+        "id": "2026-12-22-16h",
+        "slot": "2026-12-22-16h",
+        "status": "public_verified",
+        "projects": [
+          "more-star-hyakuman-jauge-identites-collectif-2026",
+          "steps-royal-variety-cadres-stables-mondes-2026",
+          "mc-the-max-winter-puzzle-objets-reconstruction-2026"
+        ],
+        "count": 3,
+        "publication_commit": "bcce3618479dc022be8f5a1a4826a5a4b5ad2aab",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 414,
+        "verified_at": "2026-12-22T15:27:03.374Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51095270937",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51095273253",
+        "artifact_id": 17562097614,
+        "artifact_sha256": "9b5780402b6adcfb106e7ec8c26383eca3c0ec816d7733129ffd71bd1d9e5ad8",
+        "proof_head": "bcce3618479dc022be8f5a1a4826a5a4b5ad2aab",
+        "proof_base": "81a62d6668e264a9943fc23675da11a480354717",
+        "verified_new_projects": [
+          "more-star-hyakuman-jauge-identites-collectif-2026",
+          "steps-royal-variety-cadres-stables-mondes-2026",
+          "mc-the-max-winter-puzzle-objets-reconstruction-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "more-star-hyakuman-jauge-identites-collectif-2026",
+            "text": "Le graphisme rend mesurable l’énergie du groupe sans effacer les identités qui la composent."
+          },
+          {
+            "project_id": "steps-royal-variety-cadres-stables-mondes-2026",
+            "text": "La stabilité des corps et du cadre permet au fond de changer d’échelle et de couleur sans désorienter le regard."
+          },
+          {
+            "project_id": "mc-the-max-winter-puzzle-objets-reconstruction-2026",
+            "text": "Le paysage devient un parcours de recherche parce que chaque objet peut réparer le manque montré dès le départ."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -35410,8 +35450,8 @@
       "scheduled_at": "2026-12-22T15:00:00Z",
       "trigger_at": "2026-12-22T15:17:59.185Z",
       "is_delayed": true,
-      "status": "researched_ready_for_publication",
-      "stage": "editorial_review",
+      "status": "completed",
+      "stage": "public_verified",
       "repository_identity": {
         "full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
@@ -35419,7 +35459,7 @@
         "connector_error": "Internal error -32603"
       },
       "research_audit": {
-        "status": "three_candidates_approved_public_check_pending",
+        "status": "completed_with_exact_public_proof",
         "sources_refreshed_locally": true,
         "dispatch_available": false,
         "no_active_collectors_confirmed": true,
@@ -35519,14 +35559,117 @@
         "freshness": "Nouveaux clips22/21, captationSteps20 sur enregistrement20novembre déjà connu. Les états scéniques précis nouvellement visibles motivent la fiche captation ; pas nouvellecréation20.",
         "excluded": "INI hors72h, HzHz13/veto déjà entièrement vu ; Spammerheads14décembre ; FalconKing novembre et nouveauté18nonétablie. MORESTAR enfin vrai film complet22à12:30, pas teaser ni fanmontage."
       },
-      "resume_required": true
+      "resume_required": false,
+      "publication": {
+        "id": "2026-12-22-16h",
+        "slot": "2026-12-22-16h",
+        "status": "public_verified",
+        "projects": [
+          "more-star-hyakuman-jauge-identites-collectif-2026",
+          "steps-royal-variety-cadres-stables-mondes-2026",
+          "mc-the-max-winter-puzzle-objets-reconstruction-2026"
+        ],
+        "count": 3,
+        "publication_commit": "bcce3618479dc022be8f5a1a4826a5a4b5ad2aab",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 414,
+        "verified_at": "2026-12-22T15:27:03.374Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51095270937",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51095273253",
+        "artifact_id": 17562097614,
+        "artifact_sha256": "9b5780402b6adcfb106e7ec8c26383eca3c0ec816d7733129ffd71bd1d9e5ad8",
+        "proof_head": "bcce3618479dc022be8f5a1a4826a5a4b5ad2aab",
+        "proof_base": "81a62d6668e264a9943fc23675da11a480354717",
+        "verified_new_projects": [
+          "more-star-hyakuman-jauge-identites-collectif-2026",
+          "steps-royal-variety-cadres-stables-mondes-2026",
+          "mc-the-max-winter-puzzle-objets-reconstruction-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "more-star-hyakuman-jauge-identites-collectif-2026",
+            "text": "Le graphisme rend mesurable l’énergie du groupe sans effacer les identités qui la composent."
+          },
+          {
+            "project_id": "steps-royal-variety-cadres-stables-mondes-2026",
+            "text": "La stabilité des corps et du cadre permet au fond de changer d’échelle et de couleur sans désorienter le regard."
+          },
+          {
+            "project_id": "mc-the-max-winter-puzzle-objets-reconstruction-2026",
+            "text": "Le paysage devient un parcours de recherche parce que chaque objet peut réparer le manque montré dès le départ."
+          }
+        ]
+      },
+      "checked_at": "2026-12-22T15:28:33.336Z",
+      "public_render_verified": true,
+      "notes": "Veille16h déclenchée16h17Paris, publication16h25 environ et preuve16h27:03. Trois nouveaux projets exacts, alternanceclip/showTV/clip ; collecte locale fraîche162/182 et41RSS. CaptationSteps publiée20 sur spectacle enregistré20novembre : date de création non réinventée. Aucun rattrapage historique assimilé à cette vague.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 51095270937,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "bcce3618479dc022be8f5a1a4826a5a4b5ad2aab"
+        },
+        "chromium": {
+          "run_id": 51095273253,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "bcce3618479dc022be8f5a1a4826a5a4b5ad2aab"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-22T15:28:33.336Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 51095273253,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "more-star-hyakuman-jauge-identites-collectif-2026",
+          "steps-royal-variety-cadres-stables-mondes-2026",
+          "mc-the-max-winter-puzzle-objets-reconstruction-2026"
+        ],
+        "result": "Quatre captures réellement vues : couvertureMORESTAR portrait jaune complet, Steps cinq interprètes et texte originalintégral, MCporte blanche dansforêt intégrale. AccrochesDA propres aux analyses, surlignages et leçons visibles, trois décryptages ouverts et boutons présents ; aucune image substitutive ni trop dénudée. Bandeau fixe recouvre toujours une bande au début des analyses sur captures longues.",
+        "capture_limit": "Bandeau fixe toujours superposé dans les captures longues, masquant une partie du début des analyses ; couvertures maxres officielles lisibles et complètes. Aucune correction de l’interface revendiquée."
+      },
+      "resume_plan": {
+        "slot": "2026-12-22-16h",
+        "first_step": "completed",
+        "completed_at": "2026-12-22T15:27:03.374Z"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback",
+        "identity_verified": true,
+        "reports_commit": "19ed58e",
+        "editorial_parent_commit": "19ed58e052fa13c9a5c4a5ad92e98a4b025a0d29",
+        "proof_base": "81a62d6668e264a9943fc23675da11a480354717",
+        "proof_base_note": "Un push contenait le commit de rapports19ed58e puis le commit éditorialbcce361. Le résolveur Chromium utilise81a62d6, référence distante avant push, comme base de nouvelles identités. Les rapports frais sont dans le parent19ed58e, pas dans81a62d6. Comparer les3JSON et IDs à81a62d6 ; vérifier fraîcheur d’origine dans19ed58e.",
+        "wave_id": "local-20261222T152057Z",
+        "report_dates": {
+          "coverage": "2026-12-22T15:20:57.996800+00:00",
+          "inspection": "2026-12-22T15:21:16.291210+00:00",
+          "brief": "2026-12-22T15:21:24.504440+00:00",
+          "rss": "2026-12-22T15:21:24.622379+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "rss_parsed": 41,
+        "rss_failed": 2
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-22-16h",
-    "previous_slot": "2026-12-22-12h",
-    "checked_at": "2026-12-22T11:14:46.794Z",
-    "status": "midday_verified_afternoon_research_pending",
+    "slot": "2026-12-22-20h",
+    "previous_slot": "2026-12-22-16h",
+    "checked_at": "2026-12-22T15:29:08.277Z",
+    "status": "afternoon_verified_evening_research_pending",
     "candidate_handoff": [
       {
         "project": "PP Krit — Between My Lips",
@@ -35546,11 +35689,6 @@
         "pending": "Revoir film et anciennes divulgations pour établir une véritable information DA nouvelle ; détails des sources dans les préparations archivées. Aucun projet prêt."
       },
       {
-        "project": "MORE STAR — ひゃくまんぱーせんと！",
-        "status": "full_mv_to_find_not_approved",
-        "pending": "Film annoncé22, Aimi(coe/koeInc) à la réalisation selon annonce officielle, HitoshiSugai producteur. Recherche de midi ne retrouve que teasersZ6__-18X6EE/dO5W8bqtapw et montage de fan y0j1goTeB10 ; aucun de ces films n’a été vu. Chercher vraie version officielle complète et vérifier la date, sans confondre audio du13/14 ni montage amateur avec le MV."
-      },
-      {
         "project": "INI — Present",
         "url": "https://www.youtube.com/watch?v=b2SV4zw1KzA",
         "status": "partial_review_stale_by_next_slot",
@@ -35563,7 +35701,10 @@
       "everyday-jamboree-deux-univers-plateau-partage-2026",
       "moon-byul-our-winter-camera-memoire-2026",
       "delta-kai-strictly-showdance-cabaret-sol-lisible-2026",
-      "aimee-carty-moon-papiers-enfance-voyage-2026"
+      "aimee-carty-moon-papiers-enfance-voyage-2026",
+      "more-star-hyakuman-jauge-identites-collectif-2026",
+      "steps-royal-variety-cadres-stables-mondes-2026",
+      "mc-the-max-winter-puzzle-objets-reconstruction-2026"
     ],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
@@ -35839,9 +35980,9 @@
     "historical_resume_priority": "2026-12-16-06h",
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Veille16h : recontrôler collecteurs et fraîcheur, rechercher de nouvelles identités.6h et12h terminés et vérifiés, ne pas republier ces six projets. MORESTAR seulement si vrai film complet et bon angle ; INI sera hors72h. HzHz désormais entièrement revu et refusé, pas piste prête. Historiques et surveillance de l’image Liepāja gardés séparés.",
-    "visual_quality_handoff": "Après correction, étoile et lit-nuage Kamisai entièrement visibles dans la carte large et le flux, avec marges latérales sombres ; aucune moitié de personnage coupée. Photo de Liepāja intégrale dans le cadre mobile : silhouettes, sièges et barres du tramway lisibles. Portrait Butcher Babies complet avec son format large et bandes d’origine. Trois titres, accrochesDA, surlignages et leçons présents ; décryptages ouverts et boutons de conservation visibles. Les quatre nouvelles captures fiche1/2/3/flux ont toutes été effectivement vues. Bandeau fixe encore superposé dans les captures longues, masquant une partie du début des analyses ; cette limite n’est pas déclarée corrigée. Aucun visuel de substitution, aucune nudité.",
-    "proof_recovery_handoff": "Dernière preuve éditoriale :3a4688c, trois nouveaux IDs exacts, Pages51042623511 et Chromium51042625404 réussis, artefact17540790990 du22à11:12:35UTC, empreinte concordante et quatre captures réellement vues. Trois fichiers publics égaux au commit. Ancienne surveillance Liepāja : dernier navigateur réussi20à19:30:54UTC, HTTP seulement21à06:12 ; aucun nouveau contrôle navigateur de cette ancienne image revendiqué ici.",
+    "next_action": "Veille20h : recontrôler collecteurs et fraîcheur, puis nouvellesidentités. MORESTAR enfin publié ; MCmaxWinter distribué325E&C/1theK mêmefilm et StepsRoyalVariety même numéro =pasdoublon. INI hors72h, HzHz13refusé. Anciensrattrapages séparés et surveillanceimageLiepājaresteenattente.",
+    "visual_quality_handoff": "Quatre captures réellement vues : couvertureMORESTAR portrait jaune complet, Steps cinq interprètes et texte originalintégral, MCporte blanche dansforêt intégrale. AccrochesDA propres aux analyses, surlignages et leçons visibles, trois décryptages ouverts et boutons présents ; aucune image substitutive ni trop dénudée. Bandeau fixe recouvre toujours une bande au début des analyses sur captures longues.",
+    "proof_recovery_handoff": "Dernière preuvebcce361, Pages51095270937 et Chromium51095273253 réussis ; artefact17562097614, checked15:27:03.374UTC,digest9b5780402b6adcfb106e7ec8c26383eca3c0ec816d7733129ffd71bd1d9e5ad8. Trois IDs exacts et4captures réellement vues. Attention : basepreuve81a62d6 avantpush2commits ; parentéditorial19ed58e contient rapportsfrais. Ne pas prendre81a comme rapportsdepublication.",
     "user_action_required": false,
     "previous_day_published": [
       "good-bye-april-tiny-ocean-fenetres-collaboration-2026",
@@ -35870,7 +36011,7 @@
       "recheck_freshness_at_next_editorial": true,
       "publish_only_in_editorial_pass": true
     },
-    "resume_slot": "2026-12-22-16h",
+    "resume_slot": "2026-12-22-20h",
     "last_followup_slot": "2026-12-22-12h",
     "followup_resume_slot": "2026-12-22-16h",
     "previous_day_incomplete_slots": [],
@@ -35886,10 +36027,14 @@
       {
         "project": "Moon Byul Our Winter / Delta & Kai Strictly Showdance / Aimee Anybody On The Moon",
         "reason": "Désormais publiés et vérifiés au12h du22. Moon nouveau vraiMV22 distinct des teasers20. Showdance19 distinct des deux routines reprises de la finale ; Aimee nouvelle animation19 distincte de l’audio paru en novembre. Une seule fiche par œuvre."
+      },
+      {
+        "project": "MORE STAR Hyakuman Percent / Steps Royal Variety medley / M.C the MAX Winter",
+        "reason": "Désormais publiés au16h22. MCversionsyL5hEvwCikE/LknNx_xgXJE lamêmeœuvre. Stepsnouvellecaptation20décembre maisenregistrement20novembre. Pasdenouvelleidentitéparautrechaîneouimage."
       }
     ]
   },
-  "updated_at": "2026-12-22T15:24:48.260Z",
+  "updated_at": "2026-12-22T15:29:08.277Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -36633,21 +36778,21 @@
       "last_followup_status": "public_verified_fresh_reports"
     },
     "2026-12-22": {
-      "checked_at": "2026-12-22T11:13:57.699Z",
+      "checked_at": "2026-12-22T15:28:33.336Z",
       "verified_slots": [
         "2026-12-22-06h",
-        "2026-12-22-12h"
+        "2026-12-22-12h",
+        "2026-12-22-16h"
       ],
-      "verified_new_projects": 6,
+      "verified_new_projects": 9,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-22-16h",
         "2026-12-22-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "notes": "6h et12h désormais vérifiés : six nouveaux projets uniques du22.6h repris tardivement après alerte d’absence ; midi contrôlé exactement à12h12:35 Paris.16h/20h restent à faire, journée complète et quatre déclenchements ponctuels non déclarés.",
+      "notes": "6h/12h/16h vérifiés : neuf nouveaux projets uniques du22.6h déclenché tard,16h17aussi aprèsheure ;20h reste à faire. Journée complète et quatre horaires ponctuels non déclarés.",
       "last_followup_checked_at": "2026-12-22T11:31:11.801Z",
       "last_followup_slot": "2026-12-22-12h",
       "last_followup_status": "public_verified_fresh_reports",
@@ -37027,7 +37172,7 @@
     "next_action": "Veille20h : recontrôler collecteurs et fraîcheur, rechercher de nouvellesidentités.16h terminé aprèsreprise, ne pasrepublier les troisprojets. Suivi historique dephotoLiepāja et ancienscréneaux gardés séparés.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "midday_wave_verified_fresh_collection",
+    "status": "afternoon_wave_verified_evening_pending",
     "last_verified_publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
@@ -41287,12 +41432,12 @@
       "notification_required": false,
       "note": "Déclenchement19secondes avant12h30, contrôle effectif après12h30 Paris. Même créneau de midi : trois nouvelles identités exactes au commit3a4688c, limité aux trois fichiers éditoriaux. Pages51042623511 et Chromium51042625404 réussis, artefact17540790990 existant relu directement en ZIP UTF8, empreinte GitHub concordante, head/base et liste exacte des trois nouveaux IDs. Les trois JSON publics et le HEAD courant restent égaux au commit éditorial. Relecture visuelle des quatre captures faite au passage éditorial et conservée, aucun nouveau rendu prétendu dans cette alerte. Deux vagues et six nouveaux projets uniques du22,97vagues régulières et essai initial inchangés. Aucun projet publié ni nombre de vagues augmenté pendant le suivi. Anciens créneaux, bandeau fixe dans les captures et surveillance de l’image externe Liepāja conservés séparément."
     },
-    "last_editorial_update_at": "2026-12-22T11:14:46.794Z",
-    "last_verified_slot": "2026-12-22-12h",
-    "next_editorial_slot": "2026-12-22-16h",
+    "last_editorial_update_at": "2026-12-22T15:29:08.277Z",
+    "last_verified_slot": "2026-12-22-16h",
+    "next_editorial_slot": "2026-12-22-20h",
     "resume_editorial_slot": null,
     "resolved_slot": "2026-12-22-06h",
-    "latest_editorial_verified_slot": "2026-12-22-12h"
+    "latest_editorial_verified_slot": "2026-12-22-16h"
   },
   "next_wave_preparation_history": [
     {
