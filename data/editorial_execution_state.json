@@ -5219,6 +5219,47 @@
           }
         ],
         "published_at": "2026-12-23T11:06:19.883Z"
+      },
+      {
+        "id": "2026-12-23-16h",
+        "slot": "2026-12-23-16h",
+        "status": "public_verified",
+        "projects": [
+          "lil-league-bad-boys-mots-decor-collectif-2026",
+          "tedua-san-siro-immeubles-ecran-profondeur-2026",
+          "charles-yang-santa-lost-his-way-decor-mobile-2026"
+        ],
+        "count": 3,
+        "publication_commit": "8c02d133c362a5befecf6987dca7d829642e1929",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 426,
+        "verified_at": "2026-12-23T15:55:47.964Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51374613815",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51374615753",
+        "artifact_id": 17680293248,
+        "artifact_sha256": "e209d210824b031d8ed6a26fbd6dbbe784a7b260ba6c1fdeb9b702e5803ec0f0",
+        "proof_head": "8c02d133c362a5befecf6987dca7d829642e1929",
+        "proof_base": "79405b7e9e02fdf3dd12828b4b5981ece6579c0b",
+        "verified_new_projects": [
+          "lil-league-bad-boys-mots-decor-collectif-2026",
+          "tedua-san-siro-immeubles-ecran-profondeur-2026",
+          "charles-yang-santa-lost-his-way-decor-mobile-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "lil-league-bad-boys-mots-decor-collectif-2026",
+            "text": "La typographie relie les petites pressions individuelles à une image collective, parce qu’elle existe aussi comme objet manipulable."
+          },
+          {
+            "project_id": "tedua-san-siro-immeubles-ecran-profondeur-2026",
+            "text": "Le même emplacement technique sert à raccorder l’image au sol et à redonner du volume à ce qui l’entoure."
+          },
+          {
+            "project_id": "charles-yang-santa-lost-his-way-decor-mobile-2026",
+            "text": "Le décor fonctionne parce qu’il est à la fois un refuge festif et un véhicule soumis aux contraintes banales de la rue."
+          }
+        ],
+        "published_at": "2026-12-23T15:54:23.305Z"
       }
     ],
     "current_recovery": {
@@ -38414,11 +38455,11 @@
       "id": "2026-12-23-16h",
       "slot": "2026-12-23-16h",
       "scheduled_at": "2026-12-23T15:00:00Z",
-      "status": "in_progress",
-      "stage": "editorial_ready",
-      "checked_at": "2026-12-23T15:53:55.212Z",
-      "resume_required": true,
-      "public_render_verified": false,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-23T15:57:53.444Z",
+      "resume_required": false,
+      "public_render_verified": true,
       "followup": {
         "slot": "2026-12-23-16h",
         "checked_at": "2026-12-23T15:44:26.869Z",
@@ -38755,15 +38796,11 @@
         "new_visual_review_during_alert": false,
         "note": "Alerte de 16 h 30 reçue à 16 h 42 Paris : contrôle du même créneau de 16 heures, sans le remplacer par 20 heures. Aucun passage éditorial de 16 heures ni commit de publication n’est enregistré ; le registre des projets ne contient aucune identité pour ce créneau. Six rapports de collecte ont changé depuis le dernier suivi, sans modification des trois JSON éditoriaux : leur déploiement ne compte pas comme nouvelle veille. Couverture, inspection et brief de 12 h 38–39 Paris, RSS de 12 h 49 désormais périmés et cohérents ; aucun collecteur actif au contrôle. La dernière vraie publication de midi est recontrôlée par son artefact ZIP exact, empreinte concordante et succès Pages/Chromium ; les données publiques correspondent toujours à ce commit. Cette preuve ne valide pas 16 heures. Conserver 101 vagues régulières et six identités du 23 ; aucune publication ni vague sans sujet artificiellement complétée par cette alerte. Reprendre 16 heures au prochain passage éditorial avec des rapports frais, avant toute sélection et publication, tout en gardant 20 heures distinct. Les historiques incomplets, le bandeau des captures longues et le suivi navigateur de Liepāja restent consignés ; aucune action utilisateur requise."
       },
-      "notes": "Créneau de 16 heures repris après déclenchement à 16:45 Paris, retard conservé. Ancienne alerte de 16:44 maintenue dans l’historique ; aucune nouvelle vague comptée avant preuve exacte.",
+      "notes": "Même créneau de 16 heures repris après déclenchement à 16:45 Paris ; publication et contrôle exact à 16:55:47.964. Trois nouvelles identités clip / concert / clip. LIL LEAGUE, gardé à midi car futur, est désormais sorti et examiné ; Charles Yang nouveau film du 22 ; Tedua nouveau dossier de fabrication du 21 sur concert du 24 juin, dates explicitement séparées. Rapports locaux frais. Alerte antérieure de 16:44 conservée et résolue par cette vraie publication ; aucun rattrapage historique compté à sa place.",
       "resume_plan": {
         "slot": "2026-12-23-16h",
-        "first_step": "publish_three_editorial_json_then_exact_public_render",
-        "projects": [
-          "lil-league-bad-boys-mots-decor-collectif-2026",
-          "tedua-san-siro-immeubles-ecran-profondeur-2026",
-          "charles-yang-santa-lost-his-way-decor-mobile-2026"
-        ]
+        "first_step": "completed",
+        "completed_at": "2026-12-23T15:55:47.964Z"
       },
       "followup_history": [
         {
@@ -38959,10 +38996,13 @@
         "inspections_opened": 157,
         "rss_parsed": 41,
         "rss_failed": 2,
-        "fresh_at_preparation": true
+        "fresh_at_preparation": true,
+        "reports_commit": "79405b7e9e02fdf3dd12828b4b5981ece6579c0b",
+        "editorial_parent_commit": "79405b7e9e02fdf3dd12828b4b5981ece6579c0b",
+        "fresh_at_publication": true
       },
       "research_audit": {
-        "status": "editorial_ready_pending_exact_public_proof",
+        "status": "completed_with_exact_public_proof",
         "sources_refreshed_locally": true,
         "dispatch_available": false,
         "no_active_collectors_confirmed": true,
@@ -38981,7 +39021,7 @@
               "freshness": 3
             },
             "total": 18,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_and_exact_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : la typographie change de statut par les mains, le décor et l’ensemble ; mécanisme plus précis qu’une esthétique rebelle. Barnwell pour l’objet qui organise le récit, Block pour permanence d’un motif à travers espaces et échelles. Toutes les 15 planches et couverture vues ; aucune écoute ni vitesse de montage déduite. Première du clip désormais passée, pas republication des teasers repérés à midi.",
             "evidence": [
@@ -39008,7 +39048,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_and_exact_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : compromis réel entre continuité de la prise de vues et perception des volumes, soutenu par la fonction de l’éclairage au bas de l’écran ; pas argument de puissance d’un produit. Howard et Palmer pour lumière et espace, Auslander pour corps situé et image amplifiée. Quatre photographies vues, pas captation ni écoute ; aucune succession temporelle ni réception collective affirmée. Nouveauté : révélation de fabrication publiée le 21 décembre, date du concert ancien explicite. PLSN est un relais de Robe, pas une enquête indépendante.",
             "evidence": [
@@ -39035,7 +39075,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_and_exact_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : décor mobile qui sert simultanément le déplacement, le cadre et la performance, avec contraste précis des échelles d’écrans. Barnwell pour accessoire et lieu agissants, Block pour rapports d’échelle. Toutes les 16 planches et couverture officielle vues ; paroles lues mais pas écoute, aucune synchronisation sonore ni rythme de coupe affirmés. Original vidéo et crédits vérifiés, pas usage du portrait de presse crédité Jingyu Lin.",
             "evidence": [
@@ -39125,6 +39165,92 @@
         "historical_recovery": "Même créneau de 16 heures repris après l’alerte de 16:42. LIL LEAGUE BAD BOYS, gardé à midi car futur, est désormais effectivement publié et examiné. Pistes historiques PP/INI du 19 hors fraîcheur ; Falcon King, Gramps, Kevin Gates et ALEPH restent en attente séparément, sans faux rattrapage.",
         "novelty": "Deux films nouveaux : LIL LEAGUE 23 décembre 12:00 UTC et Charles Yang 22 décembre 10:37 UTC. Tedua : nouveau dossier de fabrication Robe/PLSN du 21 décembre sur concert du 24 juin ; date ancienne du spectacle explicite et choix nouvellement documenté écran au sol / lumière des façades.",
         "limits": "Pas lecture intégrale des 3 050 ouvrages ni 182 lectures éditoriales ; angles issus de la base locale. Aucune écoute ni rythme sonore déduit des planches. Date de l’article LDH non retenue comme preuve de contenu complet : la réponse 200 affiche surtout la liste des actualités ; intention recoupée avec article ODN entier réellement ouvert."
+      },
+      "publication": {
+        "id": "2026-12-23-16h",
+        "slot": "2026-12-23-16h",
+        "status": "public_verified",
+        "projects": [
+          "lil-league-bad-boys-mots-decor-collectif-2026",
+          "tedua-san-siro-immeubles-ecran-profondeur-2026",
+          "charles-yang-santa-lost-his-way-decor-mobile-2026"
+        ],
+        "count": 3,
+        "publication_commit": "8c02d133c362a5befecf6987dca7d829642e1929",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 426,
+        "verified_at": "2026-12-23T15:55:47.964Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51374613815",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51374615753",
+        "artifact_id": 17680293248,
+        "artifact_sha256": "e209d210824b031d8ed6a26fbd6dbbe784a7b260ba6c1fdeb9b702e5803ec0f0",
+        "proof_head": "8c02d133c362a5befecf6987dca7d829642e1929",
+        "proof_base": "79405b7e9e02fdf3dd12828b4b5981ece6579c0b",
+        "verified_new_projects": [
+          "lil-league-bad-boys-mots-decor-collectif-2026",
+          "tedua-san-siro-immeubles-ecran-profondeur-2026",
+          "charles-yang-santa-lost-his-way-decor-mobile-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "lil-league-bad-boys-mots-decor-collectif-2026",
+            "text": "La typographie relie les petites pressions individuelles à une image collective, parce qu’elle existe aussi comme objet manipulable."
+          },
+          {
+            "project_id": "tedua-san-siro-immeubles-ecran-profondeur-2026",
+            "text": "Le même emplacement technique sert à raccorder l’image au sol et à redonner du volume à ce qui l’entoure."
+          },
+          {
+            "project_id": "charles-yang-santa-lost-his-way-decor-mobile-2026",
+            "text": "Le décor fonctionne parce qu’il est à la fois un refuge festif et un véhicule soumis aux contraintes banales de la rue."
+          }
+        ],
+        "published_at": "2026-12-23T15:54:23.305Z"
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 51374613815,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "8c02d133c362a5befecf6987dca7d829642e1929"
+        },
+        "chromium": {
+          "run_id": 51374615753,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "8c02d133c362a5befecf6987dca7d829642e1929"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-23T15:57:53.444Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 51374615753,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "lil-league-bad-boys-mots-decor-collectif-2026",
+          "tedua-san-siro-immeubles-ecran-profondeur-2026",
+          "charles-yang-santa-lost-his-way-decor-mobile-2026"
+        ],
+        "result": "Les quatre captures fiche-1, fiche-2, fiche-3 et flux ont effectivement été ouvertes et examinées. Couverture LIL LEAGUE complète avec panneau I’M OK ; photographie de Tedua entière avec les deux façades et écran central ; vignette Charles Yang entière avec Times Square et titre original. Aucun visuel trop dénudé. Les trois décryptages sont ouverts ; surlignages et leçons propres aux projets visibles. Chromium a décodé les images et comparé les intérêts DA aux analyses. Le bandeau fixe recouvre toujours une bande au début des décryptages dans les captures longues.",
+        "capture_limit": "Le bandeau fixe recouvre une bande au début des décryptages dans les captures longues ; aucune correction de l’interface pendant la veille. Deux vignettes officielles maxres et photographie Tedua JPEG 800 pixels, toutes décodées par Chromium et effectivement vues. La scène de Tedua reste sombre comme la photographie source. Pas de nouveau contrôle navigateur de l’ancienne image Liepāja."
+      },
+      "followup_resolution": {
+        "resolved_at": "2026-12-23T15:57:54.308Z",
+        "original_check_at": "2026-12-23T15:44:26.869Z",
+        "status": "resolved_by_actual_editorial_publication",
+        "publication_commit": "8c02d133c362a5befecf6987dca7d829642e1929",
+        "proof_checked_at": "2026-12-23T15:55:47.964Z",
+        "artifact_id": 17680293248,
+        "original_alert_preserved": true,
+        "notes": "Rapports rafraîchis après l’alerte, trois nouvelles identités publiées ensemble et preuve publique exacte relue. L’alerte antérieure n’est pas transformée en réussite rétroactive."
       }
     }
   },
@@ -39529,7 +39655,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23T15:53:55.212Z",
+  "updated_at": "2026-12-23T15:57:54.308Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -40294,25 +40420,24 @@
       "last_editorial_resolution_slot": "2026-12-22-06h"
     },
     "2026-12-23": {
-      "checked_at": "2026-12-23T15:44:26.869Z",
+      "checked_at": "2026-12-23T15:57:53.444Z",
       "verified_slots": [
         "2026-12-23-06h",
-        "2026-12-23-12h"
-      ],
-      "verified_new_projects": 6,
-      "incomplete_slots": [
+        "2026-12-23-12h",
         "2026-12-23-16h"
       ],
+      "verified_new_projects": 9,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-23-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-23-16h",
+      "resume_priority": null,
       "last_followup_checked_at": "2026-12-23T15:44:26.869Z",
       "last_followup_slot": "2026-12-23-16h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
-      "notes": "6 heures et midi vérifiés : six nouvelles identités uniques. Aucun passage éditorial de 16 heures enregistré au contrôle de 16 h 43 ; créneau incomplet à reprendre, rapports périmés. 20 heures reste distinct et à venir. Retard du matin conservé, journée complète et ponctualité non déclarées. 101 vagues régulières inchangées ; aucune publication dans cette alerte."
+      "notes": "6 heures, midi et 16 heures désormais vérifiés : neuf nouvelles identités uniques le 23 décembre. Retards du matin et du déclenchement de 16 heures conservés ; journée ni complète ni déclarée ponctuelle. 20 heures reste à traiter. Le suivi régulier compte 102 vagues ; les validations historiques restent inchangées."
     }
   },
   "public_render_format_recovery": {
