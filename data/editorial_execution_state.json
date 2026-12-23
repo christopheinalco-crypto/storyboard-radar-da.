@@ -39252,6 +39252,192 @@
         "original_alert_preserved": true,
         "notes": "Rapports rafraîchis après l’alerte, trois nouvelles identités publiées ensemble et preuve publique exacte relue. L’alerte antérieure n’est pas transformée en réussite rétroactive."
       }
+    },
+    "2026-12-23-20h": {
+      "id": "2026-12-23-20h",
+      "slot": "2026-12-23-20h",
+      "scheduled_at": "2026-12-23T19:00:00Z",
+      "started_at": "2026-12-23T19:00:35.909Z",
+      "trigger_at": "2026-12-23T19:00:35.909Z",
+      "is_delayed": false,
+      "status": "in_progress",
+      "stage": "editorial_ready",
+      "checked_at": "2026-12-23T19:12:13.229Z",
+      "resume_required": true,
+      "public_render_verified": false,
+      "repository_identity": {
+        "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "verified_by": "github_connector_get_repo"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback",
+        "wave_id": "local-20261223T190142Z",
+        "report_dates": {
+          "coverage": "2026-12-23T19:01:42.489289+00:00",
+          "inspection": "2026-12-23T19:01:57.897357+00:00",
+          "brief": "2026-12-23T19:02:04.977046+00:00",
+          "rss": "2026-12-23T19:02:05.085119+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 164,
+        "source_failures": 18,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "editorial_ready_pending_exact_public_proof",
+        "sources_refreshed_locally": true,
+        "dispatch_available": false,
+        "no_active_collectors_confirmed": true,
+        "credential_access_not_retried": true,
+        "collection": "Rapports de 15:46 périmés au démarrage, aucun collecteur actif. Repli local autorisé : 164/182 sources ouvertes, 18 échecs, 7129 liens ; 157/160 inspections, 104 images candidates ; 32 pistes non approuvées, 41/43 RSS, 57 candidats. Rapports et brief relus. Ouvertures mécaniques distinctes des lectures éditoriales.",
+        "reviewed_candidates": [
+          {
+            "id": "gazo-freeze-palantir-espace-mission-2026",
+            "url": "https://www.youtube.com/watch?v=6cH-HpXQx7g",
+            "date": "2026-12-23T17:19:22Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 18,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : cohérence des signes quand le même univers passe de présence filmée à action encadrée par une interface. Block pour continuité/contraste d’espace et d’échelle, Barnwell pour architecture et accessoires. Toutes les 12 planches et quatre couvertures officielles examinées ; couverture photographique hq1 retenue. Pas écoute, pas attribution du moteur de jeu, pas affirmation d’un mapping réellement installé sur les tours. Nouveau film désormais sorti, pas reprise du teaser resté en attente.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=6cH-HpXQx7g&t=54s",
+                "locator": "54–88 secondes, planches 3 et 4 : tunnel, tenue rouge, trajet avec carte et objectif, puis studio à interface. Continuité des silhouettes avec les prises de vues de béton."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=6cH-HpXQx7g&t=108s",
+                "locator": "108–196 secondes, planches 6 à 10 : bâtiment et véhicules, silhouettes sur façades, toit nocturne puis saut à interface et retour aux routes filmées. Couverture hq1 photographique examinée, distincte du maxres à scène de jeu."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/6cH-HpXQx7g/hq1.jpg"
+          },
+          {
+            "id": "moby-future-quiet-corps-mur-images-2026",
+            "url": "https://plsn.com/featured/chauvet-professional-maverick-storm-4-profile-punches-through-video-content-on-moby-tour/",
+            "date": "2026-12-21T23:15:55Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 17,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : différence de statut entre le corps et son image agrandie, puis méthode de conception du contraste à partir du fond réellement fourni. Albers pour couleur en voisinage, Block pour échelle/valeur et Auslander pour corps/écran. Quatre photographies vues, pas écoute ni captation ; aucune attribution d’un faisceau précis à un appareil depuis l’image seule. Nouveauté retenue : retour de fabrication PLSN publié le 21 et propos spécifiques de Beardsmore, pas nouveaux concerts datés de décembre. Source commerciale identifiée comme telle ; recherche de l’article primaire CHAUVET sans résultat probant, aucune prétention à une enquête indépendante ni à une date première mondiale du propos.",
+            "evidence": [
+              {
+                "url": "https://plsn.com/site/wp-content/uploads/Chauvet-Moby_2-800x415.jpg",
+                "locator": "Photographie effectivement examinée : Moby éclairé en jaune devant ciel rose, silhouettes arrière et niveaux du plateau ; comparaison des présences physiques et du fond."
+              },
+              {
+                "url": "https://plsn.com/site/wp-content/uploads/Chauvet-Moby_3-800x422.jpg",
+                "locator": "Photographie effectivement examinée : corps de la chanteuse au premier plan, portrait recoloré immense au fond rouge et faisceaux dans la brume. Relu avec le passage de Beardsmore sur écrans locaux et réserve de lumière."
+              }
+            ],
+            "image": "https://plsn.com/site/wp-content/uploads/Chauvet-Moby_3-800x422.jpg"
+          },
+          {
+            "id": "dexx-ex-espaces-souvenir-collectif-2026",
+            "url": "https://www.youtube.com/watch?v=ikM0j1ZIGr0",
+            "date": "2026-12-23T11:58:10Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 18,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : évolution de l’entourage physique du personnage, vérifiée dans plusieurs lieux précis, pas conseil générique de palette après rupture. Barnwell pour espace et habillage, Block pour densité et lignes, Howard pour relations entre corps et lieu. Toutes les 12 planches et couverture vues ; pas écoute, pas citations de paroles thaïes non traduites ni identification spéculative du réalisateur. Date primaire du film complet le 23, distincte du teaser et des images promotionnelles.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=ikM0j1ZIGr0&t=54s",
+                "locator": "54–126 secondes, planches 3 à 6 : chambre encombrée, téléphone, gymnase, escalier et classe ; distances entre les personnages et composition par les lieux."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=ikM0j1ZIGr0&t=126s",
+                "locator": "126–198 secondes, planches 7 à 10 : gestes et objets de souvenir, isolements près des fenêtres puis groupe réuni sur terrasse grillagée et pont. Couverture officielle du groupe examinée."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/ikM0j1ZIGr0/maxresdefault.jpg"
+          }
+        ],
+        "visual_review": {
+          "gazo": "12/12 planches L3, 101 images à intervalle de 2 secondes ; maxres et trois vignettes automatiques examinées. Image photographique hq1 retenue, plutôt que scène de jeu.",
+          "moby": "Quatre photographies du dossier PLSN vues ; couverture troisième photo : corps au premier plan, portrait recoloré et faisceaux. Dossier entier lu et rouvert.",
+          "dexx": "12/12 planches L3, 103 images à intervalle de 2 secondes et couverture officielle examinées. Description musicale distinguée des crédits de réalisation.",
+          "audio_listened": false,
+          "rights": "Images authentiques des projets, liens sources et crédits droits réservés ; aucune licence ouverte inventée. Aucune image générée de substitution."
+        },
+        "excluded_candidates": [
+          {
+            "project": "The Snowman / Disguise",
+            "url": "https://www.avnetwork.com/news/christmas-audiences-take-flight-with-the-snowman-thanks-to-disguise",
+            "decision": "duplicate_and_reprint",
+            "reason": "Projet déjà publié sous snowman-peacock-geste-accessoire-image-continue-2026. Relais du 23, informations présentes les 16–17 décembre ; pas de nouvelle identité."
+          },
+          {
+            "project": "Muse Wow Signal",
+            "decision": "stale_information",
+            "reason": "Relais du 20 pour dossier déjà publié le 17 ou auparavant, sans nouvelle révélation DA prouvée."
+          },
+          {
+            "project": "Imperial Lights Vienne",
+            "decision": "stale",
+            "reason": "Ouverture de saison du 6 novembre, pas actualité nouvelle du 23."
+          },
+          {
+            "project": "Titanic Vienne",
+            "decision": "stale",
+            "reason": "Première du 12 décembre ; calendrier du 23 ne rend pas nouvelle cette production."
+          },
+          {
+            "project": "Under The Tree Bilbao / La Vie parisienne Monaco",
+            "decision": "hold_unverified_visual_da",
+            "reason": "Représentations du soir à peine commencées, listings ne suffisent pas à établir un choix DA nouveau et des vues vérifiées."
+          },
+          {
+            "project": "Ruri Enma / Idina Royal Variety",
+            "decision": "hold_da_angle",
+            "reason": "Pistes relues à 16 heures, mêmes limites : six planches de jardin pour Ruri, cinq portraits verts/piano pour Idina. Ne pas gonfler la note pour remplir."
+          },
+          {
+            "project": "ALEPH / JECK",
+            "decision": "hold_visual_provenance",
+            "reason": "Provenance d’une couverture authentique non établie, crédits AI relevés sans conclure que tout le film est généré. Pistes conservées séparément."
+          }
+        ],
+        "novelty": "Deux films complets effectivement nouveaux le 23 : GAZO 17:19:22 UTC et DEXX 11:58:10 UTC. GAZO gardé comme futur auparavant est maintenant sorti et vérifié. Moby : nouveau retour de fabrication PLSN daté du 21 à 23:15:55 UTC, propos spécifiques de Joe Beardsmore sur écrans locaux, couleurs saturées et réserve de lumière ; concert/tournée 2026 explicitement distincts de cette date.",
+        "moby_primary_source_limit": "PLSN indique information fournie par CHAUVET Professional. Recherche primaire : site public, page news, API publique posts et news, moteur web ; aucun dossier correspondant trouvé, seule ancienne mention Sankeys 2015 dans l’API. Première date mondiale des propos CHAUVET non vérifiée. La fiche documente le dossier PLSN du 21, sans le présenter comme enquête indépendante ou concert inédit de décembre. Quatre photos et détails de fabrication désormais vérifiés, contrairement à la réserve de 16 heures.",
+        "historical_recovery": "Aucun ancien créneau déclaré réparé par cette vague de 20 heures. Pistes historiques conservent leur état ; pas de comptage de reprise sans nouvelle preuve.",
+        "limits": "Pas lecture intégrale des 3050 ouvrages, ni 182 lectures éditoriales. Angles issus de la base locale ; aucune écoute, déduction de rythme sonore ou attribution de moteur de jeu."
+      },
+      "resume_plan": {
+        "slot": "2026-12-23-20h",
+        "first_step": "publish_three_editorial_json_then_exact_public_render",
+        "projects": [
+          "gazo-freeze-palantir-espace-mission-2026",
+          "moby-future-quiet-corps-mur-images-2026",
+          "dexx-ex-espaces-souvenir-collectif-2026"
+        ]
+      },
+      "notes": "Créneau de 20 heures déclenché à 20:00:35 Paris. Trois projets retenus après prospection élargie ; pas de remplissage avec reprises ou images non vérifiées. Aucune vague comptée avant preuve exacte."
     }
   },
   "next_wave_preparation": {
@@ -39655,7 +39841,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23T15:57:54.308Z",
+  "updated_at": "2026-12-23T19:12:13.229Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -40433,7 +40619,7 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": null,
+      "resume_priority": "2026-12-23-20h",
       "last_followup_checked_at": "2026-12-23T15:44:26.869Z",
       "last_followup_slot": "2026-12-23-16h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
