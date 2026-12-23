@@ -5138,6 +5138,46 @@
             "text": "Le changement de cadre fait passer le personnage d’une image contenue à une présence qui semble venir vers nous."
           }
         ]
+      },
+      {
+        "id": "2026-12-23-06h",
+        "slot": "2026-12-23-06h",
+        "status": "public_verified",
+        "projects": [
+          "dayla-fast-car-trajet-immobile-2026",
+          "gelli-haha-holiday-objets-corps-instruments-2026",
+          "9lana-go-on-doll-poupee-image-ecrans-2026"
+        ],
+        "count": 3,
+        "publication_commit": "b686d5ff0dd0a3ace701df579f9b39a59543124e",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 420,
+        "verified_at": "2026-12-23T09:40:08.072Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51300030043",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51300032327",
+        "artifact_id": 17647058759,
+        "artifact_sha256": "d1b71680450c0948fc7c95396d8bb1776928f54626d9714299c8de2b28e0ca2b",
+        "proof_head": "b686d5ff0dd0a3ace701df579f9b39a59543124e",
+        "proof_base": "628c35f6b3d7b54b08d7e08f5d1751083d391407",
+        "verified_new_projects": [
+          "dayla-fast-car-trajet-immobile-2026",
+          "gelli-haha-holiday-objets-corps-instruments-2026",
+          "9lana-go-on-doll-poupee-image-ecrans-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "dayla-fast-car-trajet-immobile-2026",
+            "text": "Le mouvement est confié à l’environnement, pendant que les cadres donnent une forme à l’impression de rester coincée."
+          },
+          {
+            "project_id": "gelli-haha-holiday-objets-corps-instruments-2026",
+            "text": "La cohérence vient d’objets conçus pour être manipulés, portés ou assemblés, plutôt que simplement regardés."
+          },
+          {
+            "project_id": "9lana-go-on-doll-poupee-image-ecrans-2026",
+            "text": "La même identité peut être une image qui nous parle et un objet livré aux regards : le clip maintient les deux à la fois."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -36889,11 +36929,11 @@
       "id": "2026-12-23-06h",
       "slot": "2026-12-23-06h",
       "scheduled_at": "2026-12-23T05:00:00Z",
-      "status": "researched_ready_for_publication",
-      "stage": "editorial_review",
-      "checked_at": "2026-12-23T09:32:49.013Z",
-      "resume_required": true,
-      "public_render_verified": false,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-23T09:41:31.558Z",
+      "resume_required": false,
+      "public_render_verified": true,
       "followup": {
         "checked_at": "2026-12-23T09:32:49.013Z",
         "slot": "2026-12-23-06h",
@@ -37283,14 +37323,11 @@
         "notification_required": false,
         "note": "Alerte6h30 reçue10h31Paris : même créneau6h repris, pas remplacépar12h. Aucuneentréeéditorialedu23 etaucunSHAdepublication dansregistre. Sixrapportsseulsontchangédepuisbdc6684 : déploiementPages74ac863etgarde-fou réussisnevalentpasnouvellefiche. Rapports22à20h27/32désormaisplusde13heures, cohérentsmaisperimés, aucuncollecteuractif. Dernièrevague22à20h recontrôléeparartefactexact etdonnéespubliques, conserve99vagues etnecomptepas23. Cettealertenepubliepasetnevalidepasuncréneauvide ; rechargerrapportsauprochainpassageéditorialavantrechercheetpublication. HistoriquesetimageLiepājarestenattente séparément."
       },
-      "notes": "Alerte6h30 reçue10h31Paris : même créneau6h repris, pas remplacépar12h. Aucuneentréeéditorialedu23 etaucunSHAdepublication dansregistre. Sixrapportsseulsontchangédepuisbdc6684 : déploiementPages74ac863etgarde-fou réussisnevalentpasnouvellefiche. Rapports22à20h27/32désormaisplusde13heures, cohérentsmaisperimés, aucuncollecteuractif. Dernièrevague22à20h recontrôléeparartefactexact etdonnéespubliques, conserve99vagues etnecomptepas23. Cettealertenepubliepasetnevalidepasuncréneauvide ; rechargerrapportsauprochainpassageéditorialavantrechercheetpublication. HistoriquesetimageLiepājarestenattente séparément.",
+      "notes": "Mêmecréneau6h23 reprisaprèsdéclenchement10h33Paris ; publicationavant10h39 etpreuve10h40:08. TroisnouveauxIDs exacts clip/concert/clip, rapportslocauxfrais162/182 et41RSS. Anciennealerteabsencede10h31conservée, résolueparvraiepublication sansmodifierhoraireprévu. DAYLAfilm22/audio27novembre ;9Lanafilm21/audio16 ;Gellinouvellecaptation21surshow2–3décembrepasnouvellecréation22.",
       "resume_plan": {
         "slot": "2026-12-23-06h",
-        "first_step": "refresh_stale_sources_and_rss_if_no_collector_active",
-        "next_step": "read_fresh_reports_then_resume_editorial_selection_and_exact_public_render_verification",
-        "no_duplicate_collector_dispatch": true,
-        "publish_only_in_editorial_pass": true,
-        "zero_publications_is_not_completed_editorial_review": true
+        "first_step": "completed",
+        "completed_at": "2026-12-23T09:40:08.072Z"
       },
       "started_at": "2026-12-23T09:38:14.759Z",
       "trigger_at": "2026-12-23T09:33:08.675Z",
@@ -37301,7 +37338,7 @@
         "verified_by": "github_connector_get_repo"
       },
       "research_audit": {
-        "status": "three_candidates_approved_public_check_pending",
+        "status": "completed_with_exact_public_proof",
         "sources_refreshed_locally": true,
         "dispatch_available": false,
         "no_active_collectors_confirmed": true,
@@ -37428,14 +37465,120 @@
         "historical_recovery": "6h23repris aprèsalertede10h31conservée. AnciennespistesPP19/INI19maintenanthors72h,FalconKingnouveauté18nonétablie. Historiquesnonclosparcettevague. GrampsprovenanceetKevinGatesbouclenonvuerestentenattente, pasretentionautomatique.",
         "novelty": "DAYLA audio27novembre/film22 ;9Lana audio16/film21 ;Gelli show2–3 etphotos11/nouvellecaptation21, observation12planchesseulement.",
         "limits": "Pas3050livreslus ni182sourceslueséditorialement ; baseanalyselocalereprise. Aucuneimageillustrativedesubstitution ; Gelli vrai visuelpromotionneldushow."
+      },
+      "publication": {
+        "id": "2026-12-23-06h",
+        "slot": "2026-12-23-06h",
+        "status": "public_verified",
+        "projects": [
+          "dayla-fast-car-trajet-immobile-2026",
+          "gelli-haha-holiday-objets-corps-instruments-2026",
+          "9lana-go-on-doll-poupee-image-ecrans-2026"
+        ],
+        "count": 3,
+        "publication_commit": "b686d5ff0dd0a3ace701df579f9b39a59543124e",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 420,
+        "verified_at": "2026-12-23T09:40:08.072Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51300030043",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51300032327",
+        "artifact_id": 17647058759,
+        "artifact_sha256": "d1b71680450c0948fc7c95396d8bb1776928f54626d9714299c8de2b28e0ca2b",
+        "proof_head": "b686d5ff0dd0a3ace701df579f9b39a59543124e",
+        "proof_base": "628c35f6b3d7b54b08d7e08f5d1751083d391407",
+        "verified_new_projects": [
+          "dayla-fast-car-trajet-immobile-2026",
+          "gelli-haha-holiday-objets-corps-instruments-2026",
+          "9lana-go-on-doll-poupee-image-ecrans-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "dayla-fast-car-trajet-immobile-2026",
+            "text": "Le mouvement est confié à l’environnement, pendant que les cadres donnent une forme à l’impression de rester coincée."
+          },
+          {
+            "project_id": "gelli-haha-holiday-objets-corps-instruments-2026",
+            "text": "La cohérence vient d’objets conçus pour être manipulés, portés ou assemblés, plutôt que simplement regardés."
+          },
+          {
+            "project_id": "9lana-go-on-doll-poupee-image-ecrans-2026",
+            "text": "La même identité peut être une image qui nous parle et un objet livré aux regards : le clip maintient les deux à la fois."
+          }
+        ]
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 51300030043,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "b686d5ff0dd0a3ace701df579f9b39a59543124e"
+        },
+        "chromium": {
+          "run_id": 51300032327,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "b686d5ff0dd0a3ace701df579f9b39a59543124e"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-23T09:41:31.558Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 51300032327,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "dayla-fast-car-trajet-immobile-2026",
+          "gelli-haha-holiday-objets-corps-instruments-2026",
+          "9lana-go-on-doll-poupee-image-ecrans-2026"
+        ],
+        "result": "Lesquatre capturesfiche1/2/3/fluxontétéeffectivementvues. CouvertureDAYLA visagebleuetrouteintégrale ; Gelli visuelpromotionnelexactdushowaveccadeauxetvisageentiers ;9Lanaillustrationoriginalersefet titrevisibles. Aucunvisueltropdénudé. Troisaccrochespropresauxanalyses,surlignagesetleçonsvisibles, troisdécryptagesouverts etboutonsprésents. Bandeaufixeencoresuperposéaudébutdesanalysesdanscaptureslongues.",
+        "capture_limit": "Bandeau fixe toujours superposé dans les captures longues, masquant une partie du début des analyses ; couvertures maxres officielles lisibles et complètes. Aucune correction de l’interface revendiquée."
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback",
+        "reports_commit": "628c35f6b3d7b54b08d7e08f5d1751083d391407",
+        "editorial_parent_commit": "628c35f6b3d7b54b08d7e08f5d1751083d391407",
+        "wave_id": "local-20261223T093336Z",
+        "report_dates": {
+          "coverage": "2026-12-23T09:33:36.238262+00:00",
+          "inspection": "2026-12-23T09:33:52.137075+00:00",
+          "brief": "2026-12-23T09:33:59.306306+00:00",
+          "rss": "2026-12-23T09:33:59.425543+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "fresh_at_publication": true
+      },
+      "followup_resolution": {
+        "resolved_at": "2026-12-23T09:40:08.072Z",
+        "previous_status": "editorial_pass_not_recorded_and_reports_stale",
+        "resolution": "same_slot_editorial_publication_now_exact_public_verified",
+        "publication_commit": "b686d5ff0dd0a3ace701df579f9b39a59543124e",
+        "projects": [
+          "dayla-fast-car-trajet-immobile-2026",
+          "gelli-haha-holiday-objets-corps-instruments-2026",
+          "9lana-go-on-doll-poupee-image-ecrans-2026"
+        ],
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51300032327",
+        "previous_followup_preserved": true
       }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-23-06h",
-    "previous_slot": "2026-12-22-20h",
-    "checked_at": "2026-12-23T09:32:49.013Z",
-    "status": "editorial_pass_not_recorded_and_reports_stale",
+    "slot": "2026-12-23-12h",
+    "previous_slot": "2026-12-23-06h",
+    "checked_at": "2026-12-23T09:42:09.043Z",
+    "status": "morning_recovery_verified_midday_research_pending",
     "candidate_handoff": [
       {
         "project": "PP Krit — Between My Lips",
@@ -37471,9 +37614,24 @@
         "url": "https://www.youtube.com/watch?v=6k8QU5-zXmQ",
         "status": "unreviewed_not_approved",
         "pending": "21à05:54UTC,138s,boucleBWA Ron créditée,8planchestéléchargéesaucunevue. Pasunclipapprouvéparsimplefraîcheur."
+      },
+      {
+        "project": "LIL LEAGUE BAD BOYS",
+        "status": "full_mv_future_not_approved",
+        "pending": "MVannoncé23à21JST=12UTC=13hParis ; audio23déjàdisponiblemaisaucuneimageMVvue. Vérifiervraifilmcompletaprèssortie, paspublieràmidisi11UTC."
+      },
+      {
+        "project": "Darianka ThankGodForCuriosity",
+        "url": "https://femmusic.com/2026/12/22/darianka-thank-god-for-curiosity-2/",
+        "status": "source_opened_not_approved",
+        "pending": "ArticleFEMMUSIC22ouvert, primaireetdatevisuelnonvérifiés, aucunvisuelexaminé ; articlefraispaspreuvedefilmsorti22."
       }
     ],
-    "already_published_today": [],
+    "already_published_today": [
+      "dayla-fast-car-trajet-immobile-2026",
+      "gelli-haha-holiday-objets-corps-instruments-2026",
+      "9lana-go-on-doll-poupee-image-ecrans-2026"
+    ],
     "excluded_existing_primary_ids": [
       "HtWjEHbl0Q4",
       "RsyyuwIL3j4",
@@ -37748,9 +37906,9 @@
     "historical_resume_priority": "2026-12-16-06h",
     "other_incomplete_today": [],
     "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Reprendre6h23auprochainpassageéditorial : vérifiercollecteursactifs, rafraîchirgroupespérimés, relirerapports, prospecter3à7projetsnouveauxetvérifierleurpublicationexacte. Nepasassimilerlescollectesnocturnesauxfiches. Midirestefutur etdistinct.",
-    "visual_quality_handoff": "Les4capturesfiche1/2/3/flux ont été effectivement vues. PortraitDaziesintégral,sobreetlisible ; JCSportraitDesmondaenmicro sansvignettetropdénudée ; EnnaillustrationoriginaleLOWRISEduprojet et titrevisibles, pasdessinsubstitutif. Troisaccrochesextraitesdesanalyses, surlignagesetleçonsvisibles, troisdécryptagesouverts etboutonsprésents. Bandeaufixetoujourssuperposéaudébutdesanalysesdanscaptureslongues.",
-    "proof_recovery_handoff": "Dernièrepreuvede8b4b6, Pages51144402036/Chromium51144404033réussis, artefact17582828412 checked19:07:42.038UTC, digest940142b108da385bfefd6ce32b6fe0f548ffb546922e04b1f01c899601749e7b. Baseetrapportsfe79633,mêmeparent. TroisIDsexactset4capturesréellementvues, troisJSONpublicségauxaucommit.99vaguesrégulières ;22quatrevagues12identités. Essaiinitialinchangé.",
+    "next_action": "Veille12h23 : actualisercollecteetRSSsi nécessaires aprèsvérificationexécutionsactives, prospecterdenouvellesidentités.6hterminéenvraieretardaprèsalerte : pasrepublicationDAYLA/Gelli/9Lana. LILLEAGUEBADBOYSprévu12UTC(13hParis), trop tôtpourmidi11UTCsihoraireconservé ; revoir16h. AncienscréneauxetimageLiepājarestenattente séparément.",
+    "visual_quality_handoff": "Lesquatre capturesfiche1/2/3/fluxontétéeffectivementvues. CouvertureDAYLA visagebleuetrouteintégrale ; Gelli visuelpromotionnelexactdushowaveccadeauxetvisageentiers ;9Lanaillustrationoriginalersefet titrevisibles. Aucunvisueltropdénudé. Troisaccrochespropresauxanalyses,surlignagesetleçonsvisibles, troisdécryptagesouverts etboutonsprésents. Bandeaufixeencoresuperposéaudébutdesanalysesdanscaptureslongues.",
+    "proof_recovery_handoff": "Dernièrepreuveb686d5f, Pages51300030043/Chromium51300032327réussis, artefact17647058759 checked09:40:08.072UTC, digestd1b71680450c0948fc7c95396d8bb1776928f54626d9714299c8de2b28e0ca2b. Baseetrapports628c35f,mêmeparent. TroisIDsexactset4capturesréellementvues, troisJSONpublicségauxaucommit.100vaguesrégulières ;23unevague3identités. Essaiinitialinchangé.",
     "user_action_required": false,
     "previous_day_published": [
       "number-i-atw-meteorite-spectateurs-voyageurs-2026",
@@ -37786,7 +37944,7 @@
       "recheck_freshness_at_next_editorial": true,
       "publish_only_in_editorial_pass": true
     },
-    "resume_slot": "2026-12-23-06h",
+    "resume_slot": "2026-12-23-12h",
     "last_followup_slot": "2026-12-23-06h",
     "followup_resume_slot": "2026-12-23-06h",
     "previous_day_incomplete_slots": [],
@@ -37810,10 +37968,14 @@
       {
         "project": "Dazies In My House / JCS RoyalVariety medley / Enna FIREBIRD GIRLS",
         "reason": "Désormaispubliésau20h22. Daziesfilm21distinctalbumoctobre ; JCSnumérodistinctautresRoyalVariety, enregistrementnovembrepasnouvellecréation21 ; EnnanouveauMV170s21distinctPVBandai85s2025maislamêmechanson."
+      },
+      {
+        "project": "DAYLA FastCar / GelliHoliday2026 / 9Lana GOONDOLL",
+        "reason": "Désormaispubliésau6h23repristard. DAYLAaudio27novembrepasnouveauclipavant22 ; Gelli show2–3/photos11/nouvellecaptation21, jamaisuneautreficheparautreextrait ;9Lanaaudio16distinctduMV21maislamêmeidentitéànedupliquer."
       }
     ]
   },
-  "updated_at": "2026-12-23T09:38:14.759Z",
+  "updated_at": "2026-12-23T09:42:09.043Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -38578,12 +38740,12 @@
       "last_editorial_resolution_slot": "2026-12-22-06h"
     },
     "2026-12-23": {
-      "checked_at": "2026-12-23T09:32:49.013Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-23T09:41:31.558Z",
+      "verified_slots": [
         "2026-12-23-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-23-12h",
         "2026-12-23-16h",
@@ -38591,11 +38753,11 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-23-06h",
+      "resume_priority": null,
       "last_followup_checked_at": "2026-12-23T09:32:49.013Z",
       "last_followup_slot": "2026-12-23-06h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
-      "notes": "6hsanspassageéditorialenregistréaucontrôleretardé ; reprendre cecréneauséparémentdemidi. Aucunepromessedepublicationni0sujetvalidéinventé."
+      "notes": "6h repris après déclenchement10h33Paris et vérifié10h40:08 ; troisnouveauxprojetsuniques.12h/16h/20h restentfuturs etdistincts. Retard conservé, pasjournéecomplèteaffirmée."
     }
   },
   "public_render_format_recovery": {
@@ -38943,7 +39105,7 @@
   "followup_recovery": {
     "checked_at": "2026-12-23T09:32:49.013Z",
     "slot": "2026-12-23-06h",
-    "priority": "2026-12-23-06h",
+    "priority": "2026-12-23-12h",
     "other_incomplete_slots": [
       "2026-11-26-20h",
       "2026-11-29-20h",
@@ -38970,7 +39132,7 @@
     "next_action": "Veille20h : recontrôler collecteurs et fraîcheur, rechercher de nouvellesidentités.16h terminé aprèsreprise, ne pasrepublier les troisprojets. Suivi historique dephotoLiepāja et ancienscréneaux gardés séparés.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "editorial_pass_not_recorded_and_reports_stale",
+    "status": "morning_23_december_recovery_public_verified",
     "last_verified_publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
@@ -43230,12 +43392,12 @@
       "notification_required": false,
       "note": "Déclenchement19secondes avant12h30, contrôle effectif après12h30 Paris. Même créneau de midi : trois nouvelles identités exactes au commit3a4688c, limité aux trois fichiers éditoriaux. Pages51042623511 et Chromium51042625404 réussis, artefact17540790990 existant relu directement en ZIP UTF8, empreinte GitHub concordante, head/base et liste exacte des trois nouveaux IDs. Les trois JSON publics et le HEAD courant restent égaux au commit éditorial. Relecture visuelle des quatre captures faite au passage éditorial et conservée, aucun nouveau rendu prétendu dans cette alerte. Deux vagues et six nouveaux projets uniques du22,97vagues régulières et essai initial inchangés. Aucun projet publié ni nombre de vagues augmenté pendant le suivi. Anciens créneaux, bandeau fixe dans les captures et surveillance de l’image externe Liepāja conservés séparément."
     },
-    "last_editorial_update_at": "2026-12-22T19:09:25.542Z",
-    "last_verified_slot": "2026-12-22-20h",
+    "last_editorial_update_at": "2026-12-23T09:42:09.043Z",
+    "last_verified_slot": "2026-12-23-06h",
     "next_editorial_slot": "2026-12-23-12h",
-    "resume_editorial_slot": "2026-12-23-06h",
-    "resolved_slot": "2026-12-22-06h",
-    "latest_editorial_verified_slot": "2026-12-22-20h",
+    "resume_editorial_slot": null,
+    "resolved_slot": "2026-12-23-06h",
+    "latest_editorial_verified_slot": "2026-12-23-06h",
     "last_check": {
       "checked_at": "2026-12-23T09:32:49.013Z",
       "slot": "2026-12-23-06h",
