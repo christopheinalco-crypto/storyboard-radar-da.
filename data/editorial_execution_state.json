@@ -38414,9 +38414,9 @@
       "id": "2026-12-23-16h",
       "slot": "2026-12-23-16h",
       "scheduled_at": "2026-12-23T15:00:00Z",
-      "status": "incomplete",
-      "stage": "awaiting_editorial_pass_with_fresh_reports",
-      "checked_at": "2026-12-23T15:44:26.869Z",
+      "status": "in_progress",
+      "stage": "editorial_ready",
+      "checked_at": "2026-12-23T15:53:55.212Z",
       "resume_required": true,
       "public_render_verified": false,
       "followup": {
@@ -38755,11 +38755,15 @@
         "new_visual_review_during_alert": false,
         "note": "Alerte de 16 h 30 reçue à 16 h 42 Paris : contrôle du même créneau de 16 heures, sans le remplacer par 20 heures. Aucun passage éditorial de 16 heures ni commit de publication n’est enregistré ; le registre des projets ne contient aucune identité pour ce créneau. Six rapports de collecte ont changé depuis le dernier suivi, sans modification des trois JSON éditoriaux : leur déploiement ne compte pas comme nouvelle veille. Couverture, inspection et brief de 12 h 38–39 Paris, RSS de 12 h 49 désormais périmés et cohérents ; aucun collecteur actif au contrôle. La dernière vraie publication de midi est recontrôlée par son artefact ZIP exact, empreinte concordante et succès Pages/Chromium ; les données publiques correspondent toujours à ce commit. Cette preuve ne valide pas 16 heures. Conserver 101 vagues régulières et six identités du 23 ; aucune publication ni vague sans sujet artificiellement complétée par cette alerte. Reprendre 16 heures au prochain passage éditorial avec des rapports frais, avant toute sélection et publication, tout en gardant 20 heures distinct. Les historiques incomplets, le bandeau des captures longues et le suivi navigateur de Liepāja restent consignés ; aucune action utilisateur requise."
       },
-      "notes": "Alerte de 16 h 30 reçue à 16 h 42 Paris : contrôle du même créneau de 16 heures, sans le remplacer par 20 heures. Aucun passage éditorial de 16 heures ni commit de publication n’est enregistré ; le registre des projets ne contient aucune identité pour ce créneau. Six rapports de collecte ont changé depuis le dernier suivi, sans modification des trois JSON éditoriaux : leur déploiement ne compte pas comme nouvelle veille. Couverture, inspection et brief de 12 h 38–39 Paris, RSS de 12 h 49 désormais périmés et cohérents ; aucun collecteur actif au contrôle. La dernière vraie publication de midi est recontrôlée par son artefact ZIP exact, empreinte concordante et succès Pages/Chromium ; les données publiques correspondent toujours à ce commit. Cette preuve ne valide pas 16 heures. Conserver 101 vagues régulières et six identités du 23 ; aucune publication ni vague sans sujet artificiellement complétée par cette alerte. Reprendre 16 heures au prochain passage éditorial avec des rapports frais, avant toute sélection et publication, tout en gardant 20 heures distinct. Les historiques incomplets, le bandeau des captures longues et le suivi navigateur de Liepāja restent consignés ; aucune action utilisateur requise.",
+      "notes": "Créneau de 16 heures repris après déclenchement à 16:45 Paris, retard conservé. Ancienne alerte de 16:44 maintenue dans l’historique ; aucune nouvelle vague comptée avant preuve exacte.",
       "resume_plan": {
         "slot": "2026-12-23-16h",
-        "first_step": "inspect_active_collectors_then_refresh_stale_reports_before_editorial_selection",
-        "no_reuse_of_noon_publications": true
+        "first_step": "publish_three_editorial_json_then_exact_public_render",
+        "projects": [
+          "lil-league-bad-boys-mots-decor-collectif-2026",
+          "tedua-san-siro-immeubles-ecran-profondeur-2026",
+          "charles-yang-santa-lost-his-way-decor-mobile-2026"
+        ]
       },
       "followup_history": [
         {
@@ -38930,7 +38934,198 @@
           "new_visual_review_during_alert": false,
           "note": "Alerte de 16 h 30 reçue à 16 h 42 Paris : contrôle du même créneau de 16 heures, sans le remplacer par 20 heures. Aucun passage éditorial de 16 heures ni commit de publication n’est enregistré ; le registre des projets ne contient aucune identité pour ce créneau. Six rapports de collecte ont changé depuis le dernier suivi, sans modification des trois JSON éditoriaux : leur déploiement ne compte pas comme nouvelle veille. Couverture, inspection et brief de 12 h 38–39 Paris, RSS de 12 h 49 désormais périmés et cohérents ; aucun collecteur actif au contrôle. La dernière vraie publication de midi est recontrôlée par son artefact ZIP exact, empreinte concordante et succès Pages/Chromium ; les données publiques correspondent toujours à ce commit. Cette preuve ne valide pas 16 heures. Conserver 101 vagues régulières et six identités du 23 ; aucune publication ni vague sans sujet artificiellement complétée par cette alerte. Reprendre 16 heures au prochain passage éditorial avec des rapports frais, avant toute sélection et publication, tout en gardant 20 heures distinct. Les historiques incomplets, le bandeau des captures longues et le suivi navigateur de Liepāja restent consignés ; aucune action utilisateur requise."
         }
-      ]
+      ],
+      "started_at": "2026-12-23T15:45:31.057Z",
+      "trigger_at": "2026-12-23T15:45:31.057Z",
+      "is_delayed": true,
+      "repository_identity": {
+        "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "verified_by": "github_connector_get_repo"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback",
+        "wave_id": "local-20261223T154617Z",
+        "report_dates": {
+          "coverage": "2026-12-23T15:46:17.965159+00:00",
+          "inspection": "2026-12-23T15:46:34.337440+00:00",
+          "brief": "2026-12-23T15:46:47.311256+00:00",
+          "rss": "2026-12-23T15:46:47.434790+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "editorial_ready_pending_exact_public_proof",
+        "sources_refreshed_locally": true,
+        "dispatch_available": false,
+        "no_active_collectors_confirmed": true,
+        "credential_access_not_retried": true,
+        "collection": "Rapports de 11:38–11:49 UTC périmés et aucun collecteur actif au début de la reprise. Repli local autorisé : 162/182 ouvertures, 20 échecs ; 157/160 inspections, 104 images candidates, 32 pistes non approuvées ; 41/43 RSS, 60 candidats. Brief et rapports relus après collecte. Ouvertures mécaniques distinctes des lectures éditoriales.",
+        "reviewed_candidates": [
+          {
+            "id": "lil-league-bad-boys-mots-decor-collectif-2026",
+            "url": "https://www.youtube.com/watch?v=Y9jFniFlUhw",
+            "date": "2026-12-23T12:00:07Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 18,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : la typographie change de statut par les mains, le décor et l’ensemble ; mécanisme plus précis qu’une esthétique rebelle. Barnwell pour l’objet qui organise le récit, Block pour permanence d’un motif à travers espaces et échelles. Toutes les 15 planches et couverture vues ; aucune écoute ni vitesse de montage déduite. Première du clip désormais passée, pas republication des teasers repérés à midi.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=Y9jFniFlUhw&t=18s",
+                "locator": "18–54 secondes, planches 1 et 2 : mots NICE, PERFECT et autres panneaux dans les lieux ordinaires ; assemblage derrière les membres du groupe."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=Y9jFniFlUhw&t=90s",
+                "locator": "90–108 secondes, planche 5 : panneau I’M OK déchiré et portraits. 162–232 secondes, planches 9 à 12 : ensemble de personnages, pancartes et grand amas sous une lumière chaude."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/Y9jFniFlUhw/maxresdefault.jpg"
+          },
+          {
+            "id": "tedua-san-siro-immeubles-ecran-profondeur-2026",
+            "url": "https://plsn.com/featured/tedua-show-at-san-siro-stuns-with-robe-wtf/",
+            "date": "2026-12-21T16:16:39Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 17,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : compromis réel entre continuité de la prise de vues et perception des volumes, soutenu par la fonction de l’éclairage au bas de l’écran ; pas argument de puissance d’un produit. Howard et Palmer pour lumière et espace, Auslander pour corps situé et image amplifiée. Quatre photographies vues, pas captation ni écoute ; aucune succession temporelle ni réception collective affirmée. Nouveauté : révélation de fabrication publiée le 21 décembre, date du concert ancien explicite. PLSN est un relais de Robe, pas une enquête indépendante.",
+            "evidence": [
+              {
+                "url": "https://plsn.com/site/wp-content/uploads/Robe-Tedua-San-Siro-L1003315-800x529.jpg",
+                "locator": "Photographie effectivement vue : deux façades et leurs fenêtres, écran central abstrait, ligne lumineuse au pied ; séparation des volumes dans la vue large."
+              },
+              {
+                "url": "https://plsn.com/site/wp-content/uploads/Robe-Tedua-San-Siro-L1003258-800x529.jpg",
+                "locator": "Photographie effectivement vue : visage agrandi au centre, interprète petit sur le plateau et façade latérale à balcons. Relu avec le passage PLSN sur écran au sol et éclairage vers le haut."
+              }
+            ],
+            "image": "https://plsn.com/site/wp-content/uploads/Robe-Tedua-San-Siro-L1003315-800x529.jpg"
+          },
+          {
+            "id": "charles-yang-santa-lost-his-way-decor-mobile-2026",
+            "url": "https://www.youtube.com/watch?v=spNLPlApyXs",
+            "date": "2026-12-22T10:37:20Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 17,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : décor mobile qui sert simultanément le déplacement, le cadre et la performance, avec contraste précis des échelles d’écrans. Barnwell pour accessoire et lieu agissants, Block pour rapports d’échelle. Toutes les 16 planches et couverture officielle vues ; paroles lues mais pas écoute, aucune synchronisation sonore ni rythme de coupe affirmés. Original vidéo et crédits vérifiés, pas usage du portrait de presse crédité Jingyu Lin.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=spNLPlApyXs&t=18s",
+                "locator": "18–54 secondes, planches 1 et 2 : habitacle lumineux, costume du conducteur et carte en papier ; cadre serré sur Yang."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=spNLPlApyXs&t=72s",
+                "locator": "72–124 secondes, planches 4 à 6 : violon et micro dans le véhicule, vues latérales au milieu de la ville, téléphone et interface de suivi ; relation intérieur/extérieur recoupée aux planches 8 et 12."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/spNLPlApyXs/maxresdefault.jpg"
+          }
+        ],
+        "visual_review": {
+          "lil_league": "15/15 planches L3, 134 images et couverture officielle maxres examinées.",
+          "tedua": "4/4 photographies Jordan Babev / BLEARRED du dossier PLSN examinées ; troisième vue large retenue pour couverture, pas écoute ni captation.",
+          "charles_yang": "16/16 planches L3, 142 images et couverture officielle maxres examinées. Crédits vidéo lus.",
+          "audio_listened": false,
+          "rights": "Images authentiques des projets, liens sources et crédits droits réservés ; aucune licence ouverte inventée. Aucune image générée de substitution."
+        },
+        "excluded_candidates": [
+          {
+            "project": "M!LK Thats Chojo CDTV",
+            "url": "https://www.youtube.com/watch?v=wZ1IICel1iI",
+            "date": "2026-12-21T13:00:04Z",
+            "decision": "hold_old_broadcast",
+            "reason": "Description primaire : diffusion TBS du 30 novembre, reprise YouTube du 21. Aucune révélation nouvelle de DA établie. Douze planches téléchargées non vues."
+          },
+          {
+            "project": "Jeck Roses et dentelles",
+            "url": "https://www.youtube.com/watch?v=XQ0lLY_K5NY",
+            "date": "2026-12-21T17:00:10Z",
+            "decision": "hold_visual_provenance",
+            "reason": "Vrai nouveau clip du 21, distinct des paroles du 4 décembre. Crédits AI artist GaelMovie, Yannick Royo et Djob.D ; neuf planches non vues, provenance d’une couverture authentique non établie. Ne pas déduire que tout le film est généré."
+          },
+          {
+            "project": "Ruri Enma Christmas mini LIVE",
+            "url": "https://www.youtube.com/watch?v=RaXqq9CIkkg",
+            "date": "2026-12-23T12:13:12Z",
+            "decision": "hold_insufficient_da_angle",
+            "reason": "Six planches effectivement vues sur 41 (4,12,20,28,36,40), même jardin intérieur, fenêtres et fleurs. À ce stade l’angle se limite à une présence virtuelle dans un décor fleuri, sans décision assez spécifique démontrée ; approfondir avant toute note de publication. Couverture non examinée."
+          },
+          {
+            "project": "Operation Mincemeat Royal Variety",
+            "url": "https://www.youtube.com/watch?v=vcH6kE8KQTo",
+            "date": "2026-12-20T15:00:06Z",
+            "decision": "stale",
+            "reason": "Première vidéo complète du 20 à 15 heures UTC désormais au-delà de 72 heures ; un relais du 21 ne réinitialise pas la nouveauté. Douze planches téléchargées non examinées."
+          },
+          {
+            "project": "Idina Menzel Stephen Schwartz Royal Variety",
+            "url": "https://www.youtube.com/watch?v=_ji1vz9JKbY",
+            "date": "2026-12-20T20:49:58Z",
+            "decision": "hold_da_angle",
+            "reason": "Encore dans 72 heures, mais cinq planches vues sur 17 (0,4,8,12,16) ne fondent ici qu’un lien vert/identité et piano/portrait trop général pour une fiche prioritaire. Douze planches restantes non vues."
+          },
+          {
+            "project": "Billy Elliot Royal Variety",
+            "url": "https://www.youtube.com/watch?v=ylYuoA-uYag",
+            "decision": "duplicate_production_hold",
+            "reason": "La production Billy Elliot 2026 figure déjà au registre ; ne pas créer une nouvelle identité pour un autre extrait sans établir un projet distinct. Source de recherche seulement, aucune image de cette vidéo examinée."
+          },
+          {
+            "project": "The Greatest Showman Royal Variety",
+            "decision": "duplicate",
+            "reason": "Identité greatest-showman-royal-variety-revelation-ensemble-2026 déjà présente ; aucune nouvelle fiche."
+          },
+          {
+            "project": "Cirque Alice Londres",
+            "decision": "duplicate",
+            "reason": "Identité cirque-alice-londres-piste-spectateur-echelle-2026 déjà présente."
+          },
+          {
+            "project": "Spring Awakening Seaview",
+            "decision": "duplicate",
+            "reason": "Production spring-awakening-seaview-porte-foret-limites-2026 déjà présente ; nouvelle interview ne crée pas une nouvelle identité."
+          },
+          {
+            "project": "Moby Future Quiet dossier PLSN",
+            "url": "https://plsn.com/featured/chauvet-professional-maverick-storm-4-profile-punches-through-video-content-on-moby-tour/",
+            "decision": "hold_novelty_and_visual_review",
+            "reason": "Dossier intégral PLSN ouvert, relation vidéo/lumière documentée. Date du premier dossier CHAUVET et images non recontrôlées ; quatre photographies non vues. Ne pas retenir automatiquement un texte de matériel."
+          }
+        ],
+        "historical_recovery": "Même créneau de 16 heures repris après l’alerte de 16:42. LIL LEAGUE BAD BOYS, gardé à midi car futur, est désormais effectivement publié et examiné. Pistes historiques PP/INI du 19 hors fraîcheur ; Falcon King, Gramps, Kevin Gates et ALEPH restent en attente séparément, sans faux rattrapage.",
+        "novelty": "Deux films nouveaux : LIL LEAGUE 23 décembre 12:00 UTC et Charles Yang 22 décembre 10:37 UTC. Tedua : nouveau dossier de fabrication Robe/PLSN du 21 décembre sur concert du 24 juin ; date ancienne du spectacle explicite et choix nouvellement documenté écran au sol / lumière des façades.",
+        "limits": "Pas lecture intégrale des 3 050 ouvrages ni 182 lectures éditoriales ; angles issus de la base locale. Aucune écoute ni rythme sonore déduit des planches. Date de l’article LDH non retenue comme preuve de contenu complet : la réponse 200 affiche surtout la liste des actualités ; intention recoupée avec article ODN entier réellement ouvert."
+      }
     }
   },
   "next_wave_preparation": {
@@ -39334,7 +39529,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23T15:44:26.869Z",
+  "updated_at": "2026-12-23T15:53:55.212Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
