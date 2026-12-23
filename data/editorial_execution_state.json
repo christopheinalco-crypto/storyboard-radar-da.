@@ -39551,7 +39551,405 @@
         "result": "Les trois visuels authentiques chargent et correspondent aux projets : photographie du clip PALANTIR, scène Moby avec corps et portrait vidéo, groupe DEXX sur terrasse. Les trois décryptages sont ouverts, les enseignements et surlignages sont présents. Carte principale PALANTIR visible dans le flux. Le bandeau fixe recouvre une bande des captures longues ; cette limite persistante est conservée.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues. GAZO : vignette automatique officielle hq1 480x360, définition limitée ; Moby : photographie 800x422 ; DEXX : couverture officielle maxres. Décryptages et surlignages visibles dans les parties non recouvertes ; aucune modification d’interface ni garantie de capture sans recouvrement."
       },
-      "next_regular_slot": "2026-12-24-06h"
+      "next_regular_slot": "2026-12-24-06h",
+      "followup": {
+        "slot": "2026-12-23-20h",
+        "checked_at": "2026-12-23T19:34:18.199Z",
+        "scheduled_checkin_at": "2026-12-23T19:33:06.593Z",
+        "intended_check_at": "2026-12-23T19:30:00Z",
+        "early_trigger": false,
+        "is_delayed": true,
+        "status": "completed_publication_reverified",
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "announced_publication_count": 3,
+        "publications_during_alert": 0,
+        "publication_commit": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b",
+        "publication_base": "39039dbba32532758eacc283ac0a533e41b1b682",
+        "projects": [
+          "gazo-freeze-palantir-espace-mission-2026",
+          "moby-future-quiet-corps-mur-images-2026",
+          "dexx-ex-espaces-souvenir-collectif-2026"
+        ],
+        "collection": {
+          "fresh_now": true,
+          "fresh_at_publication": true,
+          "coherent": true,
+          "report_dates": {
+            "coverage": "2026-12-23T19:01:42.489289+00:00",
+            "inspection": "2026-12-23T19:01:57.897357+00:00",
+            "brief": "2026-12-23T19:02:04.977046+00:00",
+            "rss": "2026-12-23T19:02:05.085119+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1920,
+            "inspection": 1905,
+            "brief": 1898,
+            "rss": 1898
+          },
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 51324914079,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T11:49:29Z"
+            },
+            {
+              "id": 51322900819,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T11:38:35Z"
+            },
+            {
+              "id": 51322879125,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T11:38:28Z"
+            },
+            {
+              "id": 51319426742,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T11:20:09Z"
+            }
+          ],
+          "sources_opened": 164,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_failures": [
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 404: Not Found"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "execution": "authorized_existing_local_fallback",
+          "refreshed_during_alert": false,
+          "refresh_required": false
+        },
+        "proof": {
+          "publication_commit": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b",
+          "base": "39039dbba32532758eacc283ac0a533e41b1b682",
+          "projects": [
+            "gazo-freeze-palantir-espace-mission-2026",
+            "moby-future-quiet-corps-mur-images-2026",
+            "dexx-ex-espaces-souvenir-collectif-2026"
+          ],
+          "artifact_id": 17697917638,
+          "artifact_sha256": "0e4feac009d32553b051846e8f0da85aa5a20610445bba37bae9203d0feaad90",
+          "artifact_digest_matches_github": true,
+          "verification_json_read_directly_from_zip": true,
+          "exact_verified_new_projects": true,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "runs": [
+            {
+              "id": 51415889777,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b"
+            },
+            {
+              "id": 51415892124,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "f6c6278c7bdea796b4cf4f8f0f96276ce4b8f466",
+          "prior_visual_review_preserved": true,
+          "new_visual_review_during_alert": false,
+          "generic_render_not_counted": true
+        },
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi de 20 h 30 reçu à 20 h 33 Paris : même créneau de 20 heures. Trois nouvelles fiches de ce créneau, commit contenant exactement les trois JSON éditoriaux et identités concordantes dans le registre. verification.json relu directement dans le ZIP, head et identités exacts, empreinte concordante avec GitHub, succès Pages et Chromium. Données publiques et trois JSON du HEAD courant identiques au commit éditorial. Couverture, inspection, brief et RSS encore frais et cohérents ; 164/182 sources ouvertes mécaniquement et 41/43 RSS, échecs conservés. Aucun collecteur actif, relance inutile. Aucune fiche publiée ni nouvelle vague comptée pendant l’alerte. Quatre créneaux et douze identités du 23 conservés, retards historiques maintenus, prochaine veille le 24 à 6 heures. Relecture visuelle des quatre captures de 20 heures conservée sans prétendre à un nouveau test navigateur ; bandeau des captures longues et autres limites demeurent consignés."
+      },
+      "latest_check": {
+        "slot": "2026-12-23-20h",
+        "checked_at": "2026-12-23T19:34:18.199Z",
+        "scheduled_checkin_at": "2026-12-23T19:33:06.593Z",
+        "intended_check_at": "2026-12-23T19:30:00Z",
+        "early_trigger": false,
+        "is_delayed": true,
+        "status": "completed_publication_reverified",
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "announced_publication_count": 3,
+        "publications_during_alert": 0,
+        "publication_commit": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b",
+        "publication_base": "39039dbba32532758eacc283ac0a533e41b1b682",
+        "projects": [
+          "gazo-freeze-palantir-espace-mission-2026",
+          "moby-future-quiet-corps-mur-images-2026",
+          "dexx-ex-espaces-souvenir-collectif-2026"
+        ],
+        "collection": {
+          "fresh_now": true,
+          "fresh_at_publication": true,
+          "coherent": true,
+          "report_dates": {
+            "coverage": "2026-12-23T19:01:42.489289+00:00",
+            "inspection": "2026-12-23T19:01:57.897357+00:00",
+            "brief": "2026-12-23T19:02:04.977046+00:00",
+            "rss": "2026-12-23T19:02:05.085119+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1920,
+            "inspection": 1905,
+            "brief": 1898,
+            "rss": 1898
+          },
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 51324914079,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T11:49:29Z"
+            },
+            {
+              "id": 51322900819,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T11:38:35Z"
+            },
+            {
+              "id": 51322879125,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T11:38:28Z"
+            },
+            {
+              "id": 51319426742,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T11:20:09Z"
+            }
+          ],
+          "sources_opened": 164,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_failures": [
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 404: Not Found"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "execution": "authorized_existing_local_fallback",
+          "refreshed_during_alert": false,
+          "refresh_required": false
+        },
+        "proof": {
+          "publication_commit": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b",
+          "base": "39039dbba32532758eacc283ac0a533e41b1b682",
+          "projects": [
+            "gazo-freeze-palantir-espace-mission-2026",
+            "moby-future-quiet-corps-mur-images-2026",
+            "dexx-ex-espaces-souvenir-collectif-2026"
+          ],
+          "artifact_id": 17697917638,
+          "artifact_sha256": "0e4feac009d32553b051846e8f0da85aa5a20610445bba37bae9203d0feaad90",
+          "artifact_digest_matches_github": true,
+          "verification_json_read_directly_from_zip": true,
+          "exact_verified_new_projects": true,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "runs": [
+            {
+              "id": 51415889777,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b"
+            },
+            {
+              "id": 51415892124,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "f6c6278c7bdea796b4cf4f8f0f96276ce4b8f466",
+          "prior_visual_review_preserved": true,
+          "new_visual_review_during_alert": false,
+          "generic_render_not_counted": true
+        },
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi de 20 h 30 reçu à 20 h 33 Paris : même créneau de 20 heures. Trois nouvelles fiches de ce créneau, commit contenant exactement les trois JSON éditoriaux et identités concordantes dans le registre. verification.json relu directement dans le ZIP, head et identités exacts, empreinte concordante avec GitHub, succès Pages et Chromium. Données publiques et trois JSON du HEAD courant identiques au commit éditorial. Couverture, inspection, brief et RSS encore frais et cohérents ; 164/182 sources ouvertes mécaniquement et 41/43 RSS, échecs conservés. Aucun collecteur actif, relance inutile. Aucune fiche publiée ni nouvelle vague comptée pendant l’alerte. Quatre créneaux et douze identités du 23 conservés, retards historiques maintenus, prochaine veille le 24 à 6 heures. Relecture visuelle des quatre captures de 20 heures conservée sans prétendre à un nouveau test navigateur ; bandeau des captures longues et autres limites demeurent consignés."
+      },
+      "followup_history": [
+        {
+          "slot": "2026-12-23-20h",
+          "checked_at": "2026-12-23T19:34:18.199Z",
+          "scheduled_checkin_at": "2026-12-23T19:33:06.593Z",
+          "intended_check_at": "2026-12-23T19:30:00Z",
+          "early_trigger": false,
+          "is_delayed": true,
+          "status": "completed_publication_reverified",
+          "repository_identity": {
+            "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+            "id": 1449156184,
+            "verified_by": "github_connector_get_repo"
+          },
+          "announced_publication_count": 3,
+          "publications_during_alert": 0,
+          "publication_commit": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b",
+          "publication_base": "39039dbba32532758eacc283ac0a533e41b1b682",
+          "projects": [
+            "gazo-freeze-palantir-espace-mission-2026",
+            "moby-future-quiet-corps-mur-images-2026",
+            "dexx-ex-espaces-souvenir-collectif-2026"
+          ],
+          "collection": {
+            "fresh_now": true,
+            "fresh_at_publication": true,
+            "coherent": true,
+            "report_dates": {
+              "coverage": "2026-12-23T19:01:42.489289+00:00",
+              "inspection": "2026-12-23T19:01:57.897357+00:00",
+              "brief": "2026-12-23T19:02:04.977046+00:00",
+              "rss": "2026-12-23T19:02:05.085119+00:00"
+            },
+            "report_age_seconds": {
+              "coverage": 1920,
+              "inspection": 1905,
+              "brief": 1898,
+              "rss": 1898
+            },
+            "active_collectors": [],
+            "latest_collectors": [
+              {
+                "id": 51324914079,
+                "name": "RADAR DA - collecte RSS et audit",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-23T11:49:29Z"
+              },
+              {
+                "id": 51322900819,
+                "name": "RADAR DA - collecte RSS et audit",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-23T11:38:35Z"
+              },
+              {
+                "id": 51322879125,
+                "name": "RADAR DA — collecte des sources",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-23T11:38:28Z"
+              },
+              {
+                "id": 51319426742,
+                "name": "RADAR DA — collecte des sources",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-23T11:20:09Z"
+              }
+            ],
+            "sources_opened": 164,
+            "sources_attempted": 182,
+            "rss_parsed": 41,
+            "rss_failed": 2,
+            "rss_failures": [
+              {
+                "source": "Jack Morton",
+                "url": "https://jackmorton.com/feed",
+                "error": "HTTP Error 404: Not Found"
+              },
+              {
+                "source": "BP&O",
+                "url": "https://bpando.org/feed",
+                "error": "HTTP Error 403: Forbidden"
+              }
+            ],
+            "execution": "authorized_existing_local_fallback",
+            "refreshed_during_alert": false,
+            "refresh_required": false
+          },
+          "proof": {
+            "publication_commit": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b",
+            "base": "39039dbba32532758eacc283ac0a533e41b1b682",
+            "projects": [
+              "gazo-freeze-palantir-espace-mission-2026",
+              "moby-future-quiet-corps-mur-images-2026",
+              "dexx-ex-espaces-souvenir-collectif-2026"
+            ],
+            "artifact_id": 17697917638,
+            "artifact_sha256": "0e4feac009d32553b051846e8f0da85aa5a20610445bba37bae9203d0feaad90",
+            "artifact_digest_matches_github": true,
+            "verification_json_read_directly_from_zip": true,
+            "exact_verified_new_projects": true,
+            "commit_exactly_three_editorial_files": true,
+            "registry_wave_exact": true,
+            "unique_registration": true,
+            "runs": [
+              {
+                "id": 51415889777,
+                "name": "pages build and deployment",
+                "status": "completed",
+                "conclusion": "success",
+                "head": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b"
+              },
+              {
+                "id": 51415892124,
+                "name": "RADAR DA — rendu public",
+                "status": "completed",
+                "conclusion": "success",
+                "head": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b"
+              }
+            ],
+            "public_three_json_equal_editorial_commit": true,
+            "current_head_three_json_equal_editorial_commit": true,
+            "current_head": "f6c6278c7bdea796b4cf4f8f0f96276ce4b8f466",
+            "prior_visual_review_preserved": true,
+            "new_visual_review_during_alert": false,
+            "generic_render_not_counted": true
+          },
+          "user_action_required": false,
+          "notification_required": false,
+          "note": "Suivi de 20 h 30 reçu à 20 h 33 Paris : même créneau de 20 heures. Trois nouvelles fiches de ce créneau, commit contenant exactement les trois JSON éditoriaux et identités concordantes dans le registre. verification.json relu directement dans le ZIP, head et identités exacts, empreinte concordante avec GitHub, succès Pages et Chromium. Données publiques et trois JSON du HEAD courant identiques au commit éditorial. Couverture, inspection, brief et RSS encore frais et cohérents ; 164/182 sources ouvertes mécaniquement et 41/43 RSS, échecs conservés. Aucun collecteur actif, relance inutile. Aucune fiche publiée ni nouvelle vague comptée pendant l’alerte. Quatre créneaux et douze identités du 23 conservés, retards historiques maintenus, prochaine veille le 24 à 6 heures. Relecture visuelle des quatre captures de 20 heures conservée sans prétendre à un nouveau test navigateur ; bandeau des captures longues et autres limites demeurent consignés."
+        }
+      ]
     }
   },
   "next_wave_preparation": {
@@ -39955,7 +40353,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23T19:15:11.790Z",
+  "updated_at": "2026-12-23T19:34:18.199Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -40720,7 +41118,7 @@
       "last_editorial_resolution_slot": "2026-12-22-06h"
     },
     "2026-12-23": {
-      "checked_at": "2026-12-23T19:15:10.986Z",
+      "checked_at": "2026-12-23T19:34:18.199Z",
       "verified_slots": [
         "2026-12-23-06h",
         "2026-12-23-12h",
@@ -40733,9 +41131,9 @@
       "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "last_followup_checked_at": "2026-12-23T15:44:26.869Z",
-      "last_followup_slot": "2026-12-23-16h",
-      "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
+      "last_followup_checked_at": "2026-12-23T19:34:18.199Z",
+      "last_followup_slot": "2026-12-23-20h",
+      "last_followup_status": "completed_publication_reverified",
       "notes": "Quatre créneaux désormais vérifiés le 23 décembre, douze nouvelles identités uniques. Journée complète, mais retards du matin et du déclenchement de 16 heures conservés : aucune garantie de ponctualité. 103 vagues régulières suivies ; validations historiques inchangées. Les créneaux historiques incomplets restent ouverts."
     }
   },
