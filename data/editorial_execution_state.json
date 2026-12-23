@@ -5260,6 +5260,47 @@
           }
         ],
         "published_at": "2026-12-23T15:54:23.305Z"
+      },
+      {
+        "id": "2026-12-23-20h",
+        "slot": "2026-12-23-20h",
+        "status": "public_verified",
+        "projects": [
+          "gazo-freeze-palantir-espace-mission-2026",
+          "moby-future-quiet-corps-mur-images-2026",
+          "dexx-ex-espaces-souvenir-collectif-2026"
+        ],
+        "count": 3,
+        "publication_commit": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 429,
+        "published_at": "2026-12-23T19:12:39.616Z",
+        "verified_at": "2026-12-23T19:13:53.245Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51415889777",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51415892124",
+        "artifact_id": 17697917638,
+        "artifact_sha256": "0e4feac009d32553b051846e8f0da85aa5a20610445bba37bae9203d0feaad90",
+        "proof_head": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b",
+        "proof_base": "39039dbba32532758eacc283ac0a533e41b1b682",
+        "verified_new_projects": [
+          "gazo-freeze-palantir-espace-mission-2026",
+          "moby-future-quiet-corps-mur-images-2026",
+          "dexx-ex-espaces-souvenir-collectif-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "gazo-freeze-palantir-espace-mission-2026",
+            "text": "Le lien entre les mondes vient de silhouettes et de situations qui restent reconnaissables, même lorsque les règles de l’image changent."
+          },
+          {
+            "project_id": "moby-future-quiet-corps-mur-images-2026",
+            "text": "La vidéo peut prendre beaucoup de place si la lumière garde au corps une présence différente de son image."
+          },
+          {
+            "project_id": "dexx-ex-espaces-souvenir-collectif-2026",
+            "text": "La sortie du souvenir ne passe pas seulement par un lieu plus ouvert : elle se lit dans la place que les autres corps reprennent autour du personnage."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -39260,11 +39301,11 @@
       "started_at": "2026-12-23T19:00:35.909Z",
       "trigger_at": "2026-12-23T19:00:35.909Z",
       "is_delayed": false,
-      "status": "in_progress",
-      "stage": "editorial_ready",
-      "checked_at": "2026-12-23T19:12:13.229Z",
-      "resume_required": true,
-      "public_render_verified": false,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-23T19:15:10.986Z",
+      "resume_required": false,
+      "public_render_verified": true,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
@@ -39289,7 +39330,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "editorial_ready_pending_exact_public_proof",
+        "status": "completed_with_exact_public_proof",
         "sources_refreshed_locally": true,
         "dispatch_available": false,
         "no_active_collectors_confirmed": true,
@@ -39308,7 +39349,7 @@
               "freshness": 3
             },
             "total": 18,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : cohérence des signes quand le même univers passe de présence filmée à action encadrée par une interface. Block pour continuité/contraste d’espace et d’échelle, Barnwell pour architecture et accessoires. Toutes les 12 planches et quatre couvertures officielles examinées ; couverture photographique hq1 retenue. Pas écoute, pas attribution du moteur de jeu, pas affirmation d’un mapping réellement installé sur les tours. Nouveau film désormais sorti, pas reprise du teaser resté en attente.",
             "evidence": [
@@ -39335,7 +39376,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : différence de statut entre le corps et son image agrandie, puis méthode de conception du contraste à partir du fond réellement fourni. Albers pour couleur en voisinage, Block pour échelle/valeur et Auslander pour corps/écran. Quatre photographies vues, pas écoute ni captation ; aucune attribution d’un faisceau précis à un appareil depuis l’image seule. Nouveauté retenue : retour de fabrication PLSN publié le 21 et propos spécifiques de Beardsmore, pas nouveaux concerts datés de décembre. Source commerciale identifiée comme telle ; recherche de l’article primaire CHAUVET sans résultat probant, aucune prétention à une enquête indépendante ni à une date première mondiale du propos.",
             "evidence": [
@@ -39362,7 +39403,7 @@
               "freshness": 3
             },
             "total": 18,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : évolution de l’entourage physique du personnage, vérifiée dans plusieurs lieux précis, pas conseil générique de palette après rupture. Barnwell pour espace et habillage, Block pour densité et lignes, Howard pour relations entre corps et lieu. Toutes les 12 planches et couverture vues ; pas écoute, pas citations de paroles thaïes non traduites ni identification spéculative du réalisateur. Date primaire du film complet le 23, distincte du teaser et des images promotionnelles.",
             "evidence": [
@@ -39430,14 +39471,87 @@
       },
       "resume_plan": {
         "slot": "2026-12-23-20h",
-        "first_step": "publish_three_editorial_json_then_exact_public_render",
+        "first_step": "completed",
+        "completed_at": "2026-12-23T19:13:53.245Z"
+      },
+      "notes": "Trois nouvelles fiches de 20 heures publiées puis vérifiées sur le site : PALANTIR, Moby et DEXX. Preuve Chromium exacte relue directement dans le ZIP, empreinte comparée à GitHub, quatre captures réellement vues. Trois fichiers publics égaux au commit éditorial. Limite de première date mondiale CHAUVET conservée ; dossier PLSN et fabrication précisément datés. Aucun rattrapage historique fermé ni validation initiale réannoncée.",
+      "publication": {
+        "id": "2026-12-23-20h",
+        "slot": "2026-12-23-20h",
+        "status": "public_verified",
         "projects": [
           "gazo-freeze-palantir-espace-mission-2026",
           "moby-future-quiet-corps-mur-images-2026",
           "dexx-ex-espaces-souvenir-collectif-2026"
+        ],
+        "count": 3,
+        "publication_commit": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 429,
+        "published_at": "2026-12-23T19:12:39.616Z",
+        "verified_at": "2026-12-23T19:13:53.245Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51415889777",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51415892124",
+        "artifact_id": 17697917638,
+        "artifact_sha256": "0e4feac009d32553b051846e8f0da85aa5a20610445bba37bae9203d0feaad90",
+        "proof_head": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b",
+        "proof_base": "39039dbba32532758eacc283ac0a533e41b1b682",
+        "verified_new_projects": [
+          "gazo-freeze-palantir-espace-mission-2026",
+          "moby-future-quiet-corps-mur-images-2026",
+          "dexx-ex-espaces-souvenir-collectif-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "gazo-freeze-palantir-espace-mission-2026",
+            "text": "Le lien entre les mondes vient de silhouettes et de situations qui restent reconnaissables, même lorsque les règles de l’image changent."
+          },
+          {
+            "project_id": "moby-future-quiet-corps-mur-images-2026",
+            "text": "La vidéo peut prendre beaucoup de place si la lumière garde au corps une présence différente de son image."
+          },
+          {
+            "project_id": "dexx-ex-espaces-souvenir-collectif-2026",
+            "text": "La sortie du souvenir ne passe pas seulement par un lieu plus ouvert : elle se lit dans la place que les autres corps reprennent autour du personnage."
+          }
         ]
       },
-      "notes": "Créneau de 20 heures déclenché à 20:00:35 Paris. Trois projets retenus après prospection élargie ; pas de remplissage avec reprises ou images non vérifiées. Aucune vague comptée avant preuve exacte."
+      "publication_verification": {
+        "pages": {
+          "run_id": 51415889777,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b"
+        },
+        "chromium": {
+          "run_id": 51415892124,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "c0ead5f9e3a601c71a88e3dc129f763f91a63e1b"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-23T19:15:10.986Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 51415892124,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "gazo-freeze-palantir-espace-mission-2026",
+          "moby-future-quiet-corps-mur-images-2026",
+          "dexx-ex-espaces-souvenir-collectif-2026"
+        ],
+        "result": "Les trois visuels authentiques chargent et correspondent aux projets : photographie du clip PALANTIR, scène Moby avec corps et portrait vidéo, groupe DEXX sur terrasse. Les trois décryptages sont ouverts, les enseignements et surlignages sont présents. Carte principale PALANTIR visible dans le flux. Le bandeau fixe recouvre une bande des captures longues ; cette limite persistante est conservée.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues. GAZO : vignette automatique officielle hq1 480x360, définition limitée ; Moby : photographie 800x422 ; DEXX : couverture officielle maxres. Décryptages et surlignages visibles dans les parties non recouvertes ; aucune modification d’interface ni garantie de capture sans recouvrement."
+      },
+      "next_regular_slot": "2026-12-24-06h"
     }
   },
   "next_wave_preparation": {
@@ -39841,7 +39955,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23T19:12:13.229Z",
+  "updated_at": "2026-12-23T19:15:11.790Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -40606,24 +40720,23 @@
       "last_editorial_resolution_slot": "2026-12-22-06h"
     },
     "2026-12-23": {
-      "checked_at": "2026-12-23T15:57:53.444Z",
+      "checked_at": "2026-12-23T19:15:10.986Z",
       "verified_slots": [
         "2026-12-23-06h",
         "2026-12-23-12h",
-        "2026-12-23-16h"
-      ],
-      "verified_new_projects": 9,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+        "2026-12-23-16h",
         "2026-12-23-20h"
       ],
-      "all_four_daily_slots_complete": false,
+      "verified_new_projects": 12,
+      "incomplete_slots": [],
+      "upcoming_slots": [],
+      "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-23-20h",
+      "resume_priority": null,
       "last_followup_checked_at": "2026-12-23T15:44:26.869Z",
       "last_followup_slot": "2026-12-23-16h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
-      "notes": "6 heures, midi et 16 heures désormais vérifiés : neuf nouvelles identités uniques le 23 décembre. Retards du matin et du déclenchement de 16 heures conservés ; journée ni complète ni déclarée ponctuelle. 20 heures reste à traiter. Le suivi régulier compte 102 vagues ; les validations historiques restent inchangées."
+      "notes": "Quatre créneaux désormais vérifiés le 23 décembre, douze nouvelles identités uniques. Journée complète, mais retards du matin et du déclenchement de 16 heures conservés : aucune garantie de ponctualité. 103 vagues régulières suivies ; validations historiques inchangées. Les créneaux historiques incomplets restent ouverts."
     }
   },
   "public_render_format_recovery": {
