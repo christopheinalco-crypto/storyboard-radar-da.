@@ -37624,7 +37624,7 @@
       "publication_before_due": false,
       "status": "completed",
       "stage": "public_verified",
-      "checked_at": "2026-12-23T11:08:53.522Z",
+      "checked_at": "2026-12-23T11:30:17.160Z",
       "is_delayed": false,
       "resume_required": false,
       "public_render_verified": true,
@@ -37887,7 +37887,528 @@
         ],
         "result": "Les quatre captures fiche-1, fiche-2, fiche-3 et flux ont effectivement été ouvertes et examinées. Image des chaussures de Tonari entièrement contenue, affiche officielle Dream Spark complète, portrait Lee Know complet ; aucun visuel trop dénudé. Les trois décryptages sont ouverts, les leçons et surlignages sont visibles. Intérêts DA propres aux analyses vérifiés par Chromium. Le bandeau fixe recouvre toujours une bande au début des analyses dans les captures longues.",
         "capture_limit": "Le bandeau fixe recouvre une bande au début des analyses dans les captures longues ; aucune correction de l’interface pendant la veille. Couvertures maxres officielles décodées par Chromium et effectivement vues. Contrôle limité aux trois nouvelles fiches ; pas de nouveau contrôle navigateur de l’ancienne image Liepāja."
-      }
+      },
+      "followup": {
+        "slot": "2026-12-23-12h",
+        "checked_at": "2026-12-23T11:30:17.160Z",
+        "head": "a6805cf1cf3700c163653305d864de18dea87f7a",
+        "base": "2b64a42ac8124f0da3442d80d2a84c901947bcb4",
+        "publication_at": "2026-12-23T11:06:19.883Z",
+        "projects": [
+          "tonari-film-architecture-du-depart-2026",
+          "koyori-dream-spark-laboratoire-deux-etats-2026",
+          "lee-know-know-trailer-objets-intimite-2026"
+        ],
+        "count": 3,
+        "feed_count": 423,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 17654847850,
+        "artifact_sha256": "6a5e5d00b89be4c5f80d707dd55ac4992891046ffe5b6a019a77b7bc8467e595",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 51316799002,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "a6805cf1cf3700c163653305d864de18dea87f7a"
+          },
+          {
+            "id": 51316801228,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "a6805cf1cf3700c163653305d864de18dea87f7a"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "6606d21f450ec34d4cbc2beac1b16b6f1dd819d7",
+        "current_report_dates": {
+          "coverage": "2026-12-23T11:20:19.839872+00:00",
+          "inspection": "2026-12-23T11:20:36.836751+00:00",
+          "brief": "2026-12-23T11:20:46.128434+00:00",
+          "rss": "2026-12-23T10:56:50.846031+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 557,
+          "inspection": 540,
+          "brief": 531,
+          "rss": 1966
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 51319426742,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-23T11:20:09Z"
+          },
+          {
+            "id": 51162690948,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-22T20:32:00Z"
+          },
+          {
+            "id": 51161726689,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-22T20:27:26Z"
+          },
+          {
+            "id": 51161720588,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-22T20:27:24Z"
+          }
+        ],
+        "sources_opened": 155,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "status": "public_verified_fresh_reports",
+        "scheduled_checkin_at": "2026-12-23T11:25:40.405Z",
+        "intended_check_at": "2026-12-23T11:30:00Z",
+        "early_trigger": true,
+        "is_delayed": false,
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "source_execution": "github_source_collection_51319426742_fresh_at_followup",
+        "rss_execution": "authorized_existing_local_fallback_fresh_at_followup",
+        "original_editorial_reports_commit": "2b64a42ac8124f0da3442d80d2a84c901947bcb4",
+        "original_proof_checked_at": "2026-12-23T11:07:24.938Z",
+        "prior_visual_review_preserved": true,
+        "new_visual_review_during_alert": false,
+        "new_render_during_alert": false,
+        "resume_editorial_slot": "2026-12-23-16h",
+        "user_action_required": false,
+        "notification_required": false,
+        "historical_incomplete_slots_preserved": [
+          "2026-11-18-06h",
+          "2026-11-18-12h",
+          "2026-11-18-20h",
+          "2026-11-19-12h",
+          "2026-11-19-16h",
+          "2026-11-21-12h",
+          "2026-11-22-12h",
+          "2026-11-23-12h",
+          "2026-11-24-20h",
+          "2026-11-25-20h",
+          "2026-11-26-20h",
+          "2026-11-29-20h",
+          "2026-11-30-12h",
+          "2026-12-02-06h",
+          "2026-12-03-06h",
+          "2026-12-03-12h",
+          "2026-12-03-16h",
+          "2026-12-04-20h",
+          "2026-12-05-06h",
+          "2026-12-05-12h",
+          "2026-12-05-16h",
+          "2026-12-05-20h",
+          "2026-12-09-12h",
+          "2026-12-10-12h",
+          "2026-12-10-16h",
+          "2026-12-14-06h",
+          "2026-12-16-06h",
+          "2026-12-16-12h",
+          "2026-12-16-16h",
+          "2026-12-19-12h",
+          "2026-12-19-16h"
+        ],
+        "older_image_monitoring": {
+          "project_id": "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+          "last_successful_browser_decode": "2026-12-20T19:30:54.984Z",
+          "browser_followup_pending": true,
+          "new_browser_test_during_this_alert": false
+        },
+        "collection_only_deployments_not_counted": {
+          "current_head": "6606d21f450ec34d4cbc2beac1b16b6f1dd819d7",
+          "changed_files": [
+            "data/editorial-brief.json",
+            "data/editorial-shortlist.json",
+            "data/project-inspections.json",
+            "data/source-coverage.json",
+            "data/source-discoveries.json"
+          ],
+          "editorial_json_changed": false,
+          "latest_runs": [
+            {
+              "id": 51319559265,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "6606d21f450ec34d4cbc2beac1b16b6f1dd819d7"
+            }
+          ],
+          "counts_as_new_wave": false
+        },
+        "note": "Déclenchement à 12:25:40 Paris : préparation puis contrôle au créneau de 12:30. La vague de midi reste exactement trois identités au commit a6805cf, limité aux trois JSON éditoriaux ; artefact 17654847850 relu directement dans le ZIP, empreinte GitHub concordante, head et identités exacts, Pages et Chromium réussis. Données publiques et données du HEAD actuel identiques au commit éditorial. Le commit automatique 6606d21 ne modifie que cinq rapports de collecte et ne constitue aucune nouvelle fiche. Couverture et brief GitHub de 12:20 frais et cohérents ; RSS du repli local à 11:56 encore frais, ne pas l’attribuer à l’ancien workflow RSS du 22. Deux échecs RSS 403 conservés sans contournement. Rapports du parent éditorial frais à la publication, audit de 162 sources au passage éditorial conservé distinct des 155 ouvertures mécaniques actuelles. Aucun article ni nouveau contrôle visuel produit par cette alerte. 101 vagues régulières, six identités du 23 et essais historiques inchangés. Le retard du matin, les créneaux historiques incomplets, le bandeau des captures longues et le suivi navigateur de Liepāja restent consignés séparément. 16 heures et 20 heures sont encore à venir."
+      },
+      "latest_check": {
+        "slot": "2026-12-23-12h",
+        "checked_at": "2026-12-23T11:30:17.160Z",
+        "head": "a6805cf1cf3700c163653305d864de18dea87f7a",
+        "base": "2b64a42ac8124f0da3442d80d2a84c901947bcb4",
+        "publication_at": "2026-12-23T11:06:19.883Z",
+        "projects": [
+          "tonari-film-architecture-du-depart-2026",
+          "koyori-dream-spark-laboratoire-deux-etats-2026",
+          "lee-know-know-trailer-objets-intimite-2026"
+        ],
+        "count": 3,
+        "feed_count": 423,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 17654847850,
+        "artifact_sha256": "6a5e5d00b89be4c5f80d707dd55ac4992891046ffe5b6a019a77b7bc8467e595",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 51316799002,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "a6805cf1cf3700c163653305d864de18dea87f7a"
+          },
+          {
+            "id": 51316801228,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "a6805cf1cf3700c163653305d864de18dea87f7a"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "6606d21f450ec34d4cbc2beac1b16b6f1dd819d7",
+        "current_report_dates": {
+          "coverage": "2026-12-23T11:20:19.839872+00:00",
+          "inspection": "2026-12-23T11:20:36.836751+00:00",
+          "brief": "2026-12-23T11:20:46.128434+00:00",
+          "rss": "2026-12-23T10:56:50.846031+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 557,
+          "inspection": 540,
+          "brief": 531,
+          "rss": 1966
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 51319426742,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-23T11:20:09Z"
+          },
+          {
+            "id": 51162690948,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-22T20:32:00Z"
+          },
+          {
+            "id": 51161726689,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-22T20:27:26Z"
+          },
+          {
+            "id": 51161720588,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-22T20:27:24Z"
+          }
+        ],
+        "sources_opened": 155,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "status": "public_verified_fresh_reports",
+        "scheduled_checkin_at": "2026-12-23T11:25:40.405Z",
+        "intended_check_at": "2026-12-23T11:30:00Z",
+        "early_trigger": true,
+        "is_delayed": false,
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "source_execution": "github_source_collection_51319426742_fresh_at_followup",
+        "rss_execution": "authorized_existing_local_fallback_fresh_at_followup",
+        "original_editorial_reports_commit": "2b64a42ac8124f0da3442d80d2a84c901947bcb4",
+        "original_proof_checked_at": "2026-12-23T11:07:24.938Z",
+        "prior_visual_review_preserved": true,
+        "new_visual_review_during_alert": false,
+        "new_render_during_alert": false,
+        "resume_editorial_slot": "2026-12-23-16h",
+        "user_action_required": false,
+        "notification_required": false,
+        "historical_incomplete_slots_preserved": [
+          "2026-11-18-06h",
+          "2026-11-18-12h",
+          "2026-11-18-20h",
+          "2026-11-19-12h",
+          "2026-11-19-16h",
+          "2026-11-21-12h",
+          "2026-11-22-12h",
+          "2026-11-23-12h",
+          "2026-11-24-20h",
+          "2026-11-25-20h",
+          "2026-11-26-20h",
+          "2026-11-29-20h",
+          "2026-11-30-12h",
+          "2026-12-02-06h",
+          "2026-12-03-06h",
+          "2026-12-03-12h",
+          "2026-12-03-16h",
+          "2026-12-04-20h",
+          "2026-12-05-06h",
+          "2026-12-05-12h",
+          "2026-12-05-16h",
+          "2026-12-05-20h",
+          "2026-12-09-12h",
+          "2026-12-10-12h",
+          "2026-12-10-16h",
+          "2026-12-14-06h",
+          "2026-12-16-06h",
+          "2026-12-16-12h",
+          "2026-12-16-16h",
+          "2026-12-19-12h",
+          "2026-12-19-16h"
+        ],
+        "older_image_monitoring": {
+          "project_id": "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+          "last_successful_browser_decode": "2026-12-20T19:30:54.984Z",
+          "browser_followup_pending": true,
+          "new_browser_test_during_this_alert": false
+        },
+        "collection_only_deployments_not_counted": {
+          "current_head": "6606d21f450ec34d4cbc2beac1b16b6f1dd819d7",
+          "changed_files": [
+            "data/editorial-brief.json",
+            "data/editorial-shortlist.json",
+            "data/project-inspections.json",
+            "data/source-coverage.json",
+            "data/source-discoveries.json"
+          ],
+          "editorial_json_changed": false,
+          "latest_runs": [
+            {
+              "id": 51319559265,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "6606d21f450ec34d4cbc2beac1b16b6f1dd819d7"
+            }
+          ],
+          "counts_as_new_wave": false
+        },
+        "note": "Déclenchement à 12:25:40 Paris : préparation puis contrôle au créneau de 12:30. La vague de midi reste exactement trois identités au commit a6805cf, limité aux trois JSON éditoriaux ; artefact 17654847850 relu directement dans le ZIP, empreinte GitHub concordante, head et identités exacts, Pages et Chromium réussis. Données publiques et données du HEAD actuel identiques au commit éditorial. Le commit automatique 6606d21 ne modifie que cinq rapports de collecte et ne constitue aucune nouvelle fiche. Couverture et brief GitHub de 12:20 frais et cohérents ; RSS du repli local à 11:56 encore frais, ne pas l’attribuer à l’ancien workflow RSS du 22. Deux échecs RSS 403 conservés sans contournement. Rapports du parent éditorial frais à la publication, audit de 162 sources au passage éditorial conservé distinct des 155 ouvertures mécaniques actuelles. Aucun article ni nouveau contrôle visuel produit par cette alerte. 101 vagues régulières, six identités du 23 et essais historiques inchangés. Le retard du matin, les créneaux historiques incomplets, le bandeau des captures longues et le suivi navigateur de Liepāja restent consignés séparément. 16 heures et 20 heures sont encore à venir."
+      },
+      "followup_history": [
+        {
+          "slot": "2026-12-23-12h",
+          "checked_at": "2026-12-23T11:30:17.160Z",
+          "head": "a6805cf1cf3700c163653305d864de18dea87f7a",
+          "base": "2b64a42ac8124f0da3442d80d2a84c901947bcb4",
+          "publication_at": "2026-12-23T11:06:19.883Z",
+          "projects": [
+            "tonari-film-architecture-du-depart-2026",
+            "koyori-dream-spark-laboratoire-deux-etats-2026",
+            "lee-know-know-trailer-objets-intimite-2026"
+          ],
+          "count": 3,
+          "feed_count": 423,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 17654847850,
+          "artifact_sha256": "6a5e5d00b89be4c5f80d707dd55ac4992891046ffe5b6a019a77b7bc8467e595",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 51316799002,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "a6805cf1cf3700c163653305d864de18dea87f7a"
+            },
+            {
+              "id": 51316801228,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "a6805cf1cf3700c163653305d864de18dea87f7a"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "6606d21f450ec34d4cbc2beac1b16b6f1dd819d7",
+          "current_report_dates": {
+            "coverage": "2026-12-23T11:20:19.839872+00:00",
+            "inspection": "2026-12-23T11:20:36.836751+00:00",
+            "brief": "2026-12-23T11:20:46.128434+00:00",
+            "rss": "2026-12-23T10:56:50.846031+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 557,
+            "inspection": 540,
+            "brief": 531,
+            "rss": 1966
+          },
+          "reports_fresh_at_publication": true,
+          "reports_fresh_now": true,
+          "reports_coherent": true,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 51319426742,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T11:20:09Z"
+            },
+            {
+              "id": 51162690948,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-22T20:32:00Z"
+            },
+            {
+              "id": 51161726689,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-22T20:27:26Z"
+            },
+            {
+              "id": 51161720588,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-22T20:27:24Z"
+            }
+          ],
+          "sources_opened": 155,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "publications_during_alert": 0,
+          "status": "public_verified_fresh_reports",
+          "scheduled_checkin_at": "2026-12-23T11:25:40.405Z",
+          "intended_check_at": "2026-12-23T11:30:00Z",
+          "early_trigger": true,
+          "is_delayed": false,
+          "repository_identity": {
+            "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+            "id": 1449156184,
+            "verified_by": "github_connector_get_repo"
+          },
+          "source_execution": "github_source_collection_51319426742_fresh_at_followup",
+          "rss_execution": "authorized_existing_local_fallback_fresh_at_followup",
+          "original_editorial_reports_commit": "2b64a42ac8124f0da3442d80d2a84c901947bcb4",
+          "original_proof_checked_at": "2026-12-23T11:07:24.938Z",
+          "prior_visual_review_preserved": true,
+          "new_visual_review_during_alert": false,
+          "new_render_during_alert": false,
+          "resume_editorial_slot": "2026-12-23-16h",
+          "user_action_required": false,
+          "notification_required": false,
+          "historical_incomplete_slots_preserved": [
+            "2026-11-18-06h",
+            "2026-11-18-12h",
+            "2026-11-18-20h",
+            "2026-11-19-12h",
+            "2026-11-19-16h",
+            "2026-11-21-12h",
+            "2026-11-22-12h",
+            "2026-11-23-12h",
+            "2026-11-24-20h",
+            "2026-11-25-20h",
+            "2026-11-26-20h",
+            "2026-11-29-20h",
+            "2026-11-30-12h",
+            "2026-12-02-06h",
+            "2026-12-03-06h",
+            "2026-12-03-12h",
+            "2026-12-03-16h",
+            "2026-12-04-20h",
+            "2026-12-05-06h",
+            "2026-12-05-12h",
+            "2026-12-05-16h",
+            "2026-12-05-20h",
+            "2026-12-09-12h",
+            "2026-12-10-12h",
+            "2026-12-10-16h",
+            "2026-12-14-06h",
+            "2026-12-16-06h",
+            "2026-12-16-12h",
+            "2026-12-16-16h",
+            "2026-12-19-12h",
+            "2026-12-19-16h"
+          ],
+          "older_image_monitoring": {
+            "project_id": "liepaja-tas-kas-tumsa-laistas-tramway-rencontre-2026",
+            "last_successful_browser_decode": "2026-12-20T19:30:54.984Z",
+            "browser_followup_pending": true,
+            "new_browser_test_during_this_alert": false
+          },
+          "collection_only_deployments_not_counted": {
+            "current_head": "6606d21f450ec34d4cbc2beac1b16b6f1dd819d7",
+            "changed_files": [
+              "data/editorial-brief.json",
+              "data/editorial-shortlist.json",
+              "data/project-inspections.json",
+              "data/source-coverage.json",
+              "data/source-discoveries.json"
+            ],
+            "editorial_json_changed": false,
+            "latest_runs": [
+              {
+                "id": 51319559265,
+                "name": "pages build and deployment",
+                "status": "completed",
+                "conclusion": "success",
+                "head": "6606d21f450ec34d4cbc2beac1b16b6f1dd819d7"
+              }
+            ],
+            "counts_as_new_wave": false
+          },
+          "note": "Déclenchement à 12:25:40 Paris : préparation puis contrôle au créneau de 12:30. La vague de midi reste exactement trois identités au commit a6805cf, limité aux trois JSON éditoriaux ; artefact 17654847850 relu directement dans le ZIP, empreinte GitHub concordante, head et identités exacts, Pages et Chromium réussis. Données publiques et données du HEAD actuel identiques au commit éditorial. Le commit automatique 6606d21 ne modifie que cinq rapports de collecte et ne constitue aucune nouvelle fiche. Couverture et brief GitHub de 12:20 frais et cohérents ; RSS du repli local à 11:56 encore frais, ne pas l’attribuer à l’ancien workflow RSS du 22. Deux échecs RSS 403 conservés sans contournement. Rapports du parent éditorial frais à la publication, audit de 162 sources au passage éditorial conservé distinct des 155 ouvertures mécaniques actuelles. Aucun article ni nouveau contrôle visuel produit par cette alerte. 101 vagues régulières, six identités du 23 et essais historiques inchangés. Le retard du matin, les créneaux historiques incomplets, le bandeau des captures longues et le suivi navigateur de Liepāja restent consignés séparément. 16 heures et 20 heures sont encore à venir."
+        }
+      ]
     }
   },
   "next_wave_preparation": {
@@ -38291,7 +38812,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23T11:08:54.235Z",
+  "updated_at": "2026-12-23T11:30:17.160Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -39070,9 +39591,9 @@
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "last_followup_checked_at": "2026-12-23T09:32:49.013Z",
-      "last_followup_slot": "2026-12-23-06h",
-      "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
+      "last_followup_checked_at": "2026-12-23T11:30:17.160Z",
+      "last_followup_slot": "2026-12-23-12h",
+      "last_followup_status": "public_verified_fresh_reports",
       "notes": "Deux créneaux du 23 décembre désormais vérifiés : 6 heures puis midi, six nouvelles identités uniques. Le retard du matin reste enregistré ; journée ni complète ni déclarée ponctuelle. 16 heures et 20 heures restent à traiter. Cette vague régulière porte le total à 101 ; les essais historiques restent inchangés."
     }
   },
