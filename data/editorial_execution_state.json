@@ -5178,6 +5178,47 @@
             "text": "La même identité peut être une image qui nous parle et un objet livré aux regards : le clip maintient les deux à la fois."
           }
         ]
+      },
+      {
+        "id": "2026-12-23-12h",
+        "slot": "2026-12-23-12h",
+        "status": "public_verified",
+        "projects": [
+          "tonari-film-architecture-du-depart-2026",
+          "koyori-dream-spark-laboratoire-deux-etats-2026",
+          "lee-know-know-trailer-objets-intimite-2026"
+        ],
+        "count": 3,
+        "publication_commit": "a6805cf1cf3700c163653305d864de18dea87f7a",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 423,
+        "verified_at": "2026-12-23T11:07:24.938Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51316799002",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51316801228",
+        "artifact_id": 17654847850,
+        "artifact_sha256": "6a5e5d00b89be4c5f80d707dd55ac4992891046ffe5b6a019a77b7bc8467e595",
+        "proof_head": "a6805cf1cf3700c163653305d864de18dea87f7a",
+        "proof_base": "2b64a42ac8124f0da3442d80d2a84c901947bcb4",
+        "verified_new_projects": [
+          "tonari-film-architecture-du-depart-2026",
+          "koyori-dream-spark-laboratoire-deux-etats-2026",
+          "lee-know-know-trailer-objets-intimite-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "tonari-film-architecture-du-depart-2026",
+            "text": "Le départ se comprend par ce que l’espace cesse d’encadrer et par ce que le corps abandonne."
+          },
+          {
+            "project_id": "koyori-dream-spark-laboratoire-deux-etats-2026",
+            "text": "Le laboratoire reste reconnaissable parce que son vocabulaire de formes traverse le changement de décor."
+          },
+          {
+            "project_id": "lee-know-know-trailer-objets-intimite-2026",
+            "text": "Le personnage devient plus intime parce que le décor nous apprend à regarder ce qu’il touche et ce qui l’entoure."
+          }
+        ],
+        "published_at": "2026-12-23T11:06:19.883Z"
       }
     ],
     "current_recovery": {
@@ -37581,12 +37622,12 @@
       "trigger_at": "2026-12-23T10:55:40.349Z",
       "preparation_before_due": true,
       "publication_before_due": false,
-      "status": "in_progress",
-      "stage": "editorial_ready",
-      "checked_at": "2026-12-23T11:05:44.538Z",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-23T11:08:53.522Z",
       "is_delayed": false,
-      "resume_required": true,
-      "public_render_verified": false,
+      "resume_required": false,
+      "public_render_verified": true,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
@@ -37598,7 +37639,8 @@
         "report_dates": {
           "coverage": "2026-12-23T10:56:20.050523+00:00",
           "brief": "2026-12-23T10:56:50.735130+00:00",
-          "rss": "2026-12-23T10:56:50.846031+00:00"
+          "rss": "2026-12-23T10:56:50.846031+00:00",
+          "inspection": "2026-12-23T10:56:35.304479+00:00"
         },
         "sources_attempted": 182,
         "sources_opened": 162,
@@ -37607,10 +37649,13 @@
         "inspections_attempted": 160,
         "rss_parsed": 41,
         "rss_failed": 2,
-        "fresh_at_preparation": true
+        "fresh_at_preparation": true,
+        "reports_commit": "2b64a42ac8124f0da3442d80d2a84c901947bcb4",
+        "editorial_parent_commit": "2b64a42ac8124f0da3442d80d2a84c901947bcb4",
+        "fresh_at_publication": true
       },
       "research_audit": {
-        "status": "editorial_ready_pending_commit_and_exact_public_proof",
+        "status": "completed_with_exact_public_proof",
         "sources_refreshed_locally": true,
         "dispatch_available": false,
         "no_active_collectors_confirmed": true,
@@ -37629,7 +37674,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_and_exact_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : relation précise entre encadrement architectural et tenue qui se défait, pas seulement contraste intérieur/extérieur. Bruce Block pour structure de l’espace, Barnwell pour fonction du lieu, Landis pour silhouette. Toutes les 13 planches et couverture vues ; aucune écoute ni vitesse de coupe déduite. Date primaire 21 décembre, chapitre 07 identifié sans dater tout le tournage.",
             "evidence": [
@@ -37656,7 +37701,7 @@
               "freshness": 3
             },
             "total": 18,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_and_exact_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : continuité d’identité entre deux états effectivement comparés, pas fascination générique pour avatar ou technologie. Howard pour relation entre personnage et espace, Block pour permanence/contraste, Auslander pour distinguer captation et présence en salle. 19/48 planches et couverture vues, pas écoute ni accès au spectacle intégral payant ; aucune technologie de projection ou réception collective affirmée.",
             "evidence": [
@@ -37683,7 +37728,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_and_exact_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : objets et silhouette construisent une autre proximité avec le même personnage, angle de production design concret. Barnwell pour habillage du décor et Landis pour présence du costume. 11/11 planches et couverture vues ; pas écoute ni certitude sur transformation en chat. Court film promotionnel de 3 minutes déjà visible, explicitement distingué du futur album et d’un MV-titre non paru ; catégorie musique audiovisuelle sans faux étiquetage dans titre ou texte.",
             "evidence": [
@@ -37763,14 +37808,86 @@
       },
       "resume_plan": {
         "slot": "2026-12-23-12h",
-        "first_step": "publish_three_editorial_json_then_exact_public_render",
+        "first_step": "completed",
+        "completed_at": "2026-12-23T11:07:24.938Z"
+      },
+      "notes": "Créneau du 23 décembre à midi préparé dès 11:55 Paris, publication après 12 heures et preuve exacte à 12:07:24.938. Trois nouvelles identités alternent musique / concert / musique ; Tonari nouveau chapitre du 21, Dream Spark spectacle et extrait gratuit du 22, Lee Know court film promotionnel narratif du 22 explicitement distingué du futur album. Rapports locaux frais et absence de doublons vérifiées. Rattrapages historiques maintenus séparément.",
+      "publication": {
+        "id": "2026-12-23-12h",
+        "slot": "2026-12-23-12h",
+        "status": "public_verified",
         "projects": [
           "tonari-film-architecture-du-depart-2026",
           "koyori-dream-spark-laboratoire-deux-etats-2026",
           "lee-know-know-trailer-objets-intimite-2026"
-        ]
+        ],
+        "count": 3,
+        "publication_commit": "a6805cf1cf3700c163653305d864de18dea87f7a",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 423,
+        "verified_at": "2026-12-23T11:07:24.938Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51316799002",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51316801228",
+        "artifact_id": 17654847850,
+        "artifact_sha256": "6a5e5d00b89be4c5f80d707dd55ac4992891046ffe5b6a019a77b7bc8467e595",
+        "proof_head": "a6805cf1cf3700c163653305d864de18dea87f7a",
+        "proof_base": "2b64a42ac8124f0da3442d80d2a84c901947bcb4",
+        "verified_new_projects": [
+          "tonari-film-architecture-du-depart-2026",
+          "koyori-dream-spark-laboratoire-deux-etats-2026",
+          "lee-know-know-trailer-objets-intimite-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "tonari-film-architecture-du-depart-2026",
+            "text": "Le départ se comprend par ce que l’espace cesse d’encadrer et par ce que le corps abandonne."
+          },
+          {
+            "project_id": "koyori-dream-spark-laboratoire-deux-etats-2026",
+            "text": "Le laboratoire reste reconnaissable parce que son vocabulaire de formes traverse le changement de décor."
+          },
+          {
+            "project_id": "lee-know-know-trailer-objets-intimite-2026",
+            "text": "Le personnage devient plus intime parce que le décor nous apprend à regarder ce qu’il touche et ce qui l’entoure."
+          }
+        ],
+        "published_at": "2026-12-23T11:06:19.883Z"
       },
-      "notes": "Préparation commencée à 11:55 Paris ; publication uniquement après 12 heures, aucune vague comptée avant preuve Chromium exacte."
+      "publication_verification": {
+        "pages": {
+          "run_id": 51316799002,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a6805cf1cf3700c163653305d864de18dea87f7a"
+        },
+        "chromium": {
+          "run_id": 51316801228,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a6805cf1cf3700c163653305d864de18dea87f7a"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-23T11:08:53.522Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 51316801228,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "tonari-film-architecture-du-depart-2026",
+          "koyori-dream-spark-laboratoire-deux-etats-2026",
+          "lee-know-know-trailer-objets-intimite-2026"
+        ],
+        "result": "Les quatre captures fiche-1, fiche-2, fiche-3 et flux ont effectivement été ouvertes et examinées. Image des chaussures de Tonari entièrement contenue, affiche officielle Dream Spark complète, portrait Lee Know complet ; aucun visuel trop dénudé. Les trois décryptages sont ouverts, les leçons et surlignages sont visibles. Intérêts DA propres aux analyses vérifiés par Chromium. Le bandeau fixe recouvre toujours une bande au début des analyses dans les captures longues.",
+        "capture_limit": "Le bandeau fixe recouvre une bande au début des analyses dans les captures longues ; aucune correction de l’interface pendant la veille. Couvertures maxres officielles décodées par Chromium et effectivement vues. Contrôle limité aux trois nouvelles fiches ; pas de nouveau contrôle navigateur de l’ancienne image Liepāja."
+      }
     }
   },
   "next_wave_preparation": {
@@ -38174,7 +38291,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23T11:05:44.538Z",
+  "updated_at": "2026-12-23T11:08:54.235Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -38939,24 +39056,24 @@
       "last_editorial_resolution_slot": "2026-12-22-06h"
     },
     "2026-12-23": {
-      "checked_at": "2026-12-23T09:41:31.558Z",
+      "checked_at": "2026-12-23T11:08:53.522Z",
       "verified_slots": [
-        "2026-12-23-06h"
+        "2026-12-23-06h",
+        "2026-12-23-12h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 6,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-23-12h",
         "2026-12-23-16h",
         "2026-12-23-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-23-12h",
+      "resume_priority": null,
       "last_followup_checked_at": "2026-12-23T09:32:49.013Z",
       "last_followup_slot": "2026-12-23-06h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
-      "notes": "6h repris après déclenchement10h33Paris et vérifié10h40:08 ; troisnouveauxprojetsuniques.12h/16h/20h restentfuturs etdistincts. Retard conservé, pasjournéecomplèteaffirmée."
+      "notes": "Deux créneaux du 23 décembre désormais vérifiés : 6 heures puis midi, six nouvelles identités uniques. Le retard du matin reste enregistré ; journée ni complète ni déclarée ponctuelle. 16 heures et 20 heures restent à traiter. Cette vague régulière porte le total à 101 ; les essais historiques restent inchangés."
     }
   },
   "public_render_format_recovery": {
