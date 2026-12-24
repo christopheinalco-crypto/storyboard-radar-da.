@@ -39950,6 +39950,195 @@
           "note": "Suivi de 20 h 30 reçu à 20 h 33 Paris : même créneau de 20 heures. Trois nouvelles fiches de ce créneau, commit contenant exactement les trois JSON éditoriaux et identités concordantes dans le registre. verification.json relu directement dans le ZIP, head et identités exacts, empreinte concordante avec GitHub, succès Pages et Chromium. Données publiques et trois JSON du HEAD courant identiques au commit éditorial. Couverture, inspection, brief et RSS encore frais et cohérents ; 164/182 sources ouvertes mécaniquement et 41/43 RSS, échecs conservés. Aucun collecteur actif, relance inutile. Aucune fiche publiée ni nouvelle vague comptée pendant l’alerte. Quatre créneaux et douze identités du 23 conservés, retards historiques maintenus, prochaine veille le 24 à 6 heures. Relecture visuelle des quatre captures de 20 heures conservée sans prétendre à un nouveau test navigateur ; bandeau des captures longues et autres limites demeurent consignés."
         }
       ]
+    },
+    "2026-12-24-06h": {
+      "id": "2026-12-24-06h",
+      "slot": "2026-12-24-06h",
+      "scheduled_at": "2026-12-24T05:00:00Z",
+      "started_at": "2026-12-24T07:57:28.002Z",
+      "trigger_at": "2026-12-24T07:57:28.002Z",
+      "is_delayed": true,
+      "status": "in_progress",
+      "stage": "editorial_ready",
+      "checked_at": "2026-12-24T08:03:41.395Z",
+      "resume_required": true,
+      "public_render_verified": false,
+      "repository_identity": {
+        "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "verified_by": "github_connector_get_repo"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback",
+        "wave_id": "local-20261224T075800Z",
+        "report_dates": {
+          "coverage": "2026-12-24T07:58:00.887917+00:00",
+          "inspection": "2026-12-24T07:58:17.289835+00:00",
+          "brief": "2026-12-24T07:58:31.030785+00:00",
+          "rss": "2026-12-24T07:58:31.141813+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 161,
+        "source_failures": 21,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "editorial_ready_pending_exact_public_proof",
+        "collection": "Rapports de la veille au soir périmés, aucun collecteur actif au démarrage. Repli local sans identifiants : 161/182 ouvertures, 21 erreurs, 6954 liens ; 156/160 inspections, 105 images candidates, 32 pistes non approuvées, 41/43 RSS et 56 candidats. Brief et RSS relus ; ouvertures mécaniques distinctes des lectures éditoriales.",
+        "dispatch_available": false,
+        "credential_access_not_retried": true,
+        "reviewed_candidates": [
+          {
+            "id": "illit-pop-recette-objet-collectif-2026",
+            "url": "https://www.youtube.com/watch?v=9kWvsMCzyCU",
+            "date": "2026-12-22T13:00:01Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 17,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Barnwell pour fonction narrative des accessoires, Block pour répétition de la composition autour de l’objet. Preuve multi-plans, aucune écoute ni conclusion sur synchronisation musicale. Pas nouvelle sortie audio le 22 : film distinct. Le principe découle des transformations du même objet, pas d’une simple palette pastel.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=9kWvsMCzyCU&t=18s",
+                "locator": "18–52 secondes, planches 1–2 : dessin de pancakes, regards puis tour réelle sur la table ; l’objet commun existe avant la cuisine."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=9kWvsMCzyCU&t=90s",
+                "locator": "90–140 secondes, planches 5–7 : préparation, tamis et mains réunies, gâteau puis portraits des cinq membres. Neuf planches et couverture vues."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/9kWvsMCzyCU/maxresdefault.jpg"
+          },
+          {
+            "id": "midsummer-stc-puck-corps-manipulateurs-2026",
+            "url": "https://www.broadwayworld.com/article/Video-Meet-the-Many-Hands-Behind-the-Magic-of-A-MIDSUMMER-NIGHTS-DREAM-20261221",
+            "date": "2026-12-21T21:00:44Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 17,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Landis pour lisibilité des costumes et Howard pour relation entre corps, objet et espace. Nouveauté : témoignage de fabrication du 21 à 21:00:44 UTC, pas première du spectacle. Deux photographies vues, pas captation ni écoute, pas affirmation sur une réception générale. Les anciens articles du 13–17 décrivent le spectacle mais ne remplacent pas le repère neuf sur la double chorégraphie. Site officiel shakespearedc indisponible pour erreur de nom de certificat ; aucune désactivation TLS.",
+            "evidence": [
+              {
+                "url": "https://static.wixstatic.com/media/e23c65_ef1b63d81e9c4aa2933f7e3612dbff69~mv2.png",
+                "locator": "Photographie examinée : Puck violet et ailé devant Oberon, trois manipulateurs en tenues végétales visibles autour de son corps ; crédit et noms dans la légende."
+              },
+              {
+                "url": "https://www.broadwayworld.com/article/Video-Meet-the-Many-Hands-Behind-the-Magic-of-A-MIDSUMMER-NIGHTS-DREAM-20261221",
+                "locator": "Paragraphes 3–4 de l’entretien du 21 : distinction entre chorégraphie de la marionnette et des interprètes, voix portée par Lehane et coordination sans consignes verbales."
+              }
+            ],
+            "image": "https://static.wixstatic.com/media/e23c65_ef1b63d81e9c4aa2933f7e3612dbff69~mv2.png"
+          },
+          {
+            "id": "dosseh-ludivine-table-politesse-conflit-2026",
+            "url": "https://www.youtube.com/watch?v=GquiX6pr0Ck",
+            "date": "2026-12-22T15:59:28Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 17,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Barnwell pour fonction narrative du mobilier et Block pour organisation de l’espace. L’analyse suit les usages de la même table, pas un code générique ambre/confort. Cinq planches, 112 images, couverture maxres et trois vignettes automatiques vues ; hq2 retenue pour montrer le repas plutôt qu’un seul portrait. Aucune écoute ni rythme du montage inféré. Réalisateur non inventé.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=GquiX6pr0Ck&t=50s",
+                "locator": "50–98 secondes, planche 1 : groupe aligné, placement des convives, table, verres et début des gestes pendant le repas."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=GquiX6pr0Ck&t=100s",
+                "locator": "100–198 secondes, planches 2–3 : couverts et regards, mains levées, personnages debout et gestes d’interposition ; même intérieur conservé."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/GquiX6pr0Ck/hq2.jpg"
+          }
+        ],
+        "visual_review": {
+          "illit": "9/9 planches L3 et couverture officielle vues, 74 images ; préparation et portrait final comparés.",
+          "midsummer": "Deux photographies créditées Teresa Castracane effectivement vues : Puck et manipulateurs face à Oberon, Titania entre deux grandes figures. Entretien écrit lu, vidéo non vue ni écoutée.",
+          "dosseh": "5/5 planches L2, 112 images ; maxres et trois vignettes officielles vues. hq2 montre le repas, retenue à la place du portrait maxres.",
+          "audio_listened": false
+        },
+        "excluded_candidates": [
+          {
+            "project": "JASP.ER Yes Sir",
+            "url": "https://www.youtube.com/watch?v=Xlc4NiN3ZKk",
+            "decision": "duplicate_and_stale",
+            "reason": "Déjà publié au registre ; date primaire 15 décembre, découverte dans classement du 24 ne vaut pas nouveauté. Douze planches téléchargées non vues."
+          },
+          {
+            "project": "KATSEYE Unloveu",
+            "decision": "stale",
+            "reason": "Annonce du classement actuel trompeuse : visualizer primaire du 13 octobre, recoupé avec Universal 15 octobre. Ne pas traiter comme nouvelle sortie."
+          },
+          {
+            "project": "Stray Kids Irreplaceable / Number_i ATW",
+            "decision": "duplicate",
+            "reason": "Deux films déjà présents dans les analyses et le registre."
+          },
+          {
+            "project": "RobotShow",
+            "url": "https://www.revue-as.fr/2026/12/23/robotshow-fait-monter-les-robots-humanoides-sur-scene/",
+            "decision": "editorial_veto_service_catalog",
+            "reason": "Article entier ouvert : huit modèles à louer et prestations possibles, démonstration JTSE du 25–26 novembre ; pas projet de show récent avec choix DA assez précis."
+          },
+          {
+            "project": "Electric Sole Indian Sneaker Festival",
+            "url": "https://orissadiary.com/kingfisher-ultra-premium-soda-celebrates-streetwear-global-music-and-sustainable-stage-design-at-indian-sneaker-festival-2026/",
+            "decision": "hold_image_and_novelty",
+            "reason": "Dossier du 23 découvert, festival 19–20. Serveur 403 au premier accès direct, pas de contournement ; aucune photographie effectivement examinée ni première date des informations DA établie."
+          },
+          {
+            "project": "Taize Atlas Arena",
+            "decision": "future",
+            "reason": "Installation annoncée pour 28 décembre–1 janvier, pas de représentation réalisée vérifiée."
+          },
+          {
+            "project": "DOLL$BOXX No time to fall",
+            "decision": "future",
+            "reason": "Première annoncée le 24 à 20:30 JST, future au contrôle du matin."
+          },
+          {
+            "project": "Rocky Horror Alex Newell",
+            "decision": "hold_da_angle",
+            "reason": "Article du 23 ouvert, remplacement de distribution ne suffit pas à démontrer nouvelle DA ; captation et image non vérifiées."
+          }
+        ],
+        "novelty": "ILLIT film du 22 distinct de la sortie audio du 18 ; Dosseh film du 22 distinct du disque du 11. Midsummer : production du 11 décembre, nouveau témoignage technique du 21 à 21:00:44 UTC sur double chorégraphie des manipulateurs, encore dans les 72 heures ; pas nouvelle première inventée.",
+        "historical_recovery": "Créneaux incomplets du registre relus ; anciennes pistes GAZO désormais déjà publiées, JASP.ER déjà publié, pistes ALEPH/JECK toujours sans provenance de couverture résolue. Aucun ancien rattrapage fermé par le créneau du 24. Les anciennes pistes hors fraîcheur ne remplacent pas la vague du jour.",
+        "limits": "Pas lecture intégrale des 3050 ouvrages ni écoute des vidéos. Analyse tirée de la base locale, des planches vues, des photographies et des propos attribués. Site officiel shakespearedc en erreur de certificat, pas désactivation TLS ; article et légendes recoupent les identités."
+      },
+      "resume_plan": {
+        "slot": "2026-12-24-06h",
+        "first_step": "publish_three_editorial_json_then_exact_public_render",
+        "projects": [
+          "illit-pop-recette-objet-collectif-2026",
+          "midsummer-stc-puck-corps-manipulateurs-2026",
+          "dosseh-ludivine-table-politesse-conflit-2026"
+        ]
+      },
+      "notes": "Créneau de 6 heures reçu à 8:57 Paris et repris comme tel, retard conservé. Aucune vague comptée avant preuve Chromium exacte."
     }
   },
   "next_wave_preparation": {
@@ -40353,7 +40542,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23T19:34:18.199Z",
+  "updated_at": "2026-12-24T08:03:41.395Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -41135,6 +41324,23 @@
       "last_followup_slot": "2026-12-23-20h",
       "last_followup_status": "completed_publication_reverified",
       "notes": "Quatre créneaux désormais vérifiés le 23 décembre, douze nouvelles identités uniques. Journée complète, mais retards du matin et du déclenchement de 16 heures conservés : aucune garantie de ponctualité. 103 vagues régulières suivies ; validations historiques inchangées. Les créneaux historiques incomplets restent ouverts."
+    },
+    "2026-12-24": {
+      "checked_at": "2026-12-24T08:03:41.395Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-24-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-24-12h",
+        "2026-12-24-16h",
+        "2026-12-24-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": "2026-12-24-06h",
+      "notes": "Reprise du créneau du matin retardé, trois projets préparés, aucune nouvelle vague encore comptée."
     }
   },
   "public_render_format_recovery": {
