@@ -5301,6 +5301,47 @@
             "text": "La sortie du souvenir ne passe pas seulement par un lieu plus ouvert : elle se lit dans la place que les autres corps reprennent autour du personnage."
           }
         ]
+      },
+      {
+        "id": "2026-12-24-06h",
+        "slot": "2026-12-24-06h",
+        "status": "public_verified",
+        "projects": [
+          "illit-pop-recette-objet-collectif-2026",
+          "midsummer-stc-puck-corps-manipulateurs-2026",
+          "dosseh-ludivine-table-politesse-conflit-2026"
+        ],
+        "count": 3,
+        "publication_commit": "e3efe99d0f2a29a1facfaec22ff19680a14811e5",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 432,
+        "published_at": "2026-12-24T08:04:07.146Z",
+        "verified_at": "2026-12-24T08:05:28.878Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51541724831",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51541727088",
+        "artifact_id": 17750305108,
+        "artifact_sha256": "f6454d9fa862dfb2e50f7ee134161175c9951c86f6848c89aaec1f22947b3611",
+        "proof_head": "e3efe99d0f2a29a1facfaec22ff19680a14811e5",
+        "proof_base": "20efb674af34e6d326873fa504957fb010cab2b6",
+        "verified_new_projects": [
+          "illit-pop-recette-objet-collectif-2026",
+          "midsummer-stc-puck-corps-manipulateurs-2026",
+          "dosseh-ludivine-table-politesse-conflit-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "illit-pop-recette-objet-collectif-2026",
+            "text": "Le groupe devient lisible parce que chaque personne partage la fabrication du même objet."
+          },
+          {
+            "project_id": "midsummer-stc-puck-corps-manipulateurs-2026",
+            "text": "La manipulation reste visible, mais les costumes donnent au personnage une silhouette plus facile à suivre que celles qui le font agir."
+          },
+          {
+            "project_id": "dosseh-ludivine-table-politesse-conflit-2026",
+            "text": "Le repas devient conflictuel sans changer de décor : les places prévues pour accueillir deviennent des positions face à face."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -39958,11 +39999,11 @@
       "started_at": "2026-12-24T07:57:28.002Z",
       "trigger_at": "2026-12-24T07:57:28.002Z",
       "is_delayed": true,
-      "status": "in_progress",
-      "stage": "editorial_ready",
-      "checked_at": "2026-12-24T08:03:41.395Z",
-      "resume_required": true,
-      "public_render_verified": false,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-24T08:07:14.803Z",
+      "resume_required": false,
+      "public_render_verified": true,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
@@ -39987,7 +40028,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "editorial_ready_pending_exact_public_proof",
+        "status": "completed_with_exact_public_proof",
         "collection": "Rapports de la veille au soir périmés, aucun collecteur actif au démarrage. Repli local sans identifiants : 161/182 ouvertures, 21 erreurs, 6954 liens ; 156/160 inspections, 105 images candidates, 32 pistes non approuvées, 41/43 RSS et 56 candidats. Brief et RSS relus ; ouvertures mécaniques distinctes des lectures éditoriales.",
         "dispatch_available": false,
         "credential_access_not_retried": true,
@@ -40004,7 +40045,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Barnwell pour fonction narrative des accessoires, Block pour répétition de la composition autour de l’objet. Preuve multi-plans, aucune écoute ni conclusion sur synchronisation musicale. Pas nouvelle sortie audio le 22 : film distinct. Le principe découle des transformations du même objet, pas d’une simple palette pastel.",
             "evidence": [
@@ -40031,7 +40072,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Landis pour lisibilité des costumes et Howard pour relation entre corps, objet et espace. Nouveauté : témoignage de fabrication du 21 à 21:00:44 UTC, pas première du spectacle. Deux photographies vues, pas captation ni écoute, pas affirmation sur une réception générale. Les anciens articles du 13–17 décrivent le spectacle mais ne remplacent pas le repère neuf sur la double chorégraphie. Site officiel shakespearedc indisponible pour erreur de nom de certificat ; aucune désactivation TLS.",
             "evidence": [
@@ -40058,7 +40099,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Barnwell pour fonction narrative du mobilier et Block pour organisation de l’espace. L’analyse suit les usages de la même table, pas un code générique ambre/confort. Cinq planches, 112 images, couverture maxres et trois vignettes automatiques vues ; hq2 retenue pour montrer le repas plutôt qu’un seul portrait. Aucune écoute ni rythme du montage inféré. Réalisateur non inventé.",
             "evidence": [
@@ -40131,14 +40172,87 @@
       },
       "resume_plan": {
         "slot": "2026-12-24-06h",
-        "first_step": "publish_three_editorial_json_then_exact_public_render",
+        "first_step": "completed",
+        "completed_at": "2026-12-24T08:05:28.878Z"
+      },
+      "notes": "Reprise du créneau de 6 heures reçu à 8:57 Paris : ILLIT, témoignage de fabrication Puck et Dosseh publiés à 9:04 puis vérifiés. verification.json lu directement dans le ZIP et concordant avec les trois identités et le SHA éditorial ; empreinte contrôlée avec GitHub, quatre captures effectivement vues. Retard conservé, aucun ancien rattrapage fermé.",
+      "publication": {
+        "id": "2026-12-24-06h",
+        "slot": "2026-12-24-06h",
+        "status": "public_verified",
         "projects": [
           "illit-pop-recette-objet-collectif-2026",
           "midsummer-stc-puck-corps-manipulateurs-2026",
           "dosseh-ludivine-table-politesse-conflit-2026"
+        ],
+        "count": 3,
+        "publication_commit": "e3efe99d0f2a29a1facfaec22ff19680a14811e5",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 432,
+        "published_at": "2026-12-24T08:04:07.146Z",
+        "verified_at": "2026-12-24T08:05:28.878Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51541724831",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51541727088",
+        "artifact_id": 17750305108,
+        "artifact_sha256": "f6454d9fa862dfb2e50f7ee134161175c9951c86f6848c89aaec1f22947b3611",
+        "proof_head": "e3efe99d0f2a29a1facfaec22ff19680a14811e5",
+        "proof_base": "20efb674af34e6d326873fa504957fb010cab2b6",
+        "verified_new_projects": [
+          "illit-pop-recette-objet-collectif-2026",
+          "midsummer-stc-puck-corps-manipulateurs-2026",
+          "dosseh-ludivine-table-politesse-conflit-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "illit-pop-recette-objet-collectif-2026",
+            "text": "Le groupe devient lisible parce que chaque personne partage la fabrication du même objet."
+          },
+          {
+            "project_id": "midsummer-stc-puck-corps-manipulateurs-2026",
+            "text": "La manipulation reste visible, mais les costumes donnent au personnage une silhouette plus facile à suivre que celles qui le font agir."
+          },
+          {
+            "project_id": "dosseh-ludivine-table-politesse-conflit-2026",
+            "text": "Le repas devient conflictuel sans changer de décor : les places prévues pour accueillir deviennent des positions face à face."
+          }
         ]
       },
-      "notes": "Créneau de 6 heures reçu à 8:57 Paris et repris comme tel, retard conservé. Aucune vague comptée avant preuve Chromium exacte."
+      "publication_verification": {
+        "pages": {
+          "run_id": 51541724831,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e3efe99d0f2a29a1facfaec22ff19680a14811e5"
+        },
+        "chromium": {
+          "run_id": 51541727088,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "e3efe99d0f2a29a1facfaec22ff19680a14811e5"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-24T08:07:14.803Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 51541727088,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "illit-pop-recette-objet-collectif-2026",
+          "midsummer-stc-puck-corps-manipulateurs-2026",
+          "dosseh-ludivine-table-politesse-conflit-2026"
+        ],
+        "result": "Les trois visuels authentiques décodent : ILLIT et pâtisserie collective, Puck et manipulateurs face à Oberon, convives de Ludivine dans le décor du dîner. Trois décryptages ouverts avec enseignements et surlignages. Carte ILLIT présente dans le flux. Le bandeau fixe recouvre toujours une bande des captures longues ; aucune correction d’interface pendant la veille.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues. Photographie verticale de Puck réduite dans la carte ; vignette Dosseh hq2 480x360 de définition limitée. Les trois décryptages, enseignements et surlignages visibles dans les parties non recouvertes. Aucun changement de l’interface et aucune garantie de capture sans recouvrement."
+      },
+      "next_regular_slot": "2026-12-24-12h"
     }
   },
   "next_wave_preparation": {
@@ -40542,7 +40656,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-24T08:03:41.395Z",
+  "updated_at": "2026-12-24T08:07:15.704Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -41326,12 +41440,12 @@
       "notes": "Quatre créneaux désormais vérifiés le 23 décembre, douze nouvelles identités uniques. Journée complète, mais retards du matin et du déclenchement de 16 heures conservés : aucune garantie de ponctualité. 103 vagues régulières suivies ; validations historiques inchangées. Les créneaux historiques incomplets restent ouverts."
     },
     "2026-12-24": {
-      "checked_at": "2026-12-24T08:03:41.395Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-24T08:07:14.803Z",
+      "verified_slots": [
         "2026-12-24-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-24-12h",
         "2026-12-24-16h",
@@ -41339,8 +41453,8 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-24-06h",
-      "notes": "Reprise du créneau du matin retardé, trois projets préparés, aucune nouvelle vague encore comptée."
+      "resume_priority": null,
+      "notes": "6 heures vérifié après déclenchement retardé à 8:57 Paris : trois nouvelles identités uniques. Midi, 16 heures et 20 heures encore à venir. 104 vagues régulières suivies, validations historiques inchangées ; journée ni complète ni déclarée ponctuelle."
     }
   },
   "public_render_format_recovery": {
