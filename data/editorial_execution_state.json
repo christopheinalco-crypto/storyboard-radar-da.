@@ -40252,7 +40252,405 @@
         "result": "Les trois visuels authentiques décodent : ILLIT et pâtisserie collective, Puck et manipulateurs face à Oberon, convives de Ludivine dans le décor du dîner. Trois décryptages ouverts avec enseignements et surlignages. Carte ILLIT présente dans le flux. Le bandeau fixe recouvre toujours une bande des captures longues ; aucune correction d’interface pendant la veille.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues. Photographie verticale de Puck réduite dans la carte ; vignette Dosseh hq2 480x360 de définition limitée. Les trois décryptages, enseignements et surlignages visibles dans les parties non recouvertes. Aucun changement de l’interface et aucune garantie de capture sans recouvrement."
       },
-      "next_regular_slot": "2026-12-24-12h"
+      "next_regular_slot": "2026-12-24-12h",
+      "followup": {
+        "slot": "2026-12-24-06h",
+        "checked_at": "2026-12-24T08:09:07.891Z",
+        "scheduled_checkin_at": "2026-12-24T08:08:11.276Z",
+        "intended_check_at": "2026-12-24T05:30:00Z",
+        "early_trigger": false,
+        "is_delayed": true,
+        "status": "completed_publication_reverified",
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "announced_publication_count": 3,
+        "publications_during_alert": 0,
+        "publication_commit": "e3efe99d0f2a29a1facfaec22ff19680a14811e5",
+        "publication_base": "20efb674af34e6d326873fa504957fb010cab2b6",
+        "projects": [
+          "illit-pop-recette-objet-collectif-2026",
+          "midsummer-stc-puck-corps-manipulateurs-2026",
+          "dosseh-ludivine-table-politesse-conflit-2026"
+        ],
+        "collection": {
+          "fresh_now": true,
+          "fresh_at_publication": true,
+          "coherent": true,
+          "report_dates": {
+            "coverage": "2026-12-24T07:58:00.887917+00:00",
+            "inspection": "2026-12-24T07:58:17.289835+00:00",
+            "brief": "2026-12-24T07:58:31.030785+00:00",
+            "rss": "2026-12-24T07:58:31.141813+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 634,
+            "inspection": 617,
+            "brief": 604,
+            "rss": 603
+          },
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 51427524792,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T20:11:08Z"
+            },
+            {
+              "id": 51425323436,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T20:00:07Z"
+            },
+            {
+              "id": 51425322748,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T20:00:07Z"
+            },
+            {
+              "id": 51423768521,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T19:52:05Z"
+            }
+          ],
+          "sources_opened": 161,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_failures": [
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "execution": "authorized_existing_local_fallback",
+          "refreshed_during_alert": false,
+          "refresh_required": false
+        },
+        "proof": {
+          "publication_commit": "e3efe99d0f2a29a1facfaec22ff19680a14811e5",
+          "base": "20efb674af34e6d326873fa504957fb010cab2b6",
+          "projects": [
+            "illit-pop-recette-objet-collectif-2026",
+            "midsummer-stc-puck-corps-manipulateurs-2026",
+            "dosseh-ludivine-table-politesse-conflit-2026"
+          ],
+          "artifact_id": 17750305108,
+          "artifact_sha256": "f6454d9fa862dfb2e50f7ee134161175c9951c86f6848c89aaec1f22947b3611",
+          "artifact_digest_matches_github": true,
+          "verification_json_read_directly_from_zip": true,
+          "exact_verified_new_projects": true,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "runs": [
+            {
+              "id": 51541724831,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "e3efe99d0f2a29a1facfaec22ff19680a14811e5"
+            },
+            {
+              "id": 51541727088,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "e3efe99d0f2a29a1facfaec22ff19680a14811e5"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "4ab3435d417ed7ee580e74feb6040c7286b98308",
+          "prior_visual_review_preserved": true,
+          "new_visual_review_during_alert": false,
+          "generic_render_not_counted": true
+        },
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi de 6 h 30 reçu à 9 h 08 Paris : contrôle du même créneau de 6 heures, retard préservé. Trois nouvelles identités, commit limité aux trois JSON éditoriaux et inscription exacte au registre. verification.json relu directement dans le ZIP, head et identités concordants, empreinte comparée à GitHub, Pages et Chromium réussis. Données publiques et trois JSON du HEAD identiques au commit éditorial. Couverture, inspection, brief et RSS encore frais et cohérents ; 161/182 ouvertures mécaniques et 41/43 RSS, échecs conservés. Aucun collecteur actif ni relance nécessaire. Aucune fiche publiée ni nouvelle vague comptée pendant cette alerte. Trois identités du 24 et 104 vagues régulières conservées ; midi, 16 heures et 20 heures restent à venir. Les quatre captures examinées à la publication restent la preuve visuelle, pas nouveau test navigateur ; limite du bandeau et anciens créneaux incomplets conservés."
+      },
+      "latest_check": {
+        "slot": "2026-12-24-06h",
+        "checked_at": "2026-12-24T08:09:07.891Z",
+        "scheduled_checkin_at": "2026-12-24T08:08:11.276Z",
+        "intended_check_at": "2026-12-24T05:30:00Z",
+        "early_trigger": false,
+        "is_delayed": true,
+        "status": "completed_publication_reverified",
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "announced_publication_count": 3,
+        "publications_during_alert": 0,
+        "publication_commit": "e3efe99d0f2a29a1facfaec22ff19680a14811e5",
+        "publication_base": "20efb674af34e6d326873fa504957fb010cab2b6",
+        "projects": [
+          "illit-pop-recette-objet-collectif-2026",
+          "midsummer-stc-puck-corps-manipulateurs-2026",
+          "dosseh-ludivine-table-politesse-conflit-2026"
+        ],
+        "collection": {
+          "fresh_now": true,
+          "fresh_at_publication": true,
+          "coherent": true,
+          "report_dates": {
+            "coverage": "2026-12-24T07:58:00.887917+00:00",
+            "inspection": "2026-12-24T07:58:17.289835+00:00",
+            "brief": "2026-12-24T07:58:31.030785+00:00",
+            "rss": "2026-12-24T07:58:31.141813+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 634,
+            "inspection": 617,
+            "brief": 604,
+            "rss": 603
+          },
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 51427524792,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T20:11:08Z"
+            },
+            {
+              "id": 51425323436,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T20:00:07Z"
+            },
+            {
+              "id": 51425322748,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T20:00:07Z"
+            },
+            {
+              "id": 51423768521,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-23T19:52:05Z"
+            }
+          ],
+          "sources_opened": 161,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_failures": [
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "execution": "authorized_existing_local_fallback",
+          "refreshed_during_alert": false,
+          "refresh_required": false
+        },
+        "proof": {
+          "publication_commit": "e3efe99d0f2a29a1facfaec22ff19680a14811e5",
+          "base": "20efb674af34e6d326873fa504957fb010cab2b6",
+          "projects": [
+            "illit-pop-recette-objet-collectif-2026",
+            "midsummer-stc-puck-corps-manipulateurs-2026",
+            "dosseh-ludivine-table-politesse-conflit-2026"
+          ],
+          "artifact_id": 17750305108,
+          "artifact_sha256": "f6454d9fa862dfb2e50f7ee134161175c9951c86f6848c89aaec1f22947b3611",
+          "artifact_digest_matches_github": true,
+          "verification_json_read_directly_from_zip": true,
+          "exact_verified_new_projects": true,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "runs": [
+            {
+              "id": 51541724831,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "e3efe99d0f2a29a1facfaec22ff19680a14811e5"
+            },
+            {
+              "id": 51541727088,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "e3efe99d0f2a29a1facfaec22ff19680a14811e5"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "4ab3435d417ed7ee580e74feb6040c7286b98308",
+          "prior_visual_review_preserved": true,
+          "new_visual_review_during_alert": false,
+          "generic_render_not_counted": true
+        },
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi de 6 h 30 reçu à 9 h 08 Paris : contrôle du même créneau de 6 heures, retard préservé. Trois nouvelles identités, commit limité aux trois JSON éditoriaux et inscription exacte au registre. verification.json relu directement dans le ZIP, head et identités concordants, empreinte comparée à GitHub, Pages et Chromium réussis. Données publiques et trois JSON du HEAD identiques au commit éditorial. Couverture, inspection, brief et RSS encore frais et cohérents ; 161/182 ouvertures mécaniques et 41/43 RSS, échecs conservés. Aucun collecteur actif ni relance nécessaire. Aucune fiche publiée ni nouvelle vague comptée pendant cette alerte. Trois identités du 24 et 104 vagues régulières conservées ; midi, 16 heures et 20 heures restent à venir. Les quatre captures examinées à la publication restent la preuve visuelle, pas nouveau test navigateur ; limite du bandeau et anciens créneaux incomplets conservés."
+      },
+      "followup_history": [
+        {
+          "slot": "2026-12-24-06h",
+          "checked_at": "2026-12-24T08:09:07.891Z",
+          "scheduled_checkin_at": "2026-12-24T08:08:11.276Z",
+          "intended_check_at": "2026-12-24T05:30:00Z",
+          "early_trigger": false,
+          "is_delayed": true,
+          "status": "completed_publication_reverified",
+          "repository_identity": {
+            "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+            "id": 1449156184,
+            "verified_by": "github_connector_get_repo"
+          },
+          "announced_publication_count": 3,
+          "publications_during_alert": 0,
+          "publication_commit": "e3efe99d0f2a29a1facfaec22ff19680a14811e5",
+          "publication_base": "20efb674af34e6d326873fa504957fb010cab2b6",
+          "projects": [
+            "illit-pop-recette-objet-collectif-2026",
+            "midsummer-stc-puck-corps-manipulateurs-2026",
+            "dosseh-ludivine-table-politesse-conflit-2026"
+          ],
+          "collection": {
+            "fresh_now": true,
+            "fresh_at_publication": true,
+            "coherent": true,
+            "report_dates": {
+              "coverage": "2026-12-24T07:58:00.887917+00:00",
+              "inspection": "2026-12-24T07:58:17.289835+00:00",
+              "brief": "2026-12-24T07:58:31.030785+00:00",
+              "rss": "2026-12-24T07:58:31.141813+00:00"
+            },
+            "report_age_seconds": {
+              "coverage": 634,
+              "inspection": 617,
+              "brief": 604,
+              "rss": 603
+            },
+            "active_collectors": [],
+            "latest_collectors": [
+              {
+                "id": 51427524792,
+                "name": "RADAR DA - collecte RSS et audit",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-23T20:11:08Z"
+              },
+              {
+                "id": 51425323436,
+                "name": "RADAR DA - collecte RSS et audit",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-23T20:00:07Z"
+              },
+              {
+                "id": 51425322748,
+                "name": "RADAR DA — collecte des sources",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-23T20:00:07Z"
+              },
+              {
+                "id": 51423768521,
+                "name": "RADAR DA — collecte des sources",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-23T19:52:05Z"
+              }
+            ],
+            "sources_opened": 161,
+            "sources_attempted": 182,
+            "rss_parsed": 41,
+            "rss_failed": 2,
+            "rss_failures": [
+              {
+                "source": "Jack Morton",
+                "url": "https://jackmorton.com/feed",
+                "error": "HTTP Error 403: Forbidden"
+              },
+              {
+                "source": "BP&O",
+                "url": "https://bpando.org/feed",
+                "error": "HTTP Error 403: Forbidden"
+              }
+            ],
+            "execution": "authorized_existing_local_fallback",
+            "refreshed_during_alert": false,
+            "refresh_required": false
+          },
+          "proof": {
+            "publication_commit": "e3efe99d0f2a29a1facfaec22ff19680a14811e5",
+            "base": "20efb674af34e6d326873fa504957fb010cab2b6",
+            "projects": [
+              "illit-pop-recette-objet-collectif-2026",
+              "midsummer-stc-puck-corps-manipulateurs-2026",
+              "dosseh-ludivine-table-politesse-conflit-2026"
+            ],
+            "artifact_id": 17750305108,
+            "artifact_sha256": "f6454d9fa862dfb2e50f7ee134161175c9951c86f6848c89aaec1f22947b3611",
+            "artifact_digest_matches_github": true,
+            "verification_json_read_directly_from_zip": true,
+            "exact_verified_new_projects": true,
+            "commit_exactly_three_editorial_files": true,
+            "registry_wave_exact": true,
+            "unique_registration": true,
+            "runs": [
+              {
+                "id": 51541724831,
+                "name": "pages build and deployment",
+                "status": "completed",
+                "conclusion": "success",
+                "head": "e3efe99d0f2a29a1facfaec22ff19680a14811e5"
+              },
+              {
+                "id": 51541727088,
+                "name": "RADAR DA — rendu public",
+                "status": "completed",
+                "conclusion": "success",
+                "head": "e3efe99d0f2a29a1facfaec22ff19680a14811e5"
+              }
+            ],
+            "public_three_json_equal_editorial_commit": true,
+            "current_head_three_json_equal_editorial_commit": true,
+            "current_head": "4ab3435d417ed7ee580e74feb6040c7286b98308",
+            "prior_visual_review_preserved": true,
+            "new_visual_review_during_alert": false,
+            "generic_render_not_counted": true
+          },
+          "user_action_required": false,
+          "notification_required": false,
+          "note": "Suivi de 6 h 30 reçu à 9 h 08 Paris : contrôle du même créneau de 6 heures, retard préservé. Trois nouvelles identités, commit limité aux trois JSON éditoriaux et inscription exacte au registre. verification.json relu directement dans le ZIP, head et identités concordants, empreinte comparée à GitHub, Pages et Chromium réussis. Données publiques et trois JSON du HEAD identiques au commit éditorial. Couverture, inspection, brief et RSS encore frais et cohérents ; 161/182 ouvertures mécaniques et 41/43 RSS, échecs conservés. Aucun collecteur actif ni relance nécessaire. Aucune fiche publiée ni nouvelle vague comptée pendant cette alerte. Trois identités du 24 et 104 vagues régulières conservées ; midi, 16 heures et 20 heures restent à venir. Les quatre captures examinées à la publication restent la preuve visuelle, pas nouveau test navigateur ; limite du bandeau et anciens créneaux incomplets conservés."
+        }
+      ]
     }
   },
   "next_wave_preparation": {
@@ -40656,7 +41054,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-24T08:07:15.704Z",
+  "updated_at": "2026-12-24T08:09:07.891Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -41440,7 +41838,7 @@
       "notes": "Quatre créneaux désormais vérifiés le 23 décembre, douze nouvelles identités uniques. Journée complète, mais retards du matin et du déclenchement de 16 heures conservés : aucune garantie de ponctualité. 103 vagues régulières suivies ; validations historiques inchangées. Les créneaux historiques incomplets restent ouverts."
     },
     "2026-12-24": {
-      "checked_at": "2026-12-24T08:07:14.803Z",
+      "checked_at": "2026-12-24T08:09:07.891Z",
       "verified_slots": [
         "2026-12-24-06h"
       ],
@@ -41454,7 +41852,10 @@
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "notes": "6 heures vérifié après déclenchement retardé à 8:57 Paris : trois nouvelles identités uniques. Midi, 16 heures et 20 heures encore à venir. 104 vagues régulières suivies, validations historiques inchangées ; journée ni complète ni déclarée ponctuelle."
+      "notes": "6 heures vérifié après déclenchement retardé à 8:57 Paris : trois nouvelles identités uniques. Midi, 16 heures et 20 heures encore à venir. 104 vagues régulières suivies, validations historiques inchangées ; journée ni complète ni déclarée ponctuelle.",
+      "last_followup_checked_at": "2026-12-24T08:09:07.891Z",
+      "last_followup_slot": "2026-12-24-06h",
+      "last_followup_status": "completed_publication_reverified"
     }
   },
   "public_render_format_recovery": {
