@@ -41319,16 +41319,20 @@
       "id": "2026-12-26-20h",
       "slot": "2026-12-26-20h",
       "scheduled_at": "2026-12-26T19:00:00Z",
-      "status": "incomplete",
-      "stage": "editorial_pass_not_recorded",
-      "checked_at": "2026-12-26T19:17:53.222Z",
+      "status": "in_progress",
+      "stage": "editorial_ready",
+      "checked_at": "2026-12-26T19:24:16.140Z",
       "resume_required": true,
       "public_render_verified": false,
-      "notes": "Aucune publication éditoriale enregistrée pour ce créneau au contrôle du 26 décembre. Les trois JSON éditoriaux restent identiques à la publication du 24 à 6 heures ; les déploiements intermédiaires ne concernent que les six rapports de collecte. Absence de preuve de passage éditorial, pas une décision validée de zéro sujet.",
+      "notes": "Créneau de 20 heures repris après déclenchement à 20:18 Paris ; contrôle préliminaire de 20:15 et absence initiale conservés. Trois projets retenus après recherche élargie et refus des fausses nouveautés. Aucune vague comptée avant preuve exacte.",
       "resume_plan": {
         "slot": "2026-12-26-20h",
-        "first_step": "inspect_freshness_and_resume_editorial_research",
-        "no_reuse_of_previous_publications": true
+        "first_step": "publish_three_editorial_json_then_exact_public_render",
+        "projects": [
+          "polo-g-back-chicago-collage-image-publique-2026",
+          "stray-kids-sbs2026-plateau-sol-plafond-2026",
+          "dollsboxx-no-time-typo-espace-captation-2026"
+        ]
       },
       "preliminary_followup": {
         "checked_at": "2026-12-26T19:17:53.222Z",
@@ -41449,6 +41453,174 @@
           "editorial_reading_not_claimed": true
         },
         "user_action_required": false
+      },
+      "started_at": "2026-12-26T19:18:55.371Z",
+      "trigger_at": "2026-12-26T19:18:55.371Z",
+      "is_delayed": true,
+      "repository_identity": {
+        "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "verified_by": "github_connector_get_repo"
+      },
+      "collection": {
+        "execution": "github_collectors",
+        "wave_id": "github-51993314613",
+        "report_dates": {
+          "coverage": "2026-12-26T18:57:04.160727+00:00",
+          "inspection": "2026-12-26T18:57:21.013695+00:00",
+          "brief": "2026-12-26T18:57:33.159724+00:00",
+          "rss": "2026-12-26T19:05:40.733450+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 155,
+        "source_failures": 27,
+        "inspections_attempted": 160,
+        "inspections_opened": 157,
+        "rss_parsed": 40,
+        "rss_failed": 3,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "editorial_ready_pending_exact_public_proof",
+        "collection": "Rapports frais et cohérents au démarrage, 155/182 sources ouvertes mécaniquement, 27 erreurs ; 157/160 inspections, brief de 32 pistes non approuvées relu, RSS 40/43. Collectes GitHub de 18:56 et RSS 19:05 UTC réussies ; aucune relance inutile. Ces ouvertures ne constituent pas 155 lectures éditoriales.",
+        "reviewed_candidates": [
+          {
+            "id": "polo-g-back-chicago-collage-image-publique-2026",
+            "url": "https://www.youtube.com/watch?v=n9pLvDKo62g",
+            "date": "2026-12-25T19:00:10Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 18,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Block pour contraste de surface et de statut des images, Barnwell pour bagages et lieux du retour. Dix planches vues, pas écoute ni rythme du montage inféré. Ne pas traiter les titres visibles du collage comme sources factuelles, ni dater les prises de vues du 25 : seule la publication du film est neuve. Angle propre à la relation collage/corps, pas luxe ou retour au pays générique.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=n9pLvDKo62g&t=0s",
+                "locator": "0–34 secondes, planches 0–1 : collage sur fond de bois, recherche, photos à bordures et fragments de publications ; terminal et bagages."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=n9pLvDKo62g&t=72s",
+                "locator": "72–158 secondes, planches 4–8 : retours du collage, grande roue, portraits nocturnes et scènes près des manèges ; dix planches et couverture vues."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/n9pLvDKo62g/maxresdefault.jpg"
+          },
+          {
+            "id": "stray-kids-sbs2026-plateau-sol-plafond-2026",
+            "url": "https://www.youtube.com/watch?v=Lk8G0omCCDE",
+            "date": "2026-12-25T12:24:42Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 18,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Howard pour positions plateau/public, Auslander pour distinguer vue salle et captation, Block pour continuité formelle. Pas de son écouté, pas synchronisation musicale affirmée, pas de déplacement mécanique des volumes déduit. Maxres, trois vignettes automatiques SBS et maxres KOCOWA comparés ; hq1 retenue pour escaliers visibles, limite de définition et de vue générale conservée. Programme TV distinct du clip Irreplaceable déjà publié.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=Lk8G0omCCDE&t=0s",
+                "locator": "0–130 secondes, planches 0–2 : volumes arrondis du fond, escaliers, anneaux au-dessus et plongée sur les surfaces de l’avancée."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=Lk8G0omCCDE&t=315s",
+                "locator": "315–530 secondes, planches 7–11 : groupe sur l’avancée, états orange/rouge, vues de salle et retours au plateau. Douze planches vues."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/Lk8G0omCCDE/hq1.jpg"
+          },
+          {
+            "id": "dollsboxx-no-time-typo-espace-captation-2026",
+            "url": "https://www.youtube.com/watch?v=jc5wZ-IQYJw",
+            "date": "2026-12-24T11:30:29Z",
+            "scores": {
+              "choice": 3,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 2,
+              "freshness": 2
+            },
+            "total": 15,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Block pour contraste d’échelle/valeur et Auslander pour séparation entre scène d’origine et ajout graphique du film. 7/14 planches vues, pas film intégral écouté ; pas traduction ni citation de paroles japonaises. Leçon fondée sur placement et hiérarchie, pas rythme supposé. Score 15/20 : choix moins singulier, mais plusieurs configurations vérifiées et enseignement concret. Nouvelle édition graphique datée du 24 ; ne pas la présenter comme nouveau concert. Couverture photographique authentique avec titrage original, pas substitution générée.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=jc5wZ-IQYJw&t=36s",
+                "locator": "36–52 et 72–88 secondes, planches 2 et 4 vues : colonnes, lignes hautes et caractères isolés ; musiciennes au centre puis état de texte plus dominant."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=jc5wZ-IQYJw&t=108s",
+                "locator": "108–124 et 144–160 secondes, planches 6 et 8 vues : paroles sur les bords, textes agrandis, contraste blanc/éclairages bleus et orange. Couverture officielle examinée."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/jc5wZ-IQYJw/maxresdefault.jpg"
+          }
+        ],
+        "visual_review": {
+          "polo_g": "10/10 planches L3, 84 images à 2 secondes, et couverture officielle vues.",
+          "stray_kids": "12/12 planches L3, 108 images à 5 secondes ; maxres SBS, hq1/2/3 et maxres KOCOWA comparés. hq1 retenue : interprètes et escaliers, résolution modeste.",
+          "dollsboxx": "7/14 planches L3 effectivement examinées : 0,2,4,6,8,12,13, plus couverture officielle. Autres planches téléchargées non vues ; ne pas annoncer un visionnage intégral.",
+          "audio_listened": false
+        },
+        "excluded_candidates": [
+          {
+            "project": "Tee Grizzley Merry Christmas",
+            "url": "https://www.youtube.com/watch?v=u-TzjtCCrOU",
+            "decision": "duplicate_and_stale",
+            "reason": "Déjà publié au registre ; film du 15 décembre, nouvelle mention du 25 ne vaut pas nouveauté."
+          },
+          {
+            "project": "ILLIT Pop / Stray Kids Irreplaceable / Number_i ATW",
+            "decision": "duplicate",
+            "reason": "Déjà publiés ; le classement quotidien ne réinitialise pas la date du projet."
+          },
+          {
+            "project": "EJAE Christmas in New York",
+            "url": "https://www.youtube.com/watch?v=ZGV_Yva8C-U",
+            "decision": "stale",
+            "reason": "Article FEMMUSIC du 25, mais publication primaire vérifiée le 14 à 13:00:16 UTC ; pas nouveau film du 25."
+          },
+          {
+            "project": "South Coast Plaza tree lighting",
+            "url": "https://plsn.com/featured/adj-ip65-rated-fixtures-bring-festive-magic-to-south-coast-plazas-45th-annual-tree-lighting/",
+            "decision": "stale_primary_information",
+            "reason": "Article PLSN entier lu : datePublished 23 à 18:10:18 UTC déjà hors 72 heures au passage de 20 heures le 26. Article ADJ primaire remontant au mois précédent, spectacle du 19 novembre. Pas nouveau dossier daté du 24 par simple modification."
+          },
+          {
+            "project": "Mei Rui Your Brain on Brahms",
+            "url": "https://www.revue-as.fr/2026/12/26/mei-rui-et-lorquesta-filarmonica-de-bogota-la-telemetrie-cerebrale-en-plein-concert/",
+            "decision": "stale_and_claims_unverified",
+            "reason": "Article entier du 26 lu ; projet réel du 17 octobre recoupé avec festival, UNAL et compte rendu Caracol du 20 octobre. Interface EEG/ECG et visualisation 3D déjà documentées ; pas nouveauté de DA établie. Détails physiologiques de l’article non validés, aucune interprétation médicale publiée."
+          },
+          {
+            "project": "HOSHI TTEOKBOKKI",
+            "decision": "hold_visual_provenance",
+            "reason": "Sortie primaire annoncée le 25 via PLEDIS/Weverse, mais couverture et fabrication visuelle non examinées ; signalements AI non traités comme preuve. Pas de visuel présumé authentique."
+          },
+          {
+            "project": "Helvetia December",
+            "decision": "excluded_generated_visual",
+            "reason": "Annonce de l’auteur indique vidéo Atlabs AI ; ne pas employer un visuel généré de substitution."
+          },
+          {
+            "project": "Anciennes pistes GAZO / DEXX / LIL LEAGUE",
+            "decision": "duplicate",
+            "reason": "Déjà publiées les 23–24 décembre ; aucun rattrapage artificiel."
+          }
+        ],
+        "novelty": "Polo G : nouveau film du 25. Stray Kids : programme TV SBS du 25 à KINTEX, distinct de leur clip déjà enregistré. DOLL$BOXX : nouveau lyric video du 24 utilisant des images de scène ; date et lieu du concert d’origine non établis et aucune nouvelle date de concert inventée.",
+        "historical_recovery": "Registre des créneaux incomplets relu. Anciennes pistes hors 72 heures ou déjà publiées ne sont pas recyclées. Seul le créneau du 26 à 20 heures pourra être clos par les trois nouvelles fiches ; dix autres créneaux des 24–26 restent séparés, sans effacer les anciens historiques.",
+        "limits": "Pas lecture intégrale des 3050 ouvrages, ni écoute des vidéos. Théorie issue de la base locale, images réellement vues seulement. Ni moteur graphique ni mouvement mécanique du dispositif SBS attribués. DOLL$BOXX sélectionné à 15/20 pour hiérarchie visuelle démontrée, pas pour remplir une obligation de concert."
       }
     }
   },
@@ -41853,7 +42025,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-26T19:17:53.222Z",
+  "updated_at": "2026-12-26T19:24:16.140Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -42685,7 +42857,7 @@
       "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-26-16h",
+      "resume_priority": "2026-12-26-20h",
       "notes": "Contrôle du 26 décembre : créneaux échus non enregistrés consignés comme incomplets. Aucun nouveau projet ni zéro sujet validé déduit des collectes seules. Dernière vague vérifiée : 24 décembre 6 heures.",
       "last_followup_checked_at": "2026-12-26T19:17:53.222Z",
       "last_followup_slot": "2026-12-26-16h",
