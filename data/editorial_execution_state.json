@@ -5342,6 +5342,47 @@
             "text": "Le repas devient conflictuel sans changer de décor : les places prévues pour accueillir deviennent des positions face à face."
           }
         ]
+      },
+      {
+        "id": "2026-12-26-20h",
+        "slot": "2026-12-26-20h",
+        "status": "public_verified",
+        "projects": [
+          "polo-g-back-chicago-collage-image-publique-2026",
+          "stray-kids-sbs2026-plateau-sol-plafond-2026",
+          "dollsboxx-no-time-typo-espace-captation-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 435,
+        "published_at": "2026-12-26T19:24:41.572Z",
+        "verified_at": "2026-12-26T19:26:05.458Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51996707174",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51996708335",
+        "artifact_id": 17931057934,
+        "artifact_sha256": "bb6ad986ad7b4df94b87e995ce96c59a8d1bd906b8a1fdbde178fcecb7b5b393",
+        "proof_head": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96",
+        "proof_base": "cd86cf694fb385d71aad6d58e374e87bda6e2e8a",
+        "verified_new_projects": [
+          "polo-g-back-chicago-collage-image-publique-2026",
+          "stray-kids-sbs2026-plateau-sol-plafond-2026",
+          "dollsboxx-no-time-typo-espace-captation-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "polo-g-back-chicago-collage-image-publique-2026",
+            "text": "Le collage transforme une accumulation d’images publiques en portrait construit, parce qu’il les remet en relation avec un corps et des lieux présents."
+          },
+          {
+            "project_id": "stray-kids-sbs2026-plateau-sol-plafond-2026",
+            "text": "Un même vocabulaire de formes sur le sol et au-dessus du plateau permet au groupe de se déplacer sans perdre son cadre visuel."
+          },
+          {
+            "project_id": "dollsboxx-no-time-typo-espace-captation-2026",
+            "text": "Le texte reste lisible quand il peut changer de rôle : entourer la scène dans un plan, prendre le premier plan dans un autre."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -41319,20 +41360,16 @@
       "id": "2026-12-26-20h",
       "slot": "2026-12-26-20h",
       "scheduled_at": "2026-12-26T19:00:00Z",
-      "status": "in_progress",
-      "stage": "editorial_ready",
-      "checked_at": "2026-12-26T19:24:16.140Z",
-      "resume_required": true,
-      "public_render_verified": false,
-      "notes": "Créneau de 20 heures repris après déclenchement à 20:18 Paris ; contrôle préliminaire de 20:15 et absence initiale conservés. Trois projets retenus après recherche élargie et refus des fausses nouveautés. Aucune vague comptée avant preuve exacte.",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-26T19:27:39.535Z",
+      "resume_required": false,
+      "public_render_verified": true,
+      "notes": "20 heures repris après déclenchement à 20:18 Paris, trois nouvelles fiches publiées à 20:24 et vérifiées. verification.json relu directement dans le ZIP, head et identités exacts ; empreinte comparée à GitHub, quatre captures effectivement vues. Trois fichiers publics égaux au commit éditorial. Seul ce créneau clos, dix autres créneaux des 24–26 restent incomplets et séparés.",
       "resume_plan": {
         "slot": "2026-12-26-20h",
-        "first_step": "publish_three_editorial_json_then_exact_public_render",
-        "projects": [
-          "polo-g-back-chicago-collage-image-publique-2026",
-          "stray-kids-sbs2026-plateau-sol-plafond-2026",
-          "dollsboxx-no-time-typo-espace-captation-2026"
-        ]
+        "first_step": "completed",
+        "completed_at": "2026-12-26T19:26:05.458Z"
       },
       "preliminary_followup": {
         "checked_at": "2026-12-26T19:17:53.222Z",
@@ -41481,7 +41518,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "editorial_ready_pending_exact_public_proof",
+        "status": "completed_with_exact_public_proof",
         "collection": "Rapports frais et cohérents au démarrage, 155/182 sources ouvertes mécaniquement, 27 erreurs ; 157/160 inspections, brief de 32 pistes non approuvées relu, RSS 40/43. Collectes GitHub de 18:56 et RSS 19:05 UTC réussies ; aucune relance inutile. Ces ouvertures ne constituent pas 155 lectures éditoriales.",
         "reviewed_candidates": [
           {
@@ -41496,7 +41533,7 @@
               "freshness": 3
             },
             "total": 18,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Block pour contraste de surface et de statut des images, Barnwell pour bagages et lieux du retour. Dix planches vues, pas écoute ni rythme du montage inféré. Ne pas traiter les titres visibles du collage comme sources factuelles, ni dater les prises de vues du 25 : seule la publication du film est neuve. Angle propre à la relation collage/corps, pas luxe ou retour au pays générique.",
             "evidence": [
@@ -41523,7 +41560,7 @@
               "freshness": 3
             },
             "total": 18,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Howard pour positions plateau/public, Auslander pour distinguer vue salle et captation, Block pour continuité formelle. Pas de son écouté, pas synchronisation musicale affirmée, pas de déplacement mécanique des volumes déduit. Maxres, trois vignettes automatiques SBS et maxres KOCOWA comparés ; hq1 retenue pour escaliers visibles, limite de définition et de vue générale conservée. Programme TV distinct du clip Irreplaceable déjà publié.",
             "evidence": [
@@ -41550,7 +41587,7 @@
               "freshness": 2
             },
             "total": 15,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Block pour contraste d’échelle/valeur et Auslander pour séparation entre scène d’origine et ajout graphique du film. 7/14 planches vues, pas film intégral écouté ; pas traduction ni citation de paroles japonaises. Leçon fondée sur placement et hiérarchie, pas rythme supposé. Score 15/20 : choix moins singulier, mais plusieurs configurations vérifiées et enseignement concret. Nouvelle édition graphique datée du 24 ; ne pas la présenter comme nouveau concert. Couverture photographique authentique avec titrage original, pas substitution générée.",
             "evidence": [
@@ -41621,7 +41658,90 @@
         "novelty": "Polo G : nouveau film du 25. Stray Kids : programme TV SBS du 25 à KINTEX, distinct de leur clip déjà enregistré. DOLL$BOXX : nouveau lyric video du 24 utilisant des images de scène ; date et lieu du concert d’origine non établis et aucune nouvelle date de concert inventée.",
         "historical_recovery": "Registre des créneaux incomplets relu. Anciennes pistes hors 72 heures ou déjà publiées ne sont pas recyclées. Seul le créneau du 26 à 20 heures pourra être clos par les trois nouvelles fiches ; dix autres créneaux des 24–26 restent séparés, sans effacer les anciens historiques.",
         "limits": "Pas lecture intégrale des 3050 ouvrages, ni écoute des vidéos. Théorie issue de la base locale, images réellement vues seulement. Ni moteur graphique ni mouvement mécanique du dispositif SBS attribués. DOLL$BOXX sélectionné à 15/20 pour hiérarchie visuelle démontrée, pas pour remplir une obligation de concert."
-      }
+      },
+      "publication": {
+        "id": "2026-12-26-20h",
+        "slot": "2026-12-26-20h",
+        "status": "public_verified",
+        "projects": [
+          "polo-g-back-chicago-collage-image-publique-2026",
+          "stray-kids-sbs2026-plateau-sol-plafond-2026",
+          "dollsboxx-no-time-typo-espace-captation-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 435,
+        "published_at": "2026-12-26T19:24:41.572Z",
+        "verified_at": "2026-12-26T19:26:05.458Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51996707174",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/51996708335",
+        "artifact_id": 17931057934,
+        "artifact_sha256": "bb6ad986ad7b4df94b87e995ce96c59a8d1bd906b8a1fdbde178fcecb7b5b393",
+        "proof_head": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96",
+        "proof_base": "cd86cf694fb385d71aad6d58e374e87bda6e2e8a",
+        "verified_new_projects": [
+          "polo-g-back-chicago-collage-image-publique-2026",
+          "stray-kids-sbs2026-plateau-sol-plafond-2026",
+          "dollsboxx-no-time-typo-espace-captation-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "polo-g-back-chicago-collage-image-publique-2026",
+            "text": "Le collage transforme une accumulation d’images publiques en portrait construit, parce qu’il les remet en relation avec un corps et des lieux présents."
+          },
+          {
+            "project_id": "stray-kids-sbs2026-plateau-sol-plafond-2026",
+            "text": "Un même vocabulaire de formes sur le sol et au-dessus du plateau permet au groupe de se déplacer sans perdre son cadre visuel."
+          },
+          {
+            "project_id": "dollsboxx-no-time-typo-espace-captation-2026",
+            "text": "Le texte reste lisible quand il peut changer de rôle : entourer la scène dans un plan, prendre le premier plan dans un autre."
+          }
+        ]
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 51996707174,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96"
+        },
+        "chromium": {
+          "run_id": 51996708335,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-26T19:27:39.535Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 51996708335,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "polo-g-back-chicago-collage-image-publique-2026",
+          "stray-kids-sbs2026-plateau-sol-plafond-2026",
+          "dollsboxx-no-time-typo-espace-captation-2026"
+        ],
+        "result": "Les trois images authentiques chargent et correspondent : Polo G avec bagages, scène SBS avec interprètes et escaliers, photographie de scène DOLL$BOXX avec titrage original. Trois décryptages ouverts, surlignages et enseignements présents. Carte Polo G visible dans le flux. Le bandeau fixe recouvre toujours une bande des captures longues ; cette limite persiste.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues. SBS : vignette automatique hq1 480x360, définition limitée et vue rapprochée ; Polo G et DOLL$BOXX : couvertures officielles maxres. Les trois décryptages, surlignages et enseignements sont visibles dans les parties non recouvertes. Aucun changement d’interface ni garantie de capture sans recouvrement."
+      },
+      "preliminary_followup_resolution": {
+        "resolved_at": "2026-12-26T19:26:05.458Z",
+        "publication_commit": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96",
+        "exact_public_render_run": 51996708335,
+        "note": "Absence initiale de publication à 20:15 désormais résolue pour 20 heures seulement ; le contrôle préliminaire reste dans l’historique."
+      },
+      "next_regular_slot": "2026-12-27-06h"
     }
   },
   "next_wave_preparation": {
@@ -42025,7 +42145,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-26T19:24:16.140Z",
+  "updated_at": "2026-12-26T19:27:40.277Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -42845,20 +42965,21 @@
       "notes": "Contrôle du 26 décembre : créneaux échus non enregistrés consignés comme incomplets. Aucun nouveau projet ni zéro sujet validé déduit des collectes seules. Dernière vague vérifiée : 24 décembre 6 heures."
     },
     "2026-12-26": {
-      "checked_at": "2026-12-26T19:17:53.222Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
+      "checked_at": "2026-12-26T19:27:39.535Z",
+      "verified_slots": [
+        "2026-12-26-20h"
+      ],
+      "verified_new_projects": 3,
       "incomplete_slots": [
         "2026-12-26-06h",
         "2026-12-26-12h",
-        "2026-12-26-16h",
-        "2026-12-26-20h"
+        "2026-12-26-16h"
       ],
       "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-26-20h",
-      "notes": "Contrôle du 26 décembre : créneaux échus non enregistrés consignés comme incomplets. Aucun nouveau projet ni zéro sujet validé déduit des collectes seules. Dernière vague vérifiée : 24 décembre 6 heures.",
+      "resume_priority": "2026-12-26-06h",
+      "notes": "Une vague vérifiée le 26 à 20 heures, trois nouvelles identités uniques. 6 heures, midi et 16 heures restent incomplets, sans publication enregistrée ; journée ni complète ni déclarée ponctuelle. 105 vagues régulières suivies, validations historiques inchangées. Les autres créneaux des 24–25 demeurent ouverts.",
       "last_followup_checked_at": "2026-12-26T19:17:53.222Z",
       "last_followup_slot": "2026-12-26-16h",
       "last_followup_status": "editorial_pass_not_recorded_despite_fresh_collection",
