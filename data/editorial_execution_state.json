@@ -41741,7 +41741,420 @@
         "exact_public_render_run": 51996708335,
         "note": "Absence initiale de publication à 20:15 désormais résolue pour 20 heures seulement ; le contrôle préliminaire reste dans l’historique."
       },
-      "next_regular_slot": "2026-12-27-06h"
+      "next_regular_slot": "2026-12-27-06h",
+      "followup": {
+        "slot": "2026-12-26-20h",
+        "checked_at": "2026-12-26T19:35:57.947Z",
+        "scheduled_checkin_at": "2026-12-26T19:34:55.731Z",
+        "intended_check_at": "2026-12-26T19:30:00Z",
+        "early_trigger": false,
+        "is_delayed": true,
+        "status": "completed_publication_reverified",
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "announced_publication_count": 3,
+        "publications_during_alert": 0,
+        "publication_commit": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96",
+        "publication_base": "cd86cf694fb385d71aad6d58e374e87bda6e2e8a",
+        "projects": [
+          "polo-g-back-chicago-collage-image-publique-2026",
+          "stray-kids-sbs2026-plateau-sol-plafond-2026",
+          "dollsboxx-no-time-typo-espace-captation-2026"
+        ],
+        "collection": {
+          "fresh_now": true,
+          "fresh_at_publication": true,
+          "coherent": true,
+          "report_dates": {
+            "coverage": "2026-12-26T18:57:04.160727+00:00",
+            "inspection": "2026-12-26T18:57:21.013695+00:00",
+            "brief": "2026-12-26T18:57:33.159724+00:00",
+            "rss": "2026-12-26T19:05:40.733450+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 2297,
+            "inspection": 2280,
+            "brief": 2268,
+            "rss": 1781
+          },
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 51994378208,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-26T19:05:30Z"
+            },
+            {
+              "id": 51993316042,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-26T18:56:48Z"
+            },
+            {
+              "id": 51993314613,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-26T18:56:47Z"
+            },
+            {
+              "id": 51991762109,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-26T18:43:44Z"
+            }
+          ],
+          "sources_opened": 155,
+          "sources_attempted": 182,
+          "rss_parsed": 40,
+          "rss_failed": 3,
+          "rss_failures": [
+            {
+              "source": "AV Magazine",
+              "url": "https://www.avinteractive.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "execution": "github_collectors",
+          "refreshed_during_alert": false,
+          "refresh_required": false
+        },
+        "proof": {
+          "publication_commit": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96",
+          "base": "cd86cf694fb385d71aad6d58e374e87bda6e2e8a",
+          "projects": [
+            "polo-g-back-chicago-collage-image-publique-2026",
+            "stray-kids-sbs2026-plateau-sol-plafond-2026",
+            "dollsboxx-no-time-typo-espace-captation-2026"
+          ],
+          "artifact_id": 17931057934,
+          "artifact_sha256": "bb6ad986ad7b4df94b87e995ce96c59a8d1bd906b8a1fdbde178fcecb7b5b393",
+          "artifact_digest_matches_github": true,
+          "verification_json_read_directly_from_zip": true,
+          "exact_verified_new_projects": true,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "runs": [
+            {
+              "id": 51996707174,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96"
+            },
+            {
+              "id": 51996708335,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "f648a53e1f315459baf907da5f847a2ed676a3e2",
+          "prior_visual_review_preserved": true,
+          "new_visual_review_during_alert": false,
+          "generic_render_not_counted": true
+        },
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi de 20 h 30 reçu à 20 h 34 Paris : même créneau de 20 heures. Trois nouvelles identités, commit limité aux trois JSON éditoriaux et inscription exacte au registre. verification.json relu directement dans le ZIP, head et identités concordants, empreinte comparée à GitHub, succès Pages et Chromium. Données publiques et trois JSON du HEAD identiques au commit éditorial. Couverture, inspection, brief et RSS encore frais et cohérents ; 155/182 ouvertures mécaniques et 40/43 RSS, échecs conservés. Aucun collecteur actif ni relance nécessaire. Aucune fiche publiée ni nouvelle vague comptée pendant cette alerte. Trois identités du 26 et 105 vagues régulières préservées ; 6 heures, midi et 16 heures restent incomplets, ainsi que les autres créneaux manquants des 24–25. Contrôle préliminaire de 20:15 et sa résolution conservés. Les quatre captures examinées à 20:26 restent la preuve visuelle, pas nouveau test navigateur ; limite du bandeau et de définition de la vignette SBS consignées."
+      },
+      "latest_check": {
+        "slot": "2026-12-26-20h",
+        "checked_at": "2026-12-26T19:35:57.947Z",
+        "scheduled_checkin_at": "2026-12-26T19:34:55.731Z",
+        "intended_check_at": "2026-12-26T19:30:00Z",
+        "early_trigger": false,
+        "is_delayed": true,
+        "status": "completed_publication_reverified",
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "announced_publication_count": 3,
+        "publications_during_alert": 0,
+        "publication_commit": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96",
+        "publication_base": "cd86cf694fb385d71aad6d58e374e87bda6e2e8a",
+        "projects": [
+          "polo-g-back-chicago-collage-image-publique-2026",
+          "stray-kids-sbs2026-plateau-sol-plafond-2026",
+          "dollsboxx-no-time-typo-espace-captation-2026"
+        ],
+        "collection": {
+          "fresh_now": true,
+          "fresh_at_publication": true,
+          "coherent": true,
+          "report_dates": {
+            "coverage": "2026-12-26T18:57:04.160727+00:00",
+            "inspection": "2026-12-26T18:57:21.013695+00:00",
+            "brief": "2026-12-26T18:57:33.159724+00:00",
+            "rss": "2026-12-26T19:05:40.733450+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 2297,
+            "inspection": 2280,
+            "brief": 2268,
+            "rss": 1781
+          },
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 51994378208,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-26T19:05:30Z"
+            },
+            {
+              "id": 51993316042,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-26T18:56:48Z"
+            },
+            {
+              "id": 51993314613,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-26T18:56:47Z"
+            },
+            {
+              "id": 51991762109,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-26T18:43:44Z"
+            }
+          ],
+          "sources_opened": 155,
+          "sources_attempted": 182,
+          "rss_parsed": 40,
+          "rss_failed": 3,
+          "rss_failures": [
+            {
+              "source": "AV Magazine",
+              "url": "https://www.avinteractive.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "Jack Morton",
+              "url": "https://jackmorton.com/feed",
+              "error": "HTTP Error 403: Forbidden"
+            },
+            {
+              "source": "BP&O",
+              "url": "https://bpando.org/feed",
+              "error": "HTTP Error 403: Forbidden"
+            }
+          ],
+          "execution": "github_collectors",
+          "refreshed_during_alert": false,
+          "refresh_required": false
+        },
+        "proof": {
+          "publication_commit": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96",
+          "base": "cd86cf694fb385d71aad6d58e374e87bda6e2e8a",
+          "projects": [
+            "polo-g-back-chicago-collage-image-publique-2026",
+            "stray-kids-sbs2026-plateau-sol-plafond-2026",
+            "dollsboxx-no-time-typo-espace-captation-2026"
+          ],
+          "artifact_id": 17931057934,
+          "artifact_sha256": "bb6ad986ad7b4df94b87e995ce96c59a8d1bd906b8a1fdbde178fcecb7b5b393",
+          "artifact_digest_matches_github": true,
+          "verification_json_read_directly_from_zip": true,
+          "exact_verified_new_projects": true,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "runs": [
+            {
+              "id": 51996707174,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96"
+            },
+            {
+              "id": 51996708335,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "f648a53e1f315459baf907da5f847a2ed676a3e2",
+          "prior_visual_review_preserved": true,
+          "new_visual_review_during_alert": false,
+          "generic_render_not_counted": true
+        },
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi de 20 h 30 reçu à 20 h 34 Paris : même créneau de 20 heures. Trois nouvelles identités, commit limité aux trois JSON éditoriaux et inscription exacte au registre. verification.json relu directement dans le ZIP, head et identités concordants, empreinte comparée à GitHub, succès Pages et Chromium. Données publiques et trois JSON du HEAD identiques au commit éditorial. Couverture, inspection, brief et RSS encore frais et cohérents ; 155/182 ouvertures mécaniques et 40/43 RSS, échecs conservés. Aucun collecteur actif ni relance nécessaire. Aucune fiche publiée ni nouvelle vague comptée pendant cette alerte. Trois identités du 26 et 105 vagues régulières préservées ; 6 heures, midi et 16 heures restent incomplets, ainsi que les autres créneaux manquants des 24–25. Contrôle préliminaire de 20:15 et sa résolution conservés. Les quatre captures examinées à 20:26 restent la preuve visuelle, pas nouveau test navigateur ; limite du bandeau et de définition de la vignette SBS consignées."
+      },
+      "followup_history": [
+        {
+          "slot": "2026-12-26-20h",
+          "checked_at": "2026-12-26T19:35:57.947Z",
+          "scheduled_checkin_at": "2026-12-26T19:34:55.731Z",
+          "intended_check_at": "2026-12-26T19:30:00Z",
+          "early_trigger": false,
+          "is_delayed": true,
+          "status": "completed_publication_reverified",
+          "repository_identity": {
+            "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+            "id": 1449156184,
+            "verified_by": "github_connector_get_repo"
+          },
+          "announced_publication_count": 3,
+          "publications_during_alert": 0,
+          "publication_commit": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96",
+          "publication_base": "cd86cf694fb385d71aad6d58e374e87bda6e2e8a",
+          "projects": [
+            "polo-g-back-chicago-collage-image-publique-2026",
+            "stray-kids-sbs2026-plateau-sol-plafond-2026",
+            "dollsboxx-no-time-typo-espace-captation-2026"
+          ],
+          "collection": {
+            "fresh_now": true,
+            "fresh_at_publication": true,
+            "coherent": true,
+            "report_dates": {
+              "coverage": "2026-12-26T18:57:04.160727+00:00",
+              "inspection": "2026-12-26T18:57:21.013695+00:00",
+              "brief": "2026-12-26T18:57:33.159724+00:00",
+              "rss": "2026-12-26T19:05:40.733450+00:00"
+            },
+            "report_age_seconds": {
+              "coverage": 2297,
+              "inspection": 2280,
+              "brief": 2268,
+              "rss": 1781
+            },
+            "active_collectors": [],
+            "latest_collectors": [
+              {
+                "id": 51994378208,
+                "name": "RADAR DA - collecte RSS et audit",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-26T19:05:30Z"
+              },
+              {
+                "id": 51993316042,
+                "name": "RADAR DA - collecte RSS et audit",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-26T18:56:48Z"
+              },
+              {
+                "id": 51993314613,
+                "name": "RADAR DA — collecte des sources",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-26T18:56:47Z"
+              },
+              {
+                "id": 51991762109,
+                "name": "RADAR DA — collecte des sources",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2026-12-26T18:43:44Z"
+              }
+            ],
+            "sources_opened": 155,
+            "sources_attempted": 182,
+            "rss_parsed": 40,
+            "rss_failed": 3,
+            "rss_failures": [
+              {
+                "source": "AV Magazine",
+                "url": "https://www.avinteractive.com/feed",
+                "error": "HTTP Error 403: Forbidden"
+              },
+              {
+                "source": "Jack Morton",
+                "url": "https://jackmorton.com/feed",
+                "error": "HTTP Error 403: Forbidden"
+              },
+              {
+                "source": "BP&O",
+                "url": "https://bpando.org/feed",
+                "error": "HTTP Error 403: Forbidden"
+              }
+            ],
+            "execution": "github_collectors",
+            "refreshed_during_alert": false,
+            "refresh_required": false
+          },
+          "proof": {
+            "publication_commit": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96",
+            "base": "cd86cf694fb385d71aad6d58e374e87bda6e2e8a",
+            "projects": [
+              "polo-g-back-chicago-collage-image-publique-2026",
+              "stray-kids-sbs2026-plateau-sol-plafond-2026",
+              "dollsboxx-no-time-typo-espace-captation-2026"
+            ],
+            "artifact_id": 17931057934,
+            "artifact_sha256": "bb6ad986ad7b4df94b87e995ce96c59a8d1bd906b8a1fdbde178fcecb7b5b393",
+            "artifact_digest_matches_github": true,
+            "verification_json_read_directly_from_zip": true,
+            "exact_verified_new_projects": true,
+            "commit_exactly_three_editorial_files": true,
+            "registry_wave_exact": true,
+            "unique_registration": true,
+            "runs": [
+              {
+                "id": 51996707174,
+                "name": "pages build and deployment",
+                "status": "completed",
+                "conclusion": "success",
+                "head": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96"
+              },
+              {
+                "id": 51996708335,
+                "name": "RADAR DA — rendu public",
+                "status": "completed",
+                "conclusion": "success",
+                "head": "ed50a29794f5e2f8ae46df56f133f7210cc8fd96"
+              }
+            ],
+            "public_three_json_equal_editorial_commit": true,
+            "current_head_three_json_equal_editorial_commit": true,
+            "current_head": "f648a53e1f315459baf907da5f847a2ed676a3e2",
+            "prior_visual_review_preserved": true,
+            "new_visual_review_during_alert": false,
+            "generic_render_not_counted": true
+          },
+          "user_action_required": false,
+          "notification_required": false,
+          "note": "Suivi de 20 h 30 reçu à 20 h 34 Paris : même créneau de 20 heures. Trois nouvelles identités, commit limité aux trois JSON éditoriaux et inscription exacte au registre. verification.json relu directement dans le ZIP, head et identités concordants, empreinte comparée à GitHub, succès Pages et Chromium. Données publiques et trois JSON du HEAD identiques au commit éditorial. Couverture, inspection, brief et RSS encore frais et cohérents ; 155/182 ouvertures mécaniques et 40/43 RSS, échecs conservés. Aucun collecteur actif ni relance nécessaire. Aucune fiche publiée ni nouvelle vague comptée pendant cette alerte. Trois identités du 26 et 105 vagues régulières préservées ; 6 heures, midi et 16 heures restent incomplets, ainsi que les autres créneaux manquants des 24–25. Contrôle préliminaire de 20:15 et sa résolution conservés. Les quatre captures examinées à 20:26 restent la preuve visuelle, pas nouveau test navigateur ; limite du bandeau et de définition de la vignette SBS consignées."
+        }
+      ]
     }
   },
   "next_wave_preparation": {
@@ -42145,7 +42558,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-26T19:27:40.277Z",
+  "updated_at": "2026-12-26T19:35:57.947Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -42965,7 +43378,7 @@
       "notes": "Contrôle du 26 décembre : créneaux échus non enregistrés consignés comme incomplets. Aucun nouveau projet ni zéro sujet validé déduit des collectes seules. Dernière vague vérifiée : 24 décembre 6 heures."
     },
     "2026-12-26": {
-      "checked_at": "2026-12-26T19:27:39.535Z",
+      "checked_at": "2026-12-26T19:35:57.947Z",
       "verified_slots": [
         "2026-12-26-20h"
       ],
@@ -42980,9 +43393,9 @@
       "all_four_daily_slots_on_time": false,
       "resume_priority": "2026-12-26-06h",
       "notes": "Une vague vérifiée le 26 à 20 heures, trois nouvelles identités uniques. 6 heures, midi et 16 heures restent incomplets, sans publication enregistrée ; journée ni complète ni déclarée ponctuelle. 105 vagues régulières suivies, validations historiques inchangées. Les autres créneaux des 24–25 demeurent ouverts.",
-      "last_followup_checked_at": "2026-12-26T19:17:53.222Z",
-      "last_followup_slot": "2026-12-26-16h",
-      "last_followup_status": "editorial_pass_not_recorded_despite_fresh_collection",
+      "last_followup_checked_at": "2026-12-26T19:35:57.947Z",
+      "last_followup_slot": "2026-12-26-20h",
+      "last_followup_status": "completed_publication_reverified",
       "preliminary_20h_check_at": "2026-12-26T19:17:53.222Z"
     }
   },
