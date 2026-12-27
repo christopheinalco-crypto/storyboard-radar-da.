@@ -5383,6 +5383,47 @@
             "text": "Le texte reste lisible quand il peut changer de rôle : entourer la scène dans un plan, prendre le premier plan dans un autre."
           }
         ]
+      },
+      {
+        "id": "2026-12-27-06h",
+        "slot": "2026-12-27-06h",
+        "status": "public_verified",
+        "projects": [
+          "oftheblue-dont-forget-sweet-faim-cadre-2026",
+          "shinee-sbs2026-costumes-quatre-silhouettes-2026",
+          "che-2sday-dessin-corps-surface-2026"
+        ],
+        "count": 3,
+        "publication_commit": "97aa86622ebd132ff310652bea31fd7fb221e018",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 438,
+        "published_at": "2026-12-27T09:42:16.816Z",
+        "verified_at": "2026-12-27T09:43:37.955Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52089728118",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52089729526",
+        "artifact_id": 17968575576,
+        "artifact_sha256": "db0f78287738c115337543813517c612502ec515fd63c1678e530cf88c8acdfc",
+        "proof_head": "97aa86622ebd132ff310652bea31fd7fb221e018",
+        "proof_base": "4b3d0a64ee93f76707ef5242771a6792eda6b3fc",
+        "verified_new_projects": [
+          "oftheblue-dont-forget-sweet-faim-cadre-2026",
+          "shinee-sbs2026-costumes-quatre-silhouettes-2026",
+          "che-2sday-dessin-corps-surface-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "oftheblue-dont-forget-sweet-faim-cadre-2026",
+            "text": "La nourriture prend de la place dans le cadre avant de prendre une place dans l’action."
+          },
+          {
+            "project_id": "shinee-sbs2026-costumes-quatre-silhouettes-2026",
+            "text": "L’unité vient d’un vocabulaire commun, tandis que la différence de coupe donne à chaque membre un repère stable."
+          },
+          {
+            "project_id": "che-2sday-dessin-corps-surface-2026",
+            "text": "La cohérence vient d’une échelle et de surfaces partagées, plutôt que d’une imitation du réel par le dessin."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -42160,11 +42201,11 @@
       "id": "2026-12-27-06h",
       "slot": "2026-12-27-06h",
       "scheduled_at": "2026-12-27T05:00:00Z",
-      "status": "in_progress",
-      "stage": "editorial_ready",
-      "checked_at": "2026-12-27T09:41:50.237Z",
-      "resume_required": true,
-      "public_render_verified": false,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-27T09:45:16.147Z",
+      "resume_required": false,
+      "public_render_verified": true,
       "followup": {
         "slot": "2026-12-27-06h",
         "checked_at": "2026-12-27T09:35:56.607Z",
@@ -42433,15 +42474,11 @@
         "notification_required": false,
         "note": "Suivi de 6 h 30 reçu à 10 h 34 Paris : même créneau de 6 heures. Aucune publication éditoriale enregistrée pour le 27 matin, ni identité correspondante au registre. Rapports du 26 au soir périmés, cohérents mais âgés de plus de quatorze heures ; aucun collecteur actif au contrôle. La dernière vraie publication du 26 à 20 heures est recontrôlée par lecture directe de verification.json dans son ZIP, SHA et identités exacts, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics au commit. Cette preuve ne valide pas 6 heures le 27. Créneau incomplet à reprendre au prochain passage éditorial avec rafraîchissement des rapports ; pas décision validée de zéro sujet. Aucune fiche publiée ni vague ajoutée dans cette alerte. 105 vagues régulières préservées, historiques incomplets conservés. Midi, 16 heures et 20 heures restent à venir ; aucune action utilisateur requise."
       },
-      "notes": "Créneau de 6 heures repris après déclenchement à 10:36 Paris ; alerte antérieure et absence initiale conservées. Trois projets retenus après prospection élargie, sans compter une vague avant preuve exacte.",
+      "notes": "6 heures repris après déclenchement à 10:36 Paris ; trois nouvelles fiches publiées à 10:42 et vérifiées. verification.json relu directement dans le ZIP, head et identités exacts ; empreinte comparée à GitHub, quatre captures effectivement vues. Trois fichiers publics égaux au commit éditorial. Seul ce créneau clos ; créneaux manquants des 24–26 et historiques restent séparés.",
       "resume_plan": {
         "slot": "2026-12-27-06h",
-        "first_step": "publish_three_editorial_json_then_exact_public_render",
-        "projects": [
-          "oftheblue-dont-forget-sweet-faim-cadre-2026",
-          "shinee-sbs2026-costumes-quatre-silhouettes-2026",
-          "che-2sday-dessin-corps-surface-2026"
-        ]
+        "first_step": "completed",
+        "completed_at": "2026-12-27T09:43:37.955Z"
       },
       "followup_history": [
         {
@@ -42606,7 +42643,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "editorial_ready_pending_exact_public_proof",
+        "status": "completed_with_exact_public_proof",
         "collection": "Rapports de la veille périmés et aucun collecteur actif au démarrage. Repli local autorisé sans identifiants : 162/182 ouvertures, 20 erreurs, 7004 liens ; 156/160 inspections, 102 images candidates, brief de 32 pistes non approuvées relu, RSS 41/43 et 17 candidats. Ces ouvertures mécaniques ne constituent pas 162 lectures éditoriales.",
         "dispatch_available": false,
         "credential_access_not_retried": true,
@@ -42623,7 +42660,7 @@
               "freshness": 3
             },
             "total": 18,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Barnwell pour changement de fonction des objets et Block pour proportions/contraste de couleur. Observation multi-plans, pas écoute ni citations de paroles ; matière brune non identifiée avec certitude comme chocolat, pas technique de tournage ou effet numérique inventé. Neuf planches vues, pas lecture de tout le catalogue Drive. Film du 26, EP encore futur.",
             "evidence": [
@@ -42650,7 +42687,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Landis pour silhouette et identité, Block pour contrastes de valeurs, Auslander pour distinguer salle et caméra. Quinze planches et quatre couvertures officielles vues. Pas écoute ni mesure de dynamique chorégraphique depuis les images isolées. Même événement que Stray Kids mais programme et décision costume distincts ; aucune nouvelle fiche sur la géométrie commune du plateau. Score 17, pas preuve d’une intention déclarée du costumier.",
             "evidence": [
@@ -42677,7 +42714,7 @@
               "freshness": 3
             },
             "total": 18,
-            "decision": "publish_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Block pour formes/surfaces et Prince pour fonction des effets. Onze planches vues, pas écoute ni son design commenté. Les crédits établissent une équipe animation/VFX, sans prouver procédé manuel, logiciel ou usage/absence d’IA ; allégations sociales non vérifiées écartées comme preuves. Couverture composite du projet original examinée, pas image de substitution générée ; pas couverture de corps dénudés. Film neuf du 25, pas reprise d’une ancienne mascotte présentée comme nouveau projet.",
             "evidence": [
@@ -42748,7 +42785,90 @@
         "novelty": "oftheblue : nouveau film du 26, premier EP encore futur. Che : nouveau film du 25 et équipe d’animation/VFX créditée. SHINee : programme scénique distinct du 25, décision costume propre et non nouvelle fiche sur le plateau commun au numéro Stray Kids.",
         "historical_recovery": "Créneaux incomplets et pistes consignées relus. Les projets déjà publiés ou périmés ne sont pas recyclés. Seul 27 décembre 6 heures pourra être clos par les trois nouvelles fiches ; créneaux manquants des 24–26 et historiques restent séparés.",
         "limits": "Pas lecture intégrale des 3050 ouvrages, ni écoute des vidéos. Théorie issue de la base locale, lecture fondée sur images réellement examinées. Che : crédits animation/VFX établis mais procédé précis non certifié ; allégations sociales ne sont pas des preuves. La couverture composite est l’original du projet, sans fausse qualification de photographie pure."
-      }
+      },
+      "publication": {
+        "id": "2026-12-27-06h",
+        "slot": "2026-12-27-06h",
+        "status": "public_verified",
+        "projects": [
+          "oftheblue-dont-forget-sweet-faim-cadre-2026",
+          "shinee-sbs2026-costumes-quatre-silhouettes-2026",
+          "che-2sday-dessin-corps-surface-2026"
+        ],
+        "count": 3,
+        "publication_commit": "97aa86622ebd132ff310652bea31fd7fb221e018",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 438,
+        "published_at": "2026-12-27T09:42:16.816Z",
+        "verified_at": "2026-12-27T09:43:37.955Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52089728118",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52089729526",
+        "artifact_id": 17968575576,
+        "artifact_sha256": "db0f78287738c115337543813517c612502ec515fd63c1678e530cf88c8acdfc",
+        "proof_head": "97aa86622ebd132ff310652bea31fd7fb221e018",
+        "proof_base": "4b3d0a64ee93f76707ef5242771a6792eda6b3fc",
+        "verified_new_projects": [
+          "oftheblue-dont-forget-sweet-faim-cadre-2026",
+          "shinee-sbs2026-costumes-quatre-silhouettes-2026",
+          "che-2sday-dessin-corps-surface-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "oftheblue-dont-forget-sweet-faim-cadre-2026",
+            "text": "La nourriture prend de la place dans le cadre avant de prendre une place dans l’action."
+          },
+          {
+            "project_id": "shinee-sbs2026-costumes-quatre-silhouettes-2026",
+            "text": "L’unité vient d’un vocabulaire commun, tandis que la différence de coupe donne à chaque membre un repère stable."
+          },
+          {
+            "project_id": "che-2sday-dessin-corps-surface-2026",
+            "text": "La cohérence vient d’une échelle et de surfaces partagées, plutôt que d’une imitation du réel par le dessin."
+          }
+        ]
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 52089728118,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "97aa86622ebd132ff310652bea31fd7fb221e018"
+        },
+        "chromium": {
+          "run_id": 52089729526,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "97aa86622ebd132ff310652bea31fd7fb221e018"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-27T09:45:16.147Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 52089729526,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "oftheblue-dont-forget-sweet-faim-cadre-2026",
+          "shinee-sbs2026-costumes-quatre-silhouettes-2026",
+          "che-2sday-dessin-corps-surface-2026"
+        ],
+        "result": "Les trois visuels originaux chargent : oftheblue à travers une ouverture, costume blanc SHINee, couverture composite originale Che avec artiste filmé et personnage dessiné. Trois décryptages ouverts avec enseignements et surlignages ; carte oftheblue visible dans le flux. Le bandeau fixe recouvre toujours une bande des captures longues ; cette limite persiste.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues. SHINee : vignette automatique hq1 480x360, définition limitée et gros plan de costume ; oftheblue : couverture officielle maxres ; Che : couverture composite originale photographique/dessinée, pas photographie pure. Les trois décryptages, surlignages et enseignements sont visibles dans les parties non recouvertes. Aucun changement d’interface ni garantie de capture sans recouvrement."
+      },
+      "followup_resolution": {
+        "resolved_at": "2026-12-27T09:43:37.955Z",
+        "publication_commit": "97aa86622ebd132ff310652bea31fd7fb221e018",
+        "exact_public_render_run": 52089729526,
+        "note": "Absence initiale de publication et rapports périmés désormais résolus pour 6 heures le 27 seulement. Alerte antérieure et retard restent conservés."
+      },
+      "next_regular_slot": "2026-12-27-12h"
     }
   },
   "next_wave_preparation": {
@@ -43152,7 +43272,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-27T09:41:50.237Z",
+  "updated_at": "2026-12-27T09:45:17.003Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -43993,12 +44113,12 @@
       "preliminary_20h_check_at": "2026-12-26T19:17:53.222Z"
     },
     "2026-12-27": {
-      "checked_at": "2026-12-27T09:35:56.607Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-27T09:45:16.147Z",
+      "verified_slots": [
         "2026-12-27-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-27-12h",
         "2026-12-27-16h",
@@ -44006,11 +44126,11 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-27-06h",
+      "resume_priority": null,
       "last_followup_checked_at": "2026-12-27T09:35:56.607Z",
       "last_followup_slot": "2026-12-27-06h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
-      "notes": "6 heures incomplet au suivi retardé de 10 h 34 Paris : passage éditorial absent et rapports périmés. Aucune nouvelle identité du 27 vérifiée ; trois autres créneaux à venir. Dernière vraie vague : 26 décembre 20 heures ; 105 vagues régulières inchangées."
+      "notes": "6 heures vérifié après déclenchement retardé à 10:36 Paris, trois nouvelles identités uniques. Midi, 16 heures et 20 heures encore à venir. 106 vagues régulières suivies, validations historiques inchangées ; journée ni complète ni déclarée ponctuelle. Les anciens créneaux incomplets restent ouverts."
     }
   },
   "public_render_format_recovery": {
