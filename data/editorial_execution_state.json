@@ -42160,9 +42160,9 @@
       "id": "2026-12-27-06h",
       "slot": "2026-12-27-06h",
       "scheduled_at": "2026-12-27T05:00:00Z",
-      "status": "incomplete",
-      "stage": "awaiting_editorial_pass_with_fresh_reports",
-      "checked_at": "2026-12-27T09:35:56.607Z",
+      "status": "in_progress",
+      "stage": "editorial_ready",
+      "checked_at": "2026-12-27T09:41:50.237Z",
       "resume_required": true,
       "public_render_verified": false,
       "followup": {
@@ -42433,11 +42433,15 @@
         "notification_required": false,
         "note": "Suivi de 6 h 30 reçu à 10 h 34 Paris : même créneau de 6 heures. Aucune publication éditoriale enregistrée pour le 27 matin, ni identité correspondante au registre. Rapports du 26 au soir périmés, cohérents mais âgés de plus de quatorze heures ; aucun collecteur actif au contrôle. La dernière vraie publication du 26 à 20 heures est recontrôlée par lecture directe de verification.json dans son ZIP, SHA et identités exacts, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics au commit. Cette preuve ne valide pas 6 heures le 27. Créneau incomplet à reprendre au prochain passage éditorial avec rafraîchissement des rapports ; pas décision validée de zéro sujet. Aucune fiche publiée ni vague ajoutée dans cette alerte. 105 vagues régulières préservées, historiques incomplets conservés. Midi, 16 heures et 20 heures restent à venir ; aucune action utilisateur requise."
       },
-      "notes": "Suivi de 6 h 30 reçu à 10 h 34 Paris : même créneau de 6 heures. Aucune publication éditoriale enregistrée pour le 27 matin, ni identité correspondante au registre. Rapports du 26 au soir périmés, cohérents mais âgés de plus de quatorze heures ; aucun collecteur actif au contrôle. La dernière vraie publication du 26 à 20 heures est recontrôlée par lecture directe de verification.json dans son ZIP, SHA et identités exacts, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics au commit. Cette preuve ne valide pas 6 heures le 27. Créneau incomplet à reprendre au prochain passage éditorial avec rafraîchissement des rapports ; pas décision validée de zéro sujet. Aucune fiche publiée ni vague ajoutée dans cette alerte. 105 vagues régulières préservées, historiques incomplets conservés. Midi, 16 heures et 20 heures restent à venir ; aucune action utilisateur requise.",
+      "notes": "Créneau de 6 heures repris après déclenchement à 10:36 Paris ; alerte antérieure et absence initiale conservées. Trois projets retenus après prospection élargie, sans compter une vague avant preuve exacte.",
       "resume_plan": {
         "slot": "2026-12-27-06h",
-        "first_step": "inspect_active_collectors_then_refresh_stale_reports_before_editorial_selection",
-        "no_reuse_of_previous_publications": true
+        "first_step": "publish_three_editorial_json_then_exact_public_render",
+        "projects": [
+          "oftheblue-dont-forget-sweet-faim-cadre-2026",
+          "shinee-sbs2026-costumes-quatre-silhouettes-2026",
+          "che-2sday-dessin-corps-surface-2026"
+        ]
       },
       "followup_history": [
         {
@@ -42574,7 +42578,177 @@
           "notification_required": false,
           "note": "Suivi de 6 h 30 reçu à 10 h 34 Paris : même créneau de 6 heures. Aucune publication éditoriale enregistrée pour le 27 matin, ni identité correspondante au registre. Rapports du 26 au soir périmés, cohérents mais âgés de plus de quatorze heures ; aucun collecteur actif au contrôle. La dernière vraie publication du 26 à 20 heures est recontrôlée par lecture directe de verification.json dans son ZIP, SHA et identités exacts, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics au commit. Cette preuve ne valide pas 6 heures le 27. Créneau incomplet à reprendre au prochain passage éditorial avec rafraîchissement des rapports ; pas décision validée de zéro sujet. Aucune fiche publiée ni vague ajoutée dans cette alerte. 105 vagues régulières préservées, historiques incomplets conservés. Midi, 16 heures et 20 heures restent à venir ; aucune action utilisateur requise."
         }
-      ]
+      ],
+      "started_at": "2026-12-27T09:36:33.862Z",
+      "trigger_at": "2026-12-27T09:36:33.862Z",
+      "is_delayed": true,
+      "repository_identity": {
+        "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "verified_by": "github_connector_get_repo"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback",
+        "wave_id": "local-20261227T093705Z",
+        "report_dates": {
+          "coverage": "2026-12-27T09:37:05.636755+00:00",
+          "inspection": "2026-12-27T09:37:22.490142+00:00",
+          "brief": "2026-12-27T09:37:36.179948+00:00",
+          "rss": "2026-12-27T09:37:36.328130+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "editorial_ready_pending_exact_public_proof",
+        "collection": "Rapports de la veille périmés et aucun collecteur actif au démarrage. Repli local autorisé sans identifiants : 162/182 ouvertures, 20 erreurs, 7004 liens ; 156/160 inspections, 102 images candidates, brief de 32 pistes non approuvées relu, RSS 41/43 et 17 candidats. Ces ouvertures mécaniques ne constituent pas 162 lectures éditoriales.",
+        "dispatch_available": false,
+        "credential_access_not_retried": true,
+        "reviewed_candidates": [
+          {
+            "id": "oftheblue-dont-forget-sweet-faim-cadre-2026",
+            "url": "https://www.youtube.com/watch?v=bpFcPxOWBgU",
+            "date": "2026-12-26T13:00:02Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 18,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Barnwell pour changement de fonction des objets et Block pour proportions/contraste de couleur. Observation multi-plans, pas écoute ni citations de paroles ; matière brune non identifiée avec certitude comme chocolat, pas technique de tournage ou effet numérique inventé. Neuf planches vues, pas lecture de tout le catalogue Drive. Film du 26, EP encore futur.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=bpFcPxOWBgU&t=18s",
+                "locator": "18–52 secondes, planches 1–2 : visage au bord de table, nourriture en gros plan et fruits entourant les personnages ; intérieur pâle maintenu."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=bpFcPxOWBgU&t=54s",
+                "locator": "54–88 secondes, planches 3–4 : ouverture dans matière brune, baies et contour vert au premier plan ; neuf planches et couverture vues."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/bpFcPxOWBgU/maxresdefault.jpg"
+          },
+          {
+            "id": "shinee-sbs2026-costumes-quatre-silhouettes-2026",
+            "url": "https://www.youtube.com/watch?v=_X6Bh6r1khY",
+            "date": "2026-12-25T12:40:37Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 17,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Landis pour silhouette et identité, Block pour contrastes de valeurs, Auslander pour distinguer salle et caméra. Quinze planches et quatre couvertures officielles vues. Pas écoute ni mesure de dynamique chorégraphique depuis les images isolées. Même événement que Stray Kids mais programme et décision costume distincts ; aucune nouvelle fiche sur la géométrie commune du plateau. Score 17, pas preuve d’une intention déclarée du costumier.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=_X6Bh6r1khY&t=90s",
+                "locator": "90–175 secondes, planches 2–3 : quatre tenues en formation avec danseurs noirs ; longueur des manteaux, alternance de valeurs et détails de vestes."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=_X6Bh6r1khY&t=450s",
+                "locator": "450–580 secondes, planches 10–12 : interprètes espacés puis réunis sur l’avancée, vues larges et gros plans comparables ; quinze planches vues."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/_X6Bh6r1khY/hq1.jpg"
+          },
+          {
+            "id": "che-2sday-dessin-corps-surface-2026",
+            "url": "https://www.youtube.com/watch?v=S2IiYgLWFSo",
+            "date": "2026-12-25T23:00:01Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 18,
+            "decision": "publish_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Block pour formes/surfaces et Prince pour fonction des effets. Onze planches vues, pas écoute ni son design commenté. Les crédits établissent une équipe animation/VFX, sans prouver procédé manuel, logiciel ou usage/absence d’IA ; allégations sociales non vérifiées écartées comme preuves. Couverture composite du projet original examinée, pas image de substitution générée ; pas couverture de corps dénudés. Film neuf du 25, pas reprise d’une ancienne mascotte présentée comme nouveau projet.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=S2IiYgLWFSo&t=0s",
+                "locator": "0–52 secondes, planches 0–2 : façade à enseigne, silhouettes de devanture, Che photographique et personnage dessiné, voiture mêlant plusieurs couches."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=S2IiYgLWFSo&t=108s",
+                "locator": "108–178 secondes, planches 6–9 : corps devant surfaces orange, superpositions, voiture et variations d’échelle du dessin. Onze planches et quatre couvertures vues."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/S2IiYgLWFSo/maxresdefault.jpg"
+          }
+        ],
+        "visual_review": {
+          "oftheblue": "9/9 planches L3, 75 images à 2 secondes et couverture officielle vues.",
+          "shinee": "15/15 planches L3, 128 images à 5 secondes ; maxres et hq1/2/3 comparés. hq1 retenue pour costume clair visible, résolution modeste et vue rapprochée.",
+          "che": "11/11 planches L3, 99 images à 2 secondes ; maxres composite et trois couvertures automatiques vus. Maxres conserve artiste photographié et dessin original du projet, aucune substitution.",
+          "audio_listened": false
+        },
+        "excluded_candidates": [
+          {
+            "project": "Travis Scott Burn This Shit Down",
+            "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+            "decision": "stale",
+            "reason": "Publication du 23 découverte dans article du 26 ; fenêtre de 72 heures dépassée au 27 matin, ne pas recycler."
+          },
+          {
+            "project": "Rema & Wizkid Feel Alright",
+            "url": "https://www.youtube.com/watch?v=ApH9BhXaJrk",
+            "date": "2026-12-26T15:00:09Z",
+            "decision": "hold_da_angle",
+            "reason": "Date et film primaire confirmés, 13 planches téléchargées ; seules 0,6,12 vues. À ce stade paysages, jeu et soirée restent sans décision suffisamment spécifique démontrée ; approfondir. Couverture non examinée, pas publication."
+          },
+          {
+            "project": "JISOO SBS",
+            "url": "https://www.youtube.com/watch?v=0yNEp6whaYY",
+            "decision": "hold_access",
+            "reason": "Lien SBS découvert ; tentative de lecture de métadonnées arrêtée sur réponse Forbidden de l’oEmbed. Aucun contournement ni visionnage de planches, pas publication."
+          },
+          {
+            "project": "Mei Rui / South Coast Plaza",
+            "decision": "stale_information",
+            "reason": "Rapports les proposent encore ; recherches du 26 conservées : concert Mei Rui du 17 octobre et informations publiques anciennes, dossier South Coast Plaza hors fenêtre avec original ADJ plus ancien. Pas nouveaux projets."
+          },
+          {
+            "project": "Polo G / Stray Kids SBS / DOLL$BOXX",
+            "decision": "duplicate",
+            "reason": "Déjà publiés et vérifiés le 26 à 20 heures."
+          },
+          {
+            "project": "JASP.ER / GAZO / DEXX / LIL LEAGUE",
+            "decision": "duplicate",
+            "reason": "Anciennes pistes déjà publiées ; ne pas fermer un ancien créneau en les réutilisant."
+          },
+          {
+            "project": "Mr.Children / BTS Taipei Jakarta",
+            "decision": "hold_newness_and_visuals",
+            "reason": "Calendriers de concerts découverts, sans preuve suffisante de nouvelle conception scénique ni images inspectées ; tournée connue ne devient pas automatiquement nouveau projet."
+          },
+          {
+            "project": "Go Behind The Seams MJ",
+            "decision": "hold_duplicate_and_evidence_review",
+            "reason": "Nouveau candidat RSS, pas de lecture intégrale ni examen des visuels sur ce passage ; à instruire, pas automatiquement retenu comme nouvelle production."
+          }
+        ],
+        "novelty": "oftheblue : nouveau film du 26, premier EP encore futur. Che : nouveau film du 25 et équipe d’animation/VFX créditée. SHINee : programme scénique distinct du 25, décision costume propre et non nouvelle fiche sur le plateau commun au numéro Stray Kids.",
+        "historical_recovery": "Créneaux incomplets et pistes consignées relus. Les projets déjà publiés ou périmés ne sont pas recyclés. Seul 27 décembre 6 heures pourra être clos par les trois nouvelles fiches ; créneaux manquants des 24–26 et historiques restent séparés.",
+        "limits": "Pas lecture intégrale des 3050 ouvrages, ni écoute des vidéos. Théorie issue de la base locale, lecture fondée sur images réellement examinées. Che : crédits animation/VFX établis mais procédé précis non certifié ; allégations sociales ne sont pas des preuves. La couverture composite est l’original du projet, sans fausse qualification de photographie pure."
+      }
     }
   },
   "next_wave_preparation": {
@@ -42978,7 +43152,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-27T09:35:56.607Z",
+  "updated_at": "2026-12-27T09:41:50.237Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
