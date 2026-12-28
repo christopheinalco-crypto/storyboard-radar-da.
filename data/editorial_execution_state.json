@@ -44385,7 +44385,243 @@
         "result": "Les trois images authentiques chargent et correspondent aux couvertures examinées : portrait Ken avec veste et chaînes, AND2BLE en salle de répétition avec gants, Che au centre d’un escalier avec copies latérales. Les trois décryptages sont ouverts ; paragraphes Idée & DA, enseignements et surlignages lisibles. Carte Ken visible dans le flux. Le bandeau fixe recouvre toujours une bande des captures longues ; absence de correction d’interface et de garantie de capture sans recouvrement.",
         "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues et masque des débuts de sections. Les trois couvertures officielles maxres sont décodées ; Ken et Che présentent une pénombre propre aux images originales, Che inclut ses copies photographiques originales. La couverture Ken est un gros plan, pas la vue complète de la grille lumineuse analysée. AND2BLE montre la répétition du 26, pas le spectacle du 25. Parties lisibles des analyses, enseignements et surlignages réellement examinées. Aucun changement de l’interface ni garantie de capture sans recouvrement."
       },
-      "next_regular_slot": "2026-12-28-20h"
+      "next_regular_slot": "2026-12-28-20h",
+      "followup": {
+        "slot": "2026-12-28-16h",
+        "checked_at": "2026-12-28T15:33:17.430Z",
+        "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385",
+        "base": "13388253fba3b9595729d820b2cfc689d0be5d6d",
+        "publication_at": "2026-12-28T15:06:37.631Z",
+        "projects": [
+          "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+          "and2ble-bo-peep-repetition-accessoire-geste-2026",
+          "che-million-dollar-mansion-escalier-image-demultipliee-2026"
+        ],
+        "count": 3,
+        "feed_count": 444,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18062185877,
+        "artifact_sha256": "4469cf9b0784c8dfbc832a6d92da459616b5bb84ec1f3ca6ecd0adf75ec9ef22",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52322145373,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385"
+          },
+          {
+            "id": 52322147374,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "97585cba4a0b21be20881c0948992460bc5090d9",
+        "current_report_dates": {
+          "coverage": "2026-12-28T15:02:03.976174+00:00",
+          "inspection": "2026-12-28T15:02:21.083142+00:00",
+          "brief": "2026-12-28T15:02:36.181006+00:00",
+          "rss": "2026-12-28T15:02:36.325804+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 1847,
+          "inspection": 1829,
+          "brief": 1814,
+          "rss": 1814
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52307022378,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T13:40:47Z"
+          },
+          {
+            "id": 52304259497,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T13:24:27Z"
+          },
+          {
+            "id": 52304202053,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T13:24:07Z"
+          },
+          {
+            "id": 52299472457,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T12:55:59Z"
+          }
+        ],
+        "sources_opened": 160,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "status": "publication_verified_exact",
+        "scheduled_checkin_at": "2026-12-28T15:32:16.230Z",
+        "intended_check_at": "2026-12-28T15:30:00Z",
+        "is_delayed": true,
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "new_visual_review_during_alert": false,
+        "previous_visual_review_at": "2026-12-28T15:09:11.593Z",
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi de 16 h 30 reçu à 16:32 Paris. Trois nouvelles identités exactes, commit aux trois JSON éditoriaux, registre de vague, Pages et Chromium réussis recontrôlés. verification.json relu directement du ZIP, empreinte égale à GitHub, trois JSON publics et HEAD courant égaux au commit éditorial. Rapports du repli local à 15:02 UTC frais et cohérents ; 160/182 ouvertures mécaniques et RSS 41/43, deux erreurs conservées. Aucun collecteur actif ni besoin de relance. Aucune nouvelle fiche, nouveau décompte ou nouvelle vérification visuelle par cette alerte : les quatre captures du passage éditorial de 16:09 restent la preuve visuelle datée. 108 vagues régulières préservées, trois identités aujourd’hui ; matin et midi incomplets, 20 heures à venir et anciens créneaux ouverts."
+      },
+      "latest_check": {
+        "slot": "2026-12-28-16h",
+        "checked_at": "2026-12-28T15:33:17.430Z",
+        "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385",
+        "base": "13388253fba3b9595729d820b2cfc689d0be5d6d",
+        "publication_at": "2026-12-28T15:06:37.631Z",
+        "projects": [
+          "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+          "and2ble-bo-peep-repetition-accessoire-geste-2026",
+          "che-million-dollar-mansion-escalier-image-demultipliee-2026"
+        ],
+        "count": 3,
+        "feed_count": 444,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18062185877,
+        "artifact_sha256": "4469cf9b0784c8dfbc832a6d92da459616b5bb84ec1f3ca6ecd0adf75ec9ef22",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52322145373,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385"
+          },
+          {
+            "id": 52322147374,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "97585cba4a0b21be20881c0948992460bc5090d9",
+        "current_report_dates": {
+          "coverage": "2026-12-28T15:02:03.976174+00:00",
+          "inspection": "2026-12-28T15:02:21.083142+00:00",
+          "brief": "2026-12-28T15:02:36.181006+00:00",
+          "rss": "2026-12-28T15:02:36.325804+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 1847,
+          "inspection": 1829,
+          "brief": 1814,
+          "rss": 1814
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52307022378,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T13:40:47Z"
+          },
+          {
+            "id": 52304259497,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T13:24:27Z"
+          },
+          {
+            "id": 52304202053,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T13:24:07Z"
+          },
+          {
+            "id": 52299472457,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T12:55:59Z"
+          }
+        ],
+        "sources_opened": 160,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "status": "publication_verified_exact",
+        "scheduled_checkin_at": "2026-12-28T15:32:16.230Z",
+        "intended_check_at": "2026-12-28T15:30:00Z",
+        "is_delayed": true,
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "new_visual_review_during_alert": false,
+        "previous_visual_review_at": "2026-12-28T15:09:11.593Z",
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi de 16 h 30 reçu à 16:32 Paris. Trois nouvelles identités exactes, commit aux trois JSON éditoriaux, registre de vague, Pages et Chromium réussis recontrôlés. verification.json relu directement du ZIP, empreinte égale à GitHub, trois JSON publics et HEAD courant égaux au commit éditorial. Rapports du repli local à 15:02 UTC frais et cohérents ; 160/182 ouvertures mécaniques et RSS 41/43, deux erreurs conservées. Aucun collecteur actif ni besoin de relance. Aucune nouvelle fiche, nouveau décompte ou nouvelle vérification visuelle par cette alerte : les quatre captures du passage éditorial de 16:09 restent la preuve visuelle datée. 108 vagues régulières préservées, trois identités aujourd’hui ; matin et midi incomplets, 20 heures à venir et anciens créneaux ouverts."
+      }
     }
   },
   "next_wave_preparation": {
@@ -44789,7 +45025,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-28T15:09:12.628Z",
+  "updated_at": "2026-12-28T15:33:17.430Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -45649,7 +45885,7 @@
       "notes": "6 heures et midi vérifiés, six identités uniques. Suivi de 16 h 30 reçu à 19:02 Paris : 16 heures sans passage éditorial enregistré, rapports périmés, créneau incomplet à reprendre. Midi recontrôlé et non recompté. 20 heures à venir. 107 vagues régulières, validations historiques et créneaux manquants préservés ; aucune nouvelle fiche pendant cette alerte. Contrôle du 28 midi : 20 heures le 27 sans publication enregistrée ; recherches de 16 heures interrompues et consignées séparément."
     },
     "2026-12-28": {
-      "checked_at": "2026-12-28T15:09:11.593Z",
+      "checked_at": "2026-12-28T15:33:17.430Z",
       "verified_slots": [
         "2026-12-28-16h"
       ],
@@ -45664,10 +45900,10 @@
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "last_followup_checked_at": "2026-12-28T11:32:53.839Z",
-      "last_followup_slot": "2026-12-28-12h",
-      "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
-      "notes": "16 heures vérifié avec trois nouvelles identités uniques. Matin et midi du 28 restent incomplets ; 20 heures à venir. 108 vagues régulières suivies, validations historiques inchangées ; journée ni complète ni déclarée ponctuelle. Reprise des recherches interrompues du 27 sans clôturer les anciens créneaux manquants."
+      "last_followup_checked_at": "2026-12-28T15:33:17.430Z",
+      "last_followup_slot": "2026-12-28-16h",
+      "last_followup_status": "publication_verified_exact",
+      "notes": "16 heures vérifié avec trois nouvelles identités uniques. Matin et midi du 28 restent incomplets ; 20 heures à venir. 108 vagues régulières suivies, validations historiques inchangées ; journée ni complète ni déclarée ponctuelle. Reprise des recherches interrompues du 27 sans clôturer les anciens créneaux manquants. Suivi de 16:30 reçu à 16:32 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire."
     }
   },
   "public_render_format_recovery": {
@@ -50128,268 +50364,246 @@
       }
     ],
     "latest_check": {
-      "slot": "2026-12-28-12h",
-      "checked_at": "2026-12-28T11:32:53.839Z",
-      "scheduled_checkin_at": "2026-12-28T11:31:12.353Z",
-      "intended_check_at": "2026-12-28T11:30:00Z",
+      "slot": "2026-12-28-16h",
+      "checked_at": "2026-12-28T15:33:17.430Z",
+      "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385",
+      "base": "13388253fba3b9595729d820b2cfc689d0be5d6d",
+      "publication_at": "2026-12-28T15:06:37.631Z",
+      "projects": [
+        "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+        "and2ble-bo-peep-repetition-accessoire-geste-2026",
+        "che-million-dollar-mansion-escalier-image-demultipliee-2026"
+      ],
+      "count": 3,
+      "feed_count": 444,
+      "commit_exactly_three_editorial_files": true,
+      "registry_wave_exact": true,
+      "unique_registration": true,
+      "verification_json_read_directly_from_zip": true,
+      "artifact_id": 18062185877,
+      "artifact_sha256": "4469cf9b0784c8dfbc832a6d92da459616b5bb84ec1f3ca6ecd0adf75ec9ef22",
+      "artifact_digest_matches_github": true,
+      "exact_verified_new_projects": true,
+      "runs": [
+        {
+          "id": 52322145373,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385"
+        },
+        {
+          "id": 52322147374,
+          "name": "RADAR DA — rendu public",
+          "status": "completed",
+          "conclusion": "success",
+          "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385"
+        }
+      ],
+      "public_three_json_equal_editorial_commit": true,
+      "current_head_three_json_equal_editorial_commit": true,
+      "current_head": "97585cba4a0b21be20881c0948992460bc5090d9",
+      "current_report_dates": {
+        "coverage": "2026-12-28T15:02:03.976174+00:00",
+        "inspection": "2026-12-28T15:02:21.083142+00:00",
+        "brief": "2026-12-28T15:02:36.181006+00:00",
+        "rss": "2026-12-28T15:02:36.325804+00:00"
+      },
+      "report_age_seconds": {
+        "coverage": 1847,
+        "inspection": 1829,
+        "brief": 1814,
+        "rss": 1814
+      },
+      "reports_fresh_at_publication": true,
+      "reports_fresh_now": true,
+      "reports_coherent": true,
+      "active_collectors": [],
+      "latest_collectors": [
+        {
+          "id": 52307022378,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-28T13:40:47Z"
+        },
+        {
+          "id": 52304259497,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-28T13:24:27Z"
+        },
+        {
+          "id": 52304202053,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-28T13:24:07Z"
+        },
+        {
+          "id": 52299472457,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-28T12:55:59Z"
+        }
+      ],
+      "sources_opened": 160,
+      "sources_attempted": 182,
+      "rss_parsed": 41,
+      "rss_failed": 2,
+      "publications_during_alert": 0,
+      "status": "publication_verified_exact",
+      "scheduled_checkin_at": "2026-12-28T15:32:16.230Z",
+      "intended_check_at": "2026-12-28T15:30:00Z",
       "is_delayed": true,
-      "status": "editorial_pass_not_recorded_and_reports_stale",
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
         "verified_by": "github_connector_get_repo"
       },
-      "announced_publication_count": 0,
-      "publication_commit": null,
-      "publications_during_alert": 0,
-      "collection": {
-        "fresh_now": false,
-        "coherent": true,
-        "report_dates": {
-          "coverage": "2026-12-27T18:57:13.138442+00:00",
-          "inspection": "2026-12-27T18:57:31.236121+00:00",
-          "brief": "2026-12-27T18:57:42.485718+00:00",
-          "rss": "2026-12-27T19:08:42.484592+00:00"
+      "rss_failures": [
+        {
+          "source": "Jack Morton",
+          "url": "https://jackmorton.com/feed",
+          "error": "HTTP Error 403: Forbidden"
         },
-        "report_age_seconds": {
-          "coverage": 59676,
-          "inspection": 59658,
-          "brief": 59647,
-          "rss": 58987
-        },
-        "active_collectors": [],
-        "latest_collectors": [
-          {
-            "id": 52157380990,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-27T19:08:33Z"
-          },
-          {
-            "id": 52155956292,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-27T18:57:05Z"
-          },
-          {
-            "id": 52155954960,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-27T18:57:04Z"
-          },
-          {
-            "id": 52154752041,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-27T18:46:58Z"
-          }
-        ],
-        "sources_opened": 157,
-        "sources_attempted": 182,
-        "rss_parsed": 41,
-        "rss_failed": 2,
-        "rss_failures": [
-          {
-            "source": "Jack Morton",
-            "url": "https://jackmorton.com/feed",
-            "error": "HTTP Error 403: Forbidden"
-          },
-          {
-            "source": "BP&O",
-            "url": "https://bpando.org/feed",
-            "error": "HTTP Error 403: Forbidden"
-          }
-        ],
-        "refresh_required": [
-          "source-coverage",
-          "project-inspections",
-          "editorial-brief",
-          "collection_report"
-        ],
-        "refreshed_during_alert": false,
-        "resume_in_editorial_pass": true
-      },
-      "latest_previous_wave_proof": {
-        "slot": "2026-12-27-12h",
-        "publication_commit": "257a80ec86a05d0caa3b56dec5e039b2252a6e62",
-        "base": "742be14c3653f4feb6c62b823dc4941e925b084a",
-        "projects": [
-          "myke-towers-el-padrino-allee-autorite-2026",
-          "mj-musical-costumes-archives-signes-scene-2026",
-          "rema-wizkid-feel-alright-objets-distance-regard-2026"
-        ],
-        "artifact_id": 17971807578,
-        "artifact_sha256": "0500721b436bd2984f2896dbb5b310821aee2b6caa371c19524c6c75d62127d3",
-        "artifact_digest_matches_github": true,
-        "verification_json_read_directly_from_zip": true,
-        "exact_verified_new_projects": true,
-        "commit_exactly_three_editorial_files": true,
-        "registry_wave_exact": true,
-        "runs": [
-          {
-            "id": 52099632051,
-            "name": "pages build and deployment",
-            "status": "completed",
-            "conclusion": "success",
-            "head": "257a80ec86a05d0caa3b56dec5e039b2252a6e62"
-          },
-          {
-            "id": 52099632878,
-            "name": "RADAR DA — rendu public",
-            "status": "completed",
-            "conclusion": "success",
-            "head": "257a80ec86a05d0caa3b56dec5e039b2252a6e62"
-          }
-        ],
-        "public_three_json_equal_editorial_commit": true,
-        "current_head_three_json_equal_editorial_commit": true,
-        "current_head": "6f009b5f07f5f25bc5b2f172eef5dac0f5c11955",
-        "counts_for_current_slot": false,
-        "new_visual_review_during_alert": false
-      },
-      "resume_editorial_slot": "2026-12-28-12h",
+        {
+          "source": "BP&O",
+          "url": "https://bpando.org/feed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "new_visual_review_during_alert": false,
+      "previous_visual_review_at": "2026-12-28T15:09:11.593Z",
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi de midi du 28 : vague éditoriale sans entrée ni nouvelles identités. Les passages éditoriaux du 27 après-midi et du 28 midi ont été interrompus par des demandes utilisateur ; aucune publication n’a été effectuée pendant ces recherches. Rapports distants du 27 à 18:57/19:08 UTC cohérents mais périmés de plus de seize heures ; aucun collecteur actif. Dernière publication réelle du 27 midi recontrôlée par lecture directe de verification.json dans son ZIP, SHA et trois identités exacts, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics et HEAD courant au commit. Cette preuve ne valide aucun créneau manquant. Anciens rapports locaux du 27 18:05 conservés par stash avant avance rapide sur les rapports distants plus récents. Aucune nouvelle fiche, collecte ou nouvelle vérification visuelle par cette alerte. 107 vagues régulières préservées ; six identités le 27 et zéro le 28 à ce contrôle. Midi du 28 à reprendre après rafraîchissement, sans relance utilisateur."
+      "note": "Suivi de 16 h 30 reçu à 16:32 Paris. Trois nouvelles identités exactes, commit aux trois JSON éditoriaux, registre de vague, Pages et Chromium réussis recontrôlés. verification.json relu directement du ZIP, empreinte égale à GitHub, trois JSON publics et HEAD courant égaux au commit éditorial. Rapports du repli local à 15:02 UTC frais et cohérents ; 160/182 ouvertures mécaniques et RSS 41/43, deux erreurs conservées. Aucun collecteur actif ni besoin de relance. Aucune nouvelle fiche, nouveau décompte ou nouvelle vérification visuelle par cette alerte : les quatre captures du passage éditorial de 16:09 restent la preuve visuelle datée. 108 vagues régulières préservées, trois identités aujourd’hui ; matin et midi incomplets, 20 heures à venir et anciens créneaux ouverts."
     },
     "last_editorial_update_at": "2026-12-23T09:42:09.043Z",
-    "last_verified_slot": "2026-12-27-12h",
-    "next_editorial_slot": "2026-12-28-16h",
-    "resume_editorial_slot": "2026-12-28-12h",
+    "last_verified_slot": "2026-12-28-16h",
+    "next_editorial_slot": "2026-12-28-20h",
+    "resume_editorial_slot": null,
     "resolved_slot": "2026-12-23-06h",
     "latest_editorial_verified_slot": "2026-12-23-06h",
     "last_check": {
-      "slot": "2026-12-28-12h",
-      "checked_at": "2026-12-28T11:32:53.839Z",
-      "scheduled_checkin_at": "2026-12-28T11:31:12.353Z",
-      "intended_check_at": "2026-12-28T11:30:00Z",
+      "slot": "2026-12-28-16h",
+      "checked_at": "2026-12-28T15:33:17.430Z",
+      "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385",
+      "base": "13388253fba3b9595729d820b2cfc689d0be5d6d",
+      "publication_at": "2026-12-28T15:06:37.631Z",
+      "projects": [
+        "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+        "and2ble-bo-peep-repetition-accessoire-geste-2026",
+        "che-million-dollar-mansion-escalier-image-demultipliee-2026"
+      ],
+      "count": 3,
+      "feed_count": 444,
+      "commit_exactly_three_editorial_files": true,
+      "registry_wave_exact": true,
+      "unique_registration": true,
+      "verification_json_read_directly_from_zip": true,
+      "artifact_id": 18062185877,
+      "artifact_sha256": "4469cf9b0784c8dfbc832a6d92da459616b5bb84ec1f3ca6ecd0adf75ec9ef22",
+      "artifact_digest_matches_github": true,
+      "exact_verified_new_projects": true,
+      "runs": [
+        {
+          "id": 52322145373,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385"
+        },
+        {
+          "id": 52322147374,
+          "name": "RADAR DA — rendu public",
+          "status": "completed",
+          "conclusion": "success",
+          "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385"
+        }
+      ],
+      "public_three_json_equal_editorial_commit": true,
+      "current_head_three_json_equal_editorial_commit": true,
+      "current_head": "97585cba4a0b21be20881c0948992460bc5090d9",
+      "current_report_dates": {
+        "coverage": "2026-12-28T15:02:03.976174+00:00",
+        "inspection": "2026-12-28T15:02:21.083142+00:00",
+        "brief": "2026-12-28T15:02:36.181006+00:00",
+        "rss": "2026-12-28T15:02:36.325804+00:00"
+      },
+      "report_age_seconds": {
+        "coverage": 1847,
+        "inspection": 1829,
+        "brief": 1814,
+        "rss": 1814
+      },
+      "reports_fresh_at_publication": true,
+      "reports_fresh_now": true,
+      "reports_coherent": true,
+      "active_collectors": [],
+      "latest_collectors": [
+        {
+          "id": 52307022378,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-28T13:40:47Z"
+        },
+        {
+          "id": 52304259497,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-28T13:24:27Z"
+        },
+        {
+          "id": 52304202053,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-28T13:24:07Z"
+        },
+        {
+          "id": 52299472457,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-28T12:55:59Z"
+        }
+      ],
+      "sources_opened": 160,
+      "sources_attempted": 182,
+      "rss_parsed": 41,
+      "rss_failed": 2,
+      "publications_during_alert": 0,
+      "status": "publication_verified_exact",
+      "scheduled_checkin_at": "2026-12-28T15:32:16.230Z",
+      "intended_check_at": "2026-12-28T15:30:00Z",
       "is_delayed": true,
-      "status": "editorial_pass_not_recorded_and_reports_stale",
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
         "verified_by": "github_connector_get_repo"
       },
-      "announced_publication_count": 0,
-      "publication_commit": null,
-      "publications_during_alert": 0,
-      "collection": {
-        "fresh_now": false,
-        "coherent": true,
-        "report_dates": {
-          "coverage": "2026-12-27T18:57:13.138442+00:00",
-          "inspection": "2026-12-27T18:57:31.236121+00:00",
-          "brief": "2026-12-27T18:57:42.485718+00:00",
-          "rss": "2026-12-27T19:08:42.484592+00:00"
+      "rss_failures": [
+        {
+          "source": "Jack Morton",
+          "url": "https://jackmorton.com/feed",
+          "error": "HTTP Error 403: Forbidden"
         },
-        "report_age_seconds": {
-          "coverage": 59676,
-          "inspection": 59658,
-          "brief": 59647,
-          "rss": 58987
-        },
-        "active_collectors": [],
-        "latest_collectors": [
-          {
-            "id": 52157380990,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-27T19:08:33Z"
-          },
-          {
-            "id": 52155956292,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-27T18:57:05Z"
-          },
-          {
-            "id": 52155954960,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-27T18:57:04Z"
-          },
-          {
-            "id": 52154752041,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-27T18:46:58Z"
-          }
-        ],
-        "sources_opened": 157,
-        "sources_attempted": 182,
-        "rss_parsed": 41,
-        "rss_failed": 2,
-        "rss_failures": [
-          {
-            "source": "Jack Morton",
-            "url": "https://jackmorton.com/feed",
-            "error": "HTTP Error 403: Forbidden"
-          },
-          {
-            "source": "BP&O",
-            "url": "https://bpando.org/feed",
-            "error": "HTTP Error 403: Forbidden"
-          }
-        ],
-        "refresh_required": [
-          "source-coverage",
-          "project-inspections",
-          "editorial-brief",
-          "collection_report"
-        ],
-        "refreshed_during_alert": false,
-        "resume_in_editorial_pass": true
-      },
-      "latest_previous_wave_proof": {
-        "slot": "2026-12-27-12h",
-        "publication_commit": "257a80ec86a05d0caa3b56dec5e039b2252a6e62",
-        "base": "742be14c3653f4feb6c62b823dc4941e925b084a",
-        "projects": [
-          "myke-towers-el-padrino-allee-autorite-2026",
-          "mj-musical-costumes-archives-signes-scene-2026",
-          "rema-wizkid-feel-alright-objets-distance-regard-2026"
-        ],
-        "artifact_id": 17971807578,
-        "artifact_sha256": "0500721b436bd2984f2896dbb5b310821aee2b6caa371c19524c6c75d62127d3",
-        "artifact_digest_matches_github": true,
-        "verification_json_read_directly_from_zip": true,
-        "exact_verified_new_projects": true,
-        "commit_exactly_three_editorial_files": true,
-        "registry_wave_exact": true,
-        "runs": [
-          {
-            "id": 52099632051,
-            "name": "pages build and deployment",
-            "status": "completed",
-            "conclusion": "success",
-            "head": "257a80ec86a05d0caa3b56dec5e039b2252a6e62"
-          },
-          {
-            "id": 52099632878,
-            "name": "RADAR DA — rendu public",
-            "status": "completed",
-            "conclusion": "success",
-            "head": "257a80ec86a05d0caa3b56dec5e039b2252a6e62"
-          }
-        ],
-        "public_three_json_equal_editorial_commit": true,
-        "current_head_three_json_equal_editorial_commit": true,
-        "current_head": "6f009b5f07f5f25bc5b2f172eef5dac0f5c11955",
-        "counts_for_current_slot": false,
-        "new_visual_review_during_alert": false
-      },
-      "resume_editorial_slot": "2026-12-28-12h",
+        {
+          "source": "BP&O",
+          "url": "https://bpando.org/feed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "new_visual_review_during_alert": false,
+      "previous_visual_review_at": "2026-12-28T15:09:11.593Z",
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi de midi du 28 : vague éditoriale sans entrée ni nouvelles identités. Les passages éditoriaux du 27 après-midi et du 28 midi ont été interrompus par des demandes utilisateur ; aucune publication n’a été effectuée pendant ces recherches. Rapports distants du 27 à 18:57/19:08 UTC cohérents mais périmés de plus de seize heures ; aucun collecteur actif. Dernière publication réelle du 27 midi recontrôlée par lecture directe de verification.json dans son ZIP, SHA et trois identités exacts, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics et HEAD courant au commit. Cette preuve ne valide aucun créneau manquant. Anciens rapports locaux du 27 18:05 conservés par stash avant avance rapide sur les rapports distants plus récents. Aucune nouvelle fiche, collecte ou nouvelle vérification visuelle par cette alerte. 107 vagues régulières préservées ; six identités le 27 et zéro le 28 à ce contrôle. Midi du 28 à reprendre après rafraîchissement, sans relance utilisateur."
+      "note": "Suivi de 16 h 30 reçu à 16:32 Paris. Trois nouvelles identités exactes, commit aux trois JSON éditoriaux, registre de vague, Pages et Chromium réussis recontrôlés. verification.json relu directement du ZIP, empreinte égale à GitHub, trois JSON publics et HEAD courant égaux au commit éditorial. Rapports du repli local à 15:02 UTC frais et cohérents ; 160/182 ouvertures mécaniques et RSS 41/43, deux erreurs conservées. Aucun collecteur actif ni besoin de relance. Aucune nouvelle fiche, nouveau décompte ou nouvelle vérification visuelle par cette alerte : les quatre captures du passage éditorial de 16:09 restent la preuve visuelle datée. 108 vagues régulières préservées, trois identités aujourd’hui ; matin et midi incomplets, 20 heures à venir et anciens créneaux ouverts."
     }
   },
   "next_wave_preparation_history": [
