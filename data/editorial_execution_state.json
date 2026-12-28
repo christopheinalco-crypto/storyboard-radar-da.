@@ -44072,6 +44072,195 @@
         "first_step": "refresh_stale_collection_then_resume_editorial_research",
         "zero_publication_decision_validated": false
       }
+    },
+    "2026-12-28-16h": {
+      "id": "2026-12-28-16h",
+      "slot": "2026-12-28-16h",
+      "scheduled_at": "2026-12-28T15:00:00Z",
+      "scheduled_checkin_at": "2026-12-28T15:01:16.266Z",
+      "status": "incomplete",
+      "stage": "editorial_ready_for_publication",
+      "checked_at": "2026-12-28T15:06:14.818Z",
+      "resume_required": true,
+      "public_render_verified": false,
+      "repository_identity": {
+        "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "verified_by": "github_connector_get_repo"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback",
+        "wave_id": "local-20261228T150203Z",
+        "report_dates": {
+          "coverage": "2026-12-28T15:02:03.976174+00:00",
+          "inspection": "2026-12-28T15:02:21.083142+00:00",
+          "brief": "2026-12-28T15:02:36.181006+00:00",
+          "rss": "2026-12-28T15:02:36.325804+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 160,
+        "source_failures": 22,
+        "inspections_attempted": 160,
+        "inspections_opened": 156,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "prepared_not_published",
+        "collection": "Rapports sources de 13:24 UTC et RSS 13:41 périmés au démarrage. Aucun collecteur actif au contrôle API ; repli local autorisé sans extraction d’identifiant. 160/182 ouvertures mécaniques, 22 erreurs, 7024 liens ; 156/160 inspections, 103 images candidates ; brief de 33 pistes non approuvées et RSS 41/43 avec 16 candidats parcourus. Pas 160 lectures éditoriales.",
+        "dispatch_available": false,
+        "credential_access_not_retried": true,
+        "reviewed_candidates": [
+          {
+            "id": "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+            "url": "https://www.youtube.com/watch?v=IheUzodzG3w",
+            "date": "2026-12-25T17:01:15Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 17,
+            "decision": "selected_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Barnwell pour fonction du décor, Block pour valeurs et profondeur. Douze planches réellement vues le 27, sources et date relues pour reprise le 28 ; pas écoute ni analyse de synchronisation ou cadence de clignotement depuis les planches. Carton initial signalant des images potentiellement déclenchantes lu ; aucune activation audio/vidéo automatique. Couverture authentique sobre, gros plan de vêtement et bijoux plutôt que vue complète du dispositif. Film neuf du 25 à 17:01 UTC, fenêtre de 72 h à contrôler à nouveau avant écriture ; pas réemploi du concert photographié par RMR.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=IheUzodzG3w&t=18s",
+                "locator": "18–106 secondes, planches 1–5 : mur clair à petits écrans et casque, projection graphique, interprète et ombre de bras sur le mur ; plusieurs distances examinées."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=IheUzodzG3w&t=126s",
+                "locator": "126–196 secondes, planches 7–10 : grande grille lumineuse visible avec supports, haut-parleurs et nombreux câbles au sol et suspendus ; silhouettes comparées aux tableaux devant la projection."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/IheUzodzG3w/maxresdefault.jpg"
+          },
+          {
+            "id": "and2ble-bo-peep-repetition-accessoire-geste-2026",
+            "url": "https://www.youtube.com/watch?v=qxmoS620RpQ",
+            "date": "2026-12-26T11:00:02Z",
+            "scores": {
+              "choice": 3,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 15,
+            "decision": "selected_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Landis pour costume et lisibilité, Foster pour formations et poses, Auslander pour distinguer document de répétition et caméra de spectacle. Douze planches de la répétition réellement vues le 28, onze de SBS déjà vues le 27 ; pas écoute ni tempo ou dynamique déduits des images fixes. Note limitée à 15 : accessoires familiers, intérêt précis porté par la comparaison vêtements ordinaires/accessoires conservés et formations. Veto passé sur fonction de l’accessoire dans la lecture des poses, pas sur la seule mignonnerie. Nouveauté : révélation documentaire du 26, pas le spectacle du 25 hors fenêtre comme nouveau show. Première fiche unique du projet, aucune duplication de SHINee ou de la géométrie du plateau SBS. Couverture exacte de la répétition examinée, pas image de remplacement.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=qxmoS620RpQ&t=9s",
+                "locator": "9–35 secondes, planches 1–3 : ligne espacée, gants face au regard, mains près des joues et silhouettes en vêtements de ville dans le cadre large."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=qxmoS620RpQ&t=72s",
+                "locator": "72–98 secondes, planches 8–10 : groupe regroupé dans l’axe puis ouvert, mains et visages rapprochés, grands gants lisibles en tenue de répétition."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/qxmoS620RpQ/maxresdefault.jpg"
+          },
+          {
+            "id": "che-million-dollar-mansion-escalier-image-demultipliee-2026",
+            "url": "https://www.youtube.com/watch?v=9zBtKbbUeuU",
+            "date": "2026-12-25T21:00:01Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 17,
+            "decision": "selected_pending_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Block pour lignes, symétrie et valeurs ; Prince pour fonction des effets. Huit planches réellement vues lors de la recherche du 27, sources et date reprises le 28. Pas écoute, cadence de montage ni technique logicielle inventées ; crédits VFX établis sans garantie sur procédé ou usage/absence d’IA. Couverture composée originale du projet examinée, artiste vêtu, pas les plans de femme en tenue échancrée présents dans le film. Nouveau film du 25, chanson de mars explicitement distincte. Projet distinct de 2SDAY : autre œuvre, réalisateurs et choix visuel, pas nouvelle fiche pour une simple variante de la même vidéo.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=9zBtKbbUeuU&t=18s",
+                "locator": "18–52 secondes, planches 1–2 : escalier frontal, pièce à fenêtres et lustre ; silhouettes répétées, miroir et négatif comparés aux vues à repères architecturaux."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=9zBtKbbUeuU&t=54s",
+                "locator": "54–124 secondes, planches 3–6 : reprise de l’escalier et du salon, série de trois figures sur fond blanc, répétition diagonale et formes kaléidoscopiques ; huit planches vues, fin crédit comprise."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/9zBtKbbUeuU/maxresdefault.jpg"
+          }
+        ],
+        "visual_review": {
+          "ken": "12/12 planches, 101 images à 2 secondes examinées le 27 et notes reprises ; couvertures maxres/hqdefault/hq1/2/3 réellement vues. Aucun audio écouté.",
+          "and2ble": "12/12 planches de la répétition qxmoS620RpQ, 102 images à 1 seconde examinées le 28 ; hqdefault et maxres vues. Nouvelle vidéo primaire du 26 ; ancienne scène SBS du 25, onze planches examinées le 27, seulement comparateur documentaire.",
+          "che": "8/8 planches, 68 images à 2 secondes examinées le 27, couverture hqdefault et maxres vues ; artistes et effets originaux du film. Aucun audio écouté.",
+          "audio_listened": false
+        },
+        "excluded_candidates": [
+          {
+            "project": "Ancienne scène SBS AND2BLE 70A0f6hke5U",
+            "decision": "not_new_release",
+            "reason": "Vidéo du 25 à 11:49 UTC hors 72 h pour le 28 à 16 heures ; utilisée uniquement comme comparateur. La nouvelle information sélectionnée est la répétition du 26, cadre large et accessoires conservés en vêtements ordinaires."
+          },
+          {
+            "project": "G.Dep The Number",
+            "decision": "hold_visual_provenance",
+            "reason": "Relecture antérieure conservée, procédé synthétique soupçonné non documenté ; aucun nouveau justificatif."
+          },
+          {
+            "project": "Noah Kahan Dan / Tommee Profitt Noel / Kylie XMAS / Hyunjin DANG",
+            "decision": "stale_information",
+            "reason": "Mises en ligne antérieures déjà relevées ; articles récents insuffisants à créer une nouveauté."
+          },
+          {
+            "project": "Harry Styles Berlin Berlin / Jennie Less Than a Lover / THE BOYZ Gravity",
+            "decision": "hold_primary_visual_review",
+            "reason": "Nouvelles pistes découvertes en recherche web, source primaire et décision DA non examinées dans ce passage. Les articles seuls ne justifient pas de fiche ; à instruire, pas rejet éditorial."
+          },
+          {
+            "project": "Lisha G Hello Kitty / D$4 The Anthem / LAZER DIM Criminal Ways",
+            "decision": "hold_primary_review",
+            "reason": "Découverts dans listes ; date, visuels et angle à vérifier sur la source primaire avant tout score. Lisha article du 27 mais annonce première le 25 : date de reprise non retenue comme date de film."
+          },
+          {
+            "project": "Greek Myth Rap I Am The War",
+            "decision": "hold_visual_provenance",
+            "reason": "Calendrier seulement consulté ; rendu et mode de fabrication non vérifiés, pas publication."
+          },
+          {
+            "project": "Bae Jin Young 26 / WOOAH STRANGE / MBC 31 décembre",
+            "decision": "future_or_teaser",
+            "reason": "Sorties ou spectacle encore futurs, aperçus insuffisants à établir un choix DA de l’œuvre complète."
+          },
+          {
+            "project": "Mei Rui / TSO / Elvis / calendriers de concerts",
+            "decision": "not_substantially_new",
+            "reason": "Pistes anciennes ou dates de représentation sans nouvelle décision DA établie."
+          },
+          {
+            "project": "MJ / oftheblue / SHINee / Rema / Polo G / Stray Kids / Che 2SDAY",
+            "decision": "duplicate",
+            "reason": "Déjà publiés et vérifiés ; Che Million Dollar Mansion est un autre film avec autre équipe, pas réécriture de 2SDAY."
+          },
+          {
+            "project": "RSS livres / nécrologies / votes / interviews",
+            "decision": "not_selected",
+            "reason": "Actualité parcourue sans nouvelle réalisation scénique visuellement examinée. Les rapports restent une aide de découverte, pas sélection automatique."
+          }
+        ],
+        "novelty": "Deux films originaux du 25 encore dans les 72 heures à l’écriture prévue : Ken 17:01 UTC et Che 21:00 UTC. Nouvelle documentation de répétition AND2BLE du 26 à 11:00 UTC, montrant les accessoires et formations hors habillage de scène. La scène du 25 et le titre de Che datant de mars ne sont pas annoncés comme nouvelles sorties musicales du 28.",
+        "historical_recovery": "Reprise effective des pistes Ken/Che du passage interrompu du 27 ; AND2BLE ancienne scène périmée remplacée par instruction de la nouvelle répétition documentaire du 26. Les créneaux 27 après-midi/soir et 28 matin/midi restent ouverts ; aucune fermeture rétroactive par cette vague de 16 heures.",
+        "limits": "Pas écoute ni lecture de 3050 ouvrages Drive. Base théorique locale appliquée à des observations vérifiées. Pas procédé de VFX ni absence d’IA certifiés au-delà des crédits. Vignettes originales distantes, droits réservés sans licence ouverte inventée. AND2BLE note 15, lecture de costume et de formation, pas affirmation d’une nouvelle production monumentale."
+      },
+      "notes": "Trois fiches relues retenues en alternance clip/spectacle/clip, en attente d’écriture des trois JSON et de preuve publique exacte.",
+      "resume_plan": {
+        "slot": "2026-12-28-16h",
+        "first_step": "publish_three_editorial_json_then_exact_public_proof"
+      }
     }
   },
   "next_wave_preparation": {
@@ -44475,7 +44664,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-28T11:32:53.839Z",
+  "updated_at": "2026-12-28T15:06:14.818Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -44700,11 +44889,11 @@
       ]
     },
     "latest_refresh": {
-      "slot": "2026-12-27-12h",
-      "checked_at": "2026-12-27T11:09:17.766Z",
-      "wave_id": "local-20261227T110054Z",
-      "sources_opened": 162,
-      "sources_failed": 20,
+      "slot": "2026-12-28-16h",
+      "checked_at": "2026-12-28T15:06:14.818Z",
+      "wave_id": "local-20261228T150203Z",
+      "sources_opened": 160,
+      "sources_failed": 22,
       "rss_parsed": 41,
       "rss_failed": 2,
       "github_credentials_accessed": false,
@@ -45335,24 +45524,24 @@
       "notes": "6 heures et midi vérifiés, six identités uniques. Suivi de 16 h 30 reçu à 19:02 Paris : 16 heures sans passage éditorial enregistré, rapports périmés, créneau incomplet à reprendre. Midi recontrôlé et non recompté. 20 heures à venir. 107 vagues régulières, validations historiques et créneaux manquants préservés ; aucune nouvelle fiche pendant cette alerte. Contrôle du 28 midi : 20 heures le 27 sans publication enregistrée ; recherches de 16 heures interrompues et consignées séparément."
     },
     "2026-12-28": {
-      "checked_at": "2026-12-28T11:32:53.839Z",
+      "checked_at": "2026-12-28T15:06:14.818Z",
       "verified_slots": [],
       "verified_new_projects": 0,
       "incomplete_slots": [
         "2026-12-28-06h",
-        "2026-12-28-12h"
+        "2026-12-28-12h",
+        "2026-12-28-16h"
       ],
       "upcoming_slots": [
-        "2026-12-28-16h",
         "2026-12-28-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-28-12h",
+      "resume_priority": "2026-12-28-16h",
       "last_followup_checked_at": "2026-12-28T11:32:53.839Z",
       "last_followup_slot": "2026-12-28-12h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
-      "notes": "6 heures et midi sans publication éditoriale enregistrée ; midi prioritaire à reprendre. 16 et 20 heures à venir. Dernière vraie vague le 27 midi, recontrôlée sans recompte. Aucun nouveau projet pendant ce suivi."
+      "notes": "Matin et midi incomplets ; 16 heures en préparation avec trois candidats relus. Aucun nouveau projet encore compté. 20 heures à venir et créneaux anciens préservés."
     }
   },
   "public_render_format_recovery": {
