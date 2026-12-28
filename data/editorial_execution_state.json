@@ -5465,6 +5465,47 @@
             "text": "Chaque objet change la façon dont les personnages peuvent se regarder."
           }
         ]
+      },
+      {
+        "id": "2026-12-28-16h",
+        "slot": "2026-12-28-16h",
+        "status": "public_verified",
+        "projects": [
+          "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+          "and2ble-bo-peep-repetition-accessoire-geste-2026",
+          "che-million-dollar-mansion-escalier-image-demultipliee-2026"
+        ],
+        "count": 3,
+        "publication_commit": "f130221bfa7aa3192f43a998c58cc4cb7b666385",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 444,
+        "published_at": "2026-12-28T15:06:37.631Z",
+        "verified_at": "2026-12-28T15:07:46.753Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52322145373",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52322147374",
+        "artifact_id": 18062185877,
+        "artifact_sha256": "4469cf9b0784c8dfbc832a6d92da459616b5bb84ec1f3ca6ecd0adf75ec9ef22",
+        "proof_head": "f130221bfa7aa3192f43a998c58cc4cb7b666385",
+        "proof_base": "13388253fba3b9595729d820b2cfc689d0be5d6d",
+        "verified_new_projects": [
+          "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+          "and2ble-bo-peep-repetition-accessoire-geste-2026",
+          "che-million-dollar-mansion-escalier-image-demultipliee-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+            "text": "Le dispositif qui éclaire devient aussi un décor avec lequel le corps compose."
+          },
+          {
+            "project_id": "and2ble-bo-peep-repetition-accessoire-geste-2026",
+            "text": "Le costume concentre ses signes sur les parties du corps que la pose met en avant."
+          },
+          {
+            "project_id": "che-million-dollar-mansion-escalier-image-demultipliee-2026",
+            "text": "Le décor donne un repère stable que le traitement de l’image peut ensuite dérégler."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -43768,7 +43809,13 @@
           }
         ],
         "audio_listened": false,
-        "additional_holds": "Noah Kahan Dan déjà annoncé le 22 ; Tommee Profitt Noel daté du 4 décembre, pas nouveautés malgré articles récents. TSO tournée annoncée en septembre, Elvis production de novembre, pas nouvelle information DA prouvée. G.Dep provenance visuelle incertaine déjà en attente. Aucun score final ni sélection prétendue validée."
+        "additional_holds": "Noah Kahan Dan déjà annoncé le 22 ; Tommee Profitt Noel daté du 4 décembre, pas nouveautés malgré articles récents. TSO tournée annoncée en septembre, Elvis production de novembre, pas nouvelle information DA prouvée. G.Dep provenance visuelle incertaine déjà en attente. Aucun score final ni sélection prétendue validée.",
+        "resume_outcome": {
+          "checked_at": "2026-12-28T15:09:12.625Z",
+          "new_publication_slot": "2026-12-28-16h",
+          "publication_commit": "f130221bfa7aa3192f43a998c58cc4cb7b666385",
+          "note": "Ken et Che repris comme nouveaux films encore frais dans la vague régulière du 28 à 16 heures. La scène AND2BLE du 25 est périmée ; la nouvelle documentation de répétition du 26 a été examinée et publiée. Cette reprise ne clôture pas 16 heures le 27."
+        }
       }
     },
     "2026-12-27-20h": {
@@ -44078,11 +44125,11 @@
       "slot": "2026-12-28-16h",
       "scheduled_at": "2026-12-28T15:00:00Z",
       "scheduled_checkin_at": "2026-12-28T15:01:16.266Z",
-      "status": "incomplete",
-      "stage": "editorial_ready_for_publication",
-      "checked_at": "2026-12-28T15:06:14.818Z",
-      "resume_required": true,
-      "public_render_verified": false,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-28T15:09:11.593Z",
+      "resume_required": false,
+      "public_render_verified": true,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
@@ -44107,7 +44154,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "prepared_not_published",
+        "status": "completed_with_exact_public_proof",
         "collection": "Rapports sources de 13:24 UTC et RSS 13:41 périmés au démarrage. Aucun collecteur actif au contrôle API ; repli local autorisé sans extraction d’identifiant. 160/182 ouvertures mécaniques, 22 erreurs, 7024 liens ; 156/160 inspections, 103 images candidates ; brief de 33 pistes non approuvées et RSS 41/43 avec 16 candidats parcourus. Pas 160 lectures éditoriales.",
         "dispatch_available": false,
         "credential_access_not_retried": true,
@@ -44124,7 +44171,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "selected_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Barnwell pour fonction du décor, Block pour valeurs et profondeur. Douze planches réellement vues le 27, sources et date relues pour reprise le 28 ; pas écoute ni analyse de synchronisation ou cadence de clignotement depuis les planches. Carton initial signalant des images potentiellement déclenchantes lu ; aucune activation audio/vidéo automatique. Couverture authentique sobre, gros plan de vêtement et bijoux plutôt que vue complète du dispositif. Film neuf du 25 à 17:01 UTC, fenêtre de 72 h à contrôler à nouveau avant écriture ; pas réemploi du concert photographié par RMR.",
             "evidence": [
@@ -44151,7 +44198,7 @@
               "freshness": 2
             },
             "total": 15,
-            "decision": "selected_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Landis pour costume et lisibilité, Foster pour formations et poses, Auslander pour distinguer document de répétition et caméra de spectacle. Douze planches de la répétition réellement vues le 28, onze de SBS déjà vues le 27 ; pas écoute ni tempo ou dynamique déduits des images fixes. Note limitée à 15 : accessoires familiers, intérêt précis porté par la comparaison vêtements ordinaires/accessoires conservés et formations. Veto passé sur fonction de l’accessoire dans la lecture des poses, pas sur la seule mignonnerie. Nouveauté : révélation documentaire du 26, pas le spectacle du 25 hors fenêtre comme nouveau show. Première fiche unique du projet, aucune duplication de SHINee ou de la géométrie du plateau SBS. Couverture exacte de la répétition examinée, pas image de remplacement.",
             "evidence": [
@@ -44178,7 +44225,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "selected_pending_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Block pour lignes, symétrie et valeurs ; Prince pour fonction des effets. Huit planches réellement vues lors de la recherche du 27, sources et date reprises le 28. Pas écoute, cadence de montage ni technique logicielle inventées ; crédits VFX établis sans garantie sur procédé ou usage/absence d’IA. Couverture composée originale du projet examinée, artiste vêtu, pas les plans de femme en tenue échancrée présents dans le film. Nouveau film du 25, chanson de mars explicitement distincte. Projet distinct de 2SDAY : autre œuvre, réalisateurs et choix visuel, pas nouvelle fiche pour une simple variante de la même vidéo.",
             "evidence": [
@@ -44256,11 +44303,89 @@
         "historical_recovery": "Reprise effective des pistes Ken/Che du passage interrompu du 27 ; AND2BLE ancienne scène périmée remplacée par instruction de la nouvelle répétition documentaire du 26. Les créneaux 27 après-midi/soir et 28 matin/midi restent ouverts ; aucune fermeture rétroactive par cette vague de 16 heures.",
         "limits": "Pas écoute ni lecture de 3050 ouvrages Drive. Base théorique locale appliquée à des observations vérifiées. Pas procédé de VFX ni absence d’IA certifiés au-delà des crédits. Vignettes originales distantes, droits réservés sans licence ouverte inventée. AND2BLE note 15, lecture de costume et de formation, pas affirmation d’une nouvelle production monumentale."
       },
-      "notes": "Trois fiches relues retenues en alternance clip/spectacle/clip, en attente d’écriture des trois JSON et de preuve publique exacte.",
+      "notes": "Vague régulière de 16 heures achevée : Ken Carson deaf note, nouvelle répétition AND2BLE du 26 et film distinct de Che Million Dollar Mansion. Trois nouvelles identités en alternance clip/spectacle/clip, un seul commit aux trois JSON. Preuve Chromium exacte relue dans le ZIP, SHA et identités exacts, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics au commit. Quatre captures examinées. Les créneaux historiques incomplets restent ouverts ; aucun recyclage de la scène SBS du 25 comme nouveauté.",
       "resume_plan": {
         "slot": "2026-12-28-16h",
-        "first_step": "publish_three_editorial_json_then_exact_public_proof"
-      }
+        "first_step": "completed",
+        "completed_at": "2026-12-28T15:07:46.753Z"
+      },
+      "publication": {
+        "id": "2026-12-28-16h",
+        "slot": "2026-12-28-16h",
+        "status": "public_verified",
+        "projects": [
+          "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+          "and2ble-bo-peep-repetition-accessoire-geste-2026",
+          "che-million-dollar-mansion-escalier-image-demultipliee-2026"
+        ],
+        "count": 3,
+        "publication_commit": "f130221bfa7aa3192f43a998c58cc4cb7b666385",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 444,
+        "published_at": "2026-12-28T15:06:37.631Z",
+        "verified_at": "2026-12-28T15:07:46.753Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52322145373",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52322147374",
+        "artifact_id": 18062185877,
+        "artifact_sha256": "4469cf9b0784c8dfbc832a6d92da459616b5bb84ec1f3ca6ecd0adf75ec9ef22",
+        "proof_head": "f130221bfa7aa3192f43a998c58cc4cb7b666385",
+        "proof_base": "13388253fba3b9595729d820b2cfc689d0be5d6d",
+        "verified_new_projects": [
+          "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+          "and2ble-bo-peep-repetition-accessoire-geste-2026",
+          "che-million-dollar-mansion-escalier-image-demultipliee-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+            "text": "Le dispositif qui éclaire devient aussi un décor avec lequel le corps compose."
+          },
+          {
+            "project_id": "and2ble-bo-peep-repetition-accessoire-geste-2026",
+            "text": "Le costume concentre ses signes sur les parties du corps que la pose met en avant."
+          },
+          {
+            "project_id": "che-million-dollar-mansion-escalier-image-demultipliee-2026",
+            "text": "Le décor donne un repère stable que le traitement de l’image peut ensuite dérégler."
+          }
+        ]
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 52322145373,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385"
+        },
+        "chromium": {
+          "run_id": 52322147374,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "f130221bfa7aa3192f43a998c58cc4cb7b666385"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-28T15:09:11.593Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 52322147374,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "ken-carson-deaf-note-lumiere-appareil-visible-2026",
+          "and2ble-bo-peep-repetition-accessoire-geste-2026",
+          "che-million-dollar-mansion-escalier-image-demultipliee-2026"
+        ],
+        "result": "Les trois images authentiques chargent et correspondent aux couvertures examinées : portrait Ken avec veste et chaînes, AND2BLE en salle de répétition avec gants, Che au centre d’un escalier avec copies latérales. Les trois décryptages sont ouverts ; paragraphes Idée & DA, enseignements et surlignages lisibles. Carte Ken visible dans le flux. Le bandeau fixe recouvre toujours une bande des captures longues ; absence de correction d’interface et de garantie de capture sans recouvrement.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues et masque des débuts de sections. Les trois couvertures officielles maxres sont décodées ; Ken et Che présentent une pénombre propre aux images originales, Che inclut ses copies photographiques originales. La couverture Ken est un gros plan, pas la vue complète de la grille lumineuse analysée. AND2BLE montre la répétition du 26, pas le spectacle du 25. Parties lisibles des analyses, enseignements et surlignages réellement examinées. Aucun changement de l’interface ni garantie de capture sans recouvrement."
+      },
+      "next_regular_slot": "2026-12-28-20h"
     }
   },
   "next_wave_preparation": {
@@ -44664,7 +44789,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-28T15:06:14.818Z",
+  "updated_at": "2026-12-28T15:09:12.628Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -45524,24 +45649,25 @@
       "notes": "6 heures et midi vérifiés, six identités uniques. Suivi de 16 h 30 reçu à 19:02 Paris : 16 heures sans passage éditorial enregistré, rapports périmés, créneau incomplet à reprendre. Midi recontrôlé et non recompté. 20 heures à venir. 107 vagues régulières, validations historiques et créneaux manquants préservés ; aucune nouvelle fiche pendant cette alerte. Contrôle du 28 midi : 20 heures le 27 sans publication enregistrée ; recherches de 16 heures interrompues et consignées séparément."
     },
     "2026-12-28": {
-      "checked_at": "2026-12-28T15:06:14.818Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
+      "checked_at": "2026-12-28T15:09:11.593Z",
+      "verified_slots": [
+        "2026-12-28-16h"
+      ],
+      "verified_new_projects": 3,
       "incomplete_slots": [
         "2026-12-28-06h",
-        "2026-12-28-12h",
-        "2026-12-28-16h"
+        "2026-12-28-12h"
       ],
       "upcoming_slots": [
         "2026-12-28-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-28-16h",
+      "resume_priority": null,
       "last_followup_checked_at": "2026-12-28T11:32:53.839Z",
       "last_followup_slot": "2026-12-28-12h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
-      "notes": "Matin et midi incomplets ; 16 heures en préparation avec trois candidats relus. Aucun nouveau projet encore compté. 20 heures à venir et créneaux anciens préservés."
+      "notes": "16 heures vérifié avec trois nouvelles identités uniques. Matin et midi du 28 restent incomplets ; 20 heures à venir. 108 vagues régulières suivies, validations historiques inchangées ; journée ni complète ni déclarée ponctuelle. Reprise des recherches interrompues du 27 sans clôturer les anciens créneaux manquants."
     }
   },
   "public_render_format_recovery": {
