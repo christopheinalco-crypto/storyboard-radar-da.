@@ -44622,6 +44622,191 @@
         "notification_required": false,
         "note": "Suivi de 16 h 30 reçu à 16:32 Paris. Trois nouvelles identités exactes, commit aux trois JSON éditoriaux, registre de vague, Pages et Chromium réussis recontrôlés. verification.json relu directement du ZIP, empreinte égale à GitHub, trois JSON publics et HEAD courant égaux au commit éditorial. Rapports du repli local à 15:02 UTC frais et cohérents ; 160/182 ouvertures mécaniques et RSS 41/43, deux erreurs conservées. Aucun collecteur actif ni besoin de relance. Aucune nouvelle fiche, nouveau décompte ou nouvelle vérification visuelle par cette alerte : les quatre captures du passage éditorial de 16:09 restent la preuve visuelle datée. 108 vagues régulières préservées, trois identités aujourd’hui ; matin et midi incomplets, 20 heures à venir et anciens créneaux ouverts."
       }
+    },
+    "2026-12-28-20h": {
+      "id": "2026-12-28-20h",
+      "slot": "2026-12-28-20h",
+      "scheduled_at": "2026-12-28T19:00:00Z",
+      "scheduled_checkin_at": "2026-12-28T19:04:20.529Z",
+      "status": "incomplete",
+      "stage": "editorial_review_complete_pending_publication",
+      "checked_at": "2026-12-28T19:14:54.293Z",
+      "resume_required": true,
+      "public_render_verified": false,
+      "repository_identity": {
+        "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "verified_by": "github_connector_get_repo"
+      },
+      "baseline": {
+        "head": "9c1782bb2a1cd5f4bc53cb1d028f31d655b7d393",
+        "feed_blob": "852e2c5472697b863fe0468742526c59f82cdd3f",
+        "analyses_blob": "11899ab9d83092081b497ed4629b75d770dbcbeb",
+        "index_blob": "fb9ac35efb234bf81a3d2456ff6c8903073c4ead"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback",
+        "wave_id": "local-20261228T190507Z",
+        "report_dates": {
+          "coverage": "2026-12-28T19:05:07.323089+00:00",
+          "inspection": "2026-12-28T19:05:26.143713+00:00",
+          "brief": "2026-12-28T19:05:34.277436+00:00",
+          "rss": "2026-12-28T19:05:34.400415+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 157,
+        "source_failures": 25,
+        "inspections_attempted": 160,
+        "inspections_opened": 160,
+        "rss_parsed": 40,
+        "rss_failed": 3,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "selected_reread_pending_publication",
+        "collection": "Rapports de 15:02 périmés au démarrage ; aucune collecte active au contrôle API. Repli local existant terminé : 182 tentatives, 157 ouvertures mécaniques, 25 erreurs ; 160 inspections ouvertes, 113 images candidates ; 35 pistes de brief non approuvées et 16 candidats RSS parcourus. Pas 157 lectures éditoriales.",
+        "dispatch_available": false,
+        "credential_access_not_retried": true,
+        "reviewed_candidates": [
+          {
+            "id": "face-yourself-ungrateful-mur-ecrans-collectif-2026",
+            "url": "https://www.youtube.com/watch?v=EtEM1vuDT9w",
+            "date": "2026-12-28T05:00:06Z",
+            "scores": {
+              "choice": 3,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 16,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Auslander, présence et médiation, dans la base locale ; Block pour cadre et relation des surfaces. Dix planches réellement examinées, pas écoute ni analyse de synchronisation ou cadence. Mur présenté comme image visible, pas assurance de fabrication physique ou de procédé analogique. Couverture officielle sobre au cercueil, liée au tableau visible vers 1:42, signalée comme couverture plutôt que vue du mur ; maxres et hq1/2/3 comparées. Score limité à 16 : dispositif familier, intérêt porté par la relation entre présence collective proche et distribution sur les écrans. Pas intention attribuée à DiCarlo en l’absence de déclaration. Crédits caméra et réalisation établis par la source primaire ; aucune conclusion sur l’absence d’IA dans la fabrication. Projet unique contrôlé contre les trois fichiers éditoriaux.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=EtEM1vuDT9w&t=12s",
+                "locator": "12–32 secondes, planches 0–1 : mur de téléviseurs contenant les visages, interface de montage, puis chanteuse et groupe dans la pièce basse de plafond. Bords et formats de diffusion comparés au cadre rapproché."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=EtEM1vuDT9w&t=38s",
+                "locator": "38–110 secondes, planches 2–6 : portraits et instrumentistes distribués entre plusieurs téléviseurs inclinés ; cadres rapprochés du groupe et de la foule derrière lui. Contrôle complémentaire jusqu’au dernier plan, planches 7–9."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/EtEM1vuDT9w/maxresdefault.jpg"
+          },
+          {
+            "id": "illit-press-start-japan-encore-costume-saison-2026",
+            "url": "https://www.youtube.com/watch?v=BACYGuQjvNQ",
+            "date": "2026-12-27T14:30:01Z",
+            "scores": {
+              "choice": 3,
+              "effect": 3,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 15,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Landis et Street pour fonction du costume, Block pour hiérarchie des masses, Auslander pour captation versus regard en salle. Douze planches réellement vues, pas écoute ni dynamique chorégraphique déduite des images fixes. Limite assumée 15/20 : principe modeste mais précis, pas nouveauté monumentale ni intention attestée. Nouvelle captation du 27 d’un autre événement que les MMA et Blue Dragon déjà au flux ; pas seconde fiche du même numéro télévisé. Le film Pop Holiday déjà traité est une autre œuvre, pas cette captation. Dates des quatre concerts recoupées, jour exact d’enregistrement non affirmé. Couverture officielle maxres examinée, portrait authentique lié au numéro et non vue générale ; aucune image de substitution.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=BACYGuQjvNQ&t=36s",
+                "locator": "36–88 secondes, planches 2–4 : plans larges devant la façade illustrée et les rubans, silhouettes blanc/noir/denim comparées aux danseuses noires ; détails des bonnets et serre-têtes dans les plans proches."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=BACYGuQjvNQ&t=108s",
+                "locator": "108–196 secondes, planches 6–10 : alternance des échelles, groupe central et danseuses, accessoires différenciés au-dessus des visages, grandes masses apparentées. Planche 11 : logo final seulement."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/BACYGuQjvNQ/maxresdefault.jpg"
+          },
+          {
+            "id": "babychiefdoit-ghetto-love-story-livre-costume-2026",
+            "url": "https://www.youtube.com/watch?v=PxyCAEjVaz4",
+            "date": "2026-12-27T18:00:12Z",
+            "scores": {
+              "choice": 4,
+              "effect": 3,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 17,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Barnwell pour accessoire qui structure le récit, Street et Landis pour costume comme code de rôle, Block pour reprise d’un motif graphique. Quatorze planches réellement vues ; pas écoute, synchronisation musicale ni dialogues inventés. Le titre de juin est distingué du clip nouveau du 27. Réalisation et écriture attribuées au carton final lisible, aucun crédit de costume ou maquillage inventé. Ni âge réel des interprètes ni technique de vieillissement affirmés ; apparence du personnage seulement. Les vidéos verticales sont constatées dans le générique, pas qualifiées d’archives authentifiées ou d’UGC autorisé sans preuve. Couverture maxres comparée à hqdefault : conteur vêtu et livre, en évitant les plans de danse plus dénudés. Score 17 pour l’articulation précise accessoire/costume/générique, pas pour l’ancienneté ou la popularité du morceau.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=PxyCAEjVaz4&t=20s",
+                "locator": "0–34 secondes, planches 0–1 : pyjamas, peluche, conteur aux cheveux gris, pull et livre noir/or avec le titre. Crédit visuel From Director Creed autour de 0:42, planche 2."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=PxyCAEjVaz4&t=200s",
+                "locator": "200–242 secondes, planches 11–13 : retour aux enfants, lits et peluches, puis générique sur page ornée et deux fenêtres verticales de danse ; carton final Written and Directed by Director Creed réellement lu."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/PxyCAEjVaz4/maxresdefault.jpg"
+          }
+        ],
+        "visual_review": {
+          "face_yourself": "10/10 planches, 86 images à deux secondes ; hqdefault, maxres et hq1/2/3 examinées. Couverture au cercueil officielle retenue, pas image du mur d’écrans.",
+          "illit": "12/12 planches, 101 images à deux secondes ; hqdefault et maxres examinées. Captation nouvelle du 27, jour de prise de vues non établi.",
+          "babychiefdoit": "14/14 planches, 123 images à deux secondes ; hqdefault et maxres examinées. Livre et costume dans le prologue, retour aux enfants et générique ornés vérifiés.",
+          "the_boyz": "13/13 planches de Gravity examinées, 111 images à deux secondes ; montage documentaire de répétitions, coulisses et plusieurs vues de scène. Pas captation intégrale de Gravity.",
+          "audio_listened": false
+        },
+        "excluded_candidates": [
+          {
+            "project": "THE BOYZ Gravity jsEz0LL1Myo",
+            "decision": "hold_stronger_concert_evidence",
+            "reason": "Source primaire neuve du 28 et 13 planches examinées. Document rétrospectif mêlant coulisses, répétition et vues de scène : plusieurs dispositifs distincts, pas assez de repères du même choix scénique pour une seconde fiche spectacle solide. Ne pas traiter les trois minutes comme captation complète de Gravity."
+          },
+          {
+            "project": "Harry Styles Berlin Berlin Acp5P_5gs-M",
+            "decision": "hold_visual_review",
+            "reason": "Document de studio neuf du 27 découvert, réalisateur et contexte à recouper ; pas d’images examinées ici, pas sélection sur la seule description secondaire."
+          },
+          {
+            "project": "Jennie Less Than a Lover",
+            "decision": "stale_information",
+            "reason": "Reprises du 28 mais film primaire du 23 juillet, hors fenêtre ; pas nouveauté."
+          },
+          {
+            "project": "HOSHI TTEOKBOKKI / 1K Phew NEW HEAVEN / PixAI Clouded Window",
+            "decision": "stale_information",
+            "reason": "Dates primaires ou projets antérieurs à la fenêtre : Hoshi 25 à 09:00 UTC, NEW HEAVEN 18 décembre, PixAI 18 décembre. Visuels générés explicitement signalés pour PixAI, aussi hors politique."
+          },
+          {
+            "project": "Hurricane Wisdom NIL bGoTQ0HSUjs",
+            "decision": "hold_primary_visual_review",
+            "reason": "ID découvert, conflit de date 25/26 à résoudre en UTC ; pas inspection des images dans ce passage. Date de l’article du 28 non retenue comme date du film."
+          },
+          {
+            "project": "ILLIT MMA / Blue Dragon / Pop Holiday, Ken Carson / Che / AND2BLE",
+            "decision": "duplicate",
+            "reason": "Œuvres déjà publiées. La captation du concert japonais est un autre événement, pas republication des deux numéros TV ni du film de pâtisserie."
+          },
+          {
+            "project": "Brief catalogue et RSS",
+            "decision": "not_selected",
+            "reason": "Annuaire, top films annuel, matériel, calendriers, projets sans date nouvelle, anciens dispositifs Mei Rui, MJ déjà publié, livres/votes/nécrologies : pas décision DA nouvelle établie sur ces listes. Kennedy Honors nouvelle piste à instruire, aucune image ni sélection dans ce passage."
+          },
+          {
+            "project": "Bae Jin Young / WOOAH / MBC 31 décembre",
+            "decision": "future_or_teaser",
+            "reason": "Pas publication d’une annonce comme analyse de l’œuvre complète."
+          }
+        ],
+        "novelty": "Trois nouvelles vidéos officielles : Face Yourself 28 décembre 05:00 UTC, ILLIT concert japonais 27 décembre 14:30 UTC, BabyChiefDoIt nouveau film 27 décembre 18:00 UTC pour morceau de juin. Alternance clip/spectacle/clip, deux clips prioritaires. Trois retenus après lecture élargie ; absence de seconde production scénique assez documentée pour cinq sans remplissage.",
+        "historical_recovery": "Pistes THE BOYZ/Harry/Jennie du 16 heures effectivement reprises : THE BOYZ vu entièrement en échantillonnage, Jennie exclue sur sa date réelle, Harry conserve la limite de preuve. Les créneaux historiques incomplets ne sont ni remplacés ni clôturés par la vague courante.",
+        "limits": "Pas audio entendu, pas 3050 ouvrages Drive lus. Base théorique locale utilisée comme grille, pas preuve d’intention. Images officielles distantes, droits réservés sans licence ouverte inventée. Pas certification de fabrication sans IA. Jour exact de prise de vues ILLIT non affirmé."
+      },
+      "resume_plan": {
+        "slot": "2026-12-28-20h",
+        "first_step": "publish_three_editorial_json_together_then_exact_public_render"
+      }
     }
   },
   "next_wave_preparation": {
@@ -45025,7 +45210,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-28T15:33:17.430Z",
+  "updated_at": "2026-12-28T19:14:54.293Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -45885,18 +46070,17 @@
       "notes": "6 heures et midi vérifiés, six identités uniques. Suivi de 16 h 30 reçu à 19:02 Paris : 16 heures sans passage éditorial enregistré, rapports périmés, créneau incomplet à reprendre. Midi recontrôlé et non recompté. 20 heures à venir. 107 vagues régulières, validations historiques et créneaux manquants préservés ; aucune nouvelle fiche pendant cette alerte. Contrôle du 28 midi : 20 heures le 27 sans publication enregistrée ; recherches de 16 heures interrompues et consignées séparément."
     },
     "2026-12-28": {
-      "checked_at": "2026-12-28T15:33:17.430Z",
+      "checked_at": "2026-12-28T19:14:54.293Z",
       "verified_slots": [
         "2026-12-28-16h"
       ],
       "verified_new_projects": 3,
       "incomplete_slots": [
         "2026-12-28-06h",
-        "2026-12-28-12h"
-      ],
-      "upcoming_slots": [
+        "2026-12-28-12h",
         "2026-12-28-20h"
       ],
+      "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
