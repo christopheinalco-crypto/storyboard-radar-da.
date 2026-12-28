@@ -5506,6 +5506,47 @@
             "text": "Le décor donne un repère stable que le traitement de l’image peut ensuite dérégler."
           }
         ]
+      },
+      {
+        "id": "2026-12-28-20h",
+        "slot": "2026-12-28-20h",
+        "status": "public_verified",
+        "projects": [
+          "face-yourself-ungrateful-mur-ecrans-collectif-2026",
+          "illit-press-start-japan-encore-costume-saison-2026",
+          "babychiefdoit-ghetto-love-story-livre-costume-2026"
+        ],
+        "count": 3,
+        "publication_commit": "a2473d8783f8d6f9b47b66929eef372b4200f36e",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 447,
+        "published_at": "2026-12-28T19:15:33.159Z",
+        "verified_at": "2026-12-28T19:16:40.918Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52366549505",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52366551525",
+        "artifact_id": 18079927813,
+        "artifact_sha256": "8a4fb8b2500faf101c182f7ea852deaa44aac7301bce39d7a8404a1286827966",
+        "proof_head": "a2473d8783f8d6f9b47b66929eef372b4200f36e",
+        "proof_base": "a5fa02528e394069f6fdabd031e19bab1d6820d0",
+        "verified_new_projects": [
+          "face-yourself-ungrateful-mur-ecrans-collectif-2026",
+          "illit-press-start-japan-encore-costume-saison-2026",
+          "babychiefdoit-ghetto-love-story-livre-costume-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "face-yourself-ungrateful-mur-ecrans-collectif-2026",
+            "text": "Le mur d’écrans transforme une proximité humaine en occupation du décor."
+          },
+          {
+            "project_id": "illit-press-start-japan-encore-costume-saison-2026",
+            "text": "Un accessoire peut individualiser chaque visage sans défaire l’ensemble."
+          },
+          {
+            "project_id": "babychiefdoit-ghetto-love-story-livre-costume-2026",
+            "text": "Le livre relie le récit joué et les images de participation."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -44628,11 +44669,11 @@
       "slot": "2026-12-28-20h",
       "scheduled_at": "2026-12-28T19:00:00Z",
       "scheduled_checkin_at": "2026-12-28T19:04:20.529Z",
-      "status": "incomplete",
-      "stage": "editorial_review_complete_pending_publication",
-      "checked_at": "2026-12-28T19:14:54.293Z",
-      "resume_required": true,
-      "public_render_verified": false,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-28T19:17:48.513Z",
+      "resume_required": false,
+      "public_render_verified": true,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
@@ -44663,7 +44704,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "selected_reread_pending_publication",
+        "status": "completed_with_exact_public_proof",
         "collection": "Rapports de 15:02 périmés au démarrage ; aucune collecte active au contrôle API. Repli local existant terminé : 182 tentatives, 157 ouvertures mécaniques, 25 erreurs ; 160 inspections ouvertes, 113 images candidates ; 35 pistes de brief non approuvées et 16 candidats RSS parcourus. Pas 157 lectures éditoriales.",
         "dispatch_available": false,
         "credential_access_not_retried": true,
@@ -44680,7 +44721,7 @@
               "freshness": 3
             },
             "total": 16,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Auslander, présence et médiation, dans la base locale ; Block pour cadre et relation des surfaces. Dix planches réellement examinées, pas écoute ni analyse de synchronisation ou cadence. Mur présenté comme image visible, pas assurance de fabrication physique ou de procédé analogique. Couverture officielle sobre au cercueil, liée au tableau visible vers 1:42, signalée comme couverture plutôt que vue du mur ; maxres et hq1/2/3 comparées. Score limité à 16 : dispositif familier, intérêt porté par la relation entre présence collective proche et distribution sur les écrans. Pas intention attribuée à DiCarlo en l’absence de déclaration. Crédits caméra et réalisation établis par la source primaire ; aucune conclusion sur l’absence d’IA dans la fabrication. Projet unique contrôlé contre les trois fichiers éditoriaux.",
             "evidence": [
@@ -44707,7 +44748,7 @@
               "freshness": 3
             },
             "total": 15,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Landis et Street pour fonction du costume, Block pour hiérarchie des masses, Auslander pour captation versus regard en salle. Douze planches réellement vues, pas écoute ni dynamique chorégraphique déduite des images fixes. Limite assumée 15/20 : principe modeste mais précis, pas nouveauté monumentale ni intention attestée. Nouvelle captation du 27 d’un autre événement que les MMA et Blue Dragon déjà au flux ; pas seconde fiche du même numéro télévisé. Le film Pop Holiday déjà traité est une autre œuvre, pas cette captation. Dates des quatre concerts recoupées, jour exact d’enregistrement non affirmé. Couverture officielle maxres examinée, portrait authentique lié au numéro et non vue générale ; aucune image de substitution.",
             "evidence": [
@@ -44734,7 +44775,7 @@
               "freshness": 3
             },
             "total": 17,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Barnwell pour accessoire qui structure le récit, Street et Landis pour costume comme code de rôle, Block pour reprise d’un motif graphique. Quatorze planches réellement vues ; pas écoute, synchronisation musicale ni dialogues inventés. Le titre de juin est distingué du clip nouveau du 27. Réalisation et écriture attribuées au carton final lisible, aucun crédit de costume ou maquillage inventé. Ni âge réel des interprètes ni technique de vieillissement affirmés ; apparence du personnage seulement. Les vidéos verticales sont constatées dans le générique, pas qualifiées d’archives authentifiées ou d’UGC autorisé sans preuve. Couverture maxres comparée à hqdefault : conteur vêtu et livre, en évitant les plans de danse plus dénudés. Score 17 pour l’articulation précise accessoire/costume/générique, pas pour l’ancienneté ou la popularité du morceau.",
             "evidence": [
@@ -44801,12 +44842,95 @@
         ],
         "novelty": "Trois nouvelles vidéos officielles : Face Yourself 28 décembre 05:00 UTC, ILLIT concert japonais 27 décembre 14:30 UTC, BabyChiefDoIt nouveau film 27 décembre 18:00 UTC pour morceau de juin. Alternance clip/spectacle/clip, deux clips prioritaires. Trois retenus après lecture élargie ; absence de seconde production scénique assez documentée pour cinq sans remplissage.",
         "historical_recovery": "Pistes THE BOYZ/Harry/Jennie du 16 heures effectivement reprises : THE BOYZ vu entièrement en échantillonnage, Jennie exclue sur sa date réelle, Harry conserve la limite de preuve. Les créneaux historiques incomplets ne sont ni remplacés ni clôturés par la vague courante.",
-        "limits": "Pas audio entendu, pas 3050 ouvrages Drive lus. Base théorique locale utilisée comme grille, pas preuve d’intention. Images officielles distantes, droits réservés sans licence ouverte inventée. Pas certification de fabrication sans IA. Jour exact de prise de vues ILLIT non affirmé."
+        "limits": "Pas audio entendu, pas 3050 ouvrages Drive lus. Base théorique locale utilisée comme grille, pas preuve d’intention. Images officielles distantes, droits réservés sans licence ouverte inventée. Pas certification de fabrication sans IA. Jour exact de prise de vues ILLIT non affirmé.",
+        "selection_count": 3,
+        "no_filler": true
       },
       "resume_plan": {
         "slot": "2026-12-28-20h",
-        "first_step": "publish_three_editorial_json_together_then_exact_public_render"
-      }
+        "first_step": "completed",
+        "completed_at": "2026-12-28T19:16:40.918Z"
+      },
+      "publication": {
+        "id": "2026-12-28-20h",
+        "slot": "2026-12-28-20h",
+        "status": "public_verified",
+        "projects": [
+          "face-yourself-ungrateful-mur-ecrans-collectif-2026",
+          "illit-press-start-japan-encore-costume-saison-2026",
+          "babychiefdoit-ghetto-love-story-livre-costume-2026"
+        ],
+        "count": 3,
+        "publication_commit": "a2473d8783f8d6f9b47b66929eef372b4200f36e",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 447,
+        "published_at": "2026-12-28T19:15:33.159Z",
+        "verified_at": "2026-12-28T19:16:40.918Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52366549505",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52366551525",
+        "artifact_id": 18079927813,
+        "artifact_sha256": "8a4fb8b2500faf101c182f7ea852deaa44aac7301bce39d7a8404a1286827966",
+        "proof_head": "a2473d8783f8d6f9b47b66929eef372b4200f36e",
+        "proof_base": "a5fa02528e394069f6fdabd031e19bab1d6820d0",
+        "verified_new_projects": [
+          "face-yourself-ungrateful-mur-ecrans-collectif-2026",
+          "illit-press-start-japan-encore-costume-saison-2026",
+          "babychiefdoit-ghetto-love-story-livre-costume-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "face-yourself-ungrateful-mur-ecrans-collectif-2026",
+            "text": "Le mur d’écrans transforme une proximité humaine en occupation du décor."
+          },
+          {
+            "project_id": "illit-press-start-japan-encore-costume-saison-2026",
+            "text": "Un accessoire peut individualiser chaque visage sans défaire l’ensemble."
+          },
+          {
+            "project_id": "babychiefdoit-ghetto-love-story-livre-costume-2026",
+            "text": "Le livre relie le récit joué et les images de participation."
+          }
+        ]
+      },
+      "notes": "Vague régulière de 20 heures achevée : Face Yourself Ungrateful, captation ILLIT PRESS START ENCORE in JAPAN et nouveau film BabyChiefDoIt Ghetto Love Story. Trois nouvelles identités en alternance clip/spectacle/clip, un seul commit aux trois JSON. Rapport Chromium exact relu directement dans le ZIP, SHA et identités concordants, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics au commit. Quatre captures réellement examinées. Aucun rattrapage historique fermé par substitution.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 52366549505,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a2473d8783f8d6f9b47b66929eef372b4200f36e"
+        },
+        "chromium": {
+          "run_id": 52366551525,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a2473d8783f8d6f9b47b66929eef372b4200f36e"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-28T19:17:48.513Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 52366551525,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "face-yourself-ungrateful-mur-ecrans-collectif-2026",
+          "illit-press-start-japan-encore-costume-saison-2026",
+          "babychiefdoit-ghetto-love-story-livre-costume-2026"
+        ],
+        "result": "Les trois couvertures officielles maxres sont chargées et correspondent aux images examinées : cercueil de Face Yourself, portrait ILLIT vêtu de blanc/noir et conteur BabyChiefDoIt tenant le livre. Les trois décryptages sont ouverts ; paragraphes Idée & DA, enseignements et surlignages lisibles. Carte Face Yourself visible en tête du flux. Le bandeau fixe recouvre toujours une bande des captures longues ; aucune correction d’interface ni garantie de capture sans recouvrement.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues et masque des débuts de sections. Les trois couvertures officielles maxres sont décodées et lisibles ; pas affirmation de captures intégralement dégagées. Aucun changement de l’interface pendant la veille."
+      },
+      "trigger_delay_minutes": 4.34,
+      "publication_delay_minutes": 15.55,
+      "site_verification_completed_at": "2026-12-28T19:16:40.918Z"
     }
   },
   "next_wave_preparation": {
@@ -45210,7 +45334,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-28T19:14:54.293Z",
+  "updated_at": "2026-12-28T19:18:08.295Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -46070,15 +46194,15 @@
       "notes": "6 heures et midi vérifiés, six identités uniques. Suivi de 16 h 30 reçu à 19:02 Paris : 16 heures sans passage éditorial enregistré, rapports périmés, créneau incomplet à reprendre. Midi recontrôlé et non recompté. 20 heures à venir. 107 vagues régulières, validations historiques et créneaux manquants préservés ; aucune nouvelle fiche pendant cette alerte. Contrôle du 28 midi : 20 heures le 27 sans publication enregistrée ; recherches de 16 heures interrompues et consignées séparément."
     },
     "2026-12-28": {
-      "checked_at": "2026-12-28T19:14:54.293Z",
+      "checked_at": "2026-12-28T19:17:48.513Z",
       "verified_slots": [
-        "2026-12-28-16h"
+        "2026-12-28-16h",
+        "2026-12-28-20h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 6,
       "incomplete_slots": [
         "2026-12-28-06h",
-        "2026-12-28-12h",
-        "2026-12-28-20h"
+        "2026-12-28-12h"
       ],
       "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
@@ -46087,7 +46211,7 @@
       "last_followup_checked_at": "2026-12-28T15:33:17.430Z",
       "last_followup_slot": "2026-12-28-16h",
       "last_followup_status": "publication_verified_exact",
-      "notes": "16 heures vérifié avec trois nouvelles identités uniques. Matin et midi du 28 restent incomplets ; 20 heures à venir. 108 vagues régulières suivies, validations historiques inchangées ; journée ni complète ni déclarée ponctuelle. Reprise des recherches interrompues du 27 sans clôturer les anciens créneaux manquants. Suivi de 16:30 reçu à 16:32 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire."
+      "notes": "16 heures et 20 heures vérifiées avec six nouvelles identités uniques. Matin et midi du 28 restent incomplets ; journée ni complète ni déclarée ponctuelle. 109 vagues régulières suivies, validations historiques inchangées. Les pistes reprises du passage antérieur ne ferment pas les créneaux manquants. Trois fiches du soir nouvellement vérifiées, pas déploiement sans nouveautés."
     }
   },
   "public_render_format_recovery": {
