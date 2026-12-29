@@ -45064,8 +45064,8 @@
       "slot": "2026-12-29-06h",
       "scheduled_at": "2026-12-29T05:00:00Z",
       "status": "incomplete",
-      "stage": "editorial_pass_not_recorded_and_reports_stale",
-      "checked_at": "2026-12-29T07:32:11.151Z",
+      "stage": "editorial_review_complete_pending_publication",
+      "checked_at": "2026-12-29T07:41:50.070Z",
       "resume_required": true,
       "public_render_verified": false,
       "published_count": 0,
@@ -45261,10 +45261,206 @@
       "notes": "Suivi de 6 h 30 déclenché à 8:31 Paris. Aucune entrée éditoriale ni publication du créneau de 6 heures dans le registre ; les trois JSON éditoriaux du HEAD et du site restent exactement ceux de la vague du 28 à 20 heures. Les commits nocturnes de collecte ne sont donc pas une nouvelle veille. Rapports cohérents mais périmés de plus de sept heures ; aucun collecteur actif au contrôle API. La dernière vraie publication du 28 est recontrôlée par lecture directe de verification.json dans son ZIP, SHA/IDs exacts, empreinte GitHub concordante, Pages/Chromium réussis et données publiques identiques au commit. Cette preuve ne valide pas le créneau du 29 à 6 heures. Aucune sélection éditoriale exécutée par cette alerte ; absence de fiche ne vaut pas décision justifiée de zéro sujet. Reprise requise au prochain passage éditorial : rafraîchir seulement les collectes manquantes ou périmées, puis rechercher et publier la vague de 6 heures séparément de midi. Aucun sujet publié ni nouveau décompte pendant cette alerte.",
       "resume_plan": {
         "slot": "2026-12-29-06h",
-        "first_step": "refresh_stale_source_and_rss_reports_after_checking_active_runs",
-        "then": "editorial_selection_deduplication_visuals_publication_and_exact_public_proof",
+        "first_step": "publish_three_editorial_json_together_then_exact_public_render",
         "next_regular_slot": "2026-12-29-12h",
         "historical_slots_must_remain_separate": true
+      },
+      "scheduled_checkin_at": "2026-12-29T07:33:23.656Z",
+      "baseline": {
+        "head": "8368f148ffb5cd8e205db1e0d335cf2b57bb9e07",
+        "feed_blob": "0383d5fb2519decf5cf6a4c73228a247663ae07e",
+        "analyses_blob": "c8303095ed2fbe8d06b1116f0d9bc2f74bba5603",
+        "index_blob": "fb9ac35efb234bf81a3d2456ff6c8903073c4ead"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback",
+        "wave_id": "local-20261229T073406Z",
+        "report_dates": {
+          "coverage": "2026-12-29T07:34:06.183127+00:00",
+          "inspection": "2026-12-29T07:34:21.456583+00:00",
+          "brief": "2026-12-29T07:34:28.340434+00:00",
+          "rss": "2026-12-29T07:34:28.488507+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 161,
+        "source_failures": 21,
+        "inspections_attempted": 160,
+        "inspections_opened": 159,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "selected_reread_pending_publication",
+        "collection": "Rapports de la nuit périmés et aucun collecteur actif au démarrage. Repli local existant achevé : 161/182 ouvertures mécaniques, 21 erreurs, 6924 liens ; 159/160 inspections et 107 images candidates ; brief de 34 pistes non approuvées et 22 candidats RSS parcourus. Pas 161 lectures éditoriales.",
+        "dispatch_available": false,
+        "credential_access_not_retried": true,
+        "reviewed_candidates": [
+          {
+            "id": "anastasya-snow-falls-cadre-ornement-2026",
+            "url": "https://www.youtube.com/watch?v=7leO9iMg_Rs",
+            "date": "2026-12-29T04:00:25Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 17,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Block pour cadre, formes et continuité ; Barnwell pour passage d’un motif d’habillage à une fonction d’espace, d’après la base locale. Douze planches réellement vues, pas écoute ni synchronisation musicale déduite des images fixes. Animation originale du projet, pas illustration fabriquée en remplacement ; provenance officielle et production FLiiiP Design établies sans certification d’un procédé manuel ou d’absence d’IA dans chaque étape. Le relais Exile est explicitement automatique, pas seconde parole d’expert. Pas interprétation du lore présentée comme fait. Couverture maxres et hq1 comparées, portrait sobre retenu. Identité absente du flux, des analyses et du registre.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=7leO9iMg_Rs&t=0s",
+                "locator": "0–16 secondes, planche 0 : bordure sombre à motifs répétés, ouverture sur ville enneigée et grand escalier ; comparaison avec les scènes centrales et figures latérales vers 120–138 secondes, planche 6."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=7leO9iMg_Rs&t=140s",
+                "locator": "140–196 secondes, planches 7–10 : cadre autour du paysage, portraits dorés compartimentés, puis fenêtres cintrées découpant la ville dans les plans finaux. Douze planches examinées, logos compris."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/7leO9iMg_Rs/maxresdefault.jpg"
+          },
+          {
+            "id": "kennedy-honors-2026-cadre-ceremonie-portraits",
+            "url": "https://www.youtube.com/watch?v=wrl-a4I83ZA",
+            "date": "2026-12-28T17:04:25Z",
+            "scores": {
+              "choice": 3,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 16,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Howard pour relation plateau-public, Block pour proportions et cadre, Auslander pour distinguer espace vu en salle, écrans de scène et montage des réactions. Onze planches réellement vues, pas écoute ni déclaration sur synchronisation. Nouveauté : diffusion publique du 27 et highlights du 28 ; gala du 7 explicitement daté, jamais annoncé comme tenu le 28. Des extraits promotionnels existaient avant la diffusion ; pas prétention de première révélation de chaque élément du décor. Aucune fiche antérieure Kennedy au flux/analyses/registre. Intention officielle limitée à l’hommage, stratégie scénographique donnée comme lecture. Couverture maxres et hq1/2/3 comparées : portrait officiel des cinq honorés retenu et nature du visuel indiquée, pas vue générale inventée. Aucun nom de scénographe attribué sans crédit.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=wrl-a4I83ZA&t=0s",
+                "locator": "0–8 secondes, planche 0 : tables rondes au parterre et contour lumineux de la façade. Planches 1 et 6 : prises de parole sur fond de lignes verticales dorées, comparées au plan général."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=wrl-a4I83ZA&t=126s",
+                "locator": "126–176 secondes, planches 7–9 : grands portraits monochromes, Paul Anka au premier plan, musiciens et vues de la salle ; rapport d’échelle comparé aux prises de parole sur fond doré. Planches 10 : fin et logo."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/wrl-a4I83ZA/maxresdefault.jpg"
+          },
+          {
+            "id": "lipstickerz-gravity-piece-effacee-lumiere-2026",
+            "url": "https://www.youtube.com/watch?v=JeGiV5k04sI",
+            "date": "2026-12-28T09:00:10Z",
+            "scores": {
+              "choice": 3,
+              "effect": 3,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 15,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Palmer pour action de la lumière sur ce qui devient visible, Block pour valeurs, profondeur et contours. Dix planches réellement vues, pas écoute ni accélération de montage ou synchronisation affirmées. Note limitée à 15 : transformation simple, intérêt précis dans l’effacement des limites tout en gardant des repères stables, pas seule description d’une palette. Deux états comparés pour dépasser l’effet de surface ; pas métaphore gravitationnelle plaquée sur le titre. Pas certitude de fabrication de la sphère, de brume physique ou absence de postproduction. L.IP et Aeon forment le duo annoncé ; présence d’instrumentistes dans l’image sans inventer leurs noms ou leur statut de membres. Couverture officielle maxres et variante hq1 comparées. Projet distinct de THE BOYZ Gravity ; aucun doublon de titre seul.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=JeGiV5k04sI&t=18s",
+                "locator": "18–88 secondes, planches 1–4 : globe blanc au-dessus du groupe, fenêtres et poutres lisibles, tapis et amplis, silhouettes sombres et masques dans les vues proches."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=JeGiV5k04sI&t=126s",
+                "locator": "126–170 secondes, planches 7–9 : fond bleu lumineux et brumeux, musiciens et instruments détachés, globe toujours visible ; comparaison des vues larges avec le premier état de la même pièce."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/JeGiV5k04sI/maxresdefault.jpg"
+          }
+        ],
+        "visual_review": {
+          "anastasya": "12/12 planches, 104 images à deux secondes examinées ; maxres et hq1 réellement vues. Animation originale de la publication, pas visuel de substitution.",
+          "kennedy": "11/11 planches, 96 images à deux secondes ; maxres et hq1/2/3 réellement examinées. Couverture portrait des honorés, pas photographie du plateau.",
+          "lipstickerz": "10/10 planches, 88 images à deux secondes ; maxres et hq1 réellement examinées. Comparaison des états lisible/brumeux, pas seule palette.",
+          "harry_styles": "15/15 planches, 128 images à cinq secondes examinées pour Berlin Berlin Acp5P_5gs-M ; documentaire de studio, pas nouveau clip d’un morceau. Angle encore trop générique ici.",
+          "new_villain": "12/12 planches, 103 images à deux secondes pour QoZVCD7YYis ; performance masquée devant fresque de train, source de diffusion Paka The Plug recoupée avec HHHeadz.",
+          "crisba": "11/11 planches, 92 images à deux secondes pour sKjOB7Pjw4s ; trois situations de couple et de performance examinées, contraste costume/lumière trop descriptif dans cet angle.",
+          "audio_listened": false
+        },
+        "excluded_candidates": [
+          {
+            "project": "Harry Styles Berlin Berlin Acp5P_5gs-M",
+            "decision": "hold_stronger_da_angle",
+            "scores": {
+              "choice": 2,
+              "effect": 3,
+              "lesson": 2,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 13,
+            "reason": "Piste antérieure réellement reprise et quinze planches vues, crédits primaires établis ; documentaire de studio neuf du 27, travail collectif visible, mais angle DA ici trop générique pour une fiche. Pas classé comme clip de chanson pour remplir la priorité clips."
+          },
+          {
+            "project": "New Villain Altering The Timeline QoZVCD7YYis",
+            "decision": "hold_stronger_da_angle",
+            "scores": {
+              "choice": 2,
+              "effect": 2,
+              "lesson": 2,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 12,
+            "reason": "Douze planches vues : fresque de train et passage, tenue blanc/rouge et visage masqué ; lecture encore descriptive. Ne pas inventer voyage temporel ou intention depuis le titre. Procédé du portail initial non documenté."
+          },
+          {
+            "project": "Crisba Tombélé sKjOB7Pjw4s",
+            "decision": "hold_stronger_da_angle",
+            "scores": {
+              "choice": 2,
+              "effect": 3,
+              "lesson": 2,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 13,
+            "reason": "Nouveau clip du 27 et onze planches vues. Costume et lumière distinguent les tableaux, mais le mécanisme proposé reste trop interchangeable ; pas publication de remplissage."
+          },
+          {
+            "project": "VOID TAG Lost in Seoul City b-SqBbdh7bY",
+            "decision": "excluded_generated_visuals",
+            "reason": "Vidéo primaire déclarée AI Ver. par GENIE MUSIC ; exclue de la sélection visuelle sans examen complémentaire."
+          },
+          {
+            "project": "Bae Jin Young 26 / WOOAH STRANGE",
+            "decision": "future_or_teaser",
+            "reason": "Sorties prévues le 29 à 09:00 UTC, encore futures lors de la recherche ; ne pas analyser les teasers comme œuvres complètes."
+          },
+          {
+            "project": "Sean Rii Meme Tonight / Travis Scott Burn This Shit Down / Hurricane Wisdom NIL",
+            "decision": "not_recent_new_information",
+            "reason": "Dates primaires ou recoupées antérieures aux reprises d’articles : Sean 10/11, Travis 23, Hurricane 25 ; pas sélection de la reprise du 28 comme nouveauté."
+          },
+          {
+            "project": "THE BOYZ Gravity",
+            "decision": "hold_stronger_concert_evidence",
+            "reason": "Treize planches déjà vues lors de la vague précédente ; reste montage de coulisses et plusieurs dispositifs, sans lecture scénique assez précise. Homonymie sans rapport avec le clip LIPSTICKERZ."
+          },
+          {
+            "project": "JISOO Gayo rehearsal NNYhxCPh6Ss / Utah Nice Gwamo / Nikanor Le Temps",
+            "decision": "hold_primary_visual_review",
+            "reason": "Pistes élargies découvertes, mais visuels non examinés dans ce passage. Ne pas prétendre avoir analysé les films ni décider depuis le synopsis."
+          },
+          {
+            "project": "Catalogue / RSS autres pistes",
+            "decision": "not_selected",
+            "reason": "Top films, anciens portfolios non datés, annuaires et pages de matériel ; RSS votes, nécrologies, rénovation, chiffres de billetterie et contenus sans choix DA nouveau examiné. MJ costume déjà publié. Galileo, Megan Hilty et podcast Creech restent pistes à instruire, pas rejet de leurs qualités."
+          }
+        ],
+        "novelty": "Deux nouveaux clips originaux (Anastasya 29 à 04:00 UTC et LIPSTICKERZ 28 à 09:00 UTC) encadrent le nouveau document officiel d’une cérémonie diffusée le 27 (highlights 28 à 17:04 UTC). Gala du 7 décembre explicite. Trois projets retenus après six films/documents entièrement examinés en échantillonnage et recherche élargie ; plusieurs scores sous seuil écartés. Pas deuxième spectacle suffisamment instruit pour cinq sans remplissage.",
+        "historical_recovery": "Reprise effective des pistes Harry Styles et Kennedy ouvertes le 28, LIPSTICKERZ repéré dans le catalogue musical antérieur et instruit sur primaire. Le créneau courant est bien celui du 29 à 6 heures reçu en retard ; pas assimilation à midi ni fermeture des anciens créneaux manquants.",
+        "limits": "Pas audio écouté, pas lecture de 3050 ouvrages Drive. Base théorique locale utilisée, pas source d’intention. Vignettes originales distantes et droits réservés sans licence ouverte inventée. Animation FLiiiP créditée sans assurance non documentée sur chaque procédé de fabrication. Limites du montage highlights et portraits de couverture explicités."
       }
     }
   },
@@ -45669,7 +45865,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29T07:32:11.151Z",
+  "updated_at": "2026-12-29T07:41:50.070Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
