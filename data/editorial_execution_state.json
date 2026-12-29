@@ -5588,6 +5588,47 @@
             "text": "La scène prend de l’ampleur quand les limites de la pièce deviennent moins présentes."
           }
         ]
+      },
+      {
+        "id": "2026-12-29-12h",
+        "slot": "2026-12-29-12h",
+        "status": "public_verified",
+        "projects": [
+          "bae-jin-young-26-bureau-fete-meme-decor-2026",
+          "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+          "wooah-strange-noir-reflets-silhouettes-2026"
+        ],
+        "count": 3,
+        "publication_commit": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 453,
+        "published_at": "2026-12-29T11:15:54.067Z",
+        "verified_at": "2026-12-29T11:17:20.029Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52508873767",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52508876792",
+        "artifact_id": 18140320586,
+        "artifact_sha256": "ebe0944f9c84c03000c22d324899e93725cb39b7e9399b1261e8f13671f220e0",
+        "proof_head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f",
+        "proof_base": "f53c5ea29068587e88f48b73de6894d6e2bb67f5",
+        "verified_new_projects": [
+          "bae-jin-young-26-bureau-fete-meme-decor-2026",
+          "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+          "wooah-strange-noir-reflets-silhouettes-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "bae-jin-young-26-bureau-fete-meme-decor-2026",
+            "text": "Le décor change de fonction quand d’autres personnes peuvent s’en servir."
+          },
+          {
+            "project_id": "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+            "text": "Le groupe règle la taille du cadre autour de l’interprète."
+          },
+          {
+            "project_id": "wooah-strange-noir-reflets-silhouettes-2026",
+            "text": "La continuité du costume rend le changement de décor plus sensible."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -45604,11 +45645,11 @@
       "slot": "2026-12-29-12h",
       "scheduled_at": "2026-12-29T11:00:00Z",
       "scheduled_checkin_at": "2026-12-29T11:04:07.376Z",
-      "status": "incomplete",
-      "stage": "editorial_review_complete_pending_publication",
-      "checked_at": "2026-12-29T11:15:06.648Z",
-      "resume_required": true,
-      "public_render_verified": false,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-29T11:18:57.103Z",
+      "resume_required": false,
+      "public_render_verified": true,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
@@ -45639,7 +45680,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "selected_reread_pending_publication",
+        "status": "completed_with_exact_public_proof",
         "collection": "Rapports du matin périmés et aucun collecteur actif au démarrage. Repli local existant achevé : 162/182 ouvertures mécaniques, 20 erreurs, 6986 liens ; 159/160 inspections et 107 images candidates ; brief de 34 pistes non approuvées et 22 candidats RSS parcourus. Pas 162 lectures éditoriales.",
         "dispatch_available": false,
         "credential_access_not_retried": true,
@@ -45656,7 +45697,7 @@
               "freshness": 3
             },
             "total": 17,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Barnwell pour changement de fonction du décor et rôle des accessoires, Block pour repères et densité, d’après la base locale. Neuf planches réellement vues ; pas écoute, dialogues ou synchronisation musicale déduits des images fixes. Pièces apparentées décrites sans certifier un seul plateau de tournage. Retour au bureau observé sans trancher rêve et fait. Aucun nom de réalisateur, de décorateur ou de styliste inventé. Teaser et clip complet explicitement distingués. Sports Kyunghyang et News1 refusent le terminal en 403, aucun contournement ; recoupement légitime avec SBS et annonce officielle. Couverture maxres examinée, habillée et liée au décor étudié.",
             "evidence": [
@@ -45683,7 +45724,7 @@
               "freshness": 3
             },
             "total": 16,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Foster pour formations et poses, Howard pour relation corps/espace, Auslander pour captation et points de vue, d’après la base locale. Dix planches réellement vues à cinq secondes : ne permettent pas d’établir tempo, trajectoires continues ou synchronisation musicale ; texte limité aux compositions et échelles de cadre. Nouvelle documentation du 28 d’un autre événement que le plateau NPOP CLICK du 21 déjà publié ; aucune duplication de cette production. Date du show du 25 conservée comme contexte, pas nouvelle création annoncée le 28. Pas nom de chorégraphe inventé. Couverture maxres réellement examinée, composition du groupe et tenue centrale sobre.",
             "evidence": [
@@ -45710,7 +45751,7 @@
               "freshness": 3
             },
             "total": 15,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Landis et Street pour lisibilité du costume en situation, Block et Albers pour rapport figure/fond et valeurs, d’après la base locale. Dix planches réellement vues, pas écoute ni rythme de coupe affirmé. Comparaison de trois conditions visibles plutôt que symbolique automatique du noir. Échiquier et volume noir constatés sans inventer intrigue de jeu ou métaphore forcée. Aucune technique de pluie ou de postproduction certifiée ; pas nom de réalisateur ou styliste inventé. Note limitée à 15 : principe simple, rendu précis par les comparaisons de silhouettes, pas prétention de rupture esthétique. Maxres et hq1 réellement examinées : groupe habillé et cuisine lisible, aucun visuel de substitution.",
             "evidence": [
@@ -45806,14 +45847,97 @@
         ],
         "novelty": "Deux nouveaux clips originaux du 29 à 09:00 UTC et nouvelle documentation de répétition JISOO du 28. Trois projets retenus après cinq films/extraits examinés en échantillonnage, dossier Bazart et prospection élargie ; absence de second spectacle actuel suffisamment étayé pour cinq sans remplissage. Alternance clip/spectacle/clip, deux clips prioritaires.",
         "historical_recovery": "Reprise effective des attentes du matin : Bae/WOOAH sortis depuis, JISOO primaire et images examinés. L’heure de midi reste un nouveau créneau ; anciens manquants préservés, aucune substitution par la vague déjà validée du matin.",
-        "limits": "Pas audio écouté, pas lecture de 3050 ouvrages Drive. Base théorique locale utilisée, pas source d’intention. Vignettes originales distantes et droits réservés sans licence ouverte inventée. Aucun procédé de VFX ni absence d’IA certifiés au-delà de la provenance. Deux refus 403 de médias Bae non contournés ; autre média légitime lu et source primaire complète vérifiée."
+        "limits": "Pas audio écouté, pas lecture de 3050 ouvrages Drive. Base théorique locale utilisée, pas source d’intention. Vignettes originales distantes et droits réservés sans licence ouverte inventée. Aucun procédé de VFX ni absence d’IA certifiés au-delà de la provenance. Deux refus 403 de médias Bae non contournés ; autre média légitime lu et source primaire complète vérifiée.",
+        "selection_count": 3,
+        "no_filler": true
       },
       "resume_plan": {
         "slot": "2026-12-29-12h",
-        "first_step": "publish_three_editorial_json_together_then_exact_public_render",
-        "next_regular_slot": "2026-12-29-16h",
-        "historical_slots_must_remain_separate": true
-      }
+        "first_step": "completed",
+        "completed_at": "2026-12-29T11:17:20.029Z"
+      },
+      "publication": {
+        "id": "2026-12-29-12h",
+        "slot": "2026-12-29-12h",
+        "status": "public_verified",
+        "projects": [
+          "bae-jin-young-26-bureau-fete-meme-decor-2026",
+          "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+          "wooah-strange-noir-reflets-silhouettes-2026"
+        ],
+        "count": 3,
+        "publication_commit": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 453,
+        "published_at": "2026-12-29T11:15:54.067Z",
+        "verified_at": "2026-12-29T11:17:20.029Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52508873767",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52508876792",
+        "artifact_id": 18140320586,
+        "artifact_sha256": "ebe0944f9c84c03000c22d324899e93725cb39b7e9399b1261e8f13671f220e0",
+        "proof_head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f",
+        "proof_base": "f53c5ea29068587e88f48b73de6894d6e2bb67f5",
+        "verified_new_projects": [
+          "bae-jin-young-26-bureau-fete-meme-decor-2026",
+          "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+          "wooah-strange-noir-reflets-silhouettes-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "bae-jin-young-26-bureau-fete-meme-decor-2026",
+            "text": "Le décor change de fonction quand d’autres personnes peuvent s’en servir."
+          },
+          {
+            "project_id": "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+            "text": "Le groupe règle la taille du cadre autour de l’interprète."
+          },
+          {
+            "project_id": "wooah-strange-noir-reflets-silhouettes-2026",
+            "text": "La continuité du costume rend le changement de décor plus sensible."
+          }
+        ]
+      },
+      "notes": "Vague régulière de midi achevée : nouveaux clips Bae Jin Young 26 et WOOAH STRANGE sortis le matin, encadrant la nouvelle répétition documentaire JISOO du 28. Trois identités uniques en alternance clip/spectacle/clip, un seul commit aux trois JSON. Rapport Chromium exact relu directement dans le ZIP, SHA et identités concordants, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics au commit. Quatre captures réellement examinées. Archive Bazart écartée sur date primaire réelle et autres sujets insuffisants laissés en recherche ; pas remplissage ni clôture d’anciens créneaux par substitution.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 52508873767,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f"
+        },
+        "chromium": {
+          "run_id": 52508876792,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-29T11:18:57.103Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 52508876792,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "bae-jin-young-26-bureau-fete-meme-decor-2026",
+          "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+          "wooah-strange-noir-reflets-silhouettes-2026"
+        ],
+        "result": "Les trois couvertures officielles maxres sont chargées et correspondent aux images examinées : Bae en pull bordeaux devant les photos et ballons, JISOO au centre d’une arche de danseurs, WOOAH en noir devant la cuisine bleue. Les trois décryptages sont ouverts ; paragraphes Idée & DA, enseignements et surlignages lisibles. Carte Bae visible en tête du flux. Le bandeau fixe recouvre toujours une bande des captures longues ; aucune correction d’interface ni garantie de capture sans recouvrement.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues et masque des débuts de sections. Les trois couvertures officielles maxres sont décodées et lisibles ; pas affirmation de captures intégralement dégagées. Aucun changement de l’interface pendant la veille."
+      },
+      "published_count": 3,
+      "trigger_delay_minutes": 4.12,
+      "publication_delay_minutes": 15.9,
+      "site_verification_completed_at": "2026-12-29T11:17:20.029Z",
+      "next_regular_slot": "2026-12-29-16h"
     }
   },
   "next_wave_preparation": {
@@ -46217,7 +46341,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29T11:15:06.648Z",
+  "updated_at": "2026-12-29T11:19:23.776Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -47097,14 +47221,13 @@
       "notes": "16 heures et 20 heures vérifiées avec six nouvelles identités uniques. Matin et midi du 28 restent incomplets ; journée ni complète ni déclarée ponctuelle. 109 vagues régulières suivies, validations historiques inchangées. Les pistes reprises du passage antérieur ne ferment pas les créneaux manquants. Trois fiches du soir nouvellement vérifiées, pas déploiement sans nouveautés. Suivi de 20 h 30 préparé en avance puis achevé à 20:30:19 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire."
     },
     "2026-12-29": {
-      "checked_at": "2026-12-29T11:15:06.648Z",
+      "checked_at": "2026-12-29T11:18:57.103Z",
       "verified_slots": [
-        "2026-12-29-06h"
-      ],
-      "verified_new_projects": 3,
-      "incomplete_slots": [
+        "2026-12-29-06h",
         "2026-12-29-12h"
       ],
+      "verified_new_projects": 6,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-29-16h",
         "2026-12-29-20h"
@@ -47115,7 +47238,7 @@
       "last_followup_checked_at": "2026-12-29T07:32:11.151Z",
       "last_followup_slot": "2026-12-29-06h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
-      "notes": "6 heures vérifié après reprise tardive, trois nouvelles identités uniques. Midi, 16 heures et 20 heures restent à venir ; journée ni complète ni déclarée ponctuelle. 110 vagues régulières suivies, validations historiques inchangées. Le constat de suivi à 8:31 est résolu par cette publication réelle, pas par les seules collectes nocturnes. Anciens créneaux manquants préservés."
+      "notes": "6 heures et midi vérifiés, six nouvelles identités uniques aujourd’hui. Le matin a été repris après déclenchement tardif ; 16 heures et 20 heures restent à venir. Journée ni complète ni déclarée ponctuelle. 111 vagues régulières suivies, validations historiques inchangées. Les anciens créneaux manquants demeurent séparés et ouverts."
     }
   },
   "public_render_format_recovery": {
@@ -47510,14 +47633,14 @@
       "note": "L’alerte16h30nepubliaitrien ; repriseéditorialedistincte17h17, troisnouveautésvérifiées17h22. Anciennealerteconservée."
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-29-06h",
-      "publication_commit": "3c1e5aef7253667067089ef962deaf0b6a223263",
+      "slot": "2026-12-29-12h",
+      "publication_commit": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f",
       "projects": [
-        "anastasya-snow-falls-cadre-ornement-2026",
-        "kennedy-honors-2026-cadre-ceremonie-portraits",
-        "lipstickerz-gravity-piece-effacee-lumiere-2026"
+        "bae-jin-young-26-bureau-fete-meme-decor-2026",
+        "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+        "wooah-strange-noir-reflets-silhouettes-2026"
       ],
-      "verified_at": "2026-12-29T07:43:46.208Z"
+      "verified_at": "2026-12-29T11:17:20.029Z"
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -52019,12 +52142,12 @@
         "trigger_delay_minutes": 153.39
       }
     },
-    "last_editorial_update_at": "2026-12-29T07:45:28.019Z",
-    "last_verified_slot": "2026-12-29-06h",
-    "next_editorial_slot": "2026-12-29-12h",
+    "last_editorial_update_at": "2026-12-29T11:19:23.776Z",
+    "last_verified_slot": "2026-12-29-12h",
+    "next_editorial_slot": "2026-12-29-16h",
     "resume_editorial_slot": null,
     "resolved_slot": "2026-12-23-06h",
-    "latest_editorial_verified_slot": "2026-12-29-06h",
+    "latest_editorial_verified_slot": "2026-12-29-12h",
     "last_check": {
       "slot": "2026-12-29-06h",
       "checked_at": "2026-12-29T07:32:11.151Z",
