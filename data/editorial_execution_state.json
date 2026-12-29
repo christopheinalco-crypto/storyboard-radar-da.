@@ -5670,6 +5670,47 @@
             "text": "Un accessoire prend du poids parce qu’il relie une personne à une autre."
           }
         ]
+      },
+      {
+        "id": "2026-12-29-20h",
+        "slot": "2026-12-29-20h",
+        "status": "public_verified",
+        "projects": [
+          "sza-low-cercles-corps-decor-2026",
+          "soyeon-kian84-mbc-2026-salle-devient-scene",
+          "pippp-my-vibe-camera-entre-amies-2026"
+        ],
+        "count": 3,
+        "publication_commit": "d07e613f09b72eadb111ee9f3455fae880650e63",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 459,
+        "published_at": "2026-12-29T19:12:54.084Z",
+        "verified_at": "2026-12-29T19:14:02.983Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52593880548",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52593881511",
+        "artifact_id": 18174294108,
+        "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
+        "proof_head": "d07e613f09b72eadb111ee9f3455fae880650e63",
+        "proof_base": "c02f9161f77004377b890cbb9c24048100834a5f",
+        "verified_new_projects": [
+          "sza-low-cercles-corps-decor-2026",
+          "soyeon-kian84-mbc-2026-salle-devient-scene",
+          "pippp-my-vibe-camera-entre-amies-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "sza-low-cercles-corps-decor-2026",
+            "text": "Le cadre met en relation deux choses que le plan proche sépare : la forme du décor et celle du groupe."
+          },
+          {
+            "project_id": "soyeon-kian84-mbc-2026-salle-devient-scene",
+            "text": "Le déplacement change le statut du public : fond vivant de la scène au début, spectateur du tableau frontal ensuite."
+          },
+          {
+            "project_id": "pippp-my-vibe-camera-entre-amies-2026",
+            "text": "L’objet explique le changement de regard : nous voyons le groupe comme il peut se regarder lui-même."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -46483,12 +46524,12 @@
       "slot": "2026-12-29-20h",
       "scheduled_at": "2026-12-29T19:00:00Z",
       "scheduled_checkin_at": "2026-12-29T19:04:47.588Z",
-      "status": "in_progress",
-      "stage": "editorial_review_complete_pending_publication",
-      "checked_at": "2026-12-29T19:12:21.911Z",
-      "resume_required": true,
-      "public_render_verified": false,
-      "published_count": 0,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-29T19:16:22.507Z",
+      "resume_required": false,
+      "public_render_verified": true,
+      "published_count": 3,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
@@ -46519,7 +46560,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "completed_pending_publication_and_exact_public_proof",
+        "status": "completed_with_exact_public_proof",
         "dispatch_available": false,
         "credential_access_not_retried": true,
         "collection": "Rapports de 15:05 UTC périmés et aucun collecteur actif au démarrage ; derniers collecteurs distants 52526391090 et 52523969188 achevés avec succès. Repli local existant achevé à 19:06 UTC : 161/182 ouvertures mécaniques, 21 erreurs, 6922 liens ; 158/160 inspections, 106 images candidates ; 35 titres du brief et 28 candidats RSS parcourus. Ces nombres ne sont pas des lectures éditoriales approfondies. RSS 40/43 : Jack Morton et BP&O 403, Effie timeout ; aucune tentative de contournement.",
@@ -46536,7 +46577,7 @@
               "freshness": 3
             },
             "total": 18,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Block pour formes et changement d’échelle, Barnwell pour décor comme règle d’organisation, Foster pour formations corporelles, d’après la base locale. Quatorze planches réellement vues, pas écoute ni rythme de coupe ou synchronisation musicale certifiés. Description primaire intégrale des crédits lue. Aucun plan attribué individuellement à un membre de l’équipe, aucun tournage sur navire réel ou procédé VFX précis certifié. Lecture du cercle signalée comme interprétation, aucune symbolique sexuelle ou psychologique plaquée. Maxres examinée, tenue de moto couvrante, pas schéma ou image de substitution. L’arme-accessoire de la couverture n’est pas le sujet de la fiche. Date primaire du 29 conservée, audio 2022 distinct.",
             "evidence": [
@@ -46563,7 +46604,7 @@
               "freshness": 3
             },
             "total": 17,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Howard et McKinney/Butterworth pour rapport entre lieu de jeu et spectateurs, Auslander pour cadre télévisuel, Landis pour lisibilité des silhouettes, d’après la base locale. Treize planches réellement vues et quatre vignettes officielles examinées ; hq2 choisie car elle montre tables et bord du plateau, définition de 480 pixels seulement. Pas écoute, trajet continu de caméra ou synchronisation certifiés. Kian84 présent dans une partie du numéro, pas pendant tout le final. Réactions localisées, pas réception collective inventée. Aucun nom de scénographe ou de chorégraphe non documenté. Soyeon KBS déjà publiée explicitement distinguée de MBC du 29. Les sources web de contexte ne prouvent pas le choix spatial ; celui-ci vient des images primaires.",
             "evidence": [
@@ -46590,7 +46631,7 @@
               "freshness": 3
             },
             "total": 16,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Block pour continuité et contraste de texture, Barnwell pour accessoire qui organise les situations, d’après la base locale. Onze planches réellement vues et maxres examinée ; pas écoute ni montage synchronisé certifiés. L’appareil est observé sans identifier marque, modèle, format ou technique analogique ; texture imparfaite volontairement visible, pas promesse de définition premium inventée. Pas noms des membres, de réalisateur ou de styliste non vérifiés. Budapest lisible sur une image mais aucune liste de lieux de tournage affirmée. Aurora antérieur cité comme contexte éditorial, pas film intégral revu ; aucun morceau protégé reproduit. Date UTC du 28 distinguée du 29 KST. Sources de lancement apparentées non comptées comme intentions indépendantes. Cover habillée et liée au choix de point de vue, pas image générée de substitution.",
             "evidence": [
@@ -46665,22 +46706,98 @@
       },
       "resume_plan": {
         "slot": "2026-12-29-20h",
-        "first_step": "publish_three_editorial_json_then_verify_exact_public_artifact",
+        "first_step": "completed",
+        "completed_at": "2026-12-29T19:14:02.983Z"
+      },
+      "notes": "Vague régulière de 20 heures achevée : SZA Low, Soyeon et Kian84 aux MBC Entertainment Awards, PIPPP My Vibe. Trois identités uniques en alternance clip/show TV/clip, un seul commit aux trois JSON. Rapport Chromium exact relu directement dans le ZIP, SHA et identités concordants, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics au commit. Quatre captures réellement examinées. Dates UTC et coréennes distinguées ; Soyeon MBC ne duplique pas KBS. Les pistes sans film complet ou preuves suffisantes restent en attente. Aucun ancien créneau fermé par substitution.",
+      "publication": {
+        "id": "2026-12-29-20h",
+        "slot": "2026-12-29-20h",
+        "status": "public_verified",
         "projects": [
           "sza-low-cercles-corps-decor-2026",
           "soyeon-kian84-mbc-2026-salle-devient-scene",
           "pippp-my-vibe-camera-entre-amies-2026"
+        ],
+        "count": 3,
+        "publication_commit": "d07e613f09b72eadb111ee9f3455fae880650e63",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 459,
+        "published_at": "2026-12-29T19:12:54.084Z",
+        "verified_at": "2026-12-29T19:14:02.983Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52593880548",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52593881511",
+        "artifact_id": 18174294108,
+        "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
+        "proof_head": "d07e613f09b72eadb111ee9f3455fae880650e63",
+        "proof_base": "c02f9161f77004377b890cbb9c24048100834a5f",
+        "verified_new_projects": [
+          "sza-low-cercles-corps-decor-2026",
+          "soyeon-kian84-mbc-2026-salle-devient-scene",
+          "pippp-my-vibe-camera-entre-amies-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "sza-low-cercles-corps-decor-2026",
+            "text": "Le cadre met en relation deux choses que le plan proche sépare : la forme du décor et celle du groupe."
+          },
+          {
+            "project_id": "soyeon-kian84-mbc-2026-salle-devient-scene",
+            "text": "Le déplacement change le statut du public : fond vivant de la scène au début, spectateur du tableau frontal ensuite."
+          },
+          {
+            "project_id": "pippp-my-vibe-camera-entre-amies-2026",
+            "text": "L’objet explique le changement de regard : nous voyons le groupe comme il peut se regarder lui-même."
+          }
         ]
       },
-      "notes": "Sélection et seconde lecture achevées ; aucune vague comptée avant preuve Chromium exacte et examen visuel."
+      "trigger_delay_minutes": 4.79,
+      "publication_delay_minutes": 12.9,
+      "publication_verification": {
+        "pages": {
+          "run_id": 52593880548,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
+        },
+        "chromium": {
+          "run_id": 52593881511,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-29T19:16:22.507Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 52593881511,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "sza-low-cercles-corps-decor-2026",
+          "soyeon-kian84-mbc-2026-salle-devient-scene",
+          "pippp-my-vibe-camera-entre-amies-2026"
+        ],
+        "result": "Trois cartes et flux réellement vus : couvertures officielles chargées, identités exactes, décryptages ouverts, intérêts DA et surlignages lisibles. SZA en tenue de moto couvrante, PIPPP habillées autour de leur appareil ; Soyeon hq2 montre invités et bord du plateau, avec définition limitée. Le bandeau fixe recouvre toujours une partie des captures longues, dont des lignes de L’essentiel ; cela n’a pas été réparé dans la publication.",
+        "capture_limit": "Le bandeau fixe recouvre une partie de chaque capture longue ; pas de garantie de lecture intégrale des zones recouvertes. Couverture Soyeon hq2 de 480 pixels, définition limitée ; SZA et PIPPP en maxres. Aucun changement de l’interface pendant la veille."
+      },
+      "site_verification_completed_at": "2026-12-29T19:14:02.983Z",
+      "next_regular_slot": "2026-12-30-06h"
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-29-20h",
-    "previous_slot": "2026-12-29-16h",
-    "checked_at": "2026-12-29T15:13:43.209Z",
-    "status": "16h_verified_20h_research_pending",
-    "already_published_today": [
+    "slot": "2026-12-30-06h",
+    "previous_slot": "2026-12-29-20h",
+    "checked_at": "2026-12-29T19:16:23.435Z",
+    "status": "29_december_four_waves_verified_next_morning_research_pending",
+    "previous_day_published": [
       "anastasya-snow-falls-cadre-ornement-2026",
       "kennedy-honors-2026-cadre-ceremonie-portraits",
       "lipstickerz-gravity-piece-effacee-lumiere-2026",
@@ -46689,7 +46806,10 @@
       "wooah-strange-noir-reflets-silhouettes-2026",
       "utah-nice-gwamo-danse-corps-collage-2026",
       "metallica-creeping-death-sphere-paysage-echelle-2026",
-      "nikanor-le-temps-objets-transmission-memoire-2026"
+      "nikanor-le-temps-objets-transmission-memoire-2026",
+      "sza-low-cercles-corps-decor-2026",
+      "soyeon-kian84-mbc-2026-salle-devient-scene",
+      "pippp-my-vibe-camera-entre-amies-2026"
     ],
     "excluded_existing_primary_ids": [
       "7leO9iMg_Rs",
@@ -46700,35 +46820,44 @@
       "G2GjPlVD1Sw",
       "4qVrnqQXFLo",
       "CKp5SXqR8bc",
-      "JGJJ68NG2Sk"
+      "JGJJ68NG2Sk",
+      "4kdaKZnRtLQ",
+      "4mcaQquALkA",
+      "y2e1IQUYwuM"
     ],
     "candidate_handoff": [
       {
         "project": "Mia Guisse DEMANDEZ-LE",
-        "status": "unverified_future_full_clip",
-        "source": "https://go1one.com/fr/trending",
-        "note": "Page de tendances consultée : annonce d’un clip le 29 décembre à 17 h Dakar/UTC. Attendre la publication primaire, retrouver la vidéo complète, date, crédits, images et intérêt DA ; aucun teaser ou visuel vu dans ce passage."
+        "status": "hold_full_clip_not_found",
+        "source": "https://www.youtube.com/channel/UC-F37PsWVJVCzmsK9H48Csw/videos",
+        "note": "Chaîne officielle inspectée à 20 h : seule annonce tdnfYg0FjoQ de 14 secondes trouvée. Rechercher un clip complet nouvellement publié sans fabriquer sa disponibilité ni son intention à partir des spéculations du teaser."
       },
       {
         "project": "Helena Hélé Tour TFX",
-        "status": "future_documentation",
+        "status": "hold_new_broadcast_documentation",
         "source": "https://verbalt.fr/actus/helena-hele-tour-la-derniere-tfx-29-decembre-2026",
-        "note": "Diffusion annoncée à 21 h 10 Paris, donc encore à venir au créneau de 20 h. Ne pas analyser le clip Mauvais Garçon intégré comme une captation du concert."
+        "note": "Diffusion annoncée le 29 à 21 h 10 Paris, encore future pendant la veille de 20 h. Rechercher une captation ou replay officiel désormais accessible et le vrai dispositif ; le clip Mauvais Garçon intégré à l’annonce n’est pas le concert."
       },
       {
-        "project": "ST.VAN Ain’t It Funny / Galileo Man You Think I Am / THE BOYZ Gravity",
-        "status": "hold_stronger_da_evidence",
-        "note": "Ne pas relever les scores sans nouvelle preuve. Relectures déjà consignées. Pas remplissage."
+        "project": "A2O LITE NEON aux MBC Awards",
+        "status": "not_visually_reviewed",
+        "source": "https://www.youtube.com/watch?v=gL50LTKNAbw",
+        "note": "Vidéo officielle du 29 à 12:52:34 UTC, 224 secondes. Métadonnées lues, treize planches téléchargées NON examinées. Reste à regarder et à juger : aucun score DA acquis. Autre numéro que Soyeon déjà publié."
+      },
+      {
+        "project": "TEXAS IN PARIS / JUST IN TIME sur TODAY",
+        "status": "unreviewed_rss_candidates",
+        "sources": [
+          "https://www.broadwayworld.com/article/Exclusive-Video-Lillias-White-and-Reeve-Carney-Perform-Songs-From-TEXAS-IN-PARIS-20261229",
+          "https://www.broadwayworld.com/article/Video-Nicholas-Christopher-Performs-Once-in-a-Lifetime-From-JUST-IN-TIME-on-TODAY-20261229"
+        ],
+        "note": "Nouveaux titres du RSS du 29, pas d’images ou article intégral examinés ici. Vérifier dates primaires, mécanisme scénique et visuel, pas publication automatique."
+      },
+      {
+        "project": "ST.VAN / Galileo / THE BOYZ / Harry Styles / Bazart",
+        "status": "prior_holds_preserved",
+        "note": "Angles DA insuffisants ou archives déjà documentées ; pas de relèvement de score sans preuve nouvelle. Bazart reste référence historique, pas nouveauté du 28."
       }
-    ],
-    "excluded_stale_or_existing_candidates": [
-      "Bazart : concerts mai, entretien primaire novembre ; article daté du 28 seul ne suffit pas.",
-      "Gwamo et Le Temps désormais publiés, ne plus les traiter en pistes sans visuel.",
-      "Kennedy Center / Bae Jin Young / WOOAH / JISOO / Anastasya / LIPSTICKERZ : déjà publiés."
-    ],
-    "previous_day_incomplete_slots": [
-      "2026-12-28-06h",
-      "2026-12-28-12h"
     ],
     "historical_resume_priority": [
       "2026-12-27-16h",
@@ -46736,27 +46865,25 @@
       "2026-12-28-06h",
       "2026-12-28-12h"
     ],
-    "next_action": "À 20 h Paris, vérifier les collectes et les exécutions actives, prospecter deux clips et au moins un spectacle, appliquer le barème et la vérification des images, publier 3–7 fiches puis exiger preuve exacte et examen visuel. Les suivis de 16 h 30 reprennent d’abord ce commit, sans nouvelle publication.",
-    "visual_quality_handoff": "Visuels authentiques, sobres et crédités. Pas schémas, images générées ou substitution. Bandeau fixe encore superposé aux captures longues.",
+    "next_action": "Au prochain créneau 6 h Paris, vérifier les collectes et exécutions actives, prospecter deux clips et au moins un spectacle, juger les preuves et images puis publier 3–7 fiches avec contrôle Chromium exact et examen visuel. Le suivi de 20 h 30 reprend d’abord le commit de 20 h, sans nouvelle publication.",
+    "visual_quality_handoff": "Visuels authentiques, sobres et crédités. Pas schémas, images générées ou substitution. Bandeau fixe encore superposé aux captures longues. Vignette Soyeon hq2 choisie pour sa pertinence spatiale, définition limitée.",
     "proof_recovery_handoff": {
-      "slot": "2026-12-29-16h",
-      "publication_commit": "ae071ec52263e37315d74b59d043917800f43826",
-      "render_run": 52549250296,
-      "artifact": 18156358202,
-      "artifact_sha256": "1e652c1d0acdf4623ab58d1d365525848bf7a528b257f8a8905882551169d405",
-      "verified_at": "2026-12-29T15:11:59.415Z"
+      "slot": "2026-12-29-20h",
+      "publication_commit": "d07e613f09b72eadb111ee9f3455fae880650e63",
+      "render_run": 52593881511,
+      "artifact": 18174294108,
+      "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
+      "verified_at": "2026-12-29T19:14:02.983Z"
     },
     "collection_refresh_required": false,
     "user_action_required": false,
     "do_not_republish": [
-      "utah-nice-gwamo-danse-corps-collage-2026",
-      "metallica-creeping-death-sphere-paysage-echelle-2026",
-      "nikanor-le-temps-objets-transmission-memoire-2026"
-    ],
-    "last_followup_checked_at": "2026-12-29T15:33:38.655Z",
-    "last_followup_slot": "2026-12-29-16h"
+      "sza-low-cercles-corps-decor-2026",
+      "soyeon-kian84-mbc-2026-salle-devient-scene",
+      "pippp-my-vibe-camera-entre-amies-2026"
+    ]
   },
-  "updated_at": "2026-12-29T19:12:21.911Z",
+  "updated_at": "2026-12-29T19:16:23.435Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -47636,24 +47763,23 @@
       "notes": "16 heures et 20 heures vérifiées avec six nouvelles identités uniques. Matin et midi du 28 restent incomplets ; journée ni complète ni déclarée ponctuelle. 109 vagues régulières suivies, validations historiques inchangées. Les pistes reprises du passage antérieur ne ferment pas les créneaux manquants. Trois fiches du soir nouvellement vérifiées, pas déploiement sans nouveautés. Suivi de 20 h 30 préparé en avance puis achevé à 20:30:19 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire."
     },
     "2026-12-29": {
-      "checked_at": "2026-12-29T19:12:21.911Z",
+      "checked_at": "2026-12-29T19:16:22.507Z",
       "verified_slots": [
         "2026-12-29-06h",
         "2026-12-29-12h",
-        "2026-12-29-16h"
-      ],
-      "verified_new_projects": 9,
-      "incomplete_slots": [
+        "2026-12-29-16h",
         "2026-12-29-20h"
       ],
+      "verified_new_projects": 12,
+      "incomplete_slots": [],
       "upcoming_slots": [],
-      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-29-20h",
+      "resume_priority": null,
       "last_followup_checked_at": "2026-12-29T15:33:38.655Z",
       "last_followup_slot": "2026-12-29-16h",
       "last_followup_status": "publication_verified_exact",
-      "notes": "6 h, midi et 16 h vérifiés (neuf projets). Vague 20 h en préparation, sans publication comptée ; retards historiques distincts."
+      "notes": "Quatre créneaux du 29 décembre vérifiés, douze nouvelles identités uniques et 113 vagues régulières suivies. La journée est complète en publications vérifiées, sans être ponctuelle : le matin a été repris après déclenchement tardif et les vagues portent leurs délais réels. Validations historiques inchangées. Les créneaux manquants du 27 et du 28 restent séparés et ouverts. Prochaine veille le 30 décembre à 6 h Paris."
     }
   },
   "public_render_format_recovery": {
@@ -48029,7 +48155,7 @@
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "morning_23_december_recovery_public_verified",
-    "last_verified_publication_commit": "ae071ec52263e37315d74b59d043917800f43826",
+    "last_verified_publication_commit": "d07e613f09b72eadb111ee9f3455fae880650e63",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
@@ -48048,14 +48174,14 @@
       "note": "L’alerte16h30nepubliaitrien ; repriseéditorialedistincte17h17, troisnouveautésvérifiées17h22. Anciennealerteconservée."
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-29-16h",
-      "publication_commit": "ae071ec52263e37315d74b59d043917800f43826",
+      "slot": "2026-12-29-20h",
+      "publication_commit": "d07e613f09b72eadb111ee9f3455fae880650e63",
       "projects": [
-        "utah-nice-gwamo-danse-corps-collage-2026",
-        "metallica-creeping-death-sphere-paysage-echelle-2026",
-        "nikanor-le-temps-objets-transmission-memoire-2026"
+        "sza-low-cercles-corps-decor-2026",
+        "soyeon-kian84-mbc-2026-salle-devient-scene",
+        "pippp-my-vibe-camera-entre-amies-2026"
       ],
-      "verified_at": "2026-12-29T15:11:59.415Z"
+      "verified_at": "2026-12-29T19:14:02.983Z"
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -52797,12 +52923,12 @@
       "notification_required": false,
       "note": "Suivi de 16 h 30 repris après déclenchement à 16 h 33 : commit des trois JSON et trois identités exactes relus, verification.json relu directement dans le ZIP, empreinte concordante avec GitHub, Pages et Chromium réussis pour le SHA éditorial. Les trois JSON publics et HEAD correspondent à la publication. Rapports encore frais et cohérents, 162/182 ouvertures mécaniques, RSS 41/43 ; aucune collecte active ou relance nécessaire. Pas nouvelle capture ni nouvelle publication dans cette alerte. Vingt heures reste le prochain créneau ; les retards historiques et la limite du bandeau fixe restent consignés."
     },
-    "last_editorial_update_at": "2026-12-29T15:13:43.209Z",
-    "last_verified_slot": "2026-12-29-16h",
-    "next_editorial_slot": "2026-12-29-20h",
+    "last_editorial_update_at": "2026-12-29T19:16:23.435Z",
+    "last_verified_slot": "2026-12-29-20h",
+    "next_editorial_slot": "2026-12-30-06h",
     "resume_editorial_slot": null,
     "resolved_slot": "2026-12-23-06h",
-    "latest_editorial_verified_slot": "2026-12-29-16h",
+    "latest_editorial_verified_slot": "2026-12-29-20h",
     "last_check": {
       "slot": "2026-12-29-16h",
       "checked_at": "2026-12-29T15:33:38.655Z",
@@ -57867,6 +57993,87 @@
           "reason": "Désormaispubliésau6h23repristard. DAYLAaudio27novembrepasnouveauclipavant22 ; Gelli show2–3/photos11/nouvellecaptation21, jamaisuneautreficheparautreextrait ;9Lanaaudio16distinctduMV21maislamêmeidentitéànedupliquer."
         }
       ]
+    },
+    {
+      "slot": "2026-12-29-20h",
+      "previous_slot": "2026-12-29-16h",
+      "checked_at": "2026-12-29T15:13:43.209Z",
+      "status": "16h_verified_20h_research_pending",
+      "already_published_today": [
+        "anastasya-snow-falls-cadre-ornement-2026",
+        "kennedy-honors-2026-cadre-ceremonie-portraits",
+        "lipstickerz-gravity-piece-effacee-lumiere-2026",
+        "bae-jin-young-26-bureau-fete-meme-decor-2026",
+        "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+        "wooah-strange-noir-reflets-silhouettes-2026",
+        "utah-nice-gwamo-danse-corps-collage-2026",
+        "metallica-creeping-death-sphere-paysage-echelle-2026",
+        "nikanor-le-temps-objets-transmission-memoire-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "7leO9iMg_Rs",
+        "wrl-a4I83ZA",
+        "JeGiV5k04sI",
+        "rEdmRpd1LOA",
+        "NNYhxCPh6Ss",
+        "G2GjPlVD1Sw",
+        "4qVrnqQXFLo",
+        "CKp5SXqR8bc",
+        "JGJJ68NG2Sk"
+      ],
+      "candidate_handoff": [
+        {
+          "project": "Mia Guisse DEMANDEZ-LE",
+          "status": "unverified_future_full_clip",
+          "source": "https://go1one.com/fr/trending",
+          "note": "Page de tendances consultée : annonce d’un clip le 29 décembre à 17 h Dakar/UTC. Attendre la publication primaire, retrouver la vidéo complète, date, crédits, images et intérêt DA ; aucun teaser ou visuel vu dans ce passage."
+        },
+        {
+          "project": "Helena Hélé Tour TFX",
+          "status": "future_documentation",
+          "source": "https://verbalt.fr/actus/helena-hele-tour-la-derniere-tfx-29-decembre-2026",
+          "note": "Diffusion annoncée à 21 h 10 Paris, donc encore à venir au créneau de 20 h. Ne pas analyser le clip Mauvais Garçon intégré comme une captation du concert."
+        },
+        {
+          "project": "ST.VAN Ain’t It Funny / Galileo Man You Think I Am / THE BOYZ Gravity",
+          "status": "hold_stronger_da_evidence",
+          "note": "Ne pas relever les scores sans nouvelle preuve. Relectures déjà consignées. Pas remplissage."
+        }
+      ],
+      "excluded_stale_or_existing_candidates": [
+        "Bazart : concerts mai, entretien primaire novembre ; article daté du 28 seul ne suffit pas.",
+        "Gwamo et Le Temps désormais publiés, ne plus les traiter en pistes sans visuel.",
+        "Kennedy Center / Bae Jin Young / WOOAH / JISOO / Anastasya / LIPSTICKERZ : déjà publiés."
+      ],
+      "previous_day_incomplete_slots": [
+        "2026-12-28-06h",
+        "2026-12-28-12h"
+      ],
+      "historical_resume_priority": [
+        "2026-12-27-16h",
+        "2026-12-27-20h",
+        "2026-12-28-06h",
+        "2026-12-28-12h"
+      ],
+      "next_action": "À 20 h Paris, vérifier les collectes et les exécutions actives, prospecter deux clips et au moins un spectacle, appliquer le barème et la vérification des images, publier 3–7 fiches puis exiger preuve exacte et examen visuel. Les suivis de 16 h 30 reprennent d’abord ce commit, sans nouvelle publication.",
+      "visual_quality_handoff": "Visuels authentiques, sobres et crédités. Pas schémas, images générées ou substitution. Bandeau fixe encore superposé aux captures longues.",
+      "proof_recovery_handoff": {
+        "slot": "2026-12-29-16h",
+        "publication_commit": "ae071ec52263e37315d74b59d043917800f43826",
+        "render_run": 52549250296,
+        "artifact": 18156358202,
+        "artifact_sha256": "1e652c1d0acdf4623ab58d1d365525848bf7a528b257f8a8905882551169d405",
+        "verified_at": "2026-12-29T15:11:59.415Z"
+      },
+      "collection_refresh_required": false,
+      "user_action_required": false,
+      "do_not_republish": [
+        "utah-nice-gwamo-danse-corps-collage-2026",
+        "metallica-creeping-death-sphere-paysage-echelle-2026",
+        "nikanor-le-temps-objets-transmission-memoire-2026"
+      ],
+      "last_followup_checked_at": "2026-12-29T15:33:38.655Z",
+      "last_followup_slot": "2026-12-29-16h"
     }
   ]
 }
