@@ -46059,6 +46059,186 @@
         "note": "Suivi de 12 h 30 déclenché à 12:29:37 Paris et contrôle achevé à 12:30:05. Trois nouvelles identités exactes, commit aux trois JSON éditoriaux, registre de vague, Pages et Chromium réussis recontrôlés. verification.json relu directement du ZIP, empreinte égale à GitHub, trois JSON publics et HEAD courant égaux au commit éditorial. Rapports du repli local à 11:05 UTC frais et cohérents ; 162/182 ouvertures mécaniques et RSS 41/43, deux refus 403 conservés. Aucun collecteur actif ni besoin de relance. Aucune nouvelle fiche, nouveau décompte ou nouvelle vérification visuelle par cette alerte : les quatre captures du passage éditorial restent la preuve visuelle datée. 111 vagues régulières préservées, six identités aujourd’hui ; 16 heures et 20 heures à venir, historiques ouverts."
       },
       "latest_check": "2026-12-29T11:30:05.431Z"
+    },
+    "2026-12-29-16h": {
+      "id": "2026-12-29-16h",
+      "slot": "2026-12-29-16h",
+      "scheduled_at": "2026-12-29T15:00:00Z",
+      "scheduled_checkin_at": "2026-12-29T15:00:10.917Z",
+      "status": "in_progress",
+      "stage": "editorial_review_complete_pending_publication",
+      "checked_at": "2026-12-29T15:10:11.365Z",
+      "resume_required": true,
+      "public_render_verified": false,
+      "published_count": 0,
+      "repository_identity": {
+        "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "verified_by": "github_connector_get_repo"
+      },
+      "baseline": {
+        "head": "f4b716b070c645505c509e4dc832a6b0246f6997",
+        "feed_blob": "e02b6c17e0e4669cbb225e514ed20031bfc0ae93",
+        "analyses_blob": "44ce0c2942af3827e2dcd3c73de55d8a1ebd50c8",
+        "index_blob": "fb9ac35efb234bf81a3d2456ff6c8903073c4ead"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback",
+        "wave_id": "local-20261229T150456Z",
+        "report_dates": {
+          "coverage": "2026-12-29T15:04:56.631933+00:00",
+          "inspection": "2026-12-29T15:05:12.459376+00:00",
+          "brief": "2026-12-29T15:05:20.637737+00:00",
+          "rss": "2026-12-29T15:05:20.759111+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 159,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "completed_pending_publication_and_exact_public_proof",
+        "dispatch_available": false,
+        "credential_access_not_retried": true,
+        "collection": "Rapports de 12:48–13:03 UTC périmés et aucun collecteur actif au démarrage ; derniers collecteurs distants 52526391090 et 52523969188 achevés avec succès. Repli local existant achevé à 15:05 UTC : 162/182 ouvertures mécaniques, 20 erreurs, 7018 liens ; 159/160 inspections, 106 images candidates ; 34 titres du brief et 23 candidats RSS parcourus. Ces nombres ne sont pas des lectures éditoriales approfondies.",
+        "reviewed_candidates": [
+          {
+            "id": "utah-nice-gwamo-danse-corps-collage-2026",
+            "url": "https://www.youtube.com/watch?v=4qVrnqQXFLo",
+            "date": "2026-12-28T09:00:09Z",
+            "scores": {
+              "choice": 3,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 16,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Block pour continuité et contraste de composition, Barnwell pour passage d’espace de jeu à espace graphique, d’après la base locale. Neuf planches réellement vues et couverture maxres examinée, habillée et issue du film. Pas écoute ni rythme de coupe déduits d’images fixes. Le collage est un procédé visible, pas une technique de fabrication ou une absence d’IA certifiée. Aucune référence rétro précise ni symbolique automatique des couleurs inventée. Crédit John Elarts recoupé avec cartons du film et article. Leçon spécifique aux repères du groupe, pas exercice interchangeable.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=4qVrnqQXFLo&t=18s",
+                "locator": "18–48 secondes, planches 1–2 : bande devant voiture et rideaux métalliques, vêtements distincts ; alternance avec plans rapprochés dans une pièce remplie de personnes."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=4qVrnqQXFLo&t=80s",
+                "locator": "80–140 secondes, planches 4–7 : figures à contour blanc et échelles différentes sur rayons colorés ; retours du groupe dans les décors physiques. Comparaison de compositions, sans affirmation de synchronisation musicale."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/4qVrnqQXFLo/maxresdefault.jpg"
+          },
+          {
+            "id": "metallica-creeping-death-sphere-paysage-echelle-2026",
+            "url": "https://www.youtube.com/watch?v=CKp5SXqR8bc",
+            "date": "2026-12-28T17:00:33Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 18,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Howard pour relation plateau/public, Block pour échelles et contraste, Auslander pour différence entre expérience scénique et point de vue filmé, d’après la base locale. Dix planches réellement vues à cinq secondes, pas écoute ni mouvement continu ou synchronisation certifiés. Date du show 29 octobre conservée, nouvelle documentation primaire du 28 décembre et aucun doublon Metallica dans flux/analyses/registre. Les effets visuels sont ceux du spectacle officiel, aucune image de substitution générée. Cover maxres examinée : groupe, plateau, public et paysage y sont réellement lisibles. Crédits limités aux rôles de la description ; aucun effet attribué à un créateur non identifié. Pas réception universelle, priorité d’un regard ou technologie de pluie réelle inventées.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=CKp5SXqR8bc&t=30s",
+                "locator": "30–70 secondes, planches 0–1 : panorama vert et très grand paysage de colonnes, comparaison aux plans des musiciens et spectateurs près du plateau."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=CKp5SXqR8bc&t=270s",
+                "locator": "270–360 secondes, planches 6–8 : grandes vues du ciel et du sol autour du plateau, alternance de cadres rapprochés sur instruments et visages, puis panorama clair du paysage et de ses colonnes."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/CKp5SXqR8bc/maxresdefault.jpg"
+          },
+          {
+            "id": "nikanor-le-temps-objets-transmission-memoire-2026",
+            "url": "https://www.youtube.com/watch?v=JGJJ68NG2Sk",
+            "date": "2026-12-26T14:00:01Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 17,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Barnwell pour usages du décor et accessoires, Landis pour distinction des silhouettes, Block pour retours entre espaces, d’après la base locale. Dix planches réellement vues et couverture maxres habillée examinée. Les plans fixes ne prouvent ni rythme ni synchronisation sonore ; aucune écoute revendiquée. Ne pas inventer liens familiaux, religion ou nom d’un rite, ni biographie des personnes photographiées. Film du 26 à 14 h UTC âgé de 73 heures lors de la sélection du 29 : hors priorité 24–72 h, encore dans les sept jours autorisés, fraîcheur abaissée à 2. Piste reprise du registre avec nouvelle preuve primaire et réelle inspection des images, pas note relevée sans recherche. Crédit de décoration Alphonse et jouets/accessoires Youpi présents dans la description, sans leur attribuer un choix personnel non documenté.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=JGJJ68NG2Sk&t=2s",
+                "locator": "2–16 secondes, planche 0 : jardin avec véhicules et ballons, puis album regardé par des personnes d’âges différents ; autres vues du jardin 48–70 secondes, planches 2–3."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=JGJJ68NG2Sk&t=84s",
+                "locator": "84–124 secondes, planches 4–6 : artiste dans espace blanc fleuri, photographies encadrées et bébé porté, jeu entre personnes âgées ; retour au nourrisson vers 156–160 secondes, planche 8."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/JGJJ68NG2Sk/maxresdefault.jpg"
+          }
+        ],
+        "visual_review": {
+          "utah_nice": "9/9 planches, 80 images à deux secondes et maxres réellement vues ; garage, groupe, fête, collages rayonnants ; John Elarts crédit visible.",
+          "metallica": "10/10 planches, 83 images à cinq secondes et maxres réellement vues ; panoramas de paysage numérique et scènes proches du plateau/public ; show du 29 octobre, nouveau film du 28 décembre.",
+          "nikanor": "10/10 planches, 87 images à deux secondes et maxres réellement vues ; jardin, album, jeux, espace blanc fleuri, portraits, enfant porté. Intention et crédits primaires lus. Vidéo nouvelle du 26, pas audio du 18.",
+          "audio_listened": false
+        },
+        "excluded_candidates": [
+          {
+            "project": "ST.VAN Ain’t It Funny / Galileo Man You Think I Am",
+            "decision": "prior_da_holds_preserved",
+            "reason": "Relectures du midi à 13 et 12 conservées : aucune nouvelle preuve qui justifie de relever les notes. Ne pas compléter à cinq par des sujets insuffisants."
+          },
+          {
+            "project": "Bazart Lotto Arena Behind the Curtain",
+            "decision": "archive_not_new_editorial_wave",
+            "reason": "Concerts de mai et entretien primaire du 19 novembre : article du 28 seul ne constitue pas un nouveau fait DA. Photographies authentiques déjà vues, conservées comme référence historique hors décompte."
+          },
+          {
+            "project": "Harry Styles Berlin Berlin / Crisba Tombélé / New Villain Altering The Timeline / THE BOYZ Gravity",
+            "decision": "prior_holds_preserved",
+            "reason": "Limites DA déjà consignées dans les passages précédents, pas nouvelle preuve suffisante ici."
+          },
+          {
+            "project": "Helena Hélé Tour TFX 29 décembre",
+            "decision": "future_documentation",
+            "reason": "Diffusion annoncée pour 21 h 10, pas encore disponible à 16 h. Clip Mauvais Garçon intégré dans article explicitement distinct du concert ; aucune confusion de visuels."
+          },
+          {
+            "project": "Bébéshishi Baby Daddy / Sean Rii / JENNIE / 1K Phew / PixAI",
+            "decision": "outside_freshness_or_visual_rules",
+            "reason": "Sources nouvelles ou indexées ne changent pas les dates primaires déjà anciennes ; Baby Daddy sortie du 25 et pas de fait DA nouveau examiné ; visuels IA exclus."
+          },
+          {
+            "project": "Catalogue et RSS",
+            "decision": "mechanical_candidates_not_editorial_approval",
+            "reason": "Brief : palmarès cinéma, portefeuilles et archives, billetterie, matériel, interviews bilan. RSS : radio, livres, décès, rénovation, chiffres de billetterie, votes ; Galileo et Kennedy déjà revus ou publié. Aucune nouvelle fiche déduite automatiquement de ces titres."
+          }
+        ],
+        "novelty": "Trois projets absents du flux, des analyses et du registre ; deux clips et une nouvelle documentation scénique, ordre clip/spectacle/clip. Utah Nice et Nikanor reprennent des pistes déjà consignées mais désormais étayées par leurs films officiels et leurs images réellement examinées. Metallica daté sur publication primaire du 28, concert du 29 octobre explicitement rappelé. Nikanor âgé de 73 heures, fraîcheur abaissée à 2, encore dans les sept jours autorisés.",
+        "historical_recovery": "Créneaux incomplets du 27 après-midi/soir et du 28 matin/midi relus ; leurs limites et sujets en attente restent ouverts. La vague de 16 heures ne les remplace pas."
+      },
+      "resume_plan": {
+        "slot": "2026-12-29-16h",
+        "first_step": "publish_three_editorial_json_then_verify_exact_public_artifact",
+        "projects": [
+          "utah-nice-gwamo-danse-corps-collage-2026",
+          "metallica-creeping-death-sphere-paysage-echelle-2026",
+          "nikanor-le-temps-objets-transmission-memoire-2026"
+        ]
+      },
+      "notes": "Sélection et seconde lecture achevées ; aucune vague comptée avant preuve Chromium exacte et examen visuel."
     }
   },
   "next_wave_preparation": {
@@ -46462,7 +46642,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29T11:30:05.431Z",
+  "updated_at": "2026-12-29T15:10:11.365Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -46687,11 +46867,11 @@
       ]
     },
     "latest_refresh": {
-      "slot": "2026-12-28-16h",
-      "checked_at": "2026-12-28T15:06:14.818Z",
-      "wave_id": "local-20261228T150203Z",
-      "sources_opened": 160,
-      "sources_failed": 22,
+      "slot": "2026-12-29-16h",
+      "checked_at": "2026-12-29T15:10:11.365Z",
+      "wave_id": "local-20261229T150456Z",
+      "sources_opened": 162,
+      "sources_failed": 20,
       "rss_parsed": 41,
       "rss_failed": 2,
       "github_credentials_accessed": false,
@@ -47342,24 +47522,25 @@
       "notes": "16 heures et 20 heures vérifiées avec six nouvelles identités uniques. Matin et midi du 28 restent incomplets ; journée ni complète ni déclarée ponctuelle. 109 vagues régulières suivies, validations historiques inchangées. Les pistes reprises du passage antérieur ne ferment pas les créneaux manquants. Trois fiches du soir nouvellement vérifiées, pas déploiement sans nouveautés. Suivi de 20 h 30 préparé en avance puis achevé à 20:30:19 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire."
     },
     "2026-12-29": {
-      "checked_at": "2026-12-29T11:30:05.431Z",
+      "checked_at": "2026-12-29T15:10:11.365Z",
       "verified_slots": [
         "2026-12-29-06h",
         "2026-12-29-12h"
       ],
       "verified_new_projects": 6,
-      "incomplete_slots": [],
+      "incomplete_slots": [
+        "2026-12-29-16h"
+      ],
       "upcoming_slots": [
-        "2026-12-29-16h",
         "2026-12-29-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": null,
+      "resume_priority": "2026-12-29-16h",
       "last_followup_checked_at": "2026-12-29T11:30:05.431Z",
       "last_followup_slot": "2026-12-29-12h",
       "last_followup_status": "publication_verified_exact",
-      "notes": "6 heures et midi vérifiés, six nouvelles identités uniques aujourd’hui. Le matin a été repris après déclenchement tardif ; 16 heures et 20 heures restent à venir. Journée ni complète ni déclarée ponctuelle. 111 vagues régulières suivies, validations historiques inchangées. Les anciens créneaux manquants demeurent séparés et ouverts. Suivi de 12 h 30 achevé à 12:30:05 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire."
+      "notes": "6 h et midi vérifiés (six projets). Vague 16 h en préparation, sans publication comptée ; 20 h à venir. Les retards historiques restent distincts."
     }
   },
   "public_render_format_recovery": {
