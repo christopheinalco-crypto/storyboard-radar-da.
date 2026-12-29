@@ -5547,6 +5547,47 @@
             "text": "Le livre relie le récit joué et les images de participation."
           }
         ]
+      },
+      {
+        "id": "2026-12-29-06h",
+        "slot": "2026-12-29-06h",
+        "status": "public_verified",
+        "projects": [
+          "anastasya-snow-falls-cadre-ornement-2026",
+          "kennedy-honors-2026-cadre-ceremonie-portraits",
+          "lipstickerz-gravity-piece-effacee-lumiere-2026"
+        ],
+        "count": 3,
+        "publication_commit": "3c1e5aef7253667067089ef962deaf0b6a223263",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 450,
+        "published_at": "2026-12-29T07:42:31.869Z",
+        "verified_at": "2026-12-29T07:43:46.208Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52475070209",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52475072077",
+        "artifact_id": 18125512417,
+        "artifact_sha256": "bee02094b2941e6baa3795770084cf97bfd0b8008f6782d8e37337f9d3a7f173",
+        "proof_head": "3c1e5aef7253667067089ef962deaf0b6a223263",
+        "proof_base": "6dfe4b9831e0860a6a9d4b89aff132678a067f43",
+        "verified_new_projects": [
+          "anastasya-snow-falls-cadre-ornement-2026",
+          "kennedy-honors-2026-cadre-ceremonie-portraits",
+          "lipstickerz-gravity-piece-effacee-lumiere-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "anastasya-snow-falls-cadre-ornement-2026",
+            "text": "L’ornement devient une règle pour distribuer les images."
+          },
+          {
+            "project_id": "kennedy-honors-2026-cadre-ceremonie-portraits",
+            "text": "Le cadre fixe donne l’identité de la soirée ; l’image change la place de l’artiste."
+          },
+          {
+            "project_id": "lipstickerz-gravity-piece-effacee-lumiere-2026",
+            "text": "La scène prend de l’ampleur quand les limites de la pièce deviennent moins présentes."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -45063,12 +45104,12 @@
       "id": "2026-12-29-06h",
       "slot": "2026-12-29-06h",
       "scheduled_at": "2026-12-29T05:00:00Z",
-      "status": "incomplete",
-      "stage": "editorial_review_complete_pending_publication",
-      "checked_at": "2026-12-29T07:41:50.070Z",
-      "resume_required": true,
-      "public_render_verified": false,
-      "published_count": 0,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-29T07:44:54.986Z",
+      "resume_required": false,
+      "public_render_verified": true,
+      "published_count": 3,
       "zero_publication_decision_justified": false,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
@@ -45256,14 +45297,27 @@
         "resume_editorial_slot": "2026-12-29-06h",
         "user_action_required": false,
         "notification_required": false,
-        "note": "Suivi de 6 h 30 déclenché à 8:31 Paris. Aucune entrée éditoriale ni publication du créneau de 6 heures dans le registre ; les trois JSON éditoriaux du HEAD et du site restent exactement ceux de la vague du 28 à 20 heures. Les commits nocturnes de collecte ne sont donc pas une nouvelle veille. Rapports cohérents mais périmés de plus de sept heures ; aucun collecteur actif au contrôle API. La dernière vraie publication du 28 est recontrôlée par lecture directe de verification.json dans son ZIP, SHA/IDs exacts, empreinte GitHub concordante, Pages/Chromium réussis et données publiques identiques au commit. Cette preuve ne valide pas le créneau du 29 à 6 heures. Aucune sélection éditoriale exécutée par cette alerte ; absence de fiche ne vaut pas décision justifiée de zéro sujet. Reprise requise au prochain passage éditorial : rafraîchir seulement les collectes manquantes ou périmées, puis rechercher et publier la vague de 6 heures séparément de midi. Aucun sujet publié ni nouveau décompte pendant cette alerte."
+        "note": "Suivi de 6 h 30 déclenché à 8:31 Paris. Aucune entrée éditoriale ni publication du créneau de 6 heures dans le registre ; les trois JSON éditoriaux du HEAD et du site restent exactement ceux de la vague du 28 à 20 heures. Les commits nocturnes de collecte ne sont donc pas une nouvelle veille. Rapports cohérents mais périmés de plus de sept heures ; aucun collecteur actif au contrôle API. La dernière vraie publication du 28 est recontrôlée par lecture directe de verification.json dans son ZIP, SHA/IDs exacts, empreinte GitHub concordante, Pages/Chromium réussis et données publiques identiques au commit. Cette preuve ne valide pas le créneau du 29 à 6 heures. Aucune sélection éditoriale exécutée par cette alerte ; absence de fiche ne vaut pas décision justifiée de zéro sujet. Reprise requise au prochain passage éditorial : rafraîchir seulement les collectes manquantes ou périmées, puis rechercher et publier la vague de 6 heures séparément de midi. Aucun sujet publié ni nouveau décompte pendant cette alerte.",
+        "resolution": {
+          "resolved_at": "2026-12-29T07:45:28.019Z",
+          "status": "resolved_by_three_new_publicly_verified_cards",
+          "publication_commit": "3c1e5aef7253667067089ef962deaf0b6a223263",
+          "projects": [
+            "anastasya-snow-falls-cadre-ornement-2026",
+            "kennedy-honors-2026-cadre-ceremonie-portraits",
+            "lipstickerz-gravity-piece-effacee-lumiere-2026"
+          ],
+          "artifact_id": 18125512417,
+          "proof_head": "3c1e5aef7253667067089ef962deaf0b6a223263",
+          "verified_at": "2026-12-29T07:43:46.208Z",
+          "trigger_delay_minutes": 153.39
+        }
       },
-      "notes": "Suivi de 6 h 30 déclenché à 8:31 Paris. Aucune entrée éditoriale ni publication du créneau de 6 heures dans le registre ; les trois JSON éditoriaux du HEAD et du site restent exactement ceux de la vague du 28 à 20 heures. Les commits nocturnes de collecte ne sont donc pas une nouvelle veille. Rapports cohérents mais périmés de plus de sept heures ; aucun collecteur actif au contrôle API. La dernière vraie publication du 28 est recontrôlée par lecture directe de verification.json dans son ZIP, SHA/IDs exacts, empreinte GitHub concordante, Pages/Chromium réussis et données publiques identiques au commit. Cette preuve ne valide pas le créneau du 29 à 6 heures. Aucune sélection éditoriale exécutée par cette alerte ; absence de fiche ne vaut pas décision justifiée de zéro sujet. Reprise requise au prochain passage éditorial : rafraîchir seulement les collectes manquantes ou périmées, puis rechercher et publier la vague de 6 heures séparément de midi. Aucun sujet publié ni nouveau décompte pendant cette alerte.",
+      "notes": "Créneau de 6 heures repris après déclenchement à 8:33 Paris, trois nouvelles identités publiées puis vérifiées : clip animé Anastasya, nouveau montage officiel Kennedy Center Honors après diffusion du 27 et clip LIPSTICKERZ Gravity. Un seul commit aux trois JSON, alternance clip/show TV/clip. Rapport Chromium exact relu directement dans le ZIP, SHA et identités concordants, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics au commit. Quatre captures réellement examinées. Déclenchement tardif conservé, pas fermeture d’anciens créneaux par substitution.",
       "resume_plan": {
         "slot": "2026-12-29-06h",
-        "first_step": "publish_three_editorial_json_together_then_exact_public_render",
-        "next_regular_slot": "2026-12-29-12h",
-        "historical_slots_must_remain_separate": true
+        "first_step": "completed",
+        "completed_at": "2026-12-29T07:43:46.208Z"
       },
       "scheduled_checkin_at": "2026-12-29T07:33:23.656Z",
       "baseline": {
@@ -45291,7 +45345,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "selected_reread_pending_publication",
+        "status": "completed_with_exact_public_proof",
         "collection": "Rapports de la nuit périmés et aucun collecteur actif au démarrage. Repli local existant achevé : 161/182 ouvertures mécaniques, 21 erreurs, 6924 liens ; 159/160 inspections et 107 images candidates ; brief de 34 pistes non approuvées et 22 candidats RSS parcourus. Pas 161 lectures éditoriales.",
         "dispatch_available": false,
         "credential_access_not_retried": true,
@@ -45308,7 +45362,7 @@
               "freshness": 3
             },
             "total": 17,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Block pour cadre, formes et continuité ; Barnwell pour passage d’un motif d’habillage à une fonction d’espace, d’après la base locale. Douze planches réellement vues, pas écoute ni synchronisation musicale déduite des images fixes. Animation originale du projet, pas illustration fabriquée en remplacement ; provenance officielle et production FLiiiP Design établies sans certification d’un procédé manuel ou d’absence d’IA dans chaque étape. Le relais Exile est explicitement automatique, pas seconde parole d’expert. Pas interprétation du lore présentée comme fait. Couverture maxres et hq1 comparées, portrait sobre retenu. Identité absente du flux, des analyses et du registre.",
             "evidence": [
@@ -45335,7 +45389,7 @@
               "freshness": 3
             },
             "total": 16,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Howard pour relation plateau-public, Block pour proportions et cadre, Auslander pour distinguer espace vu en salle, écrans de scène et montage des réactions. Onze planches réellement vues, pas écoute ni déclaration sur synchronisation. Nouveauté : diffusion publique du 27 et highlights du 28 ; gala du 7 explicitement daté, jamais annoncé comme tenu le 28. Des extraits promotionnels existaient avant la diffusion ; pas prétention de première révélation de chaque élément du décor. Aucune fiche antérieure Kennedy au flux/analyses/registre. Intention officielle limitée à l’hommage, stratégie scénographique donnée comme lecture. Couverture maxres et hq1/2/3 comparées : portrait officiel des cinq honorés retenu et nature du visuel indiquée, pas vue générale inventée. Aucun nom de scénographe attribué sans crédit.",
             "evidence": [
@@ -45362,7 +45416,7 @@
               "freshness": 3
             },
             "total": 15,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Palmer pour action de la lumière sur ce qui devient visible, Block pour valeurs, profondeur et contours. Dix planches réellement vues, pas écoute ni accélération de montage ou synchronisation affirmées. Note limitée à 15 : transformation simple, intérêt précis dans l’effacement des limites tout en gardant des repères stables, pas seule description d’une palette. Deux états comparés pour dépasser l’effet de surface ; pas métaphore gravitationnelle plaquée sur le titre. Pas certitude de fabrication de la sphère, de brume physique ou absence de postproduction. L.IP et Aeon forment le duo annoncé ; présence d’instrumentistes dans l’image sans inventer leurs noms ou leur statut de membres. Couverture officielle maxres et variante hq1 comparées. Projet distinct de THE BOYZ Gravity ; aucun doublon de titre seul.",
             "evidence": [
@@ -45460,8 +45514,90 @@
         ],
         "novelty": "Deux nouveaux clips originaux (Anastasya 29 à 04:00 UTC et LIPSTICKERZ 28 à 09:00 UTC) encadrent le nouveau document officiel d’une cérémonie diffusée le 27 (highlights 28 à 17:04 UTC). Gala du 7 décembre explicite. Trois projets retenus après six films/documents entièrement examinés en échantillonnage et recherche élargie ; plusieurs scores sous seuil écartés. Pas deuxième spectacle suffisamment instruit pour cinq sans remplissage.",
         "historical_recovery": "Reprise effective des pistes Harry Styles et Kennedy ouvertes le 28, LIPSTICKERZ repéré dans le catalogue musical antérieur et instruit sur primaire. Le créneau courant est bien celui du 29 à 6 heures reçu en retard ; pas assimilation à midi ni fermeture des anciens créneaux manquants.",
-        "limits": "Pas audio écouté, pas lecture de 3050 ouvrages Drive. Base théorique locale utilisée, pas source d’intention. Vignettes originales distantes et droits réservés sans licence ouverte inventée. Animation FLiiiP créditée sans assurance non documentée sur chaque procédé de fabrication. Limites du montage highlights et portraits de couverture explicités."
-      }
+        "limits": "Pas audio écouté, pas lecture de 3050 ouvrages Drive. Base théorique locale utilisée, pas source d’intention. Vignettes originales distantes et droits réservés sans licence ouverte inventée. Animation FLiiiP créditée sans assurance non documentée sur chaque procédé de fabrication. Limites du montage highlights et portraits de couverture explicités.",
+        "selection_count": 3,
+        "no_filler": true
+      },
+      "publication": {
+        "id": "2026-12-29-06h",
+        "slot": "2026-12-29-06h",
+        "status": "public_verified",
+        "projects": [
+          "anastasya-snow-falls-cadre-ornement-2026",
+          "kennedy-honors-2026-cadre-ceremonie-portraits",
+          "lipstickerz-gravity-piece-effacee-lumiere-2026"
+        ],
+        "count": 3,
+        "publication_commit": "3c1e5aef7253667067089ef962deaf0b6a223263",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 450,
+        "published_at": "2026-12-29T07:42:31.869Z",
+        "verified_at": "2026-12-29T07:43:46.208Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52475070209",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52475072077",
+        "artifact_id": 18125512417,
+        "artifact_sha256": "bee02094b2941e6baa3795770084cf97bfd0b8008f6782d8e37337f9d3a7f173",
+        "proof_head": "3c1e5aef7253667067089ef962deaf0b6a223263",
+        "proof_base": "6dfe4b9831e0860a6a9d4b89aff132678a067f43",
+        "verified_new_projects": [
+          "anastasya-snow-falls-cadre-ornement-2026",
+          "kennedy-honors-2026-cadre-ceremonie-portraits",
+          "lipstickerz-gravity-piece-effacee-lumiere-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "anastasya-snow-falls-cadre-ornement-2026",
+            "text": "L’ornement devient une règle pour distribuer les images."
+          },
+          {
+            "project_id": "kennedy-honors-2026-cadre-ceremonie-portraits",
+            "text": "Le cadre fixe donne l’identité de la soirée ; l’image change la place de l’artiste."
+          },
+          {
+            "project_id": "lipstickerz-gravity-piece-effacee-lumiere-2026",
+            "text": "La scène prend de l’ampleur quand les limites de la pièce deviennent moins présentes."
+          }
+        ]
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 52475070209,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "3c1e5aef7253667067089ef962deaf0b6a223263"
+        },
+        "chromium": {
+          "run_id": 52475072077,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "3c1e5aef7253667067089ef962deaf0b6a223263"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-29T07:44:54.986Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 52475072077,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "anastasya-snow-falls-cadre-ornement-2026",
+          "kennedy-honors-2026-cadre-ceremonie-portraits",
+          "lipstickerz-gravity-piece-effacee-lumiere-2026"
+        ],
+        "result": "Les trois couvertures officielles maxres sont chargées et correspondent aux images examinées : portrait animé original Anastasya, portrait officiel des cinq honorés Kennedy et groupe LIPSTICKERZ dans le bleu avec globe. Les trois décryptages sont ouverts ; paragraphes Idée & DA, enseignements et surlignages lisibles. Carte Anastasya visible en tête du flux. Le bandeau fixe recouvre toujours une bande des captures longues ; aucune correction d’interface ni garantie de capture sans recouvrement.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues et masque des débuts de sections. Les trois couvertures officielles maxres sont décodées et lisibles ; pas affirmation de captures intégralement dégagées. Aucun changement de l’interface pendant la veille."
+      },
+      "trigger_delay_minutes": 153.39,
+      "publication_delay_minutes": 162.53,
+      "site_verification_completed_at": "2026-12-29T07:43:46.208Z",
+      "next_regular_slot": "2026-12-29-12h"
     }
   },
   "next_wave_preparation": {
@@ -45865,7 +46001,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29T07:41:50.070Z",
+  "updated_at": "2026-12-29T07:45:28.019Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -46745,12 +46881,12 @@
       "notes": "16 heures et 20 heures vérifiées avec six nouvelles identités uniques. Matin et midi du 28 restent incomplets ; journée ni complète ni déclarée ponctuelle. 109 vagues régulières suivies, validations historiques inchangées. Les pistes reprises du passage antérieur ne ferment pas les créneaux manquants. Trois fiches du soir nouvellement vérifiées, pas déploiement sans nouveautés. Suivi de 20 h 30 préparé en avance puis achevé à 20:30:19 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire."
     },
     "2026-12-29": {
-      "checked_at": "2026-12-29T07:32:11.151Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-29T07:44:54.986Z",
+      "verified_slots": [
         "2026-12-29-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-29-12h",
         "2026-12-29-16h",
@@ -46758,11 +46894,11 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-29-06h",
+      "resume_priority": null,
       "last_followup_checked_at": "2026-12-29T07:32:11.151Z",
       "last_followup_slot": "2026-12-29-06h",
       "last_followup_status": "editorial_pass_not_recorded_and_reports_stale",
-      "notes": "6 heures sans passage éditorial enregistré au contrôle reçu à 8:31 Paris, rapports périmés ; à reprendre. Zéro publication constatée, pas décision éditoriale justifiée de zéro sujet. Dernière publication réelle : 28 décembre 20 heures, trois identités recontrôlées et non recomptées. 109 vagues régulières préservées ; midi, 16 heures et 20 heures à venir, historiques ouverts."
+      "notes": "6 heures vérifié après reprise tardive, trois nouvelles identités uniques. Midi, 16 heures et 20 heures restent à venir ; journée ni complète ni déclarée ponctuelle. 110 vagues régulières suivies, validations historiques inchangées. Le constat de suivi à 8:31 est résolu par cette publication réelle, pas par les seules collectes nocturnes. Anciens créneaux manquants préservés."
     }
   },
   "public_render_format_recovery": {
@@ -47157,10 +47293,14 @@
       "note": "L’alerte16h30nepubliaitrien ; repriseéditorialedistincte17h17, troisnouveautésvérifiées17h22. Anciennealerteconservée."
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-21-16h",
-      "publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
-      "count": 3,
-      "verified_at": "2026-12-21T16:22:42.936Z"
+      "slot": "2026-12-29-06h",
+      "publication_commit": "3c1e5aef7253667067089ef962deaf0b6a223263",
+      "projects": [
+        "anastasya-snow-falls-cadre-ornement-2026",
+        "kennedy-honors-2026-cadre-ceremonie-portraits",
+        "lipstickerz-gravity-piece-effacee-lumiere-2026"
+      ],
+      "verified_at": "2026-12-29T07:43:46.208Z"
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -51646,14 +51786,28 @@
       "resume_editorial_slot": "2026-12-29-06h",
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi de 6 h 30 déclenché à 8:31 Paris. Aucune entrée éditoriale ni publication du créneau de 6 heures dans le registre ; les trois JSON éditoriaux du HEAD et du site restent exactement ceux de la vague du 28 à 20 heures. Les commits nocturnes de collecte ne sont donc pas une nouvelle veille. Rapports cohérents mais périmés de plus de sept heures ; aucun collecteur actif au contrôle API. La dernière vraie publication du 28 est recontrôlée par lecture directe de verification.json dans son ZIP, SHA/IDs exacts, empreinte GitHub concordante, Pages/Chromium réussis et données publiques identiques au commit. Cette preuve ne valide pas le créneau du 29 à 6 heures. Aucune sélection éditoriale exécutée par cette alerte ; absence de fiche ne vaut pas décision justifiée de zéro sujet. Reprise requise au prochain passage éditorial : rafraîchir seulement les collectes manquantes ou périmées, puis rechercher et publier la vague de 6 heures séparément de midi. Aucun sujet publié ni nouveau décompte pendant cette alerte."
+      "note": "Suivi de 6 h 30 déclenché à 8:31 Paris. Aucune entrée éditoriale ni publication du créneau de 6 heures dans le registre ; les trois JSON éditoriaux du HEAD et du site restent exactement ceux de la vague du 28 à 20 heures. Les commits nocturnes de collecte ne sont donc pas une nouvelle veille. Rapports cohérents mais périmés de plus de sept heures ; aucun collecteur actif au contrôle API. La dernière vraie publication du 28 est recontrôlée par lecture directe de verification.json dans son ZIP, SHA/IDs exacts, empreinte GitHub concordante, Pages/Chromium réussis et données publiques identiques au commit. Cette preuve ne valide pas le créneau du 29 à 6 heures. Aucune sélection éditoriale exécutée par cette alerte ; absence de fiche ne vaut pas décision justifiée de zéro sujet. Reprise requise au prochain passage éditorial : rafraîchir seulement les collectes manquantes ou périmées, puis rechercher et publier la vague de 6 heures séparément de midi. Aucun sujet publié ni nouveau décompte pendant cette alerte.",
+      "resolution": {
+        "resolved_at": "2026-12-29T07:45:28.019Z",
+        "status": "resolved_by_three_new_publicly_verified_cards",
+        "publication_commit": "3c1e5aef7253667067089ef962deaf0b6a223263",
+        "projects": [
+          "anastasya-snow-falls-cadre-ornement-2026",
+          "kennedy-honors-2026-cadre-ceremonie-portraits",
+          "lipstickerz-gravity-piece-effacee-lumiere-2026"
+        ],
+        "artifact_id": 18125512417,
+        "proof_head": "3c1e5aef7253667067089ef962deaf0b6a223263",
+        "verified_at": "2026-12-29T07:43:46.208Z",
+        "trigger_delay_minutes": 153.39
+      }
     },
-    "last_editorial_update_at": "2026-12-23T09:42:09.043Z",
-    "last_verified_slot": "2026-12-28-20h",
+    "last_editorial_update_at": "2026-12-29T07:45:28.019Z",
+    "last_verified_slot": "2026-12-29-06h",
     "next_editorial_slot": "2026-12-29-12h",
-    "resume_editorial_slot": "2026-12-29-06h",
+    "resume_editorial_slot": null,
     "resolved_slot": "2026-12-23-06h",
-    "latest_editorial_verified_slot": "2026-12-23-06h",
+    "latest_editorial_verified_slot": "2026-12-29-06h",
     "last_check": {
       "slot": "2026-12-29-06h",
       "checked_at": "2026-12-29T07:32:11.151Z",
@@ -51835,7 +51989,21 @@
       "resume_editorial_slot": "2026-12-29-06h",
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi de 6 h 30 déclenché à 8:31 Paris. Aucune entrée éditoriale ni publication du créneau de 6 heures dans le registre ; les trois JSON éditoriaux du HEAD et du site restent exactement ceux de la vague du 28 à 20 heures. Les commits nocturnes de collecte ne sont donc pas une nouvelle veille. Rapports cohérents mais périmés de plus de sept heures ; aucun collecteur actif au contrôle API. La dernière vraie publication du 28 est recontrôlée par lecture directe de verification.json dans son ZIP, SHA/IDs exacts, empreinte GitHub concordante, Pages/Chromium réussis et données publiques identiques au commit. Cette preuve ne valide pas le créneau du 29 à 6 heures. Aucune sélection éditoriale exécutée par cette alerte ; absence de fiche ne vaut pas décision justifiée de zéro sujet. Reprise requise au prochain passage éditorial : rafraîchir seulement les collectes manquantes ou périmées, puis rechercher et publier la vague de 6 heures séparément de midi. Aucun sujet publié ni nouveau décompte pendant cette alerte."
+      "note": "Suivi de 6 h 30 déclenché à 8:31 Paris. Aucune entrée éditoriale ni publication du créneau de 6 heures dans le registre ; les trois JSON éditoriaux du HEAD et du site restent exactement ceux de la vague du 28 à 20 heures. Les commits nocturnes de collecte ne sont donc pas une nouvelle veille. Rapports cohérents mais périmés de plus de sept heures ; aucun collecteur actif au contrôle API. La dernière vraie publication du 28 est recontrôlée par lecture directe de verification.json dans son ZIP, SHA/IDs exacts, empreinte GitHub concordante, Pages/Chromium réussis et données publiques identiques au commit. Cette preuve ne valide pas le créneau du 29 à 6 heures. Aucune sélection éditoriale exécutée par cette alerte ; absence de fiche ne vaut pas décision justifiée de zéro sujet. Reprise requise au prochain passage éditorial : rafraîchir seulement les collectes manquantes ou périmées, puis rechercher et publier la vague de 6 heures séparément de midi. Aucun sujet publié ni nouveau décompte pendant cette alerte.",
+      "resolution": {
+        "resolved_at": "2026-12-29T07:45:28.019Z",
+        "status": "resolved_by_three_new_publicly_verified_cards",
+        "publication_commit": "3c1e5aef7253667067089ef962deaf0b6a223263",
+        "projects": [
+          "anastasya-snow-falls-cadre-ornement-2026",
+          "kennedy-honors-2026-cadre-ceremonie-portraits",
+          "lipstickerz-gravity-piece-effacee-lumiere-2026"
+        ],
+        "artifact_id": 18125512417,
+        "proof_head": "3c1e5aef7253667067089ef962deaf0b6a223263",
+        "verified_at": "2026-12-29T07:43:46.208Z",
+        "trigger_delay_minutes": 153.39
+      }
     }
   },
   "next_wave_preparation_history": [
