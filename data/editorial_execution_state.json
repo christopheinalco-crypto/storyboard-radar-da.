@@ -45598,6 +45598,222 @@
       "publication_delay_minutes": 162.53,
       "site_verification_completed_at": "2026-12-29T07:43:46.208Z",
       "next_regular_slot": "2026-12-29-12h"
+    },
+    "2026-12-29-12h": {
+      "id": "2026-12-29-12h",
+      "slot": "2026-12-29-12h",
+      "scheduled_at": "2026-12-29T11:00:00Z",
+      "scheduled_checkin_at": "2026-12-29T11:04:07.376Z",
+      "status": "incomplete",
+      "stage": "editorial_review_complete_pending_publication",
+      "checked_at": "2026-12-29T11:15:06.648Z",
+      "resume_required": true,
+      "public_render_verified": false,
+      "repository_identity": {
+        "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "verified_by": "github_connector_get_repo"
+      },
+      "baseline": {
+        "head": "942f89f104f6bdeae0f7806d3281759385fef33d",
+        "feed_blob": "a882b40d860f67aa5528f134eec5109014ec9592",
+        "analyses_blob": "cc76236a5c06149a8704fd91230e8a3e4f912c62",
+        "index_blob": "fb9ac35efb234bf81a3d2456ff6c8903073c4ead"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback",
+        "wave_id": "local-20261229T110515Z",
+        "report_dates": {
+          "coverage": "2026-12-29T11:05:15.816376+00:00",
+          "inspection": "2026-12-29T11:05:31.074105+00:00",
+          "brief": "2026-12-29T11:05:38.626958+00:00",
+          "rss": "2026-12-29T11:05:38.737039+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 159,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "selected_reread_pending_publication",
+        "collection": "Rapports du matin périmés et aucun collecteur actif au démarrage. Repli local existant achevé : 162/182 ouvertures mécaniques, 20 erreurs, 6986 liens ; 159/160 inspections et 107 images candidates ; brief de 34 pistes non approuvées et 22 candidats RSS parcourus. Pas 162 lectures éditoriales.",
+        "dispatch_available": false,
+        "credential_access_not_retried": true,
+        "reviewed_candidates": [
+          {
+            "id": "bae-jin-young-26-bureau-fete-meme-decor-2026",
+            "url": "https://www.youtube.com/watch?v=rEdmRpd1LOA",
+            "date": "2026-12-29T09:00:22Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 17,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Barnwell pour changement de fonction du décor et rôle des accessoires, Block pour repères et densité, d’après la base locale. Neuf planches réellement vues ; pas écoute, dialogues ou synchronisation musicale déduits des images fixes. Pièces apparentées décrites sans certifier un seul plateau de tournage. Retour au bureau observé sans trancher rêve et fait. Aucun nom de réalisateur, de décorateur ou de styliste inventé. Teaser et clip complet explicitement distingués. Sports Kyunghyang et News1 refusent le terminal en 403, aucun contournement ; recoupement légitime avec SBS et annonce officielle. Couverture maxres examinée, habillée et liée au décor étudié.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=rEdmRpd1LOA&t=28s",
+                "locator": "28–70 secondes, planches 1–3 : travail avec lunettes et documents, amis à la porte, appareil photo, photos suspendues, ballons et décorations dans les pièces à bois et bleu."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=rEdmRpd1LOA&t=72s",
+                "locator": "72–108 secondes, planches 4–5 : groupe devant les livres, gâteau préparé et porté, table partagée et guirlandes. Vers 148–154 secondes, planche 8 : retour au personnage endormi sur son bureau."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/rEdmRpd1LOA/maxresdefault.jpg"
+          },
+          {
+            "id": "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+            "url": "https://www.youtube.com/watch?v=NNYhxCPh6Ss",
+            "date": "2026-12-28T09:00:09Z",
+            "scores": {
+              "choice": 3,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 16,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Foster pour formations et poses, Howard pour relation corps/espace, Auslander pour captation et points de vue, d’après la base locale. Dix planches réellement vues à cinq secondes : ne permettent pas d’établir tempo, trajectoires continues ou synchronisation musicale ; texte limité aux compositions et échelles de cadre. Nouvelle documentation du 28 d’un autre événement que le plateau NPOP CLICK du 21 déjà publié ; aucune duplication de cette production. Date du show du 25 conservée comme contexte, pas nouvelle création annoncée le 28. Pas nom de chorégraphe inventé. Couverture maxres réellement examinée, composition du groupe et tenue centrale sobre.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=NNYhxCPh6Ss&t=225s",
+                "locator": "225–260 secondes, planche 5 : bras disposés derrière le visage dans le cadre proche, puis vues larges de l’alignement et des formations. Les images montrent les poses et positions, pas la dynamique exacte entre elles."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=NNYhxCPh6Ss&t=375s",
+                "locator": "375–400 secondes, planche 8 : groupe élargi, bras et inclinaisons dessinant une arche autour de JISOO debout ; vue officielle maxres de cette même composition comparée à la superposition plus compacte de la planche 5."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/NNYhxCPh6Ss/maxresdefault.jpg"
+          },
+          {
+            "id": "wooah-strange-noir-reflets-silhouettes-2026",
+            "url": "https://www.youtube.com/watch?v=G2GjPlVD1Sw",
+            "date": "2026-12-29T09:00:21Z",
+            "scores": {
+              "choice": 3,
+              "effect": 3,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 15,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Landis et Street pour lisibilité du costume en situation, Block et Albers pour rapport figure/fond et valeurs, d’après la base locale. Dix planches réellement vues, pas écoute ni rythme de coupe affirmé. Comparaison de trois conditions visibles plutôt que symbolique automatique du noir. Échiquier et volume noir constatés sans inventer intrigue de jeu ou métaphore forcée. Aucune technique de pluie ou de postproduction certifiée ; pas nom de réalisateur ou styliste inventé. Note limitée à 15 : principe simple, rendu précis par les comparaisons de silhouettes, pas prétention de rupture esthétique. Maxres et hq1 réellement examinées : groupe habillé et cuisine lisible, aucun visuel de substitution.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=G2GjPlVD1Sw&t=0s",
+                "locator": "0–28 secondes, planches 0–1 : groupe assis en noir dans la cuisine géométrique, lecture du livre et échiquier ; contours des tenues comparés aux plans sur fond blanc vers 60–76 secondes, planches 3–4."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=G2GjPlVD1Sw&t=96s",
+                "locator": "96–158 secondes, planches 5–8 : performance sous pluie éclairée, gouttes et reflets autour des silhouettes, retours des portraits blancs et de la cuisine ; mêmes vêtements et détails clairs observés dans plusieurs tableaux."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/G2GjPlVD1Sw/maxresdefault.jpg"
+          }
+        ],
+        "visual_review": {
+          "bae": "9/9 planches, 79 images à deux secondes, maxres réellement vue ; clip complet du 29, pas teaser du 27.",
+          "jisoo": "10/10 planches, 87 images à cinq secondes, maxres réellement vue ; répétition publiée le 28, pas nouvelle représentation le 28.",
+          "wooah": "10/10 planches, 83 images à deux secondes, maxres et hq1 réellement vues ; clip complet du 29.",
+          "stvan": "12/12 planches, 103 images à deux secondes vues pour JgK8MEL62oY, source primaire du 29 03:00:35 UTC. Bouquet/bar/couloir et pièce bleue observés, pas analyse retenue.",
+          "galileo": "5/5 planches, 39 images à une seconde pour 5p1QIVLnZI4 : nouvel extrait officiel de 37 secondes du 29 à 00:27:37 UTC, deux personnages en costumes clair/sombre et structure verticale ; preuve trop brève de l’angle DA.",
+          "bazart": "Deux photographies créditées Kemizz réellement vues, dont trio sur B-stage sous trois projecteurs bas et triptyque avec échafaudage. Article du 28, mais entretien primaire 8oiA8FUei08 du 19 novembre : pas nouveauté actuelle. Planches de l’entretien téléchargées mais non examinées.",
+          "audio_listened": false
+        },
+        "excluded_candidates": [
+          {
+            "project": "ST.VAN Ain’t It Funny JgK8MEL62oY",
+            "decision": "hold_stronger_da_angle",
+            "scores": {
+              "choice": 2,
+              "effect": 3,
+              "lesson": 2,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 13,
+            "reason": "Douze planches vues, nouvelle sortie du 29 et intention générale de regret documentée. L’angle proposé bouquet/bar et contrastes de lieux reste descriptif ; ne pas inventer destinataire du bouquet ou histoire de rupture à partir des seules images. Pas quatrième clip placé hors alternance."
+          },
+          {
+            "project": "Galileo Man You Think I Am 5p1QIVLnZI4",
+            "decision": "hold_stronger_da_evidence",
+            "scores": {
+              "choice": 2,
+              "effect": 2,
+              "lesson": 2,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 12,
+            "reason": "Cinq planches réellement vues mais extrait de 37 secondes : opposition de costumes et montants scéniques seulement. Pas choix dramaturgique suffisamment documenté pour une seconde fiche spectacle solide."
+          },
+          {
+            "project": "Bazart Lotto Arena Behind the Curtain",
+            "decision": "archive_not_new_editorial_wave",
+            "reason": "Recherche approfondie : article FACE du 28 décembre, deux photographies vues, photos Kemizz, lumières Kristof De Dycker, DA Dennis Vanderbroeck recoupés. Mais entretien primaire 8oiA8FUei08 publié le 19 novembre à 15:31:50 UTC et concerts des 9–10 mai selon la salle et compte rendu du 10 mai. Le choix des trois projecteurs bas est déjà documenté par cette archive ; reprise de l’article seule ne crée pas une nouveauté. Bonne référence pédagogique conservée hors décompte quotidien.",
+            "urls": [
+              "https://www.face.be/article/behind-the-curtain-bazart",
+              "https://www.youtube.com/watch?v=8oiA8FUei08",
+              "https://www.lotto-arena.be/evenement/bazart-85ebd8f4",
+              "https://www.dansendeberen.be/2026/05/10/bazart-lotto-arena-geen-nood-aan-een-nooduitgang/"
+            ]
+          },
+          {
+            "project": "Bae Jin Young 26 / WOOAH STRANGE teasers",
+            "decision": "superseded_by_full_films",
+            "reason": "Pistes en attente au matin parce que sorties à venir. Clips complets désormais publiés à 09:00 UTC, identifiés sur leurs chaînes officielles ; aucune fiche issue des teasers."
+          },
+          {
+            "project": "Harry Styles Berlin Berlin / Crisba Tombélé / New Villain Altering The Timeline",
+            "decision": "prior_da_holds_preserved",
+            "reason": "Relectures du matin sous seuil 13/13/12 conservées, aucune information nouvelle qui justifie de relever la note. Pas remplissage."
+          },
+          {
+            "project": "Kennedy Honors / Anastasya / LIPSTICKERZ / JISOO NPOP / MJ costumes",
+            "decision": "duplicate",
+            "reason": "Déjà publiés. JISOO répétition Gayo concerne un autre événement et une nouvelle information que le numéro NPOP du 21."
+          },
+          {
+            "project": "THE BOYZ / Utah Nice / Nikanor",
+            "decision": "prior_holds_preserved",
+            "reason": "Pas nouvelle preuve ajoutée aux limites déjà consignées. La piste THE BOYZ reste distincte de LIPSTICKERZ déjà publié."
+          },
+          {
+            "project": "Calendriers de concerts / billets / HOME Goa / BTS Jakarta",
+            "decision": "insufficient_visual_evidence",
+            "reason": "Dates ou annonces parcourues sans inspection d’un choix DA nouveau ni visuel de la production dans ce passage. Aucune analyse depuis un argumentaire de billetterie."
+          },
+          {
+            "project": "Autres résultats catalogue et RSS",
+            "decision": "not_selected",
+            "reason": "Top films, portefeuilles non datés, annuaires, matériel ; RSS votes, nécrologies, rénovation, chiffres de billetterie et contenus sans choix DA nouveau examiné. Nouvelles pistes conservées, pas rejet global de leurs qualités."
+          }
+        ],
+        "novelty": "Deux nouveaux clips originaux du 29 à 09:00 UTC et nouvelle documentation de répétition JISOO du 28. Trois projets retenus après cinq films/extraits examinés en échantillonnage, dossier Bazart et prospection élargie ; absence de second spectacle actuel suffisamment étayé pour cinq sans remplissage. Alternance clip/spectacle/clip, deux clips prioritaires.",
+        "historical_recovery": "Reprise effective des attentes du matin : Bae/WOOAH sortis depuis, JISOO primaire et images examinés. L’heure de midi reste un nouveau créneau ; anciens manquants préservés, aucune substitution par la vague déjà validée du matin.",
+        "limits": "Pas audio écouté, pas lecture de 3050 ouvrages Drive. Base théorique locale utilisée, pas source d’intention. Vignettes originales distantes et droits réservés sans licence ouverte inventée. Aucun procédé de VFX ni absence d’IA certifiés au-delà de la provenance. Deux refus 403 de médias Bae non contournés ; autre média légitime lu et source primaire complète vérifiée."
+      },
+      "resume_plan": {
+        "slot": "2026-12-29-12h",
+        "first_step": "publish_three_editorial_json_together_then_exact_public_render",
+        "next_regular_slot": "2026-12-29-16h",
+        "historical_slots_must_remain_separate": true
+      }
     }
   },
   "next_wave_preparation": {
@@ -46001,7 +46217,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29T07:45:28.019Z",
+  "updated_at": "2026-12-29T11:15:06.648Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -46881,14 +47097,15 @@
       "notes": "16 heures et 20 heures vérifiées avec six nouvelles identités uniques. Matin et midi du 28 restent incomplets ; journée ni complète ni déclarée ponctuelle. 109 vagues régulières suivies, validations historiques inchangées. Les pistes reprises du passage antérieur ne ferment pas les créneaux manquants. Trois fiches du soir nouvellement vérifiées, pas déploiement sans nouveautés. Suivi de 20 h 30 préparé en avance puis achevé à 20:30:19 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire."
     },
     "2026-12-29": {
-      "checked_at": "2026-12-29T07:44:54.986Z",
+      "checked_at": "2026-12-29T11:15:06.648Z",
       "verified_slots": [
         "2026-12-29-06h"
       ],
       "verified_new_projects": 3,
-      "incomplete_slots": [],
+      "incomplete_slots": [
+        "2026-12-29-12h"
+      ],
       "upcoming_slots": [
-        "2026-12-29-12h",
         "2026-12-29-16h",
         "2026-12-29-20h"
       ],
