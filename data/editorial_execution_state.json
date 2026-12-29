@@ -5629,6 +5629,47 @@
             "text": "La continuité du costume rend le changement de décor plus sensible."
           }
         ]
+      },
+      {
+        "id": "2026-12-29-16h",
+        "slot": "2026-12-29-16h",
+        "status": "public_verified",
+        "projects": [
+          "utah-nice-gwamo-danse-corps-collage-2026",
+          "metallica-creeping-death-sphere-paysage-echelle-2026",
+          "nikanor-le-temps-objets-transmission-memoire-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ae071ec52263e37315d74b59d043917800f43826",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 456,
+        "published_at": "2026-12-29T15:10:42.917Z",
+        "verified_at": "2026-12-29T15:11:59.415Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52549246883",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52549250296",
+        "artifact_id": 18156358202,
+        "artifact_sha256": "1e652c1d0acdf4623ab58d1d365525848bf7a528b257f8a8905882551169d405",
+        "proof_head": "ae071ec52263e37315d74b59d043917800f43826",
+        "proof_base": "e21aa3ef3e2927831d458e1538bb7a815f572ab4",
+        "verified_new_projects": [
+          "utah-nice-gwamo-danse-corps-collage-2026",
+          "metallica-creeping-death-sphere-paysage-echelle-2026",
+          "nikanor-le-temps-objets-transmission-memoire-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "utah-nice-gwamo-danse-corps-collage-2026",
+            "text": "Le contour blanc maintient chaque silhouette lisible quand les corps changent d’échelle et se superposent."
+          },
+          {
+            "project_id": "metallica-creeping-death-sphere-paysage-echelle-2026",
+            "text": "Le décor agrandit le monde du concert ; la lumière sur les interprètes maintient son centre humain."
+          },
+          {
+            "project_id": "nikanor-le-temps-objets-transmission-memoire-2026",
+            "text": "Un accessoire prend du poids parce qu’il relie une personne à une autre."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -46065,12 +46106,12 @@
       "slot": "2026-12-29-16h",
       "scheduled_at": "2026-12-29T15:00:00Z",
       "scheduled_checkin_at": "2026-12-29T15:00:10.917Z",
-      "status": "in_progress",
-      "stage": "editorial_review_complete_pending_publication",
-      "checked_at": "2026-12-29T15:10:11.365Z",
-      "resume_required": true,
-      "public_render_verified": false,
-      "published_count": 0,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-29T15:13:42.191Z",
+      "resume_required": false,
+      "public_render_verified": true,
+      "published_count": 3,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
@@ -46101,7 +46142,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "completed_pending_publication_and_exact_public_proof",
+        "status": "completed_with_exact_public_proof",
         "dispatch_available": false,
         "credential_access_not_retried": true,
         "collection": "Rapports de 12:48–13:03 UTC périmés et aucun collecteur actif au démarrage ; derniers collecteurs distants 52526391090 et 52523969188 achevés avec succès. Repli local existant achevé à 15:05 UTC : 162/182 ouvertures mécaniques, 20 erreurs, 7018 liens ; 159/160 inspections, 106 images candidates ; 34 titres du brief et 23 candidats RSS parcourus. Ces nombres ne sont pas des lectures éditoriales approfondies.",
@@ -46118,7 +46159,7 @@
               "freshness": 3
             },
             "total": 16,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Block pour continuité et contraste de composition, Barnwell pour passage d’espace de jeu à espace graphique, d’après la base locale. Neuf planches réellement vues et couverture maxres examinée, habillée et issue du film. Pas écoute ni rythme de coupe déduits d’images fixes. Le collage est un procédé visible, pas une technique de fabrication ou une absence d’IA certifiée. Aucune référence rétro précise ni symbolique automatique des couleurs inventée. Crédit John Elarts recoupé avec cartons du film et article. Leçon spécifique aux repères du groupe, pas exercice interchangeable.",
             "evidence": [
@@ -46145,7 +46186,7 @@
               "freshness": 3
             },
             "total": 18,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Howard pour relation plateau/public, Block pour échelles et contraste, Auslander pour différence entre expérience scénique et point de vue filmé, d’après la base locale. Dix planches réellement vues à cinq secondes, pas écoute ni mouvement continu ou synchronisation certifiés. Date du show 29 octobre conservée, nouvelle documentation primaire du 28 décembre et aucun doublon Metallica dans flux/analyses/registre. Les effets visuels sont ceux du spectacle officiel, aucune image de substitution générée. Cover maxres examinée : groupe, plateau, public et paysage y sont réellement lisibles. Crédits limités aux rôles de la description ; aucun effet attribué à un créateur non identifié. Pas réception universelle, priorité d’un regard ou technologie de pluie réelle inventées.",
             "evidence": [
@@ -46172,7 +46213,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Barnwell pour usages du décor et accessoires, Landis pour distinction des silhouettes, Block pour retours entre espaces, d’après la base locale. Dix planches réellement vues et couverture maxres habillée examinée. Les plans fixes ne prouvent ni rythme ni synchronisation sonore ; aucune écoute revendiquée. Ne pas inventer liens familiaux, religion ou nom d’un rite, ni biographie des personnes photographiées. Film du 26 à 14 h UTC âgé de 73 heures lors de la sélection du 29 : hors priorité 24–72 h, encore dans les sept jours autorisés, fraîcheur abaissée à 2. Piste reprise du registre avec nouvelle preuve primaire et réelle inspection des images, pas note relevée sans recherche. Crédit de décoration Alphonse et jouets/accessoires Youpi présents dans la description, sans leur attribuer un choix personnel non documenté.",
             "evidence": [
@@ -46231,418 +46272,172 @@
       },
       "resume_plan": {
         "slot": "2026-12-29-16h",
-        "first_step": "publish_three_editorial_json_then_verify_exact_public_artifact",
+        "first_step": "completed",
+        "completed_at": "2026-12-29T15:11:59.415Z"
+      },
+      "notes": "Vague régulière de 16 heures achevée : Gwamo, nouvelle captation Creeping Death à Sphere, Le Temps. Trois identités uniques en alternance clip/spectacle/clip, un seul commit aux trois JSON. Rapport Chromium exact relu directement dans le ZIP, SHA et identités concordants, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics au commit. Quatre captures réellement examinées. Pistes Utah Nice et Nikanor reprises avec nouvelle recherche primaire ; dates réelles conservées, Nikanor fraîcheur abaissée. Pas remplissage ni substitution aux créneaux historiques incomplets.",
+      "publication": {
+        "id": "2026-12-29-16h",
+        "slot": "2026-12-29-16h",
+        "status": "public_verified",
         "projects": [
           "utah-nice-gwamo-danse-corps-collage-2026",
           "metallica-creeping-death-sphere-paysage-echelle-2026",
           "nikanor-le-temps-objets-transmission-memoire-2026"
+        ],
+        "count": 3,
+        "publication_commit": "ae071ec52263e37315d74b59d043917800f43826",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 456,
+        "published_at": "2026-12-29T15:10:42.917Z",
+        "verified_at": "2026-12-29T15:11:59.415Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52549246883",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52549250296",
+        "artifact_id": 18156358202,
+        "artifact_sha256": "1e652c1d0acdf4623ab58d1d365525848bf7a528b257f8a8905882551169d405",
+        "proof_head": "ae071ec52263e37315d74b59d043917800f43826",
+        "proof_base": "e21aa3ef3e2927831d458e1538bb7a815f572ab4",
+        "verified_new_projects": [
+          "utah-nice-gwamo-danse-corps-collage-2026",
+          "metallica-creeping-death-sphere-paysage-echelle-2026",
+          "nikanor-le-temps-objets-transmission-memoire-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "utah-nice-gwamo-danse-corps-collage-2026",
+            "text": "Le contour blanc maintient chaque silhouette lisible quand les corps changent d’échelle et se superposent."
+          },
+          {
+            "project_id": "metallica-creeping-death-sphere-paysage-echelle-2026",
+            "text": "Le décor agrandit le monde du concert ; la lumière sur les interprètes maintient son centre humain."
+          },
+          {
+            "project_id": "nikanor-le-temps-objets-transmission-memoire-2026",
+            "text": "Un accessoire prend du poids parce qu’il relie une personne à une autre."
+          }
         ]
       },
-      "notes": "Sélection et seconde lecture achevées ; aucune vague comptée avant preuve Chromium exacte et examen visuel."
+      "trigger_delay_minutes": 0.18,
+      "publication_delay_minutes": 10.72,
+      "publication_verification": {
+        "pages": {
+          "run_id": 52549246883,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "ae071ec52263e37315d74b59d043917800f43826"
+        },
+        "chromium": {
+          "run_id": 52549250296,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "ae071ec52263e37315d74b59d043917800f43826"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-29T15:13:42.191Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 52549250296,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "utah-nice-gwamo-danse-corps-collage-2026",
+          "metallica-creeping-death-sphere-paysage-echelle-2026",
+          "nikanor-le-temps-objets-transmission-memoire-2026"
+        ],
+        "result": "Trois cartes et flux réellement vus : couvertures officielles chargées, bonnes identités, images sobres et liées aux films ; décryptages ouverts, intérêts DA et surlignages lisibles. Largeur de carte Gwamo plus grande que les deux autres dans les captures ; aucun visuel de substitution. Le bandeau fixe recouvre toujours une partie des captures longues, dont des lignes de L’essentiel ; cela n’a pas été réparé dans la publication.",
+        "capture_limit": "Le bandeau fixe recouvre une partie de chaque capture longue ; pas de garantie de lecture intégrale des zones recouvertes. Les couvertures maxres officielles ont une définition correcte. Aucun changement de l’interface pendant la veille."
+      },
+      "site_verification_completed_at": "2026-12-29T15:11:59.415Z",
+      "next_regular_slot": "2026-12-29-20h"
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-23-12h",
-    "previous_slot": "2026-12-23-06h",
-    "checked_at": "2026-12-23T09:42:09.043Z",
-    "status": "morning_recovery_verified_midday_research_pending",
-    "candidate_handoff": [
-      {
-        "project": "PP Krit — Between My Lips",
-        "url": "https://www.youtube.com/watch?v=nvBN8Vvgh-o",
-        "status": "short_official_preview_seen_not_approved",
-        "pending": "Primaire du 19, 40 s, cinq planches toutes vues. Angle de corps groupés et écran encore trop fragile, pas de couverture validée. Chercher vues complémentaires officielles du show, pas photocard/merch. Calendrier 19/20 et annonce ancienne du I-runway ne valent pas nouvelle révélation."
-      },
-      {
-        "project": "The Falcon King",
-        "url": "https://www.broadwayworld.com/off-off-broadway/article/Photos-THE-FALCON-KING-to-Make-World-Premiere-at-TheatreLAB-in-New-York-20261218",
-        "status": "partially_reviewed_novelty_pending",
-        "pending": "Mise à jour16h : trois photos originales0/1/2sur6 effectivement vues,3/4/5nonvues. CréditRichardTermine ; marionnettes papier/journal/cône, eau tissu bleu, kraft, manipulateurs visibles. Comparer aux détails déjà annoncés24novembre : série3–13terminée, nouveauté substantielle18non établie."
-      },
-      {
-        "project": "Jules Wileman / Dora Paphides",
-        "status": "historical_handoffs_preserved_not_approved",
-        "pending": "Revoir film et anciennes divulgations pour établir une véritable information DA nouvelle ; détails des sources dans les préparations archivées. Aucun projet prêt."
-      },
-      {
-        "project": "INI — Present",
-        "url": "https://www.youtube.com/watch?v=b2SV4zw1KzA",
-        "status": "partial_review_stale_by_next_slot",
-        "pending": "Film19à12UTC,197s. Six planches sur douze vues avant midi, aucune supplémentaire pendant midi. Angle de convivialité encore générique, aucune couverture validée. Expire dans la fenêtre72h le22à12UTC : ne plus traiter comme nouvelle sortie au16h, sauf vraie révélation DA nouvelle documentée."
-      },
-      {
-        "project": "Gramps Morgan Your Word Is Good Enough",
-        "url": "https://www.youtube.com/watch?v=21ZkMBEqtfo",
-        "status": "provenance_pending_not_approved",
-        "pending": "Film21,5/11planchesvues0/2/5/8/10. Imagespotentiellementsynthétiquesmaisnonprouvé ; vérifierprovenanceavantapprobation, pascouverturevalidée."
-      },
-      {
-        "project": "Kevin Gates Make It Alright",
-        "url": "https://www.youtube.com/watch?v=6k8QU5-zXmQ",
-        "status": "unreviewed_not_approved",
-        "pending": "21à05:54UTC,138s,boucleBWA Ron créditée,8planchestéléchargéesaucunevue. Pasunclipapprouvéparsimplefraîcheur."
-      },
-      {
-        "project": "LIL LEAGUE BAD BOYS",
-        "status": "full_mv_future_not_approved",
-        "pending": "MVannoncé23à21JST=12UTC=13hParis ; audio23déjàdisponiblemaisaucuneimageMVvue. Vérifiervraifilmcompletaprèssortie, paspublieràmidisi11UTC."
-      },
-      {
-        "project": "Darianka ThankGodForCuriosity",
-        "url": "https://femmusic.com/2026/12/22/darianka-thank-god-for-curiosity-2/",
-        "status": "source_opened_not_approved",
-        "pending": "ArticleFEMMUSIC22ouvert, primaireetdatevisuelnonvérifiés, aucunvisuelexaminé ; articlefraispaspreuvedefilmsorti22."
-      }
-    ],
+    "slot": "2026-12-29-20h",
+    "previous_slot": "2026-12-29-16h",
+    "checked_at": "2026-12-29T15:13:43.209Z",
+    "status": "16h_verified_20h_research_pending",
     "already_published_today": [
-      "dayla-fast-car-trajet-immobile-2026",
-      "gelli-haha-holiday-objets-corps-instruments-2026",
-      "9lana-go-on-doll-poupee-image-ecrans-2026"
+      "anastasya-snow-falls-cadre-ornement-2026",
+      "kennedy-honors-2026-cadre-ceremonie-portraits",
+      "lipstickerz-gravity-piece-effacee-lumiere-2026",
+      "bae-jin-young-26-bureau-fete-meme-decor-2026",
+      "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+      "wooah-strange-noir-reflets-silhouettes-2026",
+      "utah-nice-gwamo-danse-corps-collage-2026",
+      "metallica-creeping-death-sphere-paysage-echelle-2026",
+      "nikanor-le-temps-objets-transmission-memoire-2026"
     ],
     "excluded_existing_primary_ids": [
-      "HtWjEHbl0Q4",
-      "RsyyuwIL3j4",
-      "H46cu415aR4",
-      "Xlc4NiN3ZKk",
-      "CV7a2in2a4c",
-      "GvOp-cXRNEQ",
-      "mSeXTKI8Dzs",
-      "WLtF7_i_O70",
-      "HdtL2i06VVc",
-      "9ngaKRBp7ts",
-      "JlzY6KjIV34",
-      "yiCVIT5q3Uw",
-      "iG6w8ybce6I",
-      "NlR5SLvu1mI",
-      "g3uqE1JHlNU",
-      "4Fjzr5C92Jk",
-      "vrZnOs7whlA",
-      "u-TzjtCCrOU",
-      "0TaX6R1CIKc",
-      "dgHR8dGahJQ",
-      "KaCFGSQCz_w",
-      "yAc5GpvMVx4",
-      "O3_pwg3hqEw",
-      "Y69B1vUH_bI",
-      "m4CjmCAUAtQ",
-      "jit2UPG844Y",
-      "yhVB_KzuOc8",
-      "iXWsW5FPKp0",
-      "7VRUFIcdvgs",
-      "8WP3cnsPNIg",
-      "awgAOiRIbuY",
-      "SLW7zmhjPh4",
-      "4KMDHNj3tW4",
-      "szh1enR_KqA",
-      "NCRfS_-HUfY",
-      "ONkfxGQw6sU",
-      "HQoB61gvVOw",
-      "xYyGle2FDxM",
-      "Qc1agw_5MNk",
-      "-MVXaXO7PxI",
-      "lFEDT5dLbCc",
-      "XwWLYByA4Kw",
-      "fljIF0MVc5Y",
-      "yKv6tiAk-YA",
-      "ys8n9FlWjIQ",
-      "b9pBFb97w7s",
-      "mqnm-bliL9g",
-      "V2HdYJVmepg",
-      "HoLgg_uEKuo",
-      "tjNEsUV9JRk",
-      "4sl-XbyI35A",
-      "18_xUc3vi2g",
-      "iByVot2atlE",
-      "md9ATMQF9CE",
-      "ZPl9lJSIbAo"
+      "7leO9iMg_Rs",
+      "wrl-a4I83ZA",
+      "JeGiV5k04sI",
+      "rEdmRpd1LOA",
+      "NNYhxCPh6Ss",
+      "G2GjPlVD1Sw",
+      "4qVrnqQXFLo",
+      "CKp5SXqR8bc",
+      "JGJJ68NG2Sk"
+    ],
+    "candidate_handoff": [
+      {
+        "project": "Mia Guisse DEMANDEZ-LE",
+        "status": "unverified_future_full_clip",
+        "source": "https://go1one.com/fr/trending",
+        "note": "Page de tendances consultée : annonce d’un clip le 29 décembre à 17 h Dakar/UTC. Attendre la publication primaire, retrouver la vidéo complète, date, crédits, images et intérêt DA ; aucun teaser ou visuel vu dans ce passage."
+      },
+      {
+        "project": "Helena Hélé Tour TFX",
+        "status": "future_documentation",
+        "source": "https://verbalt.fr/actus/helena-hele-tour-la-derniere-tfx-29-decembre-2026",
+        "note": "Diffusion annoncée à 21 h 10 Paris, donc encore à venir au créneau de 20 h. Ne pas analyser le clip Mauvais Garçon intégré comme une captation du concert."
+      },
+      {
+        "project": "ST.VAN Ain’t It Funny / Galileo Man You Think I Am / THE BOYZ Gravity",
+        "status": "hold_stronger_da_evidence",
+        "note": "Ne pas relever les scores sans nouvelle preuve. Relectures déjà consignées. Pas remplissage."
+      }
     ],
     "excluded_stale_or_existing_candidates": [
-      {
-        "project": "Boviy / Superhuman / Lambrini Girls",
-        "reason": "Articles récents mais vrais films11décembre/27novembre/1erdécembre, aucune nouvelle informationDA substantielle retenue. Planches téléchargées non vues."
-      },
-      {
-        "project": "The Hellflowers / Treasure Island",
-        "reason": "Films de septembre/novembre et informations scéniques déjà publiques10/11décembre; pas sorties16."
-      },
-      {
-        "project": "Chloe Qisha — Mama!",
-        "reason": "Déjà publié. HeLikesBoys est désormais également publié pour révélations du16 : pas nouvelle fiche par changementURL ou nouvelle image."
-      },
-      {
-        "project": "Air Supply — Civic15",
-        "reason": "Photos exactes du concert vues mais angle trop générique non retenu. Six téléchargées,cinq examinées; photo25nonvue."
-      },
-      {
-        "project": "Rsko / Park Ji Hyeon",
-        "reason": "Toutes les planches examinées le15; angles encore trop génériques, pas fiches prêtes ni couvertures validées."
-      },
-      {
-        "project": "The Secret Garden / O Children / Mean Again",
-        "reason": "Désormais publiés et vérifiés au6h du17; ne pas republier ces œuvres avec une autre image ouURL."
-      },
-      {
-        "project": "Olivia Rodrigo — cigarette smoke",
-        "reason": "Trois planches seulement vues sur9 : silhouette et éclairage stables, angleDA non retenu. Vrai nouveau film16, aucune couverture ou totalité du spectacle examinées."
-      },
-      {
-        "project": "South Arcade — Splitscreen",
-        "reason": "Nouvel article16 avec primairej94gkmLLy08 déjà traité14; identité dédoublonnée."
-      },
-      {
-        "project": "Shared Reality Nutcracker / Dance Magazine",
-        "reason": "HTTP403 le17, ne pas contourner ni prétendre avoir consulté texte/photos."
-      },
-      {
-        "project": "Stray Kids — Irreplaceable / Cirque Alice London / Jōhatsu / The Bear and the Piano RSC",
-        "reason": "Les quatre œuvres sont désormais publiées et vérifiées au12h du17. Pas nouvellesfiches viaunautrearticle/image. CirqueAlicechangementdeproductionLondon déjàtraité, BearPianoétatscompletsdeproduction16 déjàtraités."
-      },
-      {
-        "project": "Bella Kay — Like a Dog",
-        "reason": "Vrai clip15,10planches et4couvertures toutes vues, description/crédits lus.13/20; analogiechien/texturecheveux/manteau encoreen surface, pas enseignementDAassezspécifique. Ne pas publierpourremplir."
-      },
-      {
-        "project": "Scrooge! Cirque Extravaganza — Derby",
-        "reason": "Relecture du primaire à16h : tournée de même production déjà jouée en2025, procédés Fezziwig/acrobates/fonds animés déjà décrits dans avis officiel de2025. Date Derby15–16 et revue16 ne suffisent pas à une nouvelle révélation DA. Bandes-annonces mélangent artistes passés/présents, pas preuve de cast2026."
-      },
-      {
-        "project": "Face Check / African Baddie / Astral Twin",
-        "reason": "Publiés et vérifiés au16h du17. Astral Twin est la version OFFF d’avril et une explication publiée16, pas une nouvelle représentation. Ne pas republier ces œuvres via autre source ou image."
-      },
-      {
-        "project": "AK Patterson / The Snowman / DIALOGUE+",
-        "reason": "Publiés et vérifiés au20h du17. Nouvelles explications17/16 pour AK et Snowman, vrai film16 pour DIALOGUE+. Pas doublon par autre image/article."
-      },
-      {
-        "project": "Olivia Rodrigo — The Book of Love",
-        "reason": "FEMMUSIC et nouvel upload17 trompeurs sur la nouveauté : même film documenté enmars/avril2026 et récompensé avant.15planches toutes vues, pas nouvelle information DA17. Archive éventuelle seulement."
-      },
-      {
-        "project": "League of Distortion — This Ship’s A Wreck",
-        "reason": "11planches toutes vues,13/20 ; angle de silhouette/fond trop générique. Vrai nouveau film17 mais pas publication de remplissage."
-      },
-      {
-        "project": "Keli Holiday / The Adding Machine / Vaundy Fest",
-        "reason": "Sources récentes sur projets anciens ou reprise future. Nouveauté DA dans72h non établie, pas fiches prêtes ; détails dans audit20h."
-      },
-      {
-        "project": "Tee Grizzley / RENT San Francisco / Harusaruhi imperfect",
-        "reason": "Trois projets désormais publiés et vérifiés au 6 h du 18 ; aucun doublon via autre article/image. RENT ETC Santa Barbara est une autre production déjà traitée avec un autre angle, ne pas les confondre."
-      },
-      {
-        "project": "Ann my Guard / CALLEN / TODAY / Automobile / Celine",
-        "reason": "Angles non retenus ou revue partielle, détails dans audit du 6 h. Pas de score élevé automatique pour couleur, surimpression ou campagne musicale. Aucun de ces projets n’est une fiche prête."
-      },
-      {
-        "project": "DAYBREAK / Electric Lady / Day Off",
-        "reason": "Désormais publiés et vérifiés au midi du 18. DAYBREAK n’est plus une piste future ; Electric Lady est une seule session pour les trois titres. Pas doublon par autre image ou upload."
-      },
-      {
-        "project": "NPC",
-        "reason": "Quinze planches désormais toutes vues, description entière relue, mécanisme DA spécifique encore insuffisant. Pas couverture vue ou méthode d’animation attestée ; pas fiche prête."
-      },
-      {
-        "project": "MEXODUS A.R.T.",
-        "reason": "Huit nouvelles photos toutes vues et page officielle lue. Galerie datée du 17 mais spectacle depuis le 4, opening le 9, design déjà présent dans productions 2024/25 ; nouvelle révélation DA dans 72 h non établie. Ne pas antidater ni republier automatiquement une galerie."
-      },
-      {
-        "project": "Baby Berserk — French Manicure",
-        "reason": "Déjà documenté en novembre ; la reprise du titre par un agrégateur le 17 ne rend pas le film récent."
-      },
-      {
-        "project": "Yethu / Metropolis Revival / Great Dreams",
-        "reason": "Désormais publiés et vérifiés au16h du18, ne pas republier par autre URL/image. Metropolis information nouvelle18, séances19 futures et dates exactes des photos inconnues."
-      },
-      {
-        "project": "Meg Washington / Dancing Plague / Storm",
-        "reason": "Films plus anciens, reprise d’articles18/17 ne crée pas une sortie nouvelle. Dream On3décembre confirmé ; aucun des visuels téléchargés de Dream On vu."
-      },
-      {
-        "project": "Keg / Private Jones / Wonho",
-        "reason": "Désormais publiés et vérifiés au20h du18, ne pas republier par autre URL/image. Keg ancien film28octobre avec notesDA18, PrivateJones plateau londonienphotos17, Wonho vrai film18."
-      },
-      {
-        "project": "Don Toliver — Let’s Get Back",
-        "reason": "Primaire4décembre05:00:33UTC confirmé, source18 sans nouvelle révélationDA substantielle retenue ;8planches téléchargées non vues."
-      },
-      {
-        "project": "Coi Leray ft Lucky Daye — Milk N Cookies",
-        "reason": "Revue des10planches désormais complète, six manquantes vues au20h. AngleDA encore trop générique, pas nouvelle publication pour remplir ; aucune couverture examinée."
-      },
-      {
-        "project": "The King’s Ransom / Penelope",
-        "reason": "Dédoublonnés dans les trois fichiers ; revues17/18 ne créent pas nouvelle identité."
-      },
-      {
-        "project": "The Choir of Man / Marble Arch",
-        "reason": "Nouvelle revue18 lue, changement de lieu et format, mais mécanismebar ancien et pas nouveaupartiprisvisuelspécifique validé ; aucune photo examinée."
-      },
-      {
-        "project": "IDER / Soyeon KBS18 / Beautiful Delilah",
-        "reason": "Désormais publiés et vérifiés au6h tardif du19. Aucun doublon par autre image/article. Autres numéros KBS pas autorisation de morceler lefestival pourquota."
-      },
-      {
-        "project": "Serenity — Lucretia’s Fall",
-        "reason": "Primaire16à15h00UTC, au-delà de72h au contrôle tardif19. Revuepartielle5/13planches, aucune couverturevue ; pas référencequotidiennefuture approuvée."
-      },
-      {
-        "project": "Celeb life / The Animals Come to the Table / XOXO",
-        "reason": "Publiés et vérifiés au20h du19. Pasdoublon parautreimage/article. Animalsnouvelledocumentation18, pas nouvellecréation19."
-      },
-      {
-        "project": "HistoricHaunts / AStarintheTrees / WildRose",
-        "reason": "HistoricHauntsaucunshowprécis ; AStarphotos2021repostées ; WildRose déjàpublié. Pas sujetsquotidiens neufs."
-      },
-      {
-        "project": "STAR / MIRROR / Babydoll",
-        "reason": "Désormais publiés et vérifiés au midi du20. Babydoll est une information de fabrication nouvelle18 sur film25novembre, pas nouvelle identité à créer via le clip original. MIRROR calendrier révisé distingué de l’ancien SetA."
-      },
-      {
-        "project": "Suki Waterhouse — Weirdo",
-        "reason": "Douze planches toutes vues,13/20 ; journal intime/caméscope/jeu de rôle trop générique, pas couverture vue. Pas publication de remplissage."
-      },
-      {
-        "project": "LNGSHOT — Wanna Go / Fcukers — lucky2 / Clara Ysé — Utopia",
-        "reason": "Reprises récentes mais films du10/1/16décembre respectivement ; hors72h et aucune nouvelle informationDA substantielle confirmée. Aucune image vue."
-      },
-      {
-        "project": "SKRYU — Melancholic Pierrot / Hairspray — Music Theater Works / OddRe: — AXEL",
-        "reason": "Désormais publiés et vérifiés au16h du20 : pas nouvelles identités via autre source ou image. SKRYU chanson16maisfilm18, AXEL chanson31octobremaisfilm18 ; Hairspray photos de plateau18distinctes portraitspréproduction."
-      },
-      {
-        "project": "Humbert Humbert — 夢は終わらない",
-        "reason": "Primaire et annonce officielle11décembre, relaisrécent ne donne pas une nouvelle date de film. Aucune image examinée."
-      },
-      {
-        "project": "Kamisai — 99 / Tas, kas tumsā laistās — Liepāja / Butcher Babies — Black Clouds Over Georgia",
-        "reason": "Trois fiches publiées et vérifiées au20h du20 ; pas de doublon via autre source ou image. Kamisai nouveau film19sur ancien morceau11novembre, Butcher nouveau film18sur album2octobre, Liepāja vraie création18. Le commit de cadrage6fee27b ne crée aucune fiche."
-      },
-      {
-        "project": "ZICO/Lilas — DUET / Phantom Siita — Horror Queen / Noo Phước Thịnh — Mò Kim Đáy Bể",
-        "reason": "Dates réelles19décembre2025 /5juin2026 /17décembreUTC respectivement. Relais récents trompeurs ; aucune nouvelle informationDA substantielle confirmée dans72h. Aucun visuel examiné de ces trois projets."
-      },
-      {
-        "project": "Wild Rose — NYTW",
-        "reason": "Nouveau trailer18 mais œuvre déjà publiée ; aucune nouvelle identité à créer."
-      },
-      {
-        "project": "Christmas Carol Goes Wrong — Sydney",
-        "reason": "Deux critiques fraîches et sourceSOH lues,19photosRavynaJassani téléchargées mais aucune vue. Images du primaireSOH explicitementUK2025/26 ; nouveau détailDA substantiel Sydney non établi, pas candidat prêt."
-      },
-      {
-        "project": "MIRROR — Open Hydrant",
-        "reason": "Déjà publié20à12h IDmirror-bronx-reflets-roles-surface-2026. Redécouvert21à12h viagalerie18 ; treizephotos téléchargées, huit vues0/1/2/3/4/5/6/9, cinqautres nonvues. Aucune deuxièmefiche."
-      },
-      {
-        "project": "SnowSparkle / Tornar / JYT",
-        "reason": "Les trois œuvres sont désormais publiées et vérifiées au12h du21 ; ne pas les republier viaautrelien,image ou date de relais."
-      },
-      {
-        "project": "Bliss / JISOO CLICK NPOP / Shiga Riko original",
-        "reason": "Désormais publiés et vérifiés au16h21. Les versionsNPOPmqnm-bliL9getJISOOV2HdYJVmepgsontlamêmeprestation, jamaisdeuxfiches."
-      },
-      {
-        "project": "Harugatomori / MIKE / CRYXIS",
-        "reason": "FilmKenshi14décembrepasnouveau21 ; MIKE18à15UTCetCRYXIS18à11>72h. PasnouvelleinfoDAétablie, paspublicationavecdatederelais."
-      },
-      {
-        "project": "FAUN — Winter",
-        "reason": "Vrai film21, quinze planches toutes vues mais13/20 et veto éditorial : forêt/salle/instruments/superpositions encore génériques, pas d’enseignement assez spécifique. Pas de couverture approuvée."
-      },
-      {
-        "project": "ONF — NOCTURNE trailer",
-        "reason": "48s, six planches toutes vues ; angle forêt/matière/visages insuffisant,13/20. Bande-annonce non confondue avec un futur MV, aucune couverture approuvée."
-      },
-      {
-        "project": "Orelsan Yoroï / Kim Dracula / Crobot / Vestige / Earthsignchels / SixTONES Closer / Mumford Here",
-        "reason": "Dates primaires plus anciennes ou détails déjà publiés avant72h ; article21 ne les rend pas nouveaux. Références dans audit6h22, aucun nouveau photogramme vu pour eux."
-      },
-      {
-        "project": "HzHz — SYU-CHAKU-SHIN",
-        "reason": "Onze planches sur onze désormais examinées après huit complétées à midi.13/20 et veto éditorial : variations texte/cadre/couleur trop interchangeables, aucune couverture approuvée."
-      },
-      {
-        "project": "Spammerheads — Fired & Burned",
-        "reason": "Article PostPunk21 mais vrai film QNSlwNtFl9c du14à18:54UTC, plus ancien que72h.14 planches téléchargées, aucune vue après constat de date ; pas de nouvelle révélation de fabrication."
-      },
-      {
-        "project": "Slanted Floors / Fujii Kaze Tokyo Dome",
-        "reason": "Nouvelle distribution ne prouve pas nouvelle DA face aux photos3novembre pour SlantedFloors. Dates Tokyo19/20 recoupées mais aucune vue exacte ou captation récente examinée ; ne pas approuver sur annonce ou réputation."
-      }
+      "Bazart : concerts mai, entretien primaire novembre ; article daté du 28 seul ne suffit pas.",
+      "Gwamo et Le Temps désormais publiés, ne plus les traiter en pistes sans visuel.",
+      "Kennedy Center / Bae Jin Young / WOOAH / JISOO / Anastasya / LIPSTICKERZ : déjà publiés."
     ],
-    "historical_resume_priority": "2026-12-16-06h",
-    "other_incomplete_today": [],
-    "older_historical_resume_priority": "2026-12-14-06h",
-    "next_action": "Veille12h23 : actualisercollecteetRSSsi nécessaires aprèsvérificationexécutionsactives, prospecterdenouvellesidentités.6hterminéenvraieretardaprèsalerte : pasrepublicationDAYLA/Gelli/9Lana. LILLEAGUEBADBOYSprévu12UTC(13hParis), trop tôtpourmidi11UTCsihoraireconservé ; revoir16h. AncienscréneauxetimageLiepājarestenattente séparément.",
-    "visual_quality_handoff": "Lesquatre capturesfiche1/2/3/fluxontétéeffectivementvues. CouvertureDAYLA visagebleuetrouteintégrale ; Gelli visuelpromotionnelexactdushowaveccadeauxetvisageentiers ;9Lanaillustrationoriginalersefet titrevisibles. Aucunvisueltropdénudé. Troisaccrochespropresauxanalyses,surlignagesetleçonsvisibles, troisdécryptagesouverts etboutonsprésents. Bandeaufixeencoresuperposéaudébutdesanalysesdanscaptureslongues.",
-    "proof_recovery_handoff": "Dernièrepreuveb686d5f, Pages51300030043/Chromium51300032327réussis, artefact17647058759 checked09:40:08.072UTC, digestd1b71680450c0948fc7c95396d8bb1776928f54626d9714299c8de2b28e0ca2b. Baseetrapports628c35f,mêmeparent. TroisIDsexactset4capturesréellementvues, troisJSONpublicségauxaucommit.100vaguesrégulières ;23unevague3identités. Essaiinitialinchangé.",
-    "user_action_required": false,
-    "previous_day_published": [
-      "number-i-atw-meteorite-spectateurs-voyageurs-2026",
-      "bleachers-studio-luminaires-matiere-identite-2026",
-      "everyday-jamboree-deux-univers-plateau-partage-2026",
-      "moon-byul-our-winter-camera-memoire-2026",
-      "delta-kai-strictly-showdance-cabaret-sol-lisible-2026",
-      "aimee-carty-moon-papiers-enfance-voyage-2026",
-      "more-star-hyakuman-jauge-identites-collectif-2026",
-      "steps-royal-variety-cadres-stables-mondes-2026",
-      "mc-the-max-winter-puzzle-objets-reconstruction-2026",
-      "dazies-in-my-house-cercle-visibilite-2026",
-      "jcs-royal-variety-foule-solo-reapparition-2026",
-      "enna-firebird-girls-fenetres-portrait-ouverture-2026"
+    "previous_day_incomplete_slots": [
+      "2026-12-28-06h",
+      "2026-12-28-12h"
     ],
-    "last_followup_checked_at": "2026-12-23T09:32:49.013Z",
-    "collection_refresh_required": true,
-    "followup_collection_handoff": {
-      "checked_at": "2026-12-23T09:32:49.013Z",
-      "fresh": false,
-      "coherent": true,
-      "active_collectors": [],
-      "report_dates": {
-        "coverage": "2026-12-22T20:27:38.376706+00:00",
-        "inspection": "2026-12-22T20:27:56.417583+00:00",
-        "brief": "2026-12-22T20:28:08.175759+00:00",
-        "rss": "2026-12-22T20:32:11.786606+00:00"
-      },
-      "refresh_required": [
-        "sources",
-        "rss"
-      ],
-      "recheck_freshness_at_next_editorial": true,
-      "publish_only_in_editorial_pass": true
+    "historical_resume_priority": [
+      "2026-12-27-16h",
+      "2026-12-27-20h",
+      "2026-12-28-06h",
+      "2026-12-28-12h"
+    ],
+    "next_action": "À 20 h Paris, vérifier les collectes et les exécutions actives, prospecter deux clips et au moins un spectacle, appliquer le barème et la vérification des images, publier 3–7 fiches puis exiger preuve exacte et examen visuel. Les suivis de 16 h 30 reprennent d’abord ce commit, sans nouvelle publication.",
+    "visual_quality_handoff": "Visuels authentiques, sobres et crédités. Pas schémas, images générées ou substitution. Bandeau fixe encore superposé aux captures longues.",
+    "proof_recovery_handoff": {
+      "slot": "2026-12-29-16h",
+      "publication_commit": "ae071ec52263e37315d74b59d043917800f43826",
+      "render_run": 52549250296,
+      "artifact": 18156358202,
+      "artifact_sha256": "1e652c1d0acdf4623ab58d1d365525848bf7a528b257f8a8905882551169d405",
+      "verified_at": "2026-12-29T15:11:59.415Z"
     },
-    "resume_slot": "2026-12-23-12h",
-    "last_followup_slot": "2026-12-23-06h",
-    "followup_resume_slot": "2026-12-23-06h",
-    "previous_day_incomplete_slots": [],
+    "collection_refresh_required": false,
+    "user_action_required": false,
     "do_not_republish": [
-      {
-        "project": "La Fève — RS CARBON / Greatest Showman Royal Variety / Chisa — Drugz in love",
-        "reason": "Trois projets désormais publiés et vérifiés au 20h du 21. Versions audio/visualizer antérieures de RS CARBON, autres chaînes de la même prestation Royal Variety et relais de Chisa ne créent aucune nouvelle identité."
-      },
-      {
-        "project": "Number_i A.T.W / Bleachers studio / Everyday Jamboree",
-        "reason": "Désormais publiés et vérifiés au6h du22. Deux versions officielles Jamboree 4sl-XbyI35A/18_xUc3vi2g ne font qu’un seul projet. Tour Bleachers plus ancienne, détails de conception du21 déjà traités : pas de deuxième fiche via autre photo."
-      },
-      {
-        "project": "Moon Byul Our Winter / Delta & Kai Strictly Showdance / Aimee Anybody On The Moon",
-        "reason": "Désormais publiés et vérifiés au12h du22. Moon nouveau vraiMV22 distinct des teasers20. Showdance19 distinct des deux routines reprises de la finale ; Aimee nouvelle animation19 distincte de l’audio paru en novembre. Une seule fiche par œuvre."
-      },
-      {
-        "project": "MORE STAR Hyakuman Percent / Steps Royal Variety medley / M.C the MAX Winter",
-        "reason": "Désormais publiés au16h22. MCversionsyL5hEvwCikE/LknNx_xgXJE lamêmeœuvre. Stepsnouvellecaptation20décembre maisenregistrement20novembre. Pasdenouvelleidentitéparautrechaîneouimage."
-      },
-      {
-        "project": "Dazies In My House / JCS RoyalVariety medley / Enna FIREBIRD GIRLS",
-        "reason": "Désormaispubliésau20h22. Daziesfilm21distinctalbumoctobre ; JCSnumérodistinctautresRoyalVariety, enregistrementnovembrepasnouvellecréation21 ; EnnanouveauMV170s21distinctPVBandai85s2025maislamêmechanson."
-      },
-      {
-        "project": "DAYLA FastCar / GelliHoliday2026 / 9Lana GOONDOLL",
-        "reason": "Désormaispubliésau6h23repristard. DAYLAaudio27novembrepasnouveauclipavant22 ; Gelli show2–3/photos11/nouvellecaptation21, jamaisuneautreficheparautreextrait ;9Lanaaudio16distinctduMV21maislamêmeidentitéànedupliquer."
-      }
+      "utah-nice-gwamo-danse-corps-collage-2026",
+      "metallica-creeping-death-sphere-paysage-echelle-2026",
+      "nikanor-le-temps-objets-transmission-memoire-2026"
     ]
   },
-  "updated_at": "2026-12-29T15:10:11.365Z",
+  "updated_at": "2026-12-29T15:13:43.209Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -47522,25 +47317,24 @@
       "notes": "16 heures et 20 heures vérifiées avec six nouvelles identités uniques. Matin et midi du 28 restent incomplets ; journée ni complète ni déclarée ponctuelle. 109 vagues régulières suivies, validations historiques inchangées. Les pistes reprises du passage antérieur ne ferment pas les créneaux manquants. Trois fiches du soir nouvellement vérifiées, pas déploiement sans nouveautés. Suivi de 20 h 30 préparé en avance puis achevé à 20:30:19 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire."
     },
     "2026-12-29": {
-      "checked_at": "2026-12-29T15:10:11.365Z",
+      "checked_at": "2026-12-29T15:13:42.191Z",
       "verified_slots": [
         "2026-12-29-06h",
-        "2026-12-29-12h"
-      ],
-      "verified_new_projects": 6,
-      "incomplete_slots": [
+        "2026-12-29-12h",
         "2026-12-29-16h"
       ],
+      "verified_new_projects": 9,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-29-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-29-16h",
+      "resume_priority": null,
       "last_followup_checked_at": "2026-12-29T11:30:05.431Z",
       "last_followup_slot": "2026-12-29-12h",
       "last_followup_status": "publication_verified_exact",
-      "notes": "6 h et midi vérifiés (six projets). Vague 16 h en préparation, sans publication comptée ; 20 h à venir. Les retards historiques restent distincts."
+      "notes": "6 heures, midi et 16 heures vérifiés : neuf nouvelles identités uniques aujourd’hui. Le matin a été repris après déclenchement tardif ; 20 heures reste à venir. Journée ni complète ni déclarée ponctuelle. 112 vagues régulières suivies, validations historiques inchangées. Les anciens créneaux manquants demeurent séparés et ouverts."
     }
   },
   "public_render_format_recovery": {
@@ -47916,7 +47710,7 @@
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "morning_23_december_recovery_public_verified",
-    "last_verified_publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
+    "last_verified_publication_commit": "ae071ec52263e37315d74b59d043917800f43826",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
@@ -47935,14 +47729,14 @@
       "note": "L’alerte16h30nepubliaitrien ; repriseéditorialedistincte17h17, troisnouveautésvérifiées17h22. Anciennealerteconservée."
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-29-12h",
-      "publication_commit": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f",
+      "slot": "2026-12-29-16h",
+      "publication_commit": "ae071ec52263e37315d74b59d043917800f43826",
       "projects": [
-        "bae-jin-young-26-bureau-fete-meme-decor-2026",
-        "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
-        "wooah-strange-noir-reflets-silhouettes-2026"
+        "utah-nice-gwamo-danse-corps-collage-2026",
+        "metallica-creeping-death-sphere-paysage-echelle-2026",
+        "nikanor-le-temps-objets-transmission-memoire-2026"
       ],
-      "verified_at": "2026-12-29T11:17:20.029Z"
+      "verified_at": "2026-12-29T15:11:59.415Z"
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -52564,12 +52358,12 @@
       "notification_required": false,
       "note": "Suivi de 12 h 30 déclenché à 12:29:37 Paris et contrôle achevé à 12:30:05. Trois nouvelles identités exactes, commit aux trois JSON éditoriaux, registre de vague, Pages et Chromium réussis recontrôlés. verification.json relu directement du ZIP, empreinte égale à GitHub, trois JSON publics et HEAD courant égaux au commit éditorial. Rapports du repli local à 11:05 UTC frais et cohérents ; 162/182 ouvertures mécaniques et RSS 41/43, deux refus 403 conservés. Aucun collecteur actif ni besoin de relance. Aucune nouvelle fiche, nouveau décompte ou nouvelle vérification visuelle par cette alerte : les quatre captures du passage éditorial restent la preuve visuelle datée. 111 vagues régulières préservées, six identités aujourd’hui ; 16 heures et 20 heures à venir, historiques ouverts."
     },
-    "last_editorial_update_at": "2026-12-29T11:19:23.776Z",
-    "last_verified_slot": "2026-12-29-12h",
-    "next_editorial_slot": "2026-12-29-16h",
+    "last_editorial_update_at": "2026-12-29T15:13:43.209Z",
+    "last_verified_slot": "2026-12-29-16h",
+    "next_editorial_slot": "2026-12-29-20h",
     "resume_editorial_slot": null,
     "resolved_slot": "2026-12-23-06h",
-    "latest_editorial_verified_slot": "2026-12-29-12h",
+    "latest_editorial_verified_slot": "2026-12-29-16h",
     "last_check": {
       "slot": "2026-12-29-12h",
       "checked_at": "2026-12-29T11:30:05.431Z",
@@ -57231,6 +57025,407 @@
         {
           "project": "Number_i A.T.W / Bleachers studio / Everyday Jamboree",
           "reason": "Désormais publiés et vérifiés au6h du22. Deux versions officielles Jamboree 4sl-XbyI35A/18_xUc3vi2g ne font qu’un seul projet. Tour Bleachers plus ancienne, détails de conception du21 déjà traités : pas de deuxième fiche via autre photo."
+        }
+      ]
+    },
+    {
+      "slot": "2026-12-23-12h",
+      "previous_slot": "2026-12-23-06h",
+      "checked_at": "2026-12-23T09:42:09.043Z",
+      "status": "morning_recovery_verified_midday_research_pending",
+      "candidate_handoff": [
+        {
+          "project": "PP Krit — Between My Lips",
+          "url": "https://www.youtube.com/watch?v=nvBN8Vvgh-o",
+          "status": "short_official_preview_seen_not_approved",
+          "pending": "Primaire du 19, 40 s, cinq planches toutes vues. Angle de corps groupés et écran encore trop fragile, pas de couverture validée. Chercher vues complémentaires officielles du show, pas photocard/merch. Calendrier 19/20 et annonce ancienne du I-runway ne valent pas nouvelle révélation."
+        },
+        {
+          "project": "The Falcon King",
+          "url": "https://www.broadwayworld.com/off-off-broadway/article/Photos-THE-FALCON-KING-to-Make-World-Premiere-at-TheatreLAB-in-New-York-20261218",
+          "status": "partially_reviewed_novelty_pending",
+          "pending": "Mise à jour16h : trois photos originales0/1/2sur6 effectivement vues,3/4/5nonvues. CréditRichardTermine ; marionnettes papier/journal/cône, eau tissu bleu, kraft, manipulateurs visibles. Comparer aux détails déjà annoncés24novembre : série3–13terminée, nouveauté substantielle18non établie."
+        },
+        {
+          "project": "Jules Wileman / Dora Paphides",
+          "status": "historical_handoffs_preserved_not_approved",
+          "pending": "Revoir film et anciennes divulgations pour établir une véritable information DA nouvelle ; détails des sources dans les préparations archivées. Aucun projet prêt."
+        },
+        {
+          "project": "INI — Present",
+          "url": "https://www.youtube.com/watch?v=b2SV4zw1KzA",
+          "status": "partial_review_stale_by_next_slot",
+          "pending": "Film19à12UTC,197s. Six planches sur douze vues avant midi, aucune supplémentaire pendant midi. Angle de convivialité encore générique, aucune couverture validée. Expire dans la fenêtre72h le22à12UTC : ne plus traiter comme nouvelle sortie au16h, sauf vraie révélation DA nouvelle documentée."
+        },
+        {
+          "project": "Gramps Morgan Your Word Is Good Enough",
+          "url": "https://www.youtube.com/watch?v=21ZkMBEqtfo",
+          "status": "provenance_pending_not_approved",
+          "pending": "Film21,5/11planchesvues0/2/5/8/10. Imagespotentiellementsynthétiquesmaisnonprouvé ; vérifierprovenanceavantapprobation, pascouverturevalidée."
+        },
+        {
+          "project": "Kevin Gates Make It Alright",
+          "url": "https://www.youtube.com/watch?v=6k8QU5-zXmQ",
+          "status": "unreviewed_not_approved",
+          "pending": "21à05:54UTC,138s,boucleBWA Ron créditée,8planchestéléchargéesaucunevue. Pasunclipapprouvéparsimplefraîcheur."
+        },
+        {
+          "project": "LIL LEAGUE BAD BOYS",
+          "status": "full_mv_future_not_approved",
+          "pending": "MVannoncé23à21JST=12UTC=13hParis ; audio23déjàdisponiblemaisaucuneimageMVvue. Vérifiervraifilmcompletaprèssortie, paspublieràmidisi11UTC."
+        },
+        {
+          "project": "Darianka ThankGodForCuriosity",
+          "url": "https://femmusic.com/2026/12/22/darianka-thank-god-for-curiosity-2/",
+          "status": "source_opened_not_approved",
+          "pending": "ArticleFEMMUSIC22ouvert, primaireetdatevisuelnonvérifiés, aucunvisuelexaminé ; articlefraispaspreuvedefilmsorti22."
+        }
+      ],
+      "already_published_today": [
+        "dayla-fast-car-trajet-immobile-2026",
+        "gelli-haha-holiday-objets-corps-instruments-2026",
+        "9lana-go-on-doll-poupee-image-ecrans-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "HtWjEHbl0Q4",
+        "RsyyuwIL3j4",
+        "H46cu415aR4",
+        "Xlc4NiN3ZKk",
+        "CV7a2in2a4c",
+        "GvOp-cXRNEQ",
+        "mSeXTKI8Dzs",
+        "WLtF7_i_O70",
+        "HdtL2i06VVc",
+        "9ngaKRBp7ts",
+        "JlzY6KjIV34",
+        "yiCVIT5q3Uw",
+        "iG6w8ybce6I",
+        "NlR5SLvu1mI",
+        "g3uqE1JHlNU",
+        "4Fjzr5C92Jk",
+        "vrZnOs7whlA",
+        "u-TzjtCCrOU",
+        "0TaX6R1CIKc",
+        "dgHR8dGahJQ",
+        "KaCFGSQCz_w",
+        "yAc5GpvMVx4",
+        "O3_pwg3hqEw",
+        "Y69B1vUH_bI",
+        "m4CjmCAUAtQ",
+        "jit2UPG844Y",
+        "yhVB_KzuOc8",
+        "iXWsW5FPKp0",
+        "7VRUFIcdvgs",
+        "8WP3cnsPNIg",
+        "awgAOiRIbuY",
+        "SLW7zmhjPh4",
+        "4KMDHNj3tW4",
+        "szh1enR_KqA",
+        "NCRfS_-HUfY",
+        "ONkfxGQw6sU",
+        "HQoB61gvVOw",
+        "xYyGle2FDxM",
+        "Qc1agw_5MNk",
+        "-MVXaXO7PxI",
+        "lFEDT5dLbCc",
+        "XwWLYByA4Kw",
+        "fljIF0MVc5Y",
+        "yKv6tiAk-YA",
+        "ys8n9FlWjIQ",
+        "b9pBFb97w7s",
+        "mqnm-bliL9g",
+        "V2HdYJVmepg",
+        "HoLgg_uEKuo",
+        "tjNEsUV9JRk",
+        "4sl-XbyI35A",
+        "18_xUc3vi2g",
+        "iByVot2atlE",
+        "md9ATMQF9CE",
+        "ZPl9lJSIbAo"
+      ],
+      "excluded_stale_or_existing_candidates": [
+        {
+          "project": "Boviy / Superhuman / Lambrini Girls",
+          "reason": "Articles récents mais vrais films11décembre/27novembre/1erdécembre, aucune nouvelle informationDA substantielle retenue. Planches téléchargées non vues."
+        },
+        {
+          "project": "The Hellflowers / Treasure Island",
+          "reason": "Films de septembre/novembre et informations scéniques déjà publiques10/11décembre; pas sorties16."
+        },
+        {
+          "project": "Chloe Qisha — Mama!",
+          "reason": "Déjà publié. HeLikesBoys est désormais également publié pour révélations du16 : pas nouvelle fiche par changementURL ou nouvelle image."
+        },
+        {
+          "project": "Air Supply — Civic15",
+          "reason": "Photos exactes du concert vues mais angle trop générique non retenu. Six téléchargées,cinq examinées; photo25nonvue."
+        },
+        {
+          "project": "Rsko / Park Ji Hyeon",
+          "reason": "Toutes les planches examinées le15; angles encore trop génériques, pas fiches prêtes ni couvertures validées."
+        },
+        {
+          "project": "The Secret Garden / O Children / Mean Again",
+          "reason": "Désormais publiés et vérifiés au6h du17; ne pas republier ces œuvres avec une autre image ouURL."
+        },
+        {
+          "project": "Olivia Rodrigo — cigarette smoke",
+          "reason": "Trois planches seulement vues sur9 : silhouette et éclairage stables, angleDA non retenu. Vrai nouveau film16, aucune couverture ou totalité du spectacle examinées."
+        },
+        {
+          "project": "South Arcade — Splitscreen",
+          "reason": "Nouvel article16 avec primairej94gkmLLy08 déjà traité14; identité dédoublonnée."
+        },
+        {
+          "project": "Shared Reality Nutcracker / Dance Magazine",
+          "reason": "HTTP403 le17, ne pas contourner ni prétendre avoir consulté texte/photos."
+        },
+        {
+          "project": "Stray Kids — Irreplaceable / Cirque Alice London / Jōhatsu / The Bear and the Piano RSC",
+          "reason": "Les quatre œuvres sont désormais publiées et vérifiées au12h du17. Pas nouvellesfiches viaunautrearticle/image. CirqueAlicechangementdeproductionLondon déjàtraité, BearPianoétatscompletsdeproduction16 déjàtraités."
+        },
+        {
+          "project": "Bella Kay — Like a Dog",
+          "reason": "Vrai clip15,10planches et4couvertures toutes vues, description/crédits lus.13/20; analogiechien/texturecheveux/manteau encoreen surface, pas enseignementDAassezspécifique. Ne pas publierpourremplir."
+        },
+        {
+          "project": "Scrooge! Cirque Extravaganza — Derby",
+          "reason": "Relecture du primaire à16h : tournée de même production déjà jouée en2025, procédés Fezziwig/acrobates/fonds animés déjà décrits dans avis officiel de2025. Date Derby15–16 et revue16 ne suffisent pas à une nouvelle révélation DA. Bandes-annonces mélangent artistes passés/présents, pas preuve de cast2026."
+        },
+        {
+          "project": "Face Check / African Baddie / Astral Twin",
+          "reason": "Publiés et vérifiés au16h du17. Astral Twin est la version OFFF d’avril et une explication publiée16, pas une nouvelle représentation. Ne pas republier ces œuvres via autre source ou image."
+        },
+        {
+          "project": "AK Patterson / The Snowman / DIALOGUE+",
+          "reason": "Publiés et vérifiés au20h du17. Nouvelles explications17/16 pour AK et Snowman, vrai film16 pour DIALOGUE+. Pas doublon par autre image/article."
+        },
+        {
+          "project": "Olivia Rodrigo — The Book of Love",
+          "reason": "FEMMUSIC et nouvel upload17 trompeurs sur la nouveauté : même film documenté enmars/avril2026 et récompensé avant.15planches toutes vues, pas nouvelle information DA17. Archive éventuelle seulement."
+        },
+        {
+          "project": "League of Distortion — This Ship’s A Wreck",
+          "reason": "11planches toutes vues,13/20 ; angle de silhouette/fond trop générique. Vrai nouveau film17 mais pas publication de remplissage."
+        },
+        {
+          "project": "Keli Holiday / The Adding Machine / Vaundy Fest",
+          "reason": "Sources récentes sur projets anciens ou reprise future. Nouveauté DA dans72h non établie, pas fiches prêtes ; détails dans audit20h."
+        },
+        {
+          "project": "Tee Grizzley / RENT San Francisco / Harusaruhi imperfect",
+          "reason": "Trois projets désormais publiés et vérifiés au 6 h du 18 ; aucun doublon via autre article/image. RENT ETC Santa Barbara est une autre production déjà traitée avec un autre angle, ne pas les confondre."
+        },
+        {
+          "project": "Ann my Guard / CALLEN / TODAY / Automobile / Celine",
+          "reason": "Angles non retenus ou revue partielle, détails dans audit du 6 h. Pas de score élevé automatique pour couleur, surimpression ou campagne musicale. Aucun de ces projets n’est une fiche prête."
+        },
+        {
+          "project": "DAYBREAK / Electric Lady / Day Off",
+          "reason": "Désormais publiés et vérifiés au midi du 18. DAYBREAK n’est plus une piste future ; Electric Lady est une seule session pour les trois titres. Pas doublon par autre image ou upload."
+        },
+        {
+          "project": "NPC",
+          "reason": "Quinze planches désormais toutes vues, description entière relue, mécanisme DA spécifique encore insuffisant. Pas couverture vue ou méthode d’animation attestée ; pas fiche prête."
+        },
+        {
+          "project": "MEXODUS A.R.T.",
+          "reason": "Huit nouvelles photos toutes vues et page officielle lue. Galerie datée du 17 mais spectacle depuis le 4, opening le 9, design déjà présent dans productions 2024/25 ; nouvelle révélation DA dans 72 h non établie. Ne pas antidater ni republier automatiquement une galerie."
+        },
+        {
+          "project": "Baby Berserk — French Manicure",
+          "reason": "Déjà documenté en novembre ; la reprise du titre par un agrégateur le 17 ne rend pas le film récent."
+        },
+        {
+          "project": "Yethu / Metropolis Revival / Great Dreams",
+          "reason": "Désormais publiés et vérifiés au16h du18, ne pas republier par autre URL/image. Metropolis information nouvelle18, séances19 futures et dates exactes des photos inconnues."
+        },
+        {
+          "project": "Meg Washington / Dancing Plague / Storm",
+          "reason": "Films plus anciens, reprise d’articles18/17 ne crée pas une sortie nouvelle. Dream On3décembre confirmé ; aucun des visuels téléchargés de Dream On vu."
+        },
+        {
+          "project": "Keg / Private Jones / Wonho",
+          "reason": "Désormais publiés et vérifiés au20h du18, ne pas republier par autre URL/image. Keg ancien film28octobre avec notesDA18, PrivateJones plateau londonienphotos17, Wonho vrai film18."
+        },
+        {
+          "project": "Don Toliver — Let’s Get Back",
+          "reason": "Primaire4décembre05:00:33UTC confirmé, source18 sans nouvelle révélationDA substantielle retenue ;8planches téléchargées non vues."
+        },
+        {
+          "project": "Coi Leray ft Lucky Daye — Milk N Cookies",
+          "reason": "Revue des10planches désormais complète, six manquantes vues au20h. AngleDA encore trop générique, pas nouvelle publication pour remplir ; aucune couverture examinée."
+        },
+        {
+          "project": "The King’s Ransom / Penelope",
+          "reason": "Dédoublonnés dans les trois fichiers ; revues17/18 ne créent pas nouvelle identité."
+        },
+        {
+          "project": "The Choir of Man / Marble Arch",
+          "reason": "Nouvelle revue18 lue, changement de lieu et format, mais mécanismebar ancien et pas nouveaupartiprisvisuelspécifique validé ; aucune photo examinée."
+        },
+        {
+          "project": "IDER / Soyeon KBS18 / Beautiful Delilah",
+          "reason": "Désormais publiés et vérifiés au6h tardif du19. Aucun doublon par autre image/article. Autres numéros KBS pas autorisation de morceler lefestival pourquota."
+        },
+        {
+          "project": "Serenity — Lucretia’s Fall",
+          "reason": "Primaire16à15h00UTC, au-delà de72h au contrôle tardif19. Revuepartielle5/13planches, aucune couverturevue ; pas référencequotidiennefuture approuvée."
+        },
+        {
+          "project": "Celeb life / The Animals Come to the Table / XOXO",
+          "reason": "Publiés et vérifiés au20h du19. Pasdoublon parautreimage/article. Animalsnouvelledocumentation18, pas nouvellecréation19."
+        },
+        {
+          "project": "HistoricHaunts / AStarintheTrees / WildRose",
+          "reason": "HistoricHauntsaucunshowprécis ; AStarphotos2021repostées ; WildRose déjàpublié. Pas sujetsquotidiens neufs."
+        },
+        {
+          "project": "STAR / MIRROR / Babydoll",
+          "reason": "Désormais publiés et vérifiés au midi du20. Babydoll est une information de fabrication nouvelle18 sur film25novembre, pas nouvelle identité à créer via le clip original. MIRROR calendrier révisé distingué de l’ancien SetA."
+        },
+        {
+          "project": "Suki Waterhouse — Weirdo",
+          "reason": "Douze planches toutes vues,13/20 ; journal intime/caméscope/jeu de rôle trop générique, pas couverture vue. Pas publication de remplissage."
+        },
+        {
+          "project": "LNGSHOT — Wanna Go / Fcukers — lucky2 / Clara Ysé — Utopia",
+          "reason": "Reprises récentes mais films du10/1/16décembre respectivement ; hors72h et aucune nouvelle informationDA substantielle confirmée. Aucune image vue."
+        },
+        {
+          "project": "SKRYU — Melancholic Pierrot / Hairspray — Music Theater Works / OddRe: — AXEL",
+          "reason": "Désormais publiés et vérifiés au16h du20 : pas nouvelles identités via autre source ou image. SKRYU chanson16maisfilm18, AXEL chanson31octobremaisfilm18 ; Hairspray photos de plateau18distinctes portraitspréproduction."
+        },
+        {
+          "project": "Humbert Humbert — 夢は終わらない",
+          "reason": "Primaire et annonce officielle11décembre, relaisrécent ne donne pas une nouvelle date de film. Aucune image examinée."
+        },
+        {
+          "project": "Kamisai — 99 / Tas, kas tumsā laistās — Liepāja / Butcher Babies — Black Clouds Over Georgia",
+          "reason": "Trois fiches publiées et vérifiées au20h du20 ; pas de doublon via autre source ou image. Kamisai nouveau film19sur ancien morceau11novembre, Butcher nouveau film18sur album2octobre, Liepāja vraie création18. Le commit de cadrage6fee27b ne crée aucune fiche."
+        },
+        {
+          "project": "ZICO/Lilas — DUET / Phantom Siita — Horror Queen / Noo Phước Thịnh — Mò Kim Đáy Bể",
+          "reason": "Dates réelles19décembre2025 /5juin2026 /17décembreUTC respectivement. Relais récents trompeurs ; aucune nouvelle informationDA substantielle confirmée dans72h. Aucun visuel examiné de ces trois projets."
+        },
+        {
+          "project": "Wild Rose — NYTW",
+          "reason": "Nouveau trailer18 mais œuvre déjà publiée ; aucune nouvelle identité à créer."
+        },
+        {
+          "project": "Christmas Carol Goes Wrong — Sydney",
+          "reason": "Deux critiques fraîches et sourceSOH lues,19photosRavynaJassani téléchargées mais aucune vue. Images du primaireSOH explicitementUK2025/26 ; nouveau détailDA substantiel Sydney non établi, pas candidat prêt."
+        },
+        {
+          "project": "MIRROR — Open Hydrant",
+          "reason": "Déjà publié20à12h IDmirror-bronx-reflets-roles-surface-2026. Redécouvert21à12h viagalerie18 ; treizephotos téléchargées, huit vues0/1/2/3/4/5/6/9, cinqautres nonvues. Aucune deuxièmefiche."
+        },
+        {
+          "project": "SnowSparkle / Tornar / JYT",
+          "reason": "Les trois œuvres sont désormais publiées et vérifiées au12h du21 ; ne pas les republier viaautrelien,image ou date de relais."
+        },
+        {
+          "project": "Bliss / JISOO CLICK NPOP / Shiga Riko original",
+          "reason": "Désormais publiés et vérifiés au16h21. Les versionsNPOPmqnm-bliL9getJISOOV2HdYJVmepgsontlamêmeprestation, jamaisdeuxfiches."
+        },
+        {
+          "project": "Harugatomori / MIKE / CRYXIS",
+          "reason": "FilmKenshi14décembrepasnouveau21 ; MIKE18à15UTCetCRYXIS18à11>72h. PasnouvelleinfoDAétablie, paspublicationavecdatederelais."
+        },
+        {
+          "project": "FAUN — Winter",
+          "reason": "Vrai film21, quinze planches toutes vues mais13/20 et veto éditorial : forêt/salle/instruments/superpositions encore génériques, pas d’enseignement assez spécifique. Pas de couverture approuvée."
+        },
+        {
+          "project": "ONF — NOCTURNE trailer",
+          "reason": "48s, six planches toutes vues ; angle forêt/matière/visages insuffisant,13/20. Bande-annonce non confondue avec un futur MV, aucune couverture approuvée."
+        },
+        {
+          "project": "Orelsan Yoroï / Kim Dracula / Crobot / Vestige / Earthsignchels / SixTONES Closer / Mumford Here",
+          "reason": "Dates primaires plus anciennes ou détails déjà publiés avant72h ; article21 ne les rend pas nouveaux. Références dans audit6h22, aucun nouveau photogramme vu pour eux."
+        },
+        {
+          "project": "HzHz — SYU-CHAKU-SHIN",
+          "reason": "Onze planches sur onze désormais examinées après huit complétées à midi.13/20 et veto éditorial : variations texte/cadre/couleur trop interchangeables, aucune couverture approuvée."
+        },
+        {
+          "project": "Spammerheads — Fired & Burned",
+          "reason": "Article PostPunk21 mais vrai film QNSlwNtFl9c du14à18:54UTC, plus ancien que72h.14 planches téléchargées, aucune vue après constat de date ; pas de nouvelle révélation de fabrication."
+        },
+        {
+          "project": "Slanted Floors / Fujii Kaze Tokyo Dome",
+          "reason": "Nouvelle distribution ne prouve pas nouvelle DA face aux photos3novembre pour SlantedFloors. Dates Tokyo19/20 recoupées mais aucune vue exacte ou captation récente examinée ; ne pas approuver sur annonce ou réputation."
+        }
+      ],
+      "historical_resume_priority": "2026-12-16-06h",
+      "other_incomplete_today": [],
+      "older_historical_resume_priority": "2026-12-14-06h",
+      "next_action": "Veille12h23 : actualisercollecteetRSSsi nécessaires aprèsvérificationexécutionsactives, prospecterdenouvellesidentités.6hterminéenvraieretardaprèsalerte : pasrepublicationDAYLA/Gelli/9Lana. LILLEAGUEBADBOYSprévu12UTC(13hParis), trop tôtpourmidi11UTCsihoraireconservé ; revoir16h. AncienscréneauxetimageLiepājarestenattente séparément.",
+      "visual_quality_handoff": "Lesquatre capturesfiche1/2/3/fluxontétéeffectivementvues. CouvertureDAYLA visagebleuetrouteintégrale ; Gelli visuelpromotionnelexactdushowaveccadeauxetvisageentiers ;9Lanaillustrationoriginalersefet titrevisibles. Aucunvisueltropdénudé. Troisaccrochespropresauxanalyses,surlignagesetleçonsvisibles, troisdécryptagesouverts etboutonsprésents. Bandeaufixeencoresuperposéaudébutdesanalysesdanscaptureslongues.",
+      "proof_recovery_handoff": "Dernièrepreuveb686d5f, Pages51300030043/Chromium51300032327réussis, artefact17647058759 checked09:40:08.072UTC, digestd1b71680450c0948fc7c95396d8bb1776928f54626d9714299c8de2b28e0ca2b. Baseetrapports628c35f,mêmeparent. TroisIDsexactset4capturesréellementvues, troisJSONpublicségauxaucommit.100vaguesrégulières ;23unevague3identités. Essaiinitialinchangé.",
+      "user_action_required": false,
+      "previous_day_published": [
+        "number-i-atw-meteorite-spectateurs-voyageurs-2026",
+        "bleachers-studio-luminaires-matiere-identite-2026",
+        "everyday-jamboree-deux-univers-plateau-partage-2026",
+        "moon-byul-our-winter-camera-memoire-2026",
+        "delta-kai-strictly-showdance-cabaret-sol-lisible-2026",
+        "aimee-carty-moon-papiers-enfance-voyage-2026",
+        "more-star-hyakuman-jauge-identites-collectif-2026",
+        "steps-royal-variety-cadres-stables-mondes-2026",
+        "mc-the-max-winter-puzzle-objets-reconstruction-2026",
+        "dazies-in-my-house-cercle-visibilite-2026",
+        "jcs-royal-variety-foule-solo-reapparition-2026",
+        "enna-firebird-girls-fenetres-portrait-ouverture-2026"
+      ],
+      "last_followup_checked_at": "2026-12-23T09:32:49.013Z",
+      "collection_refresh_required": true,
+      "followup_collection_handoff": {
+        "checked_at": "2026-12-23T09:32:49.013Z",
+        "fresh": false,
+        "coherent": true,
+        "active_collectors": [],
+        "report_dates": {
+          "coverage": "2026-12-22T20:27:38.376706+00:00",
+          "inspection": "2026-12-22T20:27:56.417583+00:00",
+          "brief": "2026-12-22T20:28:08.175759+00:00",
+          "rss": "2026-12-22T20:32:11.786606+00:00"
+        },
+        "refresh_required": [
+          "sources",
+          "rss"
+        ],
+        "recheck_freshness_at_next_editorial": true,
+        "publish_only_in_editorial_pass": true
+      },
+      "resume_slot": "2026-12-23-12h",
+      "last_followup_slot": "2026-12-23-06h",
+      "followup_resume_slot": "2026-12-23-06h",
+      "previous_day_incomplete_slots": [],
+      "do_not_republish": [
+        {
+          "project": "La Fève — RS CARBON / Greatest Showman Royal Variety / Chisa — Drugz in love",
+          "reason": "Trois projets désormais publiés et vérifiés au 20h du 21. Versions audio/visualizer antérieures de RS CARBON, autres chaînes de la même prestation Royal Variety et relais de Chisa ne créent aucune nouvelle identité."
+        },
+        {
+          "project": "Number_i A.T.W / Bleachers studio / Everyday Jamboree",
+          "reason": "Désormais publiés et vérifiés au6h du22. Deux versions officielles Jamboree 4sl-XbyI35A/18_xUc3vi2g ne font qu’un seul projet. Tour Bleachers plus ancienne, détails de conception du21 déjà traités : pas de deuxième fiche via autre photo."
+        },
+        {
+          "project": "Moon Byul Our Winter / Delta & Kai Strictly Showdance / Aimee Anybody On The Moon",
+          "reason": "Désormais publiés et vérifiés au12h du22. Moon nouveau vraiMV22 distinct des teasers20. Showdance19 distinct des deux routines reprises de la finale ; Aimee nouvelle animation19 distincte de l’audio paru en novembre. Une seule fiche par œuvre."
+        },
+        {
+          "project": "MORE STAR Hyakuman Percent / Steps Royal Variety medley / M.C the MAX Winter",
+          "reason": "Désormais publiés au16h22. MCversionsyL5hEvwCikE/LknNx_xgXJE lamêmeœuvre. Stepsnouvellecaptation20décembre maisenregistrement20novembre. Pasdenouvelleidentitéparautrechaîneouimage."
+        },
+        {
+          "project": "Dazies In My House / JCS RoyalVariety medley / Enna FIREBIRD GIRLS",
+          "reason": "Désormaispubliésau20h22. Daziesfilm21distinctalbumoctobre ; JCSnumérodistinctautresRoyalVariety, enregistrementnovembrepasnouvellecréation21 ; EnnanouveauMV170s21distinctPVBandai85s2025maislamêmechanson."
+        },
+        {
+          "project": "DAYLA FastCar / GelliHoliday2026 / 9Lana GOONDOLL",
+          "reason": "Désormaispubliésau6h23repristard. DAYLAaudio27novembrepasnouveauclipavant22 ; Gelli show2–3/photos11/nouvellecaptation21, jamaisuneautreficheparautreextrait ;9Lanaaudio16distinctduMV21maislamêmeidentitéànedupliquer."
         }
       ]
     }
