@@ -46355,7 +46355,128 @@
         "capture_limit": "Le bandeau fixe recouvre une partie de chaque capture longue ; pas de garantie de lecture intégrale des zones recouvertes. Les couvertures maxres officielles ont une définition correcte. Aucun changement de l’interface pendant la veille."
       },
       "site_verification_completed_at": "2026-12-29T15:11:59.415Z",
-      "next_regular_slot": "2026-12-29-20h"
+      "next_regular_slot": "2026-12-29-20h",
+      "followup": {
+        "slot": "2026-12-29-16h",
+        "checked_at": "2026-12-29T15:33:38.655Z",
+        "head": "ae071ec52263e37315d74b59d043917800f43826",
+        "base": "e21aa3ef3e2927831d458e1538bb7a815f572ab4",
+        "publication_at": "2026-12-29T15:10:42.917Z",
+        "projects": [
+          "utah-nice-gwamo-danse-corps-collage-2026",
+          "metallica-creeping-death-sphere-paysage-echelle-2026",
+          "nikanor-le-temps-objets-transmission-memoire-2026"
+        ],
+        "count": 3,
+        "feed_count": 456,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18156358202,
+        "artifact_sha256": "1e652c1d0acdf4623ab58d1d365525848bf7a528b257f8a8905882551169d405",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52549246883,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "ae071ec52263e37315d74b59d043917800f43826"
+          },
+          {
+            "id": 52549250296,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "ae071ec52263e37315d74b59d043917800f43826"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "8b0cf98e767ce3adfe249780e56e24a650d941cf",
+        "current_report_dates": {
+          "coverage": "2026-12-29T15:04:56.631933+00:00",
+          "inspection": "2026-12-29T15:05:12.459376+00:00",
+          "brief": "2026-12-29T15:05:20.637737+00:00",
+          "rss": "2026-12-29T15:05:20.759111+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 1722,
+          "inspection": 1706,
+          "brief": 1698,
+          "rss": 1698
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52526391090,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T13:02:58Z"
+          },
+          {
+            "id": 52523969188,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T12:48:27Z"
+          },
+          {
+            "id": 52523879805,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T12:47:55Z"
+          },
+          {
+            "id": 52518483138,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T12:15:36Z"
+          }
+        ],
+        "sources_opened": 162,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "status": "publication_verified_exact",
+        "scheduled_checkin_at": "2026-12-29T15:33:11.105Z",
+        "intended_check_at": "2026-12-29T15:30:00Z",
+        "is_delayed": true,
+        "early_trigger_prepared": false,
+        "checked_after_scheduled_time": true,
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "new_visual_review_during_alert": false,
+        "previous_visual_review_at": "2026-12-29T15:13:42.191Z",
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi de 16 h 30 repris après déclenchement à 16 h 33 : commit des trois JSON et trois identités exactes relus, verification.json relu directement dans le ZIP, empreinte concordante avec GitHub, Pages et Chromium réussis pour le SHA éditorial. Les trois JSON publics et HEAD correspondent à la publication. Rapports encore frais et cohérents, 162/182 ouvertures mécaniques, RSS 41/43 ; aucune collecte active ou relance nécessaire. Pas nouvelle capture ni nouvelle publication dans cette alerte. Vingt heures reste le prochain créneau ; les retards historiques et la limite du bandeau fixe restent consignés."
+      },
+      "latest_check": "2026-12-29T15:33:38.655Z"
     }
   },
   "next_wave_preparation": {
@@ -46435,9 +46556,11 @@
       "utah-nice-gwamo-danse-corps-collage-2026",
       "metallica-creeping-death-sphere-paysage-echelle-2026",
       "nikanor-le-temps-objets-transmission-memoire-2026"
-    ]
+    ],
+    "last_followup_checked_at": "2026-12-29T15:33:38.655Z",
+    "last_followup_slot": "2026-12-29-16h"
   },
-  "updated_at": "2026-12-29T15:13:43.209Z",
+  "updated_at": "2026-12-29T15:33:38.655Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -47317,7 +47440,7 @@
       "notes": "16 heures et 20 heures vérifiées avec six nouvelles identités uniques. Matin et midi du 28 restent incomplets ; journée ni complète ni déclarée ponctuelle. 109 vagues régulières suivies, validations historiques inchangées. Les pistes reprises du passage antérieur ne ferment pas les créneaux manquants. Trois fiches du soir nouvellement vérifiées, pas déploiement sans nouveautés. Suivi de 20 h 30 préparé en avance puis achevé à 20:30:19 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire."
     },
     "2026-12-29": {
-      "checked_at": "2026-12-29T15:13:42.191Z",
+      "checked_at": "2026-12-29T15:33:38.655Z",
       "verified_slots": [
         "2026-12-29-06h",
         "2026-12-29-12h",
@@ -47331,10 +47454,10 @@
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "last_followup_checked_at": "2026-12-29T11:30:05.431Z",
-      "last_followup_slot": "2026-12-29-12h",
+      "last_followup_checked_at": "2026-12-29T15:33:38.655Z",
+      "last_followup_slot": "2026-12-29-16h",
       "last_followup_status": "publication_verified_exact",
-      "notes": "6 heures, midi et 16 heures vérifiés : neuf nouvelles identités uniques aujourd’hui. Le matin a été repris après déclenchement tardif ; 20 heures reste à venir. Journée ni complète ni déclarée ponctuelle. 112 vagues régulières suivies, validations historiques inchangées. Les anciens créneaux manquants demeurent séparés et ouverts."
+      "notes": "6 heures, midi et 16 heures vérifiés : neuf nouvelles identités uniques. Vingt heures à venir, journée ni complète ni déclarée ponctuelle. Suivi de 16 h 30 achevé à 16:33:38 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire. Retards historiques ouverts, validations historiques inchangées."
     }
   },
   "public_render_format_recovery": {
@@ -52236,59 +52359,179 @@
           "verified_at": "2026-12-29T07:43:46.208Z",
           "trigger_delay_minutes": 153.39
         }
+      },
+      {
+        "slot": "2026-12-29-12h",
+        "checked_at": "2026-12-29T11:30:05.431Z",
+        "head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f",
+        "base": "f53c5ea29068587e88f48b73de6894d6e2bb67f5",
+        "publication_at": "2026-12-29T11:15:54.067Z",
+        "projects": [
+          "bae-jin-young-26-bureau-fete-meme-decor-2026",
+          "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+          "wooah-strange-noir-reflets-silhouettes-2026"
+        ],
+        "count": 3,
+        "feed_count": 453,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18140320586,
+        "artifact_sha256": "ebe0944f9c84c03000c22d324899e93725cb39b7e9399b1261e8f13671f220e0",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52508873767,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f"
+          },
+          {
+            "id": 52508876792,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "fdb1548cdc092c48d0e85e86fc6abd90822f5008",
+        "current_report_dates": {
+          "coverage": "2026-12-29T11:05:15.816376+00:00",
+          "inspection": "2026-12-29T11:05:31.074105+00:00",
+          "brief": "2026-12-29T11:05:38.626958+00:00",
+          "rss": "2026-12-29T11:05:38.737039+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 1490,
+          "inspection": 1474,
+          "brief": 1467,
+          "rss": 1467
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52412595645,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T23:56:41Z"
+          },
+          {
+            "id": 52411892750,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T23:51:43Z"
+          },
+          {
+            "id": 52411886427,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T23:51:40Z"
+          },
+          {
+            "id": 52410662231,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-28T23:43:18Z"
+          }
+        ],
+        "sources_opened": 162,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "status": "publication_verified_exact",
+        "scheduled_checkin_at": "2026-12-29T11:29:37.689Z",
+        "intended_check_at": "2026-12-29T11:30:00Z",
+        "is_delayed": false,
+        "early_trigger_prepared": true,
+        "checked_after_scheduled_time": true,
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "new_visual_review_during_alert": false,
+        "previous_visual_review_at": "2026-12-29T11:18:57.103Z",
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi de 12 h 30 déclenché à 12:29:37 Paris et contrôle achevé à 12:30:05. Trois nouvelles identités exactes, commit aux trois JSON éditoriaux, registre de vague, Pages et Chromium réussis recontrôlés. verification.json relu directement du ZIP, empreinte égale à GitHub, trois JSON publics et HEAD courant égaux au commit éditorial. Rapports du repli local à 11:05 UTC frais et cohérents ; 162/182 ouvertures mécaniques et RSS 41/43, deux refus 403 conservés. Aucun collecteur actif ni besoin de relance. Aucune nouvelle fiche, nouveau décompte ou nouvelle vérification visuelle par cette alerte : les quatre captures du passage éditorial restent la preuve visuelle datée. 111 vagues régulières préservées, six identités aujourd’hui ; 16 heures et 20 heures à venir, historiques ouverts."
       }
     ],
     "latest_check": {
-      "slot": "2026-12-29-12h",
-      "checked_at": "2026-12-29T11:30:05.431Z",
-      "head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f",
-      "base": "f53c5ea29068587e88f48b73de6894d6e2bb67f5",
-      "publication_at": "2026-12-29T11:15:54.067Z",
+      "slot": "2026-12-29-16h",
+      "checked_at": "2026-12-29T15:33:38.655Z",
+      "head": "ae071ec52263e37315d74b59d043917800f43826",
+      "base": "e21aa3ef3e2927831d458e1538bb7a815f572ab4",
+      "publication_at": "2026-12-29T15:10:42.917Z",
       "projects": [
-        "bae-jin-young-26-bureau-fete-meme-decor-2026",
-        "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
-        "wooah-strange-noir-reflets-silhouettes-2026"
+        "utah-nice-gwamo-danse-corps-collage-2026",
+        "metallica-creeping-death-sphere-paysage-echelle-2026",
+        "nikanor-le-temps-objets-transmission-memoire-2026"
       ],
       "count": 3,
-      "feed_count": 453,
+      "feed_count": 456,
       "commit_exactly_three_editorial_files": true,
       "registry_wave_exact": true,
       "unique_registration": true,
       "verification_json_read_directly_from_zip": true,
-      "artifact_id": 18140320586,
-      "artifact_sha256": "ebe0944f9c84c03000c22d324899e93725cb39b7e9399b1261e8f13671f220e0",
+      "artifact_id": 18156358202,
+      "artifact_sha256": "1e652c1d0acdf4623ab58d1d365525848bf7a528b257f8a8905882551169d405",
       "artifact_digest_matches_github": true,
       "exact_verified_new_projects": true,
       "runs": [
         {
-          "id": 52508873767,
+          "id": 52549246883,
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
-          "head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f"
+          "head": "ae071ec52263e37315d74b59d043917800f43826"
         },
         {
-          "id": 52508876792,
+          "id": 52549250296,
           "name": "RADAR DA — rendu public",
           "status": "completed",
           "conclusion": "success",
-          "head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f"
+          "head": "ae071ec52263e37315d74b59d043917800f43826"
         }
       ],
       "public_three_json_equal_editorial_commit": true,
       "current_head_three_json_equal_editorial_commit": true,
-      "current_head": "fdb1548cdc092c48d0e85e86fc6abd90822f5008",
+      "current_head": "8b0cf98e767ce3adfe249780e56e24a650d941cf",
       "current_report_dates": {
-        "coverage": "2026-12-29T11:05:15.816376+00:00",
-        "inspection": "2026-12-29T11:05:31.074105+00:00",
-        "brief": "2026-12-29T11:05:38.626958+00:00",
-        "rss": "2026-12-29T11:05:38.737039+00:00"
+        "coverage": "2026-12-29T15:04:56.631933+00:00",
+        "inspection": "2026-12-29T15:05:12.459376+00:00",
+        "brief": "2026-12-29T15:05:20.637737+00:00",
+        "rss": "2026-12-29T15:05:20.759111+00:00"
       },
       "report_age_seconds": {
-        "coverage": 1490,
-        "inspection": 1474,
-        "brief": 1467,
-        "rss": 1467
+        "coverage": 1722,
+        "inspection": 1706,
+        "brief": 1698,
+        "rss": 1698
       },
       "reports_fresh_at_publication": true,
       "reports_fresh_now": true,
@@ -52296,32 +52539,32 @@
       "active_collectors": [],
       "latest_collectors": [
         {
-          "id": 52412595645,
+          "id": 52526391090,
           "name": "RADAR DA - collecte RSS et audit",
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-28T23:56:41Z"
+          "created_at": "2026-12-29T13:02:58Z"
         },
         {
-          "id": 52411892750,
+          "id": 52523969188,
           "name": "RADAR DA — collecte des sources",
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-28T23:51:43Z"
+          "created_at": "2026-12-29T12:48:27Z"
         },
         {
-          "id": 52411886427,
+          "id": 52523879805,
           "name": "RADAR DA - collecte RSS et audit",
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-28T23:51:40Z"
+          "created_at": "2026-12-29T12:47:55Z"
         },
         {
-          "id": 52410662231,
+          "id": 52518483138,
           "name": "RADAR DA — collecte des sources",
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-28T23:43:18Z"
+          "created_at": "2026-12-29T12:15:36Z"
         }
       ],
       "sources_opened": 162,
@@ -52330,10 +52573,10 @@
       "rss_failed": 2,
       "publications_during_alert": 0,
       "status": "publication_verified_exact",
-      "scheduled_checkin_at": "2026-12-29T11:29:37.689Z",
-      "intended_check_at": "2026-12-29T11:30:00Z",
-      "is_delayed": false,
-      "early_trigger_prepared": true,
+      "scheduled_checkin_at": "2026-12-29T15:33:11.105Z",
+      "intended_check_at": "2026-12-29T15:30:00Z",
+      "is_delayed": true,
+      "early_trigger_prepared": false,
       "checked_after_scheduled_time": true,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
@@ -52353,10 +52596,10 @@
         }
       ],
       "new_visual_review_during_alert": false,
-      "previous_visual_review_at": "2026-12-29T11:18:57.103Z",
+      "previous_visual_review_at": "2026-12-29T15:13:42.191Z",
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi de 12 h 30 déclenché à 12:29:37 Paris et contrôle achevé à 12:30:05. Trois nouvelles identités exactes, commit aux trois JSON éditoriaux, registre de vague, Pages et Chromium réussis recontrôlés. verification.json relu directement du ZIP, empreinte égale à GitHub, trois JSON publics et HEAD courant égaux au commit éditorial. Rapports du repli local à 11:05 UTC frais et cohérents ; 162/182 ouvertures mécaniques et RSS 41/43, deux refus 403 conservés. Aucun collecteur actif ni besoin de relance. Aucune nouvelle fiche, nouveau décompte ou nouvelle vérification visuelle par cette alerte : les quatre captures du passage éditorial restent la preuve visuelle datée. 111 vagues régulières préservées, six identités aujourd’hui ; 16 heures et 20 heures à venir, historiques ouverts."
+      "note": "Suivi de 16 h 30 repris après déclenchement à 16 h 33 : commit des trois JSON et trois identités exactes relus, verification.json relu directement dans le ZIP, empreinte concordante avec GitHub, Pages et Chromium réussis pour le SHA éditorial. Les trois JSON publics et HEAD correspondent à la publication. Rapports encore frais et cohérents, 162/182 ouvertures mécaniques, RSS 41/43 ; aucune collecte active ou relance nécessaire. Pas nouvelle capture ni nouvelle publication dans cette alerte. Vingt heures reste le prochain créneau ; les retards historiques et la limite du bandeau fixe restent consignés."
     },
     "last_editorial_update_at": "2026-12-29T15:13:43.209Z",
     "last_verified_slot": "2026-12-29-16h",
@@ -52365,56 +52608,56 @@
     "resolved_slot": "2026-12-23-06h",
     "latest_editorial_verified_slot": "2026-12-29-16h",
     "last_check": {
-      "slot": "2026-12-29-12h",
-      "checked_at": "2026-12-29T11:30:05.431Z",
-      "head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f",
-      "base": "f53c5ea29068587e88f48b73de6894d6e2bb67f5",
-      "publication_at": "2026-12-29T11:15:54.067Z",
+      "slot": "2026-12-29-16h",
+      "checked_at": "2026-12-29T15:33:38.655Z",
+      "head": "ae071ec52263e37315d74b59d043917800f43826",
+      "base": "e21aa3ef3e2927831d458e1538bb7a815f572ab4",
+      "publication_at": "2026-12-29T15:10:42.917Z",
       "projects": [
-        "bae-jin-young-26-bureau-fete-meme-decor-2026",
-        "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
-        "wooah-strange-noir-reflets-silhouettes-2026"
+        "utah-nice-gwamo-danse-corps-collage-2026",
+        "metallica-creeping-death-sphere-paysage-echelle-2026",
+        "nikanor-le-temps-objets-transmission-memoire-2026"
       ],
       "count": 3,
-      "feed_count": 453,
+      "feed_count": 456,
       "commit_exactly_three_editorial_files": true,
       "registry_wave_exact": true,
       "unique_registration": true,
       "verification_json_read_directly_from_zip": true,
-      "artifact_id": 18140320586,
-      "artifact_sha256": "ebe0944f9c84c03000c22d324899e93725cb39b7e9399b1261e8f13671f220e0",
+      "artifact_id": 18156358202,
+      "artifact_sha256": "1e652c1d0acdf4623ab58d1d365525848bf7a528b257f8a8905882551169d405",
       "artifact_digest_matches_github": true,
       "exact_verified_new_projects": true,
       "runs": [
         {
-          "id": 52508873767,
+          "id": 52549246883,
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
-          "head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f"
+          "head": "ae071ec52263e37315d74b59d043917800f43826"
         },
         {
-          "id": 52508876792,
+          "id": 52549250296,
           "name": "RADAR DA — rendu public",
           "status": "completed",
           "conclusion": "success",
-          "head": "f5f3bdc970bb60e5b8520cacda818695f3cafd9f"
+          "head": "ae071ec52263e37315d74b59d043917800f43826"
         }
       ],
       "public_three_json_equal_editorial_commit": true,
       "current_head_three_json_equal_editorial_commit": true,
-      "current_head": "fdb1548cdc092c48d0e85e86fc6abd90822f5008",
+      "current_head": "8b0cf98e767ce3adfe249780e56e24a650d941cf",
       "current_report_dates": {
-        "coverage": "2026-12-29T11:05:15.816376+00:00",
-        "inspection": "2026-12-29T11:05:31.074105+00:00",
-        "brief": "2026-12-29T11:05:38.626958+00:00",
-        "rss": "2026-12-29T11:05:38.737039+00:00"
+        "coverage": "2026-12-29T15:04:56.631933+00:00",
+        "inspection": "2026-12-29T15:05:12.459376+00:00",
+        "brief": "2026-12-29T15:05:20.637737+00:00",
+        "rss": "2026-12-29T15:05:20.759111+00:00"
       },
       "report_age_seconds": {
-        "coverage": 1490,
-        "inspection": 1474,
-        "brief": 1467,
-        "rss": 1467
+        "coverage": 1722,
+        "inspection": 1706,
+        "brief": 1698,
+        "rss": 1698
       },
       "reports_fresh_at_publication": true,
       "reports_fresh_now": true,
@@ -52422,32 +52665,32 @@
       "active_collectors": [],
       "latest_collectors": [
         {
-          "id": 52412595645,
+          "id": 52526391090,
           "name": "RADAR DA - collecte RSS et audit",
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-28T23:56:41Z"
+          "created_at": "2026-12-29T13:02:58Z"
         },
         {
-          "id": 52411892750,
+          "id": 52523969188,
           "name": "RADAR DA — collecte des sources",
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-28T23:51:43Z"
+          "created_at": "2026-12-29T12:48:27Z"
         },
         {
-          "id": 52411886427,
+          "id": 52523879805,
           "name": "RADAR DA - collecte RSS et audit",
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-28T23:51:40Z"
+          "created_at": "2026-12-29T12:47:55Z"
         },
         {
-          "id": 52410662231,
+          "id": 52518483138,
           "name": "RADAR DA — collecte des sources",
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-28T23:43:18Z"
+          "created_at": "2026-12-29T12:15:36Z"
         }
       ],
       "sources_opened": 162,
@@ -52456,10 +52699,10 @@
       "rss_failed": 2,
       "publications_during_alert": 0,
       "status": "publication_verified_exact",
-      "scheduled_checkin_at": "2026-12-29T11:29:37.689Z",
-      "intended_check_at": "2026-12-29T11:30:00Z",
-      "is_delayed": false,
-      "early_trigger_prepared": true,
+      "scheduled_checkin_at": "2026-12-29T15:33:11.105Z",
+      "intended_check_at": "2026-12-29T15:30:00Z",
+      "is_delayed": true,
+      "early_trigger_prepared": false,
       "checked_after_scheduled_time": true,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
@@ -52479,10 +52722,10 @@
         }
       ],
       "new_visual_review_during_alert": false,
-      "previous_visual_review_at": "2026-12-29T11:18:57.103Z",
+      "previous_visual_review_at": "2026-12-29T15:13:42.191Z",
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi de 12 h 30 déclenché à 12:29:37 Paris et contrôle achevé à 12:30:05. Trois nouvelles identités exactes, commit aux trois JSON éditoriaux, registre de vague, Pages et Chromium réussis recontrôlés. verification.json relu directement du ZIP, empreinte égale à GitHub, trois JSON publics et HEAD courant égaux au commit éditorial. Rapports du repli local à 11:05 UTC frais et cohérents ; 162/182 ouvertures mécaniques et RSS 41/43, deux refus 403 conservés. Aucun collecteur actif ni besoin de relance. Aucune nouvelle fiche, nouveau décompte ou nouvelle vérification visuelle par cette alerte : les quatre captures du passage éditorial restent la preuve visuelle datée. 111 vagues régulières préservées, six identités aujourd’hui ; 16 heures et 20 heures à venir, historiques ouverts."
+      "note": "Suivi de 16 h 30 repris après déclenchement à 16 h 33 : commit des trois JSON et trois identités exactes relus, verification.json relu directement dans le ZIP, empreinte concordante avec GitHub, Pages et Chromium réussis pour le SHA éditorial. Les trois JSON publics et HEAD correspondent à la publication. Rapports encore frais et cohérents, 162/182 ouvertures mécaniques, RSS 41/43 ; aucune collecte active ou relance nécessaire. Pas nouvelle capture ni nouvelle publication dans cette alerte. Vingt heures reste le prochain créneau ; les retards historiques et la limite du bandeau fixe restent consignés."
     }
   },
   "next_wave_preparation_history": [
