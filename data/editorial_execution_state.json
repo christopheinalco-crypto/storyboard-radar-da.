@@ -5752,6 +5752,53 @@
             "text": "Le signe attire parce qu’il est aussi un point lumineux à une place précise dans l’espace."
           }
         ]
+      },
+      {
+        "id": "2026-12-30-12h",
+        "slot": "2026-12-30-12h",
+        "status": "public_verified",
+        "projects": [
+          "samba-peuzzi-bae-yaw-costumes-duo-2026",
+          "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
+          "ritmo-dos-crias-appel-presence-collective-2026",
+          "mrs-green-apple-lulu-stade-lumieres-public-2026"
+        ],
+        "count": 4,
+        "publication_commit": "a14cd4656b0d2ee4e74eada1d329c519e37c9108",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 466,
+        "published_at": "2026-12-30T11:23:32.473Z",
+        "verified_at": "2026-12-30T11:24:55.530Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52739784788",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52739786633",
+        "artifact_id": 18235123660,
+        "artifact_sha256": "254cdaec701c28edb9aed1d527ae5ab5a6d37fb2518cde731822a754c9329df8",
+        "proof_head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108",
+        "proof_base": "78d217c23dad314f6fc57e63a2f9c8e3234057f1",
+        "verified_new_projects": [
+          "samba-peuzzi-bae-yaw-costumes-duo-2026",
+          "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
+          "ritmo-dos-crias-appel-presence-collective-2026",
+          "mrs-green-apple-lulu-stade-lumieres-public-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "samba-peuzzi-bae-yaw-costumes-duo-2026",
+            "text": "Le costume fait tenir le duo ensemble alors que le décor sépare physiquement ses deux positions."
+          },
+          {
+            "project_id": "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
+            "text": "Le numéro fait circuler la fonction de performer entre des personnes auxquelles la cérémonie donnait d’abord des rôles séparés."
+          },
+          {
+            "project_id": "ritmo-dos-crias-appel-presence-collective-2026",
+            "text": "L’écran ne remplace pas discrètement un corps absent ; il devient la forme visible de sa participation."
+          },
+          {
+            "project_id": "mrs-green-apple-lulu-stade-lumieres-public-2026",
+            "text": "Les lumières du public donnent un volume au stade, tandis que les écrans rendent aux artistes une échelle humaine."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -47465,12 +47512,12 @@
     "2026-12-30-12h": {
       "scheduled_checkin_at": "2026-12-30T11:00:11.881Z",
       "due_at": "2026-12-30T11:00:00Z",
-      "status": "in_progress",
-      "stage": "editorial_review_complete_pending_publication",
-      "checked_at": "2026-12-30T11:23:08.508Z",
-      "resume_required": true,
-      "public_render_verified": false,
-      "published_count": 0,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-30T11:26:30.316Z",
+      "resume_required": false,
+      "public_render_verified": true,
+      "published_count": 4,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
@@ -47501,7 +47548,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "completed_pending_publication_and_exact_public_proof",
+        "status": "completed_with_exact_public_proof",
         "dispatch_available": false,
         "credential_access_not_retried": true,
         "collection": "Rapports du 30 décembre 10 h 41–42 UTC frais et cohérents, réutilisés sans deuxième déclenchement. 161/182 ouvertures mécaniques, 21 erreurs, 7011 liens ; 158/160 inspections, 103 candidats images ; 35 titres du brief et 30 titres RSS parcourus. Pas 161 lectures éditoriales. RSS 41/43 : Jack Morton et BP&O 403, aucun contournement.",
@@ -47518,7 +47565,7 @@
               "freshness": 3
             },
             "total": 15,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture avec la synthèse locale BASE_ANALYSE_DA : Landis et Street, costume comme relation entre personnages ; Block, volumes et ressemblances dans le cadre. Ces repères proviennent de la synthèse, pas de nouveaux chapitres Drive prétendument lus. Onze planches réellement vues. Pas identité ou lien sentimental réel des personnes, marque de voiture, lieu exact ou intention de styliste inventés. Le rapprochement porte sur le tableau kaki observé, pas sur une prétendue tenue commune dans tout le film. Les scènes finales de produits sont constatées sans partenariat commercial attribué. Maxres sobre et habillée réellement examinée. Choix simple, note de 15 après révision, pas singularité historique revendiquée.",
             "evidence": [
@@ -47545,7 +47592,7 @@
               "freshness": 3
             },
             "total": 17,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture d’après la synthèse BASE_ANALYSE_DA : Howard, rapport interprète-spectateur ; Auslander, distinguer place dans la salle et cadrage télévisé. Douze planches réellement examinées, pas écoute ni itinéraire continu prétendu. Pas tous les invités, spontanéité, improvisation ou émotion universelle certifiés. L’angle diffère du numéro Soyeon/Kian84 déjà publié, qui commence parmi les tables : ici boucle du plateau au pupitre et aux invités, puis collectif élargi revenu sur scène. Même gala, interprète et prestation distincts, dédoublonnés. Costume et rôle observés, auteur du dispositif non identifié. Maxres habillée réellement vue.",
             "evidence": [
@@ -47576,7 +47623,7 @@
               "freshness": 2
             },
             "total": 16,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture selon la synthèse BASE_ANALYSE_DA : Auslander pour présence médiatisée, Block pour cadre dans le cadre et contraste d’échelles. Quatorze planches toutes vues, pas écoute, rythme de coupe, continuité ou échange audio en direct prétendus. Pas technique de compositing ni téléphone physique tenu sur le plateau certifiés : l’analyse décrit l’image du téléphone. Pas contrainte d’agenda inventée depuis un média. Film du 27 à 21:35 UTC, encore dans les 72 heures à midi du 30 ; fraîcheur 2. Couverture officielle affiche bleue aux sept portraits réellement examinée ; pas illustration de substitution ni schéma. Crédit de direction lu dans la description primaire, sans attribuer chaque décision individuelle au réalisateur.",
             "evidence": [
@@ -47607,7 +47654,7 @@
               "freshness": 3
             },
             "total": 18,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture de la synthèse BASE_ANALYSE_DA : Howard, relation espace-interprètes-public ; Auslander, distinguer plateau, écrans de salle et cadrage de captation. Sept planches réellement vues, pas écoute ni synchronisation musicale déduites. Pas commande radio des lumières, nombre de spectateurs dans ce plan, couleur uniforme à tout instant ou réception collective certifiés. Crédits James Merryman et Chase Smith réservés au film, pas attribués à la scénographie. Actualité séparée : nouveau film du 29, concerts des 4–5 juillet annoncés par source primaire et média, sortie disque future du 12 mai 2027. Une autre création du groupe, Project 4, est au flux ; cette prestation lulu. ne figure pas dans l’historique contrôlé. Cover officielle maxres du vrai stade effectivement examinée.",
             "evidence": [
@@ -47702,20 +47749,104 @@
           }
         ],
         "novelty": "Créneau régulier de midi distinct du rattrapage matinal. Quatre nouveaux projets dans les 72 h : deux clips, un show TV et une nouvelle captation de concert. Ordre clip/show TV/clip/concert. Quatre retenus après recherche élargie ; les autres restent faibles, hors fenêtre, doublons ou insuffisamment observés. Pas quatre anciens sujets recyclés.",
-        "historical_recovery": "Les créneaux incomplets historiques demeurent ouverts et séparés. Les analyses de recherche Djo/CORTIS/Naira ne deviennent pas des publications ni une vague de rattrapage. Le matin déjà vérifié ne remplace pas midi."
+        "historical_recovery": "Les créneaux incomplets historiques demeurent ouverts et séparés. Les analyses de recherche Djo/CORTIS/Naira ne deviennent pas des publications ni une vague de rattrapage. Le matin déjà vérifié ne remplace pas midi.",
+        "freshness_basis": {
+          "rule": "PUBLICATION_SCORECARD daily strict24to72h",
+          "older_7day_rule_not_used": true,
+          "all_four_primary_release_times_checked": true,
+          "old_concert_date_separate_from_new_capture": true
+        }
       },
       "resume_plan": {
         "slot": "2026-12-30-12h",
-        "first_step": "publish_four_editorial_json_then_verify_exact_public_artifact",
+        "first_step": "completed",
+        "completed_at": "2026-12-30T11:24:55.530Z"
+      },
+      "notes": "Créneau régulier de midi achevé : quatre nouveaux projets uniques dans les72 h, ordre clip/show TV/clip/concert. Un seul commit aux trois JSON éditoriaux. Rapport verification.json relu directement dans le ZIP, SHA et quatre identités exactes, empreinte concordante avec GitHub, Pages et Chromium réussis, égalité des trois JSON publics au commit. Cinq captures réellement examinées. Les pistes Djo/CORTIS/Naira hors72h sont restées en recherche ; aucune fiche ancienne recyclée. Anciens rattrapages séparés et ouverts.",
+      "publication": {
+        "id": "2026-12-30-12h",
+        "slot": "2026-12-30-12h",
+        "status": "public_verified",
         "projects": [
           "samba-peuzzi-bae-yaw-costumes-duo-2026",
           "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
           "ritmo-dos-crias-appel-presence-collective-2026",
           "mrs-green-apple-lulu-stade-lumieres-public-2026"
         ],
-        "zero_publication_decision_validated": false
+        "count": 4,
+        "publication_commit": "a14cd4656b0d2ee4e74eada1d329c519e37c9108",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 466,
+        "published_at": "2026-12-30T11:23:32.473Z",
+        "verified_at": "2026-12-30T11:24:55.530Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52739784788",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52739786633",
+        "artifact_id": 18235123660,
+        "artifact_sha256": "254cdaec701c28edb9aed1d527ae5ab5a6d37fb2518cde731822a754c9329df8",
+        "proof_head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108",
+        "proof_base": "78d217c23dad314f6fc57e63a2f9c8e3234057f1",
+        "verified_new_projects": [
+          "samba-peuzzi-bae-yaw-costumes-duo-2026",
+          "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
+          "ritmo-dos-crias-appel-presence-collective-2026",
+          "mrs-green-apple-lulu-stade-lumieres-public-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "samba-peuzzi-bae-yaw-costumes-duo-2026",
+            "text": "Le costume fait tenir le duo ensemble alors que le décor sépare physiquement ses deux positions."
+          },
+          {
+            "project_id": "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
+            "text": "Le numéro fait circuler la fonction de performer entre des personnes auxquelles la cérémonie donnait d’abord des rôles séparés."
+          },
+          {
+            "project_id": "ritmo-dos-crias-appel-presence-collective-2026",
+            "text": "L’écran ne remplace pas discrètement un corps absent ; il devient la forme visible de sa participation."
+          },
+          {
+            "project_id": "mrs-green-apple-lulu-stade-lumieres-public-2026",
+            "text": "Les lumières du public donnent un volume au stade, tandis que les écrans rendent aux artistes une échelle humaine."
+          }
+        ]
       },
-      "notes": "Déclenchement de midi à l’heure ; quatre analyses relues, aucun comptage de publication avant preuve publique exacte et examen visuel."
+      "publication_verification": {
+        "pages": {
+          "run_id": 52739784788,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108"
+        },
+        "chromium": {
+          "run_id": 52739786633,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-30T11:26:30.316Z",
+        "screenshots_viewed": 4,
+        "flux_screenshots_viewed": 1,
+        "run_id": 52739786633,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "samba-peuzzi-bae-yaw-costumes-duo-2026",
+          "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
+          "ritmo-dos-crias-appel-presence-collective-2026",
+          "mrs-green-apple-lulu-stade-lumieres-public-2026"
+        ],
+        "result": "Quatre cartes et flux réellement vus : portraits et affiches officielles chargés, titres exacts, quatre décryptages ouverts, intérêts DA issus des analyses et surlignages lisibles. Couvertures authentiques sobres, aucun schéma ni substitution. Le bandeau fixe recouvre toujours une partie des captures longues, dont des lignes de L’essentiel ; limite de capture conservée, aucun changement de l’interface dans cette vague.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une bande des captures longues ; pas de garantie de capture sans recouvrement, et aucun changement de l’interface pendant la veille. Les quatre couvertures officielles sont en maxres1280px, pas des hq de480px ; affiches ou portraits authentiques réellement vus."
+      },
+      "publication_delay_minutes": 23.54
     }
   },
   "next_wave_preparation": {
@@ -47802,7 +47933,7 @@
       "sosocamo-face-tat-croix-source-lumiere-2026"
     ]
   },
-  "updated_at": "2026-12-30T11:23:08.508Z",
+  "updated_at": "2026-12-30T11:26:31.172Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -48702,14 +48833,14 @@
       "notes": "Quatre créneaux du 29 décembre vérifiés, douze nouvelles identités uniques et 113 vagues régulières suivies. Journée complète en publications vérifiées, sans être ponctuelle : délais réels conservés, matin repris tardivement. Suivi de 20 h 30 achevé à 20:33:14 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire. Retards historiques ouverts, validations historiques inchangées. Prochaine veille le 30 décembre à 6 h Paris."
     },
     "2026-12-30": {
-      "checked_at": "2026-12-30T11:23:08.508Z",
+      "checked_at": "2026-12-30T11:26:30.316Z",
       "verified_slots": [
-        "2026-12-30-06h"
+        "2026-12-30-06h",
+        "2026-12-30-12h"
       ],
-      "verified_new_projects": 3,
+      "verified_new_projects": 7,
       "incomplete_slots": [],
       "upcoming_slots": [
-        "2026-12-30-12h",
         "2026-12-30-16h",
         "2026-12-30-20h"
       ],
@@ -48719,7 +48850,7 @@
       "last_followup_checked_at": "2026-12-30T10:43:48.355Z",
       "last_followup_slot": "2026-12-30-06h",
       "last_followup_status": "morning_editorial_pass_not_recorded_collection_ready",
-      "notes": "Midi en cours : quatre projets récents relus, pas encore comptés. Matin conservé vérifié ; 16 h et20 h distincts."
+      "notes": "Deux créneaux vérifiés le30 décembre : trois projets au matin repris en retard et quatre nouveaux projets à midi, soit sept identités uniques. 115 vagues régulières suivies. Déclenchement de midi à12h00Paris, publication12h23 et contrôle12h24 ; aucune ponctualité des quatre horaires revendiquée. 16h et20h restent à venir. Validations historiques inchangées ; anciens créneaux incomplets toujours séparés et ouverts."
     }
   },
   "public_render_format_recovery": {
@@ -49067,7 +49198,7 @@
   "followup_recovery": {
     "checked_at": "2026-12-30T10:43:48.355Z",
     "slot": "2026-12-30-06h",
-    "priority": "2026-12-30-12h",
+    "priority": "2026-12-30-16h",
     "other_incomplete_slots": [
       "2026-11-26-20h",
       "2026-11-29-20h",
@@ -49091,10 +49222,10 @@
       "2026-12-19-12h",
       "2026-12-19-16h"
     ],
-    "next_action": "À midi Paris traiter le créneau régulier de 12 h avec une autre sélection, sans recompter la reprise de 6 h. Garder les anciennes reprises historiques distinctes.",
+    "next_action": "Contrôler la preuve exacte de midi au suivi puis poursuivre le créneau régulier de16h. Les reprises historiques restent distinctes.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "morning_delayed_public_verified",
+    "status": "midday_public_verified",
     "last_verified_publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
@@ -49111,14 +49242,15 @@
       "original_followup_preserved": true
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-30-06h",
-      "publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
+      "slot": "2026-12-30-12h",
+      "publication_commit": "a14cd4656b0d2ee4e74eada1d329c519e37c9108",
       "projects": [
-        "mia-guisse-demandez-le-costumes-roles-2026",
-        "xikers-sbs-dienamite-corps-sol-entree-2026",
-        "sosocamo-face-tat-croix-source-lumiere-2026"
+        "samba-peuzzi-bae-yaw-costumes-duo-2026",
+        "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
+        "ritmo-dos-crias-appel-presence-collective-2026",
+        "mrs-green-apple-lulu-stade-lumieres-public-2026"
       ],
-      "verified_at": "2026-12-30T10:56:25.447Z"
+      "verified_at": "2026-12-30T11:24:55.530Z"
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -54201,12 +54333,12 @@
         "original_followup_preserved": true
       }
     },
-    "last_editorial_update_at": "2026-12-30T10:58:21.106Z",
-    "last_verified_slot": "2026-12-30-06h",
-    "next_editorial_slot": "2026-12-30-12h",
+    "last_editorial_update_at": "2026-12-30T11:26:31.172Z",
+    "last_verified_slot": "2026-12-30-12h",
+    "next_editorial_slot": "2026-12-30-16h",
     "resume_editorial_slot": null,
     "resolved_slot": "2026-12-30-06h",
-    "latest_editorial_verified_slot": "2026-12-30-06h",
+    "latest_editorial_verified_slot": "2026-12-30-12h",
     "last_check": {
       "slot": "2026-12-30-06h",
       "checked_at": "2026-12-30T10:43:48.355Z",
