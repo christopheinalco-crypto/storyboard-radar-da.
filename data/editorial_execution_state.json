@@ -5711,6 +5711,47 @@
             "text": "L’objet explique le changement de regard : nous voyons le groupe comme il peut se regarder lui-même."
           }
         ]
+      },
+      {
+        "id": "2026-12-30-06h",
+        "slot": "2026-12-30-06h",
+        "status": "public_verified",
+        "projects": [
+          "mia-guisse-demandez-le-costumes-roles-2026",
+          "xikers-sbs-dienamite-corps-sol-entree-2026",
+          "sosocamo-face-tat-croix-source-lumiere-2026"
+        ],
+        "count": 3,
+        "publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
+        "trigger": "delayed_scheduled_editorial_wave",
+        "feed_count": 462,
+        "published_at": "2026-12-30T10:55:08.844Z",
+        "verified_at": "2026-12-30T10:56:25.447Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52735213604",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52735213692",
+        "artifact_id": 18234741035,
+        "artifact_sha256": "45a1b4579c15701fd5e7c06b8fc913d129971629c65b5d8a2d15d716fd27810b",
+        "proof_head": "7c67f5702e8f73216370ca424e458d31842725b2",
+        "proof_base": "6cbdd1cb6dbed15fe1edb4f5df78060e66637367",
+        "verified_new_projects": [
+          "mia-guisse-demandez-le-costumes-roles-2026",
+          "xikers-sbs-dienamite-corps-sol-entree-2026",
+          "sosocamo-face-tat-croix-source-lumiere-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "mia-guisse-demandez-le-costumes-roles-2026",
+            "text": "Le changement de costume modifie aussi le rapport au groupe : se distinguer dans un tableau, appartenir à l’ensemble dans l’autre."
+          },
+          {
+            "project_id": "xikers-sbs-dienamite-corps-sol-entree-2026",
+            "text": "Le contraste entre les états des corps crée déjà une situation, avant la composition de groupe plus régulière."
+          },
+          {
+            "project_id": "sosocamo-face-tat-croix-source-lumiere-2026",
+            "text": "Le signe attire parce qu’il est aussi un point lumineux à une place précise dans l’espace."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -46921,13 +46962,13 @@
       "id": "2026-12-30-06h",
       "slot": "2026-12-30-06h",
       "scheduled_at": "2026-12-30T05:00:00Z",
-      "status": "in_progress",
-      "stage": "editorial_review_complete_pending_publication",
-      "checked_at": "2026-12-30T10:54:37.071Z",
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-30T10:58:20.038Z",
       "first_followup_checkin_at": "2026-12-30T10:40:42.232Z",
-      "resume_required": true,
-      "public_render_verified": false,
-      "published_count": 0,
+      "resume_required": false,
+      "public_render_verified": true,
+      "published_count": 3,
       "followup": {
         "slot": "2026-12-30-06h",
         "checked_at": "2026-12-30T10:43:48.355Z",
@@ -47132,19 +47173,24 @@
         },
         "user_action_required": false,
         "notification_required": false,
-        "note": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise."
+        "note": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise.",
+        "resolution": {
+          "status": "resolved_by_later_editorial_wave",
+          "resolved_at": "2026-12-30T10:58:21.106Z",
+          "slot": "2026-12-30-06h",
+          "publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
+          "verified_at": "2026-12-30T10:56:25.447Z",
+          "render_run": 52735213692,
+          "count": 3,
+          "original_followup_preserved": true
+        }
       },
       "latest_check": "2026-12-30T10:43:48.355Z",
-      "notes": "Reprise du matin après déclenchement retardé ; sélection et seconde lecture achevées, aucune vague comptée avant preuve Chromium exacte et examen visuel.",
+      "notes": "Reprise du créneau de 6 heures achevée après déclenchement éditorial retardé à 11 h 44 Paris. Mia Guissé Demandez-le, xikers INTRO + DIENAMITE, sosocamo face tat : trois identités uniques en alternance clip/show TV/clip, un seul commit aux trois JSON. Rapport Chromium exact relu directement dans le ZIP, SHA et identités concordants, empreinte GitHub concordante, succès Pages/Chromium et égalité des trois JSON publics au commit. Quatre captures réellement examinées. La publication ne remplace ni midi ni les anciens créneaux historiques. Suivi antérieur sans publication conservé et résolu par cette preuve ultérieure.",
       "resume_plan": {
         "slot": "2026-12-30-06h",
-        "first_step": "publish_three_editorial_json_then_verify_exact_public_artifact",
-        "projects": [
-          "mia-guisse-demandez-le-costumes-roles-2026",
-          "xikers-sbs-dienamite-corps-sol-entree-2026",
-          "sosocamo-face-tat-croix-source-lumiere-2026"
-        ],
-        "zero_publication_decision_validated": false
+        "first_step": "completed",
+        "completed_at": "2026-12-30T10:56:25.447Z"
       },
       "scheduled_checkin_at": "2026-12-30T10:44:41.809Z",
       "repository_identity": {
@@ -47177,7 +47223,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "completed_pending_publication_and_exact_public_proof",
+        "status": "completed_with_exact_public_proof",
         "dispatch_available": false,
         "credential_access_not_retried": true,
         "collection": "Rapports rafraîchis pendant le suivi retardé de 11 h 40 Paris, fraîcheur recontrôlée au démarrage éditorial à 11 h 44. Pas seconde collecte déclenchée. 161/182 ouvertures mécaniques, 21 erreurs, 7011 liens ; 158/160 inspections et 103 images candidates ; 35 titres du brief et 30 titres RSS parcourus. Pas 161 lectures éditoriales. RSS 41/43 : Jack Morton et BP&O 403, aucun contournement.",
@@ -47194,7 +47240,7 @@
               "freshness": 3
             },
             "total": 17,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Landis et Street pour costume et rôle, Barnwell pour indices du décor, Block pour hiérarchie et valeurs, d’après la base locale. Dix planches réellement vues, couverture maxres habillée examinée. Pas écoute, traduction des paroles ou rythme de montage inventés. Le sens des costumes est une lecture de leurs relations visibles, sans signification politique ou matrimoniale certifiée. Les tableaux ne prouvent pas des liens réels entre personnes. Crédits nommés recoupés dans description et générique ; aucune décision personnelle attribuée au créateur au-delà de son rôle. Piste reprise avec vrai clip paru à 21 h, pas teaser ou horaire annoncé de 17 h.",
             "evidence": [
@@ -47221,7 +47267,7 @@
               "freshness": 2
             },
             "total": 16,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Howard pour occupation de l’espace, Foster pour formations et poses, Landis pour distinction des silhouettes, d’après la base locale. Quatorze planches vues, pas écoute ou synchronisation musicale déduites. Description limitée aux positions et échelles, sans inventer vitesse de mouvement, trajet continu de caméra ou récit de résurrection. Instruments brièvement visibles ne prouvent pas une exécution musicale en direct ; aucun son décrit comme entendu. Couverture maxres habillée réellement vue. Numéro du 24 âgé de près de six jours : encore dans les sept jours autorisés, fraîcheur abaissée à 2. Aucun doublon xikers retrouvé dans flux, analyses ou registre ; ancien projet non redaté du jour de collecte.",
             "evidence": [
@@ -47248,7 +47294,7 @@
               "freshness": 3
             },
             "total": 15,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture : Barnwell pour accessoire et espace, Block pour profondeur et hiérarchie, Palmer pour lumière qui modifie ce qui est visible, d’après la base locale. Huit planches réellement vues et maxres examinée, pas écoute ni relation image-paroles certifiée. Pas dogme, intention religieuse ou psychologie attribués. La croix paraît lumineuse dans l’image, mais technologie, projecteurs, LED, lumière réellement émise et composition de tournage ne sont pas certifiés. La reprise du rouge relie les tableaux, sans affirmer un seul lieu ou une même source physique entre les scènes. Note de 15 assumée pour un principe simple étayé, pas rupture esthétique revendiquée. Cover officielle habillée, pas image générée ou schéma.",
             "evidence": [
@@ -47334,74 +47380,146 @@
         ],
         "novelty": "Reprise du créneau du matin du 30, déclenchée à 11 h 44 Paris, avec trois projets uniques encore récents : deux clips du 28/29 et une performance du 24 dans les sept jours autorisés, fraîcheur scénique abaissée à 2. Ordre clip/show TV/clip. Piste Mia résolue par un vrai film publié après le passage de 20 h précédent.",
         "historical_recovery": "Le suivi du matin manquant est conservé et sera résolu uniquement après preuve de cette publication. Créneaux du 27 après-midi/soir et du 28 matin/midi toujours ouverts, non fermés par cette reprise. Midi reste un créneau régulier distinct."
-      }
+      },
+      "publication": {
+        "id": "2026-12-30-06h",
+        "slot": "2026-12-30-06h",
+        "status": "public_verified",
+        "projects": [
+          "mia-guisse-demandez-le-costumes-roles-2026",
+          "xikers-sbs-dienamite-corps-sol-entree-2026",
+          "sosocamo-face-tat-croix-source-lumiere-2026"
+        ],
+        "count": 3,
+        "publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
+        "trigger": "delayed_scheduled_editorial_wave",
+        "feed_count": 462,
+        "published_at": "2026-12-30T10:55:08.844Z",
+        "verified_at": "2026-12-30T10:56:25.447Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52735213604",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52735213692",
+        "artifact_id": 18234741035,
+        "artifact_sha256": "45a1b4579c15701fd5e7c06b8fc913d129971629c65b5d8a2d15d716fd27810b",
+        "proof_head": "7c67f5702e8f73216370ca424e458d31842725b2",
+        "proof_base": "6cbdd1cb6dbed15fe1edb4f5df78060e66637367",
+        "verified_new_projects": [
+          "mia-guisse-demandez-le-costumes-roles-2026",
+          "xikers-sbs-dienamite-corps-sol-entree-2026",
+          "sosocamo-face-tat-croix-source-lumiere-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "mia-guisse-demandez-le-costumes-roles-2026",
+            "text": "Le changement de costume modifie aussi le rapport au groupe : se distinguer dans un tableau, appartenir à l’ensemble dans l’autre."
+          },
+          {
+            "project_id": "xikers-sbs-dienamite-corps-sol-entree-2026",
+            "text": "Le contraste entre les états des corps crée déjà une situation, avant la composition de groupe plus régulière."
+          },
+          {
+            "project_id": "sosocamo-face-tat-croix-source-lumiere-2026",
+            "text": "Le signe attire parce qu’il est aussi un point lumineux à une place précise dans l’espace."
+          }
+        ]
+      },
+      "trigger_delay_minutes": 344.7,
+      "publication_delay_minutes": 355.15,
+      "publication_verification": {
+        "pages": {
+          "run_id": 52735213604,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "7c67f5702e8f73216370ca424e458d31842725b2"
+        },
+        "chromium": {
+          "run_id": 52735213692,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "7c67f5702e8f73216370ca424e458d31842725b2"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-30T10:58:20.038Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 52735213692,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "mia-guisse-demandez-le-costumes-roles-2026",
+          "xikers-sbs-dienamite-corps-sol-entree-2026",
+          "sosocamo-face-tat-croix-source-lumiere-2026"
+        ],
+        "result": "Trois cartes et flux réellement vus : couvertures officielles chargées, identités exactes, décryptages ouverts, intérêts DA et surlignages lisibles. Images habillées et authentiques, aucun schéma ni substitution. Le bandeau fixe recouvre toujours une partie des captures longues, dont des lignes de L’essentiel ; cela n’a pas été réparé dans la publication.",
+        "capture_limit": "Le bandeau fixe recouvre une partie de chaque capture longue ; pas de garantie de lecture intégrale des zones recouvertes. Les couvertures maxres officielles ont une définition correcte. Aucun changement de l’interface pendant la veille."
+      },
+      "site_verification_completed_at": "2026-12-30T10:56:25.447Z",
+      "next_regular_slot": "2026-12-30-12h"
     }
   },
   "next_wave_preparation": {
     "slot": "2026-12-30-12h",
     "previous_slot": "2026-12-30-06h",
-    "checked_at": "2026-12-30T10:43:48.355Z",
-    "status": "morning_editorial_pass_missing_fresh_collection_ready",
-    "previous_day_published": [
-      "anastasya-snow-falls-cadre-ornement-2026",
-      "kennedy-honors-2026-cadre-ceremonie-portraits",
-      "lipstickerz-gravity-piece-effacee-lumiere-2026",
-      "bae-jin-young-26-bureau-fete-meme-decor-2026",
-      "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
-      "wooah-strange-noir-reflets-silhouettes-2026",
-      "utah-nice-gwamo-danse-corps-collage-2026",
-      "metallica-creeping-death-sphere-paysage-echelle-2026",
-      "nikanor-le-temps-objets-transmission-memoire-2026",
-      "sza-low-cercles-corps-decor-2026",
-      "soyeon-kian84-mbc-2026-salle-devient-scene",
-      "pippp-my-vibe-camera-entre-amies-2026"
+    "checked_at": "2026-12-30T10:58:21.106Z",
+    "status": "delayed_morning_verified_midday_research_pending",
+    "already_published_today": [
+      "mia-guisse-demandez-le-costumes-roles-2026",
+      "xikers-sbs-dienamite-corps-sol-entree-2026",
+      "sosocamo-face-tat-croix-source-lumiere-2026"
     ],
     "excluded_existing_primary_ids": [
-      "7leO9iMg_Rs",
-      "wrl-a4I83ZA",
-      "JeGiV5k04sI",
-      "rEdmRpd1LOA",
-      "NNYhxCPh6Ss",
-      "G2GjPlVD1Sw",
-      "4qVrnqQXFLo",
-      "CKp5SXqR8bc",
-      "JGJJ68NG2Sk",
+      "Jzm6PEAFi1E",
+      "c07pqLxYttM",
+      "10naK84A6aw",
       "4kdaKZnRtLQ",
       "4mcaQquALkA",
       "y2e1IQUYwuM"
     ],
     "candidate_handoff": [
       {
-        "project": "Mia Guisse DEMANDEZ-LE",
-        "status": "hold_full_clip_not_found",
-        "source": "https://www.youtube.com/channel/UC-F37PsWVJVCzmsK9H48Csw/videos",
-        "note": "Chaîne officielle inspectée à 20 h : seule annonce tdnfYg0FjoQ de 14 secondes trouvée. Rechercher un clip complet nouvellement publié sans fabriquer sa disponibilité ni son intention à partir des spéculations du teaser."
+        "project": "CORTIS Wassup / REDRED aux SBS Gayo du 25",
+        "status": "unreviewed_possible_spatial_constraint",
+        "sources": [
+          "https://weverse.io/cortis/notice/42013",
+          "https://knote.fan/news/cortis-seonghyeon-seated-sbs-gayo-daejeon-2026-wassup-first-stage"
+        ],
+        "note": "Sources web lues : membre SEONGHYEON annoncé sans chorégraphie et assis au show du 25. Retrouver la vidéo officielle puis examiner réellement comment le groupe et le cadre intègrent cette contrainte. Aucune image vue ni note DA acquise ; ne pas confondre avec Music Bank Japon enregistré avant cet événement."
       },
       {
         "project": "Helena Hélé Tour TFX",
-        "status": "hold_new_broadcast_documentation",
-        "source": "https://verbalt.fr/actus/helena-hele-tour-la-derniere-tfx-29-decembre-2026",
-        "note": "Diffusion annoncée le 29 à 21 h 10 Paris, encore future pendant la veille de 20 h. Rechercher une captation ou replay officiel désormais accessible et le vrai dispositif ; le clip Mauvais Garçon intégré à l’annonce n’est pas le concert."
+        "status": "hold_capture_not_visually_reviewed",
+        "source": "https://tf1pro.com/programmes/diffusion/2026-12-29-2110-helena-le-hele-tour-la-derniere-helena-le-hele-tour-la",
+        "note": "Diffusion passée, crédits de réalisation lus. Pas séquence de la captation inspectée ; annonce et clip Mauvais Garçon ne prouvent pas la scénographie du concert."
       },
       {
-        "project": "A2O LITE NEON aux MBC Awards",
-        "status": "not_visually_reviewed",
-        "source": "https://www.youtube.com/watch?v=gL50LTKNAbw",
-        "note": "Vidéo officielle du 29 à 12:52:34 UTC, 224 secondes. Métadonnées lues, treize planches téléchargées NON examinées. Reste à regarder et à juger : aucun score DA acquis. Autre numéro que Soyeon déjà publié."
+        "project": "Rolling Quartz No.1",
+        "status": "hold_primary_full_mv_not_found",
+        "note": "Sortie audio du 30 sur Genie/Melon, pas film complet identifié. Chaîne consultée @RollingQuartz sans liste de vidéos exploitable ; rechercher la bonne chaîne officielle avant toute analyse."
+      },
+      {
+        "project": "Jhené Aiko He Belongs / A2O LITE NEON",
+        "status": "hold_stronger_da_angle",
+        "note": "Vrais films désormais inspectés : 12 et 13 planches vues, angles à 13/20. Pas nouvelle publication sans meilleure preuve et angle. I-JM2q42CDU vrai clip du 29 ; VoS7XXdWx0I audio du 11 septembre."
       },
       {
         "project": "TEXAS IN PARIS / JUST IN TIME sur TODAY",
-        "status": "unreviewed_rss_candidates",
+        "status": "hold_sequence_not_visually_reviewed",
         "sources": [
           "https://www.broadwayworld.com/article/Exclusive-Video-Lillias-White-and-Reeve-Carney-Perform-Songs-From-TEXAS-IN-PARIS-20261229",
-          "https://www.broadwayworld.com/article/Video-Nicholas-Christopher-Performs-Once-in-a-Lifetime-From-JUST-IN-TIME-on-TODAY-20261229"
+          "https://www.today.com/today/embedded-video/mmvo276026949851"
         ],
-        "note": "Nouveaux titres du RSS du 29, pas d’images ou article intégral examinés ici. Vérifier dates primaires, mécanisme scénique et visuel, pas publication automatique."
+        "note": "TODAY lecteur officiel HTTP 200 et métadonnées du 29 obtenus, pas vidéo complète regardée. Texas in Paris reste un titre de RSS non inspecté."
       },
       {
-        "project": "ST.VAN / Galileo / THE BOYZ / Harry Styles / Bazart",
-        "status": "prior_holds_preserved",
-        "note": "Angles DA insuffisants ou archives déjà documentées ; pas de relèvement de score sans preuve nouvelle. Bazart reste référence historique, pas nouveauté du 28."
+        "project": "ST.VAN / Galileo / THE BOYZ / Harry Styles / Bazart / Bruno Mars Elation",
+        "status": "prior_holds_or_stale",
+        "note": "Angles antérieurs sous seuil conservés, Bazart archive, Elation Bruno Mars daté du 24 novembre dans le HTML : pas nouveautés actuelles."
       }
     ],
     "historical_resume_priority": [
@@ -47410,33 +47528,26 @@
       "2026-12-28-06h",
       "2026-12-28-12h"
     ],
-    "next_action": "Reprendre la recherche du matin avec les rapports frais ; préserver le créneau régulier de midi et les preuves distinctes. Ne pas publier pendant l’alerte.",
-    "visual_quality_handoff": "Visuels authentiques, sobres et crédités. Pas schémas, images générées ou substitution. Bandeau fixe encore superposé aux captures longues. Vignette Soyeon hq2 choisie pour sa pertinence spatiale, définition limitée.",
+    "next_action": "À midi Paris traiter le créneau régulier de 12 h avec une autre sélection, sans recompter la reprise de 6 h. Garder les anciennes reprises historiques distinctes.",
+    "visual_quality_handoff": "Visuels authentiques, sobres et crédités. Pas schémas, images générées ou substitution. Bandeau fixe encore superposé aux captures longues.",
     "proof_recovery_handoff": {
-      "slot": "2026-12-29-20h",
-      "publication_commit": "d07e613f09b72eadb111ee9f3455fae880650e63",
-      "render_run": 52593881511,
-      "artifact": 18174294108,
-      "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
-      "verified_at": "2026-12-29T19:14:02.983Z"
+      "slot": "2026-12-30-06h",
+      "publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
+      "render_run": 52735213692,
+      "artifact": 18234741035,
+      "artifact_sha256": "45a1b4579c15701fd5e7c06b8fc913d129971629c65b5d8a2d15d716fd27810b",
+      "verified_at": "2026-12-30T10:56:25.447Z"
     },
     "collection_refresh_required": false,
+    "collection_wave_id": "local-20261230T104147Z",
     "user_action_required": false,
     "do_not_republish": [
-      "sza-low-cercles-corps-decor-2026",
-      "soyeon-kian84-mbc-2026-salle-devient-scene",
-      "pippp-my-vibe-camera-entre-amies-2026"
-    ],
-    "last_followup_checked_at": "2026-12-30T10:43:48.355Z",
-    "last_followup_slot": "2026-12-30-06h",
-    "resume_slot": "2026-12-30-06h",
-    "followup_resume_slot": "2026-12-30-06h",
-    "collection_wave_id": "local-20261230T104147Z",
-    "other_incomplete_today": [
-      "2026-12-30-06h"
+      "mia-guisse-demandez-le-costumes-roles-2026",
+      "xikers-sbs-dienamite-corps-sol-entree-2026",
+      "sosocamo-face-tat-croix-source-lumiere-2026"
     ]
   },
-  "updated_at": "2026-12-30T10:54:37.071Z",
+  "updated_at": "2026-12-30T10:58:21.106Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -48336,12 +48447,12 @@
       "notes": "Quatre créneaux du 29 décembre vérifiés, douze nouvelles identités uniques et 113 vagues régulières suivies. Journée complète en publications vérifiées, sans être ponctuelle : délais réels conservés, matin repris tardivement. Suivi de 20 h 30 achevé à 20:33:14 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire. Retards historiques ouverts, validations historiques inchangées. Prochaine veille le 30 décembre à 6 h Paris."
     },
     "2026-12-30": {
-      "checked_at": "2026-12-30T10:54:37.071Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2026-12-30T10:58:20.038Z",
+      "verified_slots": [
         "2026-12-30-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2026-12-30-12h",
         "2026-12-30-16h",
@@ -48349,11 +48460,11 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2026-12-30-06h",
+      "resume_priority": null,
       "last_followup_checked_at": "2026-12-30T10:43:48.355Z",
       "last_followup_slot": "2026-12-30-06h",
       "last_followup_status": "morning_editorial_pass_not_recorded_collection_ready",
-      "notes": "Reprise de 6 h en cours, trois sujets relus mais pas encore comptés. Midi, 16 h et 20 h restent distincts et à venir."
+      "notes": "Créneau du matin repris et vérifié : trois nouvelles identités uniques aujourd’hui et 114 vagues régulières suivies. Déclenchement tardif et délai réel conservés, aucune ponctualité revendiquée. Midi, 16 h et 20 h restent des créneaux réguliers distincts. Validations historiques inchangées ; anciens créneaux incomplets toujours séparés et ouverts."
     }
   },
   "public_render_format_recovery": {
@@ -48701,7 +48812,7 @@
   "followup_recovery": {
     "checked_at": "2026-12-30T10:43:48.355Z",
     "slot": "2026-12-30-06h",
-    "priority": "2026-12-30-06h",
+    "priority": "2026-12-30-12h",
     "other_incomplete_slots": [
       "2026-11-26-20h",
       "2026-11-29-20h",
@@ -48725,37 +48836,34 @@
       "2026-12-19-12h",
       "2026-12-19-16h"
     ],
-    "next_action": "Reprendre la recherche du matin avec les rapports frais ; préserver le créneau régulier de midi et les preuves distinctes. Ne pas publier pendant l’alerte.",
+    "next_action": "À midi Paris traiter le créneau régulier de 12 h avec une autre sélection, sans recompter la reprise de 6 h. Garder les anciennes reprises historiques distinctes.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "morning_editorial_pass_not_recorded_collection_ready",
-    "last_verified_publication_commit": "d07e613f09b72eadb111ee9f3455fae880650e63",
+    "status": "morning_delayed_public_verified",
+    "last_verified_publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
     "note": "Suivi16h30 déclenché tardivement à17h11Paris. Aucun registre de vague16h ni projet de ce créneau dans le flux ou le registre, et aucune modification éditoriale depuis12h ; cette absence ne vaut pas décision éditoriale justifiée de zéro sujet. Les déploiements récents ne concernent que les collectes. La vraie dernière publication demeure12h a2ea1e9 : trois nouveauxIDs exacts, preuveZIPUTF8 et empreinteGitHub relues, Pages/Chromium réussis, publicJSON identiques au commit. Cette preuve ne valide pas16h. Rapports périmés et aucun collecteur actif. Reprendre16h au prochain passage éditorial, séparément de20h et des historiques. Aucune nouvelle fiche pendant l’alerte,93vagues et six projets vérifiés du21 inchangés.",
     "resolution": {
-      "resolved_at": "2026-12-21T16:24:39.814Z",
-      "original_check_at": "2026-12-21T16:16:09.776Z",
-      "status": "resolved_by_three_new_publicly_verified_cards",
-      "publication_commit": "dd83d72977ca3324077dd79b1132e87b6bc108ff",
-      "artifact_id": 17457350966,
-      "projects": [
-        "north-star-bliss-etoile-fabriquee-ciel-2026",
-        "jisoo-click-npop-colonne-cercle-apparitions-2026",
-        "shiga-riko-guide-carte-carnet-identite-2026"
-      ],
-      "note": "L’alerte16h30nepubliaitrien ; repriseéditorialedistincte17h17, troisnouveautésvérifiées17h22. Anciennealerteconservée."
+      "status": "resolved_by_later_editorial_wave",
+      "resolved_at": "2026-12-30T10:58:21.106Z",
+      "slot": "2026-12-30-06h",
+      "publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
+      "verified_at": "2026-12-30T10:56:25.447Z",
+      "render_run": 52735213692,
+      "count": 3,
+      "original_followup_preserved": true
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-29-20h",
-      "publication_commit": "d07e613f09b72eadb111ee9f3455fae880650e63",
+      "slot": "2026-12-30-06h",
+      "publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
       "projects": [
-        "sza-low-cercles-corps-decor-2026",
-        "soyeon-kian84-mbc-2026-salle-devient-scene",
-        "pippp-my-vibe-camera-entre-amies-2026"
+        "mia-guisse-demandez-le-costumes-roles-2026",
+        "xikers-sbs-dienamite-corps-sol-entree-2026",
+        "sosocamo-face-tat-croix-source-lumiere-2026"
       ],
-      "verified_at": "2026-12-29T19:14:02.983Z"
+      "verified_at": "2026-12-30T10:56:25.447Z"
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -53826,14 +53934,24 @@
       },
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise."
+      "note": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise.",
+      "resolution": {
+        "status": "resolved_by_later_editorial_wave",
+        "resolved_at": "2026-12-30T10:58:21.106Z",
+        "slot": "2026-12-30-06h",
+        "publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
+        "verified_at": "2026-12-30T10:56:25.447Z",
+        "render_run": 52735213692,
+        "count": 3,
+        "original_followup_preserved": true
+      }
     },
-    "last_editorial_update_at": "2026-12-29T19:16:23.435Z",
-    "last_verified_slot": "2026-12-29-20h",
+    "last_editorial_update_at": "2026-12-30T10:58:21.106Z",
+    "last_verified_slot": "2026-12-30-06h",
     "next_editorial_slot": "2026-12-30-12h",
-    "resume_editorial_slot": "2026-12-30-06h",
-    "resolved_slot": "2026-12-23-06h",
-    "latest_editorial_verified_slot": "2026-12-29-20h",
+    "resume_editorial_slot": null,
+    "resolved_slot": "2026-12-30-06h",
+    "latest_editorial_verified_slot": "2026-12-30-06h",
     "last_check": {
       "slot": "2026-12-30-06h",
       "checked_at": "2026-12-30T10:43:48.355Z",
@@ -54038,7 +54156,17 @@
       },
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise."
+      "note": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise.",
+      "resolution": {
+        "status": "resolved_by_later_editorial_wave",
+        "resolved_at": "2026-12-30T10:58:21.106Z",
+        "slot": "2026-12-30-06h",
+        "publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
+        "verified_at": "2026-12-30T10:56:25.447Z",
+        "render_run": 52735213692,
+        "count": 3,
+        "original_followup_preserved": true
+      }
     }
   },
   "next_wave_preparation_history": [
@@ -59158,6 +59286,105 @@
       ],
       "last_followup_checked_at": "2026-12-29T19:33:14.188Z",
       "last_followup_slot": "2026-12-29-20h"
+    },
+    {
+      "slot": "2026-12-30-12h",
+      "previous_slot": "2026-12-30-06h",
+      "checked_at": "2026-12-30T10:43:48.355Z",
+      "status": "morning_editorial_pass_missing_fresh_collection_ready",
+      "previous_day_published": [
+        "anastasya-snow-falls-cadre-ornement-2026",
+        "kennedy-honors-2026-cadre-ceremonie-portraits",
+        "lipstickerz-gravity-piece-effacee-lumiere-2026",
+        "bae-jin-young-26-bureau-fete-meme-decor-2026",
+        "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+        "wooah-strange-noir-reflets-silhouettes-2026",
+        "utah-nice-gwamo-danse-corps-collage-2026",
+        "metallica-creeping-death-sphere-paysage-echelle-2026",
+        "nikanor-le-temps-objets-transmission-memoire-2026",
+        "sza-low-cercles-corps-decor-2026",
+        "soyeon-kian84-mbc-2026-salle-devient-scene",
+        "pippp-my-vibe-camera-entre-amies-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "7leO9iMg_Rs",
+        "wrl-a4I83ZA",
+        "JeGiV5k04sI",
+        "rEdmRpd1LOA",
+        "NNYhxCPh6Ss",
+        "G2GjPlVD1Sw",
+        "4qVrnqQXFLo",
+        "CKp5SXqR8bc",
+        "JGJJ68NG2Sk",
+        "4kdaKZnRtLQ",
+        "4mcaQquALkA",
+        "y2e1IQUYwuM"
+      ],
+      "candidate_handoff": [
+        {
+          "project": "Mia Guisse DEMANDEZ-LE",
+          "status": "hold_full_clip_not_found",
+          "source": "https://www.youtube.com/channel/UC-F37PsWVJVCzmsK9H48Csw/videos",
+          "note": "Chaîne officielle inspectée à 20 h : seule annonce tdnfYg0FjoQ de 14 secondes trouvée. Rechercher un clip complet nouvellement publié sans fabriquer sa disponibilité ni son intention à partir des spéculations du teaser."
+        },
+        {
+          "project": "Helena Hélé Tour TFX",
+          "status": "hold_new_broadcast_documentation",
+          "source": "https://verbalt.fr/actus/helena-hele-tour-la-derniere-tfx-29-decembre-2026",
+          "note": "Diffusion annoncée le 29 à 21 h 10 Paris, encore future pendant la veille de 20 h. Rechercher une captation ou replay officiel désormais accessible et le vrai dispositif ; le clip Mauvais Garçon intégré à l’annonce n’est pas le concert."
+        },
+        {
+          "project": "A2O LITE NEON aux MBC Awards",
+          "status": "not_visually_reviewed",
+          "source": "https://www.youtube.com/watch?v=gL50LTKNAbw",
+          "note": "Vidéo officielle du 29 à 12:52:34 UTC, 224 secondes. Métadonnées lues, treize planches téléchargées NON examinées. Reste à regarder et à juger : aucun score DA acquis. Autre numéro que Soyeon déjà publié."
+        },
+        {
+          "project": "TEXAS IN PARIS / JUST IN TIME sur TODAY",
+          "status": "unreviewed_rss_candidates",
+          "sources": [
+            "https://www.broadwayworld.com/article/Exclusive-Video-Lillias-White-and-Reeve-Carney-Perform-Songs-From-TEXAS-IN-PARIS-20261229",
+            "https://www.broadwayworld.com/article/Video-Nicholas-Christopher-Performs-Once-in-a-Lifetime-From-JUST-IN-TIME-on-TODAY-20261229"
+          ],
+          "note": "Nouveaux titres du RSS du 29, pas d’images ou article intégral examinés ici. Vérifier dates primaires, mécanisme scénique et visuel, pas publication automatique."
+        },
+        {
+          "project": "ST.VAN / Galileo / THE BOYZ / Harry Styles / Bazart",
+          "status": "prior_holds_preserved",
+          "note": "Angles DA insuffisants ou archives déjà documentées ; pas de relèvement de score sans preuve nouvelle. Bazart reste référence historique, pas nouveauté du 28."
+        }
+      ],
+      "historical_resume_priority": [
+        "2026-12-27-16h",
+        "2026-12-27-20h",
+        "2026-12-28-06h",
+        "2026-12-28-12h"
+      ],
+      "next_action": "Reprendre la recherche du matin avec les rapports frais ; préserver le créneau régulier de midi et les preuves distinctes. Ne pas publier pendant l’alerte.",
+      "visual_quality_handoff": "Visuels authentiques, sobres et crédités. Pas schémas, images générées ou substitution. Bandeau fixe encore superposé aux captures longues. Vignette Soyeon hq2 choisie pour sa pertinence spatiale, définition limitée.",
+      "proof_recovery_handoff": {
+        "slot": "2026-12-29-20h",
+        "publication_commit": "d07e613f09b72eadb111ee9f3455fae880650e63",
+        "render_run": 52593881511,
+        "artifact": 18174294108,
+        "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
+        "verified_at": "2026-12-29T19:14:02.983Z"
+      },
+      "collection_refresh_required": false,
+      "user_action_required": false,
+      "do_not_republish": [
+        "sza-low-cercles-corps-decor-2026",
+        "soyeon-kian84-mbc-2026-salle-devient-scene",
+        "pippp-my-vibe-camera-entre-amies-2026"
+      ],
+      "last_followup_checked_at": "2026-12-30T10:43:48.355Z",
+      "last_followup_slot": "2026-12-30-06h",
+      "resume_slot": "2026-12-30-06h",
+      "followup_resume_slot": "2026-12-30-06h",
+      "collection_wave_id": "local-20261230T104147Z",
+      "other_incomplete_today": [
+        "2026-12-30-06h"
+      ]
     }
   ]
 }
