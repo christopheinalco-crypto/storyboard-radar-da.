@@ -46921,9 +46921,9 @@
       "id": "2026-12-30-06h",
       "slot": "2026-12-30-06h",
       "scheduled_at": "2026-12-30T05:00:00Z",
-      "status": "incomplete",
-      "stage": "morning_editorial_pass_not_recorded_collection_ready",
-      "checked_at": "2026-12-30T10:43:48.355Z",
+      "status": "in_progress",
+      "stage": "editorial_review_complete_pending_publication",
+      "checked_at": "2026-12-30T10:54:37.071Z",
       "first_followup_checkin_at": "2026-12-30T10:40:42.232Z",
       "resume_required": true,
       "public_render_verified": false,
@@ -47135,16 +47135,205 @@
         "note": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise."
       },
       "latest_check": "2026-12-30T10:43:48.355Z",
-      "notes": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise.",
+      "notes": "Reprise du matin après déclenchement retardé ; sélection et seconde lecture achevées, aucune vague comptée avant preuve Chromium exacte et examen visuel.",
       "resume_plan": {
         "slot": "2026-12-30-06h",
-        "first_step": "resume_editorial_research_with_fresh_reports",
-        "next_steps": [
-          "Reprendre les pistes transmises, vérifier dates et sources primaires, examiner réellement les images et dédoublonner.",
-          "Conserver ce créneau de 6 h comme reprise historique distincte ; traiter midi à son heure sans substituer une vague à l’autre.",
-          "Publier uniquement 3–7 fiches conformes dans un seul commit aux trois JSON, puis vérifier SHA, identités exactes et captures publiques."
+        "first_step": "publish_three_editorial_json_then_verify_exact_public_artifact",
+        "projects": [
+          "mia-guisse-demandez-le-costumes-roles-2026",
+          "xikers-sbs-dienamite-corps-sol-entree-2026",
+          "sosocamo-face-tat-croix-source-lumiere-2026"
         ],
         "zero_publication_decision_validated": false
+      },
+      "scheduled_checkin_at": "2026-12-30T10:44:41.809Z",
+      "repository_identity": {
+        "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "verified_by": "github_connector_get_repo"
+      },
+      "baseline": {
+        "head": "1b25df355dc4d0cb01cd3899b33e988a94b8834d",
+        "feed_blob": "a62f14b0033729703471ed3137745e53da328d0e",
+        "analyses_blob": "6dd11f7bf76f57d451d9ae0700f2f0a29fe3feab",
+        "index_blob": "fb9ac35efb234bf81a3d2456ff6c8903073c4ead"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback_completed_by_delayed_followup",
+        "wave_id": "local-20261230T104147Z",
+        "report_dates": {
+          "coverage": "2026-12-30T10:41:47.862763+00:00",
+          "inspection": "2026-12-30T10:42:03.676210+00:00",
+          "brief": "2026-12-30T10:42:10.989594+00:00",
+          "rss": "2026-12-30T10:42:11.122496+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 161,
+        "source_failures": 21,
+        "inspections_attempted": 160,
+        "inspections_opened": 158,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "completed_pending_publication_and_exact_public_proof",
+        "dispatch_available": false,
+        "credential_access_not_retried": true,
+        "collection": "Rapports rafraîchis pendant le suivi retardé de 11 h 40 Paris, fraîcheur recontrôlée au démarrage éditorial à 11 h 44. Pas seconde collecte déclenchée. 161/182 ouvertures mécaniques, 21 erreurs, 7011 liens ; 158/160 inspections et 103 images candidates ; 35 titres du brief et 30 titres RSS parcourus. Pas 161 lectures éditoriales. RSS 41/43 : Jack Morton et BP&O 403, aucun contournement.",
+        "reviewed_candidates": [
+          {
+            "id": "mia-guisse-demandez-le-costumes-roles-2026",
+            "url": "https://www.youtube.com/watch?v=Jzm6PEAFi1E",
+            "date": "2026-12-29T21:00:08Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 17,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Landis et Street pour costume et rôle, Barnwell pour indices du décor, Block pour hiérarchie et valeurs, d’après la base locale. Dix planches réellement vues, couverture maxres habillée examinée. Pas écoute, traduction des paroles ou rythme de montage inventés. Le sens des costumes est une lecture de leurs relations visibles, sans signification politique ou matrimoniale certifiée. Les tableaux ne prouvent pas des liens réels entre personnes. Crédits nommés recoupés dans description et générique ; aucune décision personnelle attribuée au créateur au-delà de son rôle. Piste reprise avec vrai clip paru à 21 h, pas teaser ou horaire annoncé de 17 h.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=Jzm6PEAFi1E&t=54s",
+                "locator": "54–86 secondes, planches 3–4 : peintre avec chevalet, puis femme en orange et grand chapeau assise devant une ligne d’hommes en costumes sombres. Comparaison des hiérarchies de silhouette."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=Jzm6PEAFi1E&t=100s",
+                "locator": "100–128 secondes, planches 5–7 : passage au groupe de femmes en robes blanches et bouquets ; vues frontales et hautes des formations, avant le retour à la fête de la cour."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/Jzm6PEAFi1E/maxresdefault.jpg"
+          },
+          {
+            "id": "xikers-sbs-dienamite-corps-sol-entree-2026",
+            "url": "https://www.youtube.com/watch?v=c07pqLxYttM",
+            "date": "2026-12-24T11:46:32Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 16,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Howard pour occupation de l’espace, Foster pour formations et poses, Landis pour distinction des silhouettes, d’après la base locale. Quatorze planches vues, pas écoute ou synchronisation musicale déduites. Description limitée aux positions et échelles, sans inventer vitesse de mouvement, trajet continu de caméra ou récit de résurrection. Instruments brièvement visibles ne prouvent pas une exécution musicale en direct ; aucun son décrit comme entendu. Couverture maxres habillée réellement vue. Numéro du 24 âgé de près de six jours : encore dans les sept jours autorisés, fraîcheur abaissée à 2. Aucun doublon xikers retrouvé dans flux, analyses ou registre ; ancien projet non redaté du jour de collecte.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=c07pqLxYttM&t=8s",
+                "locator": "8–48 secondes, planches 0–2 : avancée bordée de lumière, figures debout et corps au sol ou repliés, vêtements texturés clairs comparés aux tenues noires. Poses visibles, pas dynamique continue certifiée."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=c07pqLxYttM&t=54s",
+                "locator": "54–124 secondes, planches 3–6 : plateau plus large, formations collectives et plongées comparées à la petite avancée du début ; les identités vestimentaires restent reconnaissables."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/c07pqLxYttM/maxresdefault.jpg"
+          },
+          {
+            "id": "sosocamo-face-tat-croix-source-lumiere-2026",
+            "url": "https://www.youtube.com/watch?v=10naK84A6aw",
+            "date": "2026-12-28T20:00:16Z",
+            "scores": {
+              "choice": 3,
+              "effect": 3,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 15,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture : Barnwell pour accessoire et espace, Block pour profondeur et hiérarchie, Palmer pour lumière qui modifie ce qui est visible, d’après la base locale. Huit planches réellement vues et maxres examinée, pas écoute ni relation image-paroles certifiée. Pas dogme, intention religieuse ou psychologie attribués. La croix paraît lumineuse dans l’image, mais technologie, projecteurs, LED, lumière réellement émise et composition de tournage ne sont pas certifiés. La reprise du rouge relie les tableaux, sans affirmer un seul lieu ou une même source physique entre les scènes. Note de 15 assumée pour un principe simple étayé, pas rupture esthétique revendiquée. Cover officielle habillée, pas image générée ou schéma.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=10naK84A6aw&t=18s",
+                "locator": "18–46 secondes, planches 1–2 : extérieur blanc de l’église, vues intérieures avec bancs vides et allée, croix rouge au fond et corps isolé dans le volume sombre."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=10naK84A6aw&t=72s",
+                "locator": "72–124 secondes, planches 4–6 : croix rouge au fond de la nef, visage teinté de rouge, puis charpente et corps rouges dans la construction en bois ; retours aux vues plus froides extérieures."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/10naK84A6aw/maxresdefault.jpg"
+          }
+        ],
+        "visual_review": {
+          "mia": "10/10 planches, 82 images à deux secondes et maxres réellement vues. Nouveau film complet du 29 à 21 h UTC, pas teaser de 14 secondes. Salon, cour, personnages, tableau orange et groupe de mariées comparés ; description complète des crédits lue.",
+          "xikers": "14/14 planches, 122 images à deux secondes et maxres réellement vues. Corps au sol et debout sur l’avancée, postures et matières, puis formations plus larges ; analyse de l’ouverture, sans scénario de zombies certifié.",
+          "sosocamo": "8/8 planches, 72 images à deux secondes et maxres réellement vues. Église extérieure, bancs, croix rouge et visage, charpente rouge, herbes. Crédits Adit Dixit vérifiés.",
+          "a2o": "13/13 planches, 113 images à deux secondes désormais réellement vues. Tenues blanches et fonds numériques rose/bleu vus, angle DA proposé insuffisant.",
+          "jhene": "12/12 planches, 105 images à deux secondes réellement vues pour I-JM2q42CDU du 29 à 18:56:59 UTC. VoS7XXdWx0I intégré par BWW est l’audio du 11 septembre : pas confondu avec le nouveau film. Aucune piste musicale téléchargée ou écoutée. Pas de paroles reproduites dans la fiche.",
+          "audio_listened": false
+        },
+        "excluded_candidates": [
+          {
+            "project": "A2O LITE NEON aux MBC Awards",
+            "decision": "hold_stronger_da_angle",
+            "scores": {
+              "choice": 2,
+              "effect": 3,
+              "lesson": 2,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 13,
+            "reason": "Piste reprise et treize planches vues, pas simplement conservée sans inspection. L’angle blanc des costumes/fonds numériques reste trop descriptif, aucune décision forte suffisamment étayée ; pas remplissage."
+          },
+          {
+            "project": "Jhené Aiko He Belongs",
+            "decision": "hold_stronger_da_angle",
+            "scores": {
+              "choice": 2,
+              "effect": 3,
+              "lesson": 2,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 13,
+            "reason": "Douze planches du vrai clip vues. Voiture, nuit/jour, costumes et surimpressions constatés ; pas attribuer une identité ou un récit de doubles sans preuve. Angle proposé de texture/souvenir trop générique. BWW intègre ancien audio et date son texte du 30 malgré article du 29 ; priorité aux métadonnées du vrai clip, pas de crédit TopShelf Junior certifié ici."
+          },
+          {
+            "project": "Bruno Mars The Romantic Tour",
+            "decision": "archive_outside_current_window",
+            "reason": "Entretien Elation ouvert et texte de source lu. Date Nov 24, 2026 retrouvée dans le HTML, cachée dans un commentaire ; plus de trente jours, pas actualité nouvelle. Ne pas utiliser une date de collecte récente comme date de publication.",
+            "url": "https://www.elationlighting.eu/blog/bruno-mars-2026"
+          },
+          {
+            "project": "Helena Hélé Tour",
+            "decision": "hold_new_capture_visual_evidence",
+            "reason": "Annonce primaire TF1 Pro et crédits Stéphane Bohée, Arachnée, DMLS lus ; diffusion du 29 désormais passée, mais aucune séquence de cette captation réellement inspectée ici. Pas analyse depuis la programmation ou le clip Mauvais Garçon."
+          },
+          {
+            "project": "Nicholas Christopher JUST IN TIME sur TODAY",
+            "decision": "hold_sequence_not_visually_reviewed",
+            "reason": "Article BWW ouvert, lecteur officiel TODAY HTTP 200 et métadonnées du 29 à 14:12:19 UTC obtenus ; vidéo complète non regardée, une URL de miniature trouvée ne suffit pas à démontrer un choix DA. Pas téléchargement de piste musicale.",
+            "url": "https://www.today.com/today/embedded-video/mmvo276026949851"
+          },
+          {
+            "project": "Rolling Quartz No.1",
+            "decision": "hold_primary_full_mv_not_found",
+            "reason": "Sortie audio du 30 recoupée sur Genie et Melon ; pas clip complet original identifié dans ce passage. Une annonce de single ne devient pas un film inspecté."
+          },
+          {
+            "project": "ST.VAN / Galileo / THE BOYZ / Harry Styles / Bazart",
+            "decision": "prior_holds_preserved",
+            "reason": "Limites DA antérieures et archive Bazart maintenues ; aucune nouvelle preuve justifiant de relever les notes."
+          },
+          {
+            "project": "Catalogue et RSS",
+            "decision": "mechanical_candidates_not_editorial_approval",
+            "reason": "Brief : palmarès cinéma, portefeuilles, calendriers, archives, matériel et bilans. RSS : radio, livres, décès, chiffres de fréquentation et annonces ; pas choix DA approuvé depuis les seuls titres. Texas in Paris reste à inspecter. Kennedy et MJ déjà publiés."
+          }
+        ],
+        "novelty": "Reprise du créneau du matin du 30, déclenchée à 11 h 44 Paris, avec trois projets uniques encore récents : deux clips du 28/29 et une performance du 24 dans les sept jours autorisés, fraîcheur scénique abaissée à 2. Ordre clip/show TV/clip. Piste Mia résolue par un vrai film publié après le passage de 20 h précédent.",
+        "historical_recovery": "Le suivi du matin manquant est conservé et sera résolu uniquement après preuve de cette publication. Créneaux du 27 après-midi/soir et du 28 matin/midi toujours ouverts, non fermés par cette reprise. Midi reste un créneau régulier distinct."
       }
     }
   },
@@ -47247,7 +47436,7 @@
       "2026-12-30-06h"
     ]
   },
-  "updated_at": "2026-12-30T10:43:48.355Z",
+  "updated_at": "2026-12-30T10:54:37.071Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -48147,7 +48336,7 @@
       "notes": "Quatre créneaux du 29 décembre vérifiés, douze nouvelles identités uniques et 113 vagues régulières suivies. Journée complète en publications vérifiées, sans être ponctuelle : délais réels conservés, matin repris tardivement. Suivi de 20 h 30 achevé à 20:33:14 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire. Retards historiques ouverts, validations historiques inchangées. Prochaine veille le 30 décembre à 6 h Paris."
     },
     "2026-12-30": {
-      "checked_at": "2026-12-30T10:43:48.355Z",
+      "checked_at": "2026-12-30T10:54:37.071Z",
       "verified_slots": [],
       "verified_new_projects": 0,
       "incomplete_slots": [
@@ -48164,7 +48353,7 @@
       "last_followup_checked_at": "2026-12-30T10:43:48.355Z",
       "last_followup_slot": "2026-12-30-06h",
       "last_followup_status": "morning_editorial_pass_not_recorded_collection_ready",
-      "notes": "Matin non exécuté dans le registre, zéro publication constatée et aucune décision éditoriale sans sujet validée. Suivi retardé, rapports rafraîchis pour la reprise. La dernière preuve de publication du 29 au soir reste distincte et ne compte pas pour aujourd’hui."
+      "notes": "Reprise de 6 h en cours, trois sujets relus mais pas encore comptés. Midi, 16 h et 20 h restent distincts et à venir."
     }
   },
   "public_render_format_recovery": {
