@@ -48045,6 +48045,268 @@
       },
       "last_followup_checked_at": "2026-12-30T11:30:37.388Z",
       "last_followup_status": "verified_no_action_required"
+    },
+    "2026-12-30-20h": {
+      "scheduled_checkin_at": "2026-12-30T19:02:00.731Z",
+      "due_at": "2026-12-30T19:00:00Z",
+      "status": "in_progress",
+      "stage": "editorial_review_complete_pending_publication",
+      "checked_at": "2026-12-30T19:17:50.384Z",
+      "resume_required": true,
+      "public_render_verified": false,
+      "published_count": 0,
+      "repository_identity": {
+        "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184,
+        "verified_by": "github_connector_get_repo"
+      },
+      "baseline": {
+        "head": "85fc24c81b6c485589e845cd82fe2a33ca10f6d5",
+        "feed_blob": "ee516fbd563692bf0f3d356995679539079f2441",
+        "analyses_blob": "b3e7e7dfbeedbbb72719771db99e690e9290cd0e",
+        "index_blob": "fb9ac35efb234bf81a3d2456ff6c8903073c4ead"
+      },
+      "collection": {
+        "execution": "authorized_existing_local_fallback_both_stale_groups_refreshed",
+        "wave_id": "local-20261230T190305Z",
+        "report_dates": {
+          "coverage": "2026-12-30T19:03:05.550714+00:00",
+          "inspection": "2026-12-30T19:03:21.642743+00:00",
+          "brief": "2026-12-30T19:03:29.206060+00:00",
+          "rss": "2026-12-30T19:03:29.339484+00:00"
+        },
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_failures": 20,
+        "inspections_attempted": 160,
+        "inspections_opened": 159,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "fresh_at_preparation": true
+      },
+      "research_audit": {
+        "status": "completed_pending_publication_and_exact_public_proof",
+        "dispatch_available": false,
+        "credential_access_not_retried": true,
+        "collection": "Au démarrage, rapports de11h59–12h15UTC périmés et aucun collecteur actif sur100 exécutions publiques. Connecteur sans workflow_dispatch ; repli public local existant utilisé pour les deux groupes périmés, sans accès aux identifiants. Rapports rafraîchis vers19h03UTC :162/182 ouvertures mécaniques,20erreurs,7016liens ;159/160 inspections et106candidats images ;36titres du brief et34titres RSS parcourus. Pas162lectures éditoriales. RSS41/43 :JackMorton etBP&O403, aucun contournement.",
+        "latest_collectors_before_refresh": [
+          {
+            "id": 52747970733,
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T12:15:46Z"
+          },
+          {
+            "id": 52745368665,
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T11:59:38Z"
+          }
+        ],
+        "reviewed_candidates": [
+          {
+            "id": "spice-miss-world-body-podium-parade-2026",
+            "url": "https://www.youtube.com/watch?v=3S5Qmj_dxOE",
+            "date": "2026-12-28T13:00:18Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "total": 17,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture selon BASE_ANALYSE_DA, synthèse locale : Landis et Street pour costume et place dans le groupe ; Barnwell pour attribut qui change de fonction avec le lieu. Onze planches réellement examinées, pas écoute ou propos des paroles déduits. Pas concours réel, nationalité réelle de chaque participante, classement, victoire, intention politique ou psychologie des personnes attribués. La lecture porte sur des codes de mise en scène observés. Cover maxres et hq1 trop dénudées pour la carte : hq2 de 480 pixels réellement vue et retenue, portrait en hauts blancs ; définition modeste assumée. Pas génération ou substitution. Crédits Derek Baines et Roland Banks établis par la description primaire.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=3S5Qmj_dxOE&t=4s",
+                "locator": "4–40 secondes, planches0–2 : podium blanc, ligne de participantes en bleu, écharpes nationales et avancée centrale ; silhouettes et postures différentes dans un même cadre de présentation."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=3S5Qmj_dxOE&t=54s",
+                "locator": "54–86 secondes, planches3–4 : groupe en hauts blancs et denim parmi les drapeaux, positions rapprochées et grand champ de couleurs ; comparaison avec les écharpes du podium."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/3S5Qmj_dxOE/hq2.jpg"
+          },
+          {
+            "id": "sbs-top6-ballad-images-parcours-groupe-2026",
+            "url": "https://www.youtube.com/watch?v=mcicMezjGsk",
+            "date": "2026-12-30T13:33:02Z",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 17,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture à partir de la synthèse BASE_ANALYSE_DA : Auslander pour distinguer corps présents, écran de salle et cadrage télévisé ; Block pour unité par couleur et différences de cadrage. Quinze planches réellement vues. Pas écoute des deux chansons, synchronisation entre image projetée et voix, ni récit de chaque extrait reconstitués. Images d’autres prestations reconnues par leurs costumes et leur cadrage distincts ; pas datation précise inventée. Pas groupe permanent, nouveau classement ou nouvelle finale annoncé : prestation des six finalistes dans un autre événement. La réception émue de tous les invités n’est pas généralisée depuis les plans de réactions. Maxres officielle habillée réellement examinée.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=mcicMezjGsk&t=20s",
+                "locator": "20–68 secondes, planches1–3 : interprètes actuels en rouge/blanc avec derrière eux des visages et corps filmés sous d’autres costumes, cadres et situations de prestation."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=mcicMezjGsk&t=72s",
+                "locator": "72–108 secondes, planches4–5 : vues larges du groupe devant le fond de rue, puis rencontres entre personnes et costumes différenciés dans la même palette."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=mcicMezjGsk&t=128s",
+                "locator": "128–176 secondes, planches7–9 : ligne de six sur fond de ville et de ciel, maintien de la cohésion rouge/blanc lorsque l’imagerie de l’écran change."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/mcicMezjGsk/maxresdefault.jpg"
+          },
+          {
+            "id": "wiishes-over-spirit-contours-lumiere-noir-2026",
+            "url": "https://www.youtube.com/watch?v=SHgtQf1hiOA",
+            "date": "2026-12-30T03:00:28Z",
+            "scores": {
+              "choice": 3,
+              "effect": 3,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 15,
+            "decision": "selected_pending_exact_public_proof",
+            "veto_pass": true,
+            "reread": "Seconde lecture depuis BASE_ANALYSE_DA, synthèse locale : Palmer pour ce que la lumière fait apparaître ou disparaître ; Block pour valeurs, contours et intervalles. Douze planches réellement examinées, pas écoute, dynamique d’interprétation ou rythme de montage inventés. Le noir décrit l’image, pas un matériau de plateau ou un studio physiquement certifié. Aucun nombre de projecteurs, marque, technologie, plan lumière ou bascule continue déduits. Le film ne prouve pas l’identité de chaque personnage de rue ou une histoire de dépassement ; ces lectures restent hors de la fiche. Choix modeste noté15, analyse limitée au mécanisme de lisibilité effectivement observable. Maxres habillée réellement vue, crédit du diffuseur enregistré, aucune équipe visuelle inventée.",
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=SHgtQf1hiOA&t=74s",
+                "locator": "74–106 secondes, planches4–5 : larges plages noires entre les membres, contours des cheveux et vêtements, surface claire du sol ; comparaison avec les murs clairs de la pièce et le trajet nocturne."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=SHgtQf1hiOA&t=108s",
+                "locator": "108–150 secondes, planches6–8 : musiciens en habits noirs, reflets sur la basse et la guitare, bords des amplis et plusieurs sources apparentes dans le cadre. Même principe visible dans des vues larges et proches."
+              }
+            ],
+            "image": "https://i.ytimg.com/vi/SHgtQf1hiOA/maxresdefault.jpg"
+          }
+        ],
+        "visual_review": {
+          "spice": "11/11 planches,91images àdeux secondes toutes vues. Podium blanc, tenues bleues et écharpes, défilé de drapeaux et fête nocturne comparés. Maxres ethq1 trop dénudées pour la carte, hq2 habillée réellement vue et retenue ;hq3 également examinée. Source primaire crédite DerekBaines etRolandBanks.",
+          "top6": "15/15 planches,132images àdeux secondes toutes vues. Images d’autres prestations derrière les six personnes en rouge/blanc, puis fonds de rue et ciel. Pas date de chaque extrait ou synchronisation audio certifiées. Maxres officielle habillée réellement vue.",
+          "wiishes": "12/12 planches,108images àdeux secondes toutes vues. Contraste entre espace aux murs clairs, rues de nuit et tableaux de groupe sur fond presque noir ; contours, reflets, amplis et sol observés. Pas plan lumière certifié, équipe visuelle non identifiée. Maxres habillée réellement vue.",
+          "jaychou": "13/13 planches,116images àdeux secondes toutes vues. Film officiel RockSaint du30, images d’interprétation devant vitraux et de concert, musiciens/danseurs, écrans métalliques et pyrotechnie. Nouveauté réelle, mais angle DA proposé trop général ; pas note remontée par prestige ou échelle.",
+          "bestie": "Planches0–2 seulement vues,3/12. Costumes noirs àpaillettes et fonds diamantés, plans de réactions ; aucune lecture globale approuvée.",
+          "rescene": "Planches0–2 seulement vues,3/13. Costumes noir/blanc, fonds ornementaux roses/violets, réactions du public ; pas approbation depuis cette première inspection.",
+          "duet": "JungSeungHwan/KimSoYeon Snowman :planches0–1 seulement vues,2/13. Deux personnes en blanc, image géante de bonhomme de neige et fond hivernal ; pas totalité ou intention observées.",
+          "coker": "Planches0–2 seulement vues,3/12. Cadre répété d’une personne àson ordinateur dans une chambre, sous-titres ; la suite non examinée, pas film entier déclaré statique.",
+          "didine": "Planches0–2 vues,3/11 :pochette fixe ANGEL. Vidéo titrée ANGEL, pas clip filmé démontré ; aucune analyse depuis la statue seule.",
+          "audio_listened": false
+        },
+        "excluded_candidates": [
+          {
+            "project": "Rema Velvet",
+            "url": "https://www.youtube.com/watch?v=GpRMQnKPZ5I",
+            "decision": "hold_primary_visual_unavailable",
+            "reason": "Métadonnées30décembre14:59:53UTC,175secondes et compteRema identifiés ; pageHTTP200 mais playabilityStatus UNPLAYABLE, raison exacte Vidéo non disponible, aucun spec de storyboard. Pas source d’erreur inventée, pas contournement ni film déclaré vu. Teaser et sourceHipHopNinja1689 ne remplacent pas le film complet."
+          },
+          {
+            "project": "RollingQuartz No.1",
+            "decision": "hold_no_full_mv_identified",
+            "reason": "Nouvelle sortie audio du30 confirmée ; chaîne officielle du distributeur ne montre que8_x1B822oiA OfficialAudio, aucune séquence de clip vérifiée. Piste reprise du matin, pas ancienne attente ignorée."
+          },
+          {
+            "project": "JayChou RockSaint",
+            "url": "https://www.youtube.com/watch?v=Hp_-moTFvg4",
+            "decision": "hold_stronger_da_angle",
+            "scores": {
+              "choice": 2,
+              "effect": 3,
+              "lesson": 2,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "total": 13,
+            "reason": "Film entier échantillonné et13planches vues. Vitraux, concert monumental et codes rock observés, mais lien proposé encore descriptif. Pas métaphore religieuse ou fabrication de VFX inventée pour publier un grand nom."
+          },
+          {
+            "project": "BESTie LoveOptions / RESCENE PrettyGirl / JungSeungHwan etKimSoYeon Snowman",
+            "decision": "hold_partial_visual_review_no_approval",
+            "reason": "Sources primaires SBS du30 trouvées, premières planches réellement vues et limites consignées. La présence d’un costume ou d’un fond ne suffit pas àun angle approuvé. Pas trois autres scènes déclarées intégralement analysées."
+          },
+          {
+            "project": "Coker BloomingLate / DidineCanon16 ANGEL",
+            "decision": "hold_insufficient_audiovisual_evidence",
+            "reason": "Dates primaires28décembre03:00:09UTC et29décembre16:20:29UTC vérifiées, mais premières planches répétitives. Pas clip entier ou intention extrapolés depuis une pochette ou le premier tableau."
+          },
+          {
+            "project": "FAUN Winter",
+            "url": "https://www.youtube.com/watch?v=T5O3BiltevA",
+            "decision": "outside_72h",
+            "reason": "SourceGSM du28 annonçait sortie du28 ; métadonnées primaires21décembre15:00:11UTC contredisent cette datation. Pas source récente assimilée ànouvelle sortie. Pas de planches téléchargées après le veto de date."
+          },
+          {
+            "project": "Vythess ShapeOfYou",
+            "url": "https://www.youtube.com/watch?v=LOfYjWXkGW8",
+            "decision": "outside_72h",
+            "reason": "ArticleEarmilk du28 ouvert, mais film primaire24novembre17:00:08UTC. Pas nouveauté de fin décembre ; pas planches téléchargées après vérification de date."
+          },
+          {
+            "project": "Jossey Pacrap Itgel / LilBean70sConverse",
+            "decision": "hold_release_or_access_unresolved",
+            "reason": "Itgel apparaît sur agrégateur du30 mais autres sources indiquent12décembre ; piste non approuvée. SourceHipHopDrops LilBeanHTTP403, aucun contournement et primaire non inspecté ici."
+          },
+          {
+            "project": "THE UNRAVELING",
+            "url": "https://www.broadwayworld.com/article/Interview-David-Gow-Finds-Humanity-in-THE-UNRAVELING-20261230",
+            "decision": "hold_visual_staging_evidence",
+            "reason": "EntretienHTTP200 et texte lus :DavidGow, personnageJack, directionRoyaSadat, récitNushinArbabzadah, représentations7–24janvier2027 auGuralTheatre. Témoignage d’acteur utile, mais pas de dispositif scénique visuellement examiné ; pas publication depuis la seule annonce."
+          },
+          {
+            "project": "When a Dance Theater Becomes an Art Gallery",
+            "decision": "source_inaccessible",
+            "reason": "SourceDanceMagazineHTTP403, pas contournement ni contenu prétendu lu."
+          },
+          {
+            "project": "JhenéAiko / A2OLITE / TayMoney / Timar / anciens rattrapages",
+            "decision": "prior_holds_preserved",
+            "reason": "Faiblesses d’angle et limites déjà consignées maintenues ; pas nouvelle approbation sans nouvelle preuve. Mia,SZA,Samba,TOP6dugalaMBCHeo etMrsGREENAPPLElulu déjà au flux ; pas doublons republiés."
+          }
+        ],
+        "novelty": "Créneau régulier20h traité après déclenchement20h02Paris. Trois nouveaux projets dans72h, ordre clip/showTV/clip, deux clips prioritaires. Sélection après prospection élargie ; aucune quatrième ou cinquième fiche faible ajoutée. Pas rattrapage de16h confondu avec la vague du soir.",
+        "historical_recovery": "Aucun enregistrement ni commit éditorial de16h auHEAD courant :créneau consigné séparément incomplet, hors décompte, avec reprise requise. Anciens27/28 et autres créneaux ouverts conservés ; la publication du soir ne les ferme pas."
+      },
+      "resume_plan": {
+        "slot": "2026-12-30-20h",
+        "first_step": "publish_three_editorial_json_then_verify_exact_public_artifact",
+        "projects": [
+          "spice-miss-world-body-podium-parade-2026",
+          "sbs-top6-ballad-images-parcours-groupe-2026",
+          "wiishes-over-spirit-contours-lumiere-noir-2026"
+        ],
+        "zero_publication_decision_validated": false
+      },
+      "notes": "Sélection et seconde lecture achevées ; aucune vague comptée avant preuve Chromium exacte et examen visuel."
+    },
+    "2026-12-30-16h": {
+      "slot": "2026-12-30-16h",
+      "due_at": "2026-12-30T15:00:00Z",
+      "checked_at": "2026-12-30T19:17:50.384Z",
+      "status": "incomplete",
+      "stage": "editorial_pass_not_recorded_before_evening",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "zero_publication_decision_validated": false,
+      "evidence": {
+        "head": "85fc24c81b6c485589e845cd82fe2a33ca10f6d5",
+        "registry_has_wave": false,
+        "note": "Aucun enregistrement ni commit éditorial de16h trouvé dans le registre et l’historique courant ; cause du déclenchement manquant non établie."
+      },
+      "resume_plan": {
+        "first_step": "resume_recorded_holds_and_new_prospection_for_historical_slot",
+        "slot": "2026-12-30-16h"
+      },
+      "notes": "Créneau séparé de20h, non compté et àreprendre. Ne pas traiter la vague du soir comme rattrapage de16h."
     }
   },
   "next_wave_preparation": {
@@ -48131,7 +48393,7 @@
       "sosocamo-face-tat-croix-source-lumiere-2026"
     ]
   },
-  "updated_at": "2026-12-30T11:30:37.678Z",
+  "updated_at": "2026-12-30T19:17:50.384Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -49031,24 +49293,25 @@
       "notes": "Quatre créneaux du 29 décembre vérifiés, douze nouvelles identités uniques et 113 vagues régulières suivies. Journée complète en publications vérifiées, sans être ponctuelle : délais réels conservés, matin repris tardivement. Suivi de 20 h 30 achevé à 20:33:14 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire. Retards historiques ouverts, validations historiques inchangées. Prochaine veille le 30 décembre à 6 h Paris."
     },
     "2026-12-30": {
-      "checked_at": "2026-12-30T11:30:37.678Z",
+      "checked_at": "2026-12-30T19:17:50.384Z",
       "verified_slots": [
         "2026-12-30-06h",
         "2026-12-30-12h"
       ],
       "verified_new_projects": 7,
-      "incomplete_slots": [],
+      "incomplete_slots": [
+        "2026-12-30-16h"
+      ],
       "upcoming_slots": [
-        "2026-12-30-16h",
         "2026-12-30-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": null,
+      "resume_priority": "2026-12-30-16h",
       "last_followup_checked_at": "2026-12-30T11:30:37.388Z",
       "last_followup_slot": "2026-12-30-12h",
       "last_followup_status": "verified_no_action_required",
-      "notes": "Deux créneaux vérifiés le30 décembre : trois projets au matin repris en retard et quatre nouveaux projets à midi, soit sept identités uniques. 115 vagues régulières suivies. Déclenchement de midi à12h00Paris, publication12h23 et contrôle12h24 ; aucune ponctualité des quatre horaires revendiquée. 16h et20h restent à venir. Validations historiques inchangées ; anciens créneaux incomplets toujours séparés et ouverts."
+      "notes": "Matin et midi vérifiés, sept identités uniques. Vague de20h en préparation ;16h séparé, incomplet et hors décompte. Aucun total de quatre créneaux revendiqué."
     }
   },
   "public_render_format_recovery": {
@@ -49418,7 +49681,8 @@
       "2026-12-16-12h",
       "2026-12-16-16h",
       "2026-12-19-12h",
-      "2026-12-19-16h"
+      "2026-12-19-16h",
+      "2026-12-30-16h"
     ],
     "next_action": "Poursuivre la veille régulière de16h après rafraîchissement des rapports devenus périmés ; ne pas republier les quatre fiches de midi.",
     "publications_during_alert": 0,
