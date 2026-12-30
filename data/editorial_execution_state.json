@@ -46916,13 +46916,243 @@
         "note": "Suivi de 20 h 30 repris après déclenchement à 20 h 32 : commit des trois JSON et trois identités exactes relus, verification.json relu directement dans le ZIP, empreinte concordante avec GitHub, Pages et Chromium réussis pour le SHA éditorial. Les trois JSON publics et HEAD correspondent à la publication. Rapports encore frais et cohérents, 161/182 ouvertures mécaniques, RSS 40/43 ; aucune collecte active ou relance nécessaire. Pas nouvelle capture ni nouvelle publication dans cette alerte. Prochaine veille le 30 décembre à 6 h Paris ; retards historiques, bandeau fixe et définition limitée de la vignette Soyeon restent consignés."
       },
       "latest_check": "2026-12-29T19:33:14.188Z"
+    },
+    "2026-12-30-06h": {
+      "id": "2026-12-30-06h",
+      "slot": "2026-12-30-06h",
+      "scheduled_at": "2026-12-30T05:00:00Z",
+      "status": "incomplete",
+      "stage": "morning_editorial_pass_not_recorded_collection_ready",
+      "checked_at": "2026-12-30T10:43:48.355Z",
+      "first_followup_checkin_at": "2026-12-30T10:40:42.232Z",
+      "resume_required": true,
+      "public_render_verified": false,
+      "published_count": 0,
+      "followup": {
+        "slot": "2026-12-30-06h",
+        "checked_at": "2026-12-30T10:43:48.355Z",
+        "status": "morning_editorial_pass_not_recorded_collection_ready",
+        "scheduled_checkin_at": "2026-12-30T10:40:42.232Z",
+        "intended_check_at": "2026-12-30T05:30:00Z",
+        "is_delayed": true,
+        "delay_minutes": 310.7,
+        "early_trigger_prepared": false,
+        "checked_after_scheduled_time": true,
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "publication_announced_for_slot": false,
+        "registered_projects_for_slot": [],
+        "count": 0,
+        "feed_count": 459,
+        "zero_publication_decision_validated": false,
+        "public_render_verified_for_slot": false,
+        "publications_during_alert": 0,
+        "initial_reports_fresh": false,
+        "initial_report_dates": {
+          "coverage": "2026-12-29T21:20:33.995014+00:00",
+          "inspection": "2026-12-29T21:20:50.783799+00:00",
+          "brief": "2026-12-29T21:20:59.473189+00:00",
+          "rss": "2026-12-29T21:32:53.433846+00:00"
+        },
+        "initial_report_age_seconds": {
+          "coverage": 48089,
+          "inspection": 48072,
+          "brief": 48063,
+          "rss": 47349
+        },
+        "active_collectors_at_start": [],
+        "latest_collectors": [
+          {
+            "id": 52618353306,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:32:42Z"
+          },
+          {
+            "id": 52616295840,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:20:34Z"
+          },
+          {
+            "id": 52616262270,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:20:23Z"
+          },
+          {
+            "id": 52614059065,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:07:46Z"
+          }
+        ],
+        "collection_recovery": {
+          "execution": "authorized_existing_local_fallback",
+          "entrypoint": "scripts/run-local-collection.py",
+          "wave_id": "local-20261230T104147Z",
+          "sources_opened": 161,
+          "sources_attempted": 182,
+          "source_failures": 21,
+          "inspections_opened": 158,
+          "inspections_attempted": 160,
+          "brief_candidates": 35,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_candidates": 30,
+          "github_credentials_accessed": false
+        },
+        "current_report_dates": {
+          "coverage": "2026-12-30T10:41:47.862763+00:00",
+          "inspection": "2026-12-30T10:42:03.676210+00:00",
+          "brief": "2026-12-30T10:42:10.989594+00:00",
+          "rss": "2026-12-30T10:42:11.122496+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 120,
+          "inspection": 105,
+          "brief": 97,
+          "rss": 97
+        },
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ],
+        "last_actual_publication_recheck": {
+          "slot": "2026-12-29-20h",
+          "checked_at": "2026-12-30T10:42:02.754Z",
+          "head": "d07e613f09b72eadb111ee9f3455fae880650e63",
+          "base": "c02f9161f77004377b890cbb9c24048100834a5f",
+          "publication_at": "2026-12-29T19:12:54.084Z",
+          "projects": [
+            "sza-low-cercles-corps-decor-2026",
+            "soyeon-kian84-mbc-2026-salle-devient-scene",
+            "pippp-my-vibe-camera-entre-amies-2026"
+          ],
+          "count": 3,
+          "feed_count": 459,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 18174294108,
+          "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 52593880548,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
+            },
+            {
+              "id": 52593881511,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "4c8f22519ec13dc9f887a12fa12371f669951385",
+          "current_report_dates": {
+            "coverage": "2026-12-29T21:20:33.995014+00:00",
+            "inspection": "2026-12-29T21:20:50.783799+00:00",
+            "brief": "2026-12-29T21:20:59.473189+00:00",
+            "rss": "2026-12-29T21:32:53.433846+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 48089,
+            "inspection": 48072,
+            "brief": 48063,
+            "rss": 47349
+          },
+          "reports_fresh_at_publication": true,
+          "reports_fresh_now": false,
+          "reports_coherent": true,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 52618353306,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-29T21:32:42Z"
+            },
+            {
+              "id": 52616295840,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-29T21:20:34Z"
+            },
+            {
+              "id": 52616262270,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-29T21:20:23Z"
+            },
+            {
+              "id": 52614059065,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-29T21:07:46Z"
+            }
+          ],
+          "sources_opened": 159,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "publications_during_alert": 0,
+          "new_visual_review_during_alert": false,
+          "previous_visual_review_at": "2026-12-29T19:16:22.507Z",
+          "counts_for_current_slot": false
+        },
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise."
+      },
+      "latest_check": "2026-12-30T10:43:48.355Z",
+      "notes": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise.",
+      "resume_plan": {
+        "slot": "2026-12-30-06h",
+        "first_step": "resume_editorial_research_with_fresh_reports",
+        "next_steps": [
+          "Reprendre les pistes transmises, vérifier dates et sources primaires, examiner réellement les images et dédoublonner.",
+          "Conserver ce créneau de 6 h comme reprise historique distincte ; traiter midi à son heure sans substituer une vague à l’autre.",
+          "Publier uniquement 3–7 fiches conformes dans un seul commit aux trois JSON, puis vérifier SHA, identités exactes et captures publiques."
+        ],
+        "zero_publication_decision_validated": false
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2026-12-30-06h",
-    "previous_slot": "2026-12-29-20h",
-    "checked_at": "2026-12-29T19:16:23.435Z",
-    "status": "29_december_four_waves_verified_next_morning_research_pending",
+    "slot": "2026-12-30-12h",
+    "previous_slot": "2026-12-30-06h",
+    "checked_at": "2026-12-30T10:43:48.355Z",
+    "status": "morning_editorial_pass_missing_fresh_collection_ready",
     "previous_day_published": [
       "anastasya-snow-falls-cadre-ornement-2026",
       "kennedy-honors-2026-cadre-ceremonie-portraits",
@@ -46991,7 +47221,7 @@
       "2026-12-28-06h",
       "2026-12-28-12h"
     ],
-    "next_action": "Au prochain créneau 6 h Paris, vérifier les collectes et exécutions actives, prospecter deux clips et au moins un spectacle, juger les preuves et images puis publier 3–7 fiches avec contrôle Chromium exact et examen visuel. Le suivi de 20 h 30 reprend d’abord le commit de 20 h, sans nouvelle publication.",
+    "next_action": "Reprendre la recherche du matin avec les rapports frais ; préserver le créneau régulier de midi et les preuves distinctes. Ne pas publier pendant l’alerte.",
     "visual_quality_handoff": "Visuels authentiques, sobres et crédités. Pas schémas, images générées ou substitution. Bandeau fixe encore superposé aux captures longues. Vignette Soyeon hq2 choisie pour sa pertinence spatiale, définition limitée.",
     "proof_recovery_handoff": {
       "slot": "2026-12-29-20h",
@@ -47008,10 +47238,16 @@
       "soyeon-kian84-mbc-2026-salle-devient-scene",
       "pippp-my-vibe-camera-entre-amies-2026"
     ],
-    "last_followup_checked_at": "2026-12-29T19:33:14.188Z",
-    "last_followup_slot": "2026-12-29-20h"
+    "last_followup_checked_at": "2026-12-30T10:43:48.355Z",
+    "last_followup_slot": "2026-12-30-06h",
+    "resume_slot": "2026-12-30-06h",
+    "followup_resume_slot": "2026-12-30-06h",
+    "collection_wave_id": "local-20261230T104147Z",
+    "other_incomplete_today": [
+      "2026-12-30-06h"
+    ]
   },
-  "updated_at": "2026-12-29T19:33:14.188Z",
+  "updated_at": "2026-12-30T10:43:48.355Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -47236,13 +47472,14 @@
       ]
     },
     "latest_refresh": {
-      "slot": "2026-12-29-20h",
-      "checked_at": "2026-12-29T19:12:21.911Z",
-      "wave_id": "local-20261229T190542Z",
+      "slot": "2026-12-30-06h",
+      "checked_at": "2026-12-30T10:43:48.355Z",
+      "trigger": "delayed_morning_followup_collection_only",
+      "wave_id": "local-20261230T104147Z",
       "sources_opened": 161,
       "sources_failed": 21,
-      "rss_parsed": 40,
-      "rss_failed": 3,
+      "rss_parsed": 41,
+      "rss_failed": 2,
       "github_credentials_accessed": false,
       "freshness_gate_passed": true
     }
@@ -47908,6 +48145,26 @@
       "last_followup_slot": "2026-12-29-20h",
       "last_followup_status": "publication_verified_exact",
       "notes": "Quatre créneaux du 29 décembre vérifiés, douze nouvelles identités uniques et 113 vagues régulières suivies. Journée complète en publications vérifiées, sans être ponctuelle : délais réels conservés, matin repris tardivement. Suivi de 20 h 30 achevé à 20:33:14 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire. Retards historiques ouverts, validations historiques inchangées. Prochaine veille le 30 décembre à 6 h Paris."
+    },
+    "2026-12-30": {
+      "checked_at": "2026-12-30T10:43:48.355Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-30-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-30-12h",
+        "2026-12-30-16h",
+        "2026-12-30-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": "2026-12-30-06h",
+      "last_followup_checked_at": "2026-12-30T10:43:48.355Z",
+      "last_followup_slot": "2026-12-30-06h",
+      "last_followup_status": "morning_editorial_pass_not_recorded_collection_ready",
+      "notes": "Matin non exécuté dans le registre, zéro publication constatée et aucune décision éditoriale sans sujet validée. Suivi retardé, rapports rafraîchis pour la reprise. La dernière preuve de publication du 29 au soir reste distincte et ne compte pas pour aujourd’hui."
     }
   },
   "public_render_format_recovery": {
@@ -48253,9 +48510,9 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-23T09:32:49.013Z",
-    "slot": "2026-12-23-06h",
-    "priority": "2026-12-23-12h",
+    "checked_at": "2026-12-30T10:43:48.355Z",
+    "slot": "2026-12-30-06h",
+    "priority": "2026-12-30-06h",
     "other_incomplete_slots": [
       "2026-11-26-20h",
       "2026-11-29-20h",
@@ -48279,10 +48536,10 @@
       "2026-12-19-12h",
       "2026-12-19-16h"
     ],
-    "next_action": "Veille20h : recontrôler collecteurs et fraîcheur, rechercher de nouvellesidentités.16h terminé aprèsreprise, ne pasrepublier les troisprojets. Suivi historique dephotoLiepāja et ancienscréneaux gardés séparés.",
+    "next_action": "Reprendre la recherche du matin avec les rapports frais ; préserver le créneau régulier de midi et les preuves distinctes. Ne pas publier pendant l’alerte.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "morning_23_december_recovery_public_verified",
+    "status": "morning_editorial_pass_not_recorded_collection_ready",
     "last_verified_publication_commit": "d07e613f09b72eadb111ee9f3455fae880650e63",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
@@ -53049,103 +53306,141 @@
         "user_action_required": false,
         "notification_required": false,
         "note": "Suivi de 16 h 30 repris après déclenchement à 16 h 33 : commit des trois JSON et trois identités exactes relus, verification.json relu directement dans le ZIP, empreinte concordante avec GitHub, Pages et Chromium réussis pour le SHA éditorial. Les trois JSON publics et HEAD correspondent à la publication. Rapports encore frais et cohérents, 162/182 ouvertures mécaniques, RSS 41/43 ; aucune collecte active ou relance nécessaire. Pas nouvelle capture ni nouvelle publication dans cette alerte. Vingt heures reste le prochain créneau ; les retards historiques et la limite du bandeau fixe restent consignés."
+      },
+      {
+        "slot": "2026-12-29-20h",
+        "checked_at": "2026-12-29T19:33:14.188Z",
+        "head": "d07e613f09b72eadb111ee9f3455fae880650e63",
+        "base": "c02f9161f77004377b890cbb9c24048100834a5f",
+        "publication_at": "2026-12-29T19:12:54.084Z",
+        "projects": [
+          "sza-low-cercles-corps-decor-2026",
+          "soyeon-kian84-mbc-2026-salle-devient-scene",
+          "pippp-my-vibe-camera-entre-amies-2026"
+        ],
+        "count": 3,
+        "feed_count": 459,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18174294108,
+        "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52593880548,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
+          },
+          {
+            "id": 52593881511,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "9cc20d2fa708afe8e1d5f820d3ccbed45533a5b3",
+        "current_report_dates": {
+          "coverage": "2026-12-29T19:05:42.950508+00:00",
+          "inspection": "2026-12-29T19:05:59.629666+00:00",
+          "brief": "2026-12-29T19:06:10.950875+00:00",
+          "rss": "2026-12-29T19:06:11.077033+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 1651,
+          "inspection": 1635,
+          "brief": 1623,
+          "rss": 1623
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52526391090,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T13:02:58Z"
+          },
+          {
+            "id": 52523969188,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T12:48:27Z"
+          },
+          {
+            "id": 52523879805,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T12:47:55Z"
+          },
+          {
+            "id": 52518483138,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T12:15:36Z"
+          }
+        ],
+        "sources_opened": 161,
+        "sources_attempted": 182,
+        "rss_parsed": 40,
+        "rss_failed": 3,
+        "publications_during_alert": 0,
+        "status": "publication_verified_exact",
+        "scheduled_checkin_at": "2026-12-29T19:32:48.040Z",
+        "intended_check_at": "2026-12-29T19:30:00Z",
+        "is_delayed": true,
+        "early_trigger_prepared": false,
+        "checked_after_scheduled_time": true,
+        "repository_identity": {
+          "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184,
+          "verified_by": "github_connector_get_repo"
+        },
+        "rss_failures": [
+          {
+            "source": "Jack Morton",
+            "url": "https://jackmorton.com/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "BP&O",
+            "url": "https://bpando.org/feed",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "Effie Worldwide",
+            "url": "https://www.effie.org/feed",
+            "error": "The read operation timed out"
+          }
+        ],
+        "new_visual_review_during_alert": false,
+        "previous_visual_review_at": "2026-12-29T19:16:22.507Z",
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi de 20 h 30 repris après déclenchement à 20 h 32 : commit des trois JSON et trois identités exactes relus, verification.json relu directement dans le ZIP, empreinte concordante avec GitHub, Pages et Chromium réussis pour le SHA éditorial. Les trois JSON publics et HEAD correspondent à la publication. Rapports encore frais et cohérents, 161/182 ouvertures mécaniques, RSS 40/43 ; aucune collecte active ou relance nécessaire. Pas nouvelle capture ni nouvelle publication dans cette alerte. Prochaine veille le 30 décembre à 6 h Paris ; retards historiques, bandeau fixe et définition limitée de la vignette Soyeon restent consignés."
       }
     ],
     "latest_check": {
-      "slot": "2026-12-29-20h",
-      "checked_at": "2026-12-29T19:33:14.188Z",
-      "head": "d07e613f09b72eadb111ee9f3455fae880650e63",
-      "base": "c02f9161f77004377b890cbb9c24048100834a5f",
-      "publication_at": "2026-12-29T19:12:54.084Z",
-      "projects": [
-        "sza-low-cercles-corps-decor-2026",
-        "soyeon-kian84-mbc-2026-salle-devient-scene",
-        "pippp-my-vibe-camera-entre-amies-2026"
-      ],
-      "count": 3,
-      "feed_count": 459,
-      "commit_exactly_three_editorial_files": true,
-      "registry_wave_exact": true,
-      "unique_registration": true,
-      "verification_json_read_directly_from_zip": true,
-      "artifact_id": 18174294108,
-      "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
-      "artifact_digest_matches_github": true,
-      "exact_verified_new_projects": true,
-      "runs": [
-        {
-          "id": 52593880548,
-          "name": "pages build and deployment",
-          "status": "completed",
-          "conclusion": "success",
-          "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
-        },
-        {
-          "id": 52593881511,
-          "name": "RADAR DA — rendu public",
-          "status": "completed",
-          "conclusion": "success",
-          "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
-        }
-      ],
-      "public_three_json_equal_editorial_commit": true,
-      "current_head_three_json_equal_editorial_commit": true,
-      "current_head": "9cc20d2fa708afe8e1d5f820d3ccbed45533a5b3",
-      "current_report_dates": {
-        "coverage": "2026-12-29T19:05:42.950508+00:00",
-        "inspection": "2026-12-29T19:05:59.629666+00:00",
-        "brief": "2026-12-29T19:06:10.950875+00:00",
-        "rss": "2026-12-29T19:06:11.077033+00:00"
-      },
-      "report_age_seconds": {
-        "coverage": 1651,
-        "inspection": 1635,
-        "brief": 1623,
-        "rss": 1623
-      },
-      "reports_fresh_at_publication": true,
-      "reports_fresh_now": true,
-      "reports_coherent": true,
-      "active_collectors": [],
-      "latest_collectors": [
-        {
-          "id": 52526391090,
-          "name": "RADAR DA - collecte RSS et audit",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T13:02:58Z"
-        },
-        {
-          "id": 52523969188,
-          "name": "RADAR DA — collecte des sources",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T12:48:27Z"
-        },
-        {
-          "id": 52523879805,
-          "name": "RADAR DA - collecte RSS et audit",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T12:47:55Z"
-        },
-        {
-          "id": 52518483138,
-          "name": "RADAR DA — collecte des sources",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T12:15:36Z"
-        }
-      ],
-      "sources_opened": 161,
-      "sources_attempted": 182,
-      "rss_parsed": 40,
-      "rss_failed": 3,
-      "publications_during_alert": 0,
-      "status": "publication_verified_exact",
-      "scheduled_checkin_at": "2026-12-29T19:32:48.040Z",
-      "intended_check_at": "2026-12-29T19:30:00Z",
+      "slot": "2026-12-30-06h",
+      "checked_at": "2026-12-30T10:43:48.355Z",
+      "status": "morning_editorial_pass_not_recorded_collection_ready",
+      "scheduled_checkin_at": "2026-12-30T10:40:42.232Z",
+      "intended_check_at": "2026-12-30T05:30:00Z",
       "is_delayed": true,
+      "delay_minutes": 310.7,
       "early_trigger_prepared": false,
       "checked_after_scheduled_time": true,
       "repository_identity": {
@@ -53153,6 +53448,86 @@
         "id": 1449156184,
         "verified_by": "github_connector_get_repo"
       },
+      "publication_announced_for_slot": false,
+      "registered_projects_for_slot": [],
+      "count": 0,
+      "feed_count": 459,
+      "zero_publication_decision_validated": false,
+      "public_render_verified_for_slot": false,
+      "publications_during_alert": 0,
+      "initial_reports_fresh": false,
+      "initial_report_dates": {
+        "coverage": "2026-12-29T21:20:33.995014+00:00",
+        "inspection": "2026-12-29T21:20:50.783799+00:00",
+        "brief": "2026-12-29T21:20:59.473189+00:00",
+        "rss": "2026-12-29T21:32:53.433846+00:00"
+      },
+      "initial_report_age_seconds": {
+        "coverage": 48089,
+        "inspection": 48072,
+        "brief": 48063,
+        "rss": 47349
+      },
+      "active_collectors_at_start": [],
+      "latest_collectors": [
+        {
+          "id": 52618353306,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-29T21:32:42Z"
+        },
+        {
+          "id": 52616295840,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-29T21:20:34Z"
+        },
+        {
+          "id": 52616262270,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-29T21:20:23Z"
+        },
+        {
+          "id": 52614059065,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-29T21:07:46Z"
+        }
+      ],
+      "collection_recovery": {
+        "execution": "authorized_existing_local_fallback",
+        "entrypoint": "scripts/run-local-collection.py",
+        "wave_id": "local-20261230T104147Z",
+        "sources_opened": 161,
+        "sources_attempted": 182,
+        "source_failures": 21,
+        "inspections_opened": 158,
+        "inspections_attempted": 160,
+        "brief_candidates": 35,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_candidates": 30,
+        "github_credentials_accessed": false
+      },
+      "current_report_dates": {
+        "coverage": "2026-12-30T10:41:47.862763+00:00",
+        "inspection": "2026-12-30T10:42:03.676210+00:00",
+        "brief": "2026-12-30T10:42:10.989594+00:00",
+        "rss": "2026-12-30T10:42:11.122496+00:00"
+      },
+      "report_age_seconds": {
+        "coverage": 120,
+        "inspection": 105,
+        "brief": 97,
+        "rss": 97
+      },
+      "reports_fresh_now": true,
+      "reports_coherent": true,
       "rss_failures": [
         {
           "source": "Jack Morton",
@@ -53163,120 +53538,121 @@
           "source": "BP&O",
           "url": "https://bpando.org/feed",
           "error": "HTTP Error 403: Forbidden"
-        },
-        {
-          "source": "Effie Worldwide",
-          "url": "https://www.effie.org/feed",
-          "error": "The read operation timed out"
         }
       ],
-      "new_visual_review_during_alert": false,
-      "previous_visual_review_at": "2026-12-29T19:16:22.507Z",
+      "last_actual_publication_recheck": {
+        "slot": "2026-12-29-20h",
+        "checked_at": "2026-12-30T10:42:02.754Z",
+        "head": "d07e613f09b72eadb111ee9f3455fae880650e63",
+        "base": "c02f9161f77004377b890cbb9c24048100834a5f",
+        "publication_at": "2026-12-29T19:12:54.084Z",
+        "projects": [
+          "sza-low-cercles-corps-decor-2026",
+          "soyeon-kian84-mbc-2026-salle-devient-scene",
+          "pippp-my-vibe-camera-entre-amies-2026"
+        ],
+        "count": 3,
+        "feed_count": 459,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18174294108,
+        "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52593880548,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
+          },
+          {
+            "id": 52593881511,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "4c8f22519ec13dc9f887a12fa12371f669951385",
+        "current_report_dates": {
+          "coverage": "2026-12-29T21:20:33.995014+00:00",
+          "inspection": "2026-12-29T21:20:50.783799+00:00",
+          "brief": "2026-12-29T21:20:59.473189+00:00",
+          "rss": "2026-12-29T21:32:53.433846+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 48089,
+          "inspection": 48072,
+          "brief": 48063,
+          "rss": 47349
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": false,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52618353306,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:32:42Z"
+          },
+          {
+            "id": 52616295840,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:20:34Z"
+          },
+          {
+            "id": 52616262270,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:20:23Z"
+          },
+          {
+            "id": 52614059065,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:07:46Z"
+          }
+        ],
+        "sources_opened": 159,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "new_visual_review_during_alert": false,
+        "previous_visual_review_at": "2026-12-29T19:16:22.507Z",
+        "counts_for_current_slot": false
+      },
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi de 20 h 30 repris après déclenchement à 20 h 32 : commit des trois JSON et trois identités exactes relus, verification.json relu directement dans le ZIP, empreinte concordante avec GitHub, Pages et Chromium réussis pour le SHA éditorial. Les trois JSON publics et HEAD correspondent à la publication. Rapports encore frais et cohérents, 161/182 ouvertures mécaniques, RSS 40/43 ; aucune collecte active ou relance nécessaire. Pas nouvelle capture ni nouvelle publication dans cette alerte. Prochaine veille le 30 décembre à 6 h Paris ; retards historiques, bandeau fixe et définition limitée de la vignette Soyeon restent consignés."
+      "note": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise."
     },
     "last_editorial_update_at": "2026-12-29T19:16:23.435Z",
     "last_verified_slot": "2026-12-29-20h",
-    "next_editorial_slot": "2026-12-30-06h",
-    "resume_editorial_slot": null,
+    "next_editorial_slot": "2026-12-30-12h",
+    "resume_editorial_slot": "2026-12-30-06h",
     "resolved_slot": "2026-12-23-06h",
     "latest_editorial_verified_slot": "2026-12-29-20h",
     "last_check": {
-      "slot": "2026-12-29-20h",
-      "checked_at": "2026-12-29T19:33:14.188Z",
-      "head": "d07e613f09b72eadb111ee9f3455fae880650e63",
-      "base": "c02f9161f77004377b890cbb9c24048100834a5f",
-      "publication_at": "2026-12-29T19:12:54.084Z",
-      "projects": [
-        "sza-low-cercles-corps-decor-2026",
-        "soyeon-kian84-mbc-2026-salle-devient-scene",
-        "pippp-my-vibe-camera-entre-amies-2026"
-      ],
-      "count": 3,
-      "feed_count": 459,
-      "commit_exactly_three_editorial_files": true,
-      "registry_wave_exact": true,
-      "unique_registration": true,
-      "verification_json_read_directly_from_zip": true,
-      "artifact_id": 18174294108,
-      "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
-      "artifact_digest_matches_github": true,
-      "exact_verified_new_projects": true,
-      "runs": [
-        {
-          "id": 52593880548,
-          "name": "pages build and deployment",
-          "status": "completed",
-          "conclusion": "success",
-          "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
-        },
-        {
-          "id": 52593881511,
-          "name": "RADAR DA — rendu public",
-          "status": "completed",
-          "conclusion": "success",
-          "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
-        }
-      ],
-      "public_three_json_equal_editorial_commit": true,
-      "current_head_three_json_equal_editorial_commit": true,
-      "current_head": "9cc20d2fa708afe8e1d5f820d3ccbed45533a5b3",
-      "current_report_dates": {
-        "coverage": "2026-12-29T19:05:42.950508+00:00",
-        "inspection": "2026-12-29T19:05:59.629666+00:00",
-        "brief": "2026-12-29T19:06:10.950875+00:00",
-        "rss": "2026-12-29T19:06:11.077033+00:00"
-      },
-      "report_age_seconds": {
-        "coverage": 1651,
-        "inspection": 1635,
-        "brief": 1623,
-        "rss": 1623
-      },
-      "reports_fresh_at_publication": true,
-      "reports_fresh_now": true,
-      "reports_coherent": true,
-      "active_collectors": [],
-      "latest_collectors": [
-        {
-          "id": 52526391090,
-          "name": "RADAR DA - collecte RSS et audit",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T13:02:58Z"
-        },
-        {
-          "id": 52523969188,
-          "name": "RADAR DA — collecte des sources",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T12:48:27Z"
-        },
-        {
-          "id": 52523879805,
-          "name": "RADAR DA - collecte RSS et audit",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T12:47:55Z"
-        },
-        {
-          "id": 52518483138,
-          "name": "RADAR DA — collecte des sources",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T12:15:36Z"
-        }
-      ],
-      "sources_opened": 161,
-      "sources_attempted": 182,
-      "rss_parsed": 40,
-      "rss_failed": 3,
-      "publications_during_alert": 0,
-      "status": "publication_verified_exact",
-      "scheduled_checkin_at": "2026-12-29T19:32:48.040Z",
-      "intended_check_at": "2026-12-29T19:30:00Z",
+      "slot": "2026-12-30-06h",
+      "checked_at": "2026-12-30T10:43:48.355Z",
+      "status": "morning_editorial_pass_not_recorded_collection_ready",
+      "scheduled_checkin_at": "2026-12-30T10:40:42.232Z",
+      "intended_check_at": "2026-12-30T05:30:00Z",
       "is_delayed": true,
+      "delay_minutes": 310.7,
       "early_trigger_prepared": false,
       "checked_after_scheduled_time": true,
       "repository_identity": {
@@ -53284,6 +53660,86 @@
         "id": 1449156184,
         "verified_by": "github_connector_get_repo"
       },
+      "publication_announced_for_slot": false,
+      "registered_projects_for_slot": [],
+      "count": 0,
+      "feed_count": 459,
+      "zero_publication_decision_validated": false,
+      "public_render_verified_for_slot": false,
+      "publications_during_alert": 0,
+      "initial_reports_fresh": false,
+      "initial_report_dates": {
+        "coverage": "2026-12-29T21:20:33.995014+00:00",
+        "inspection": "2026-12-29T21:20:50.783799+00:00",
+        "brief": "2026-12-29T21:20:59.473189+00:00",
+        "rss": "2026-12-29T21:32:53.433846+00:00"
+      },
+      "initial_report_age_seconds": {
+        "coverage": 48089,
+        "inspection": 48072,
+        "brief": 48063,
+        "rss": 47349
+      },
+      "active_collectors_at_start": [],
+      "latest_collectors": [
+        {
+          "id": 52618353306,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-29T21:32:42Z"
+        },
+        {
+          "id": 52616295840,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-29T21:20:34Z"
+        },
+        {
+          "id": 52616262270,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-29T21:20:23Z"
+        },
+        {
+          "id": 52614059065,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-29T21:07:46Z"
+        }
+      ],
+      "collection_recovery": {
+        "execution": "authorized_existing_local_fallback",
+        "entrypoint": "scripts/run-local-collection.py",
+        "wave_id": "local-20261230T104147Z",
+        "sources_opened": 161,
+        "sources_attempted": 182,
+        "source_failures": 21,
+        "inspections_opened": 158,
+        "inspections_attempted": 160,
+        "brief_candidates": 35,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_candidates": 30,
+        "github_credentials_accessed": false
+      },
+      "current_report_dates": {
+        "coverage": "2026-12-30T10:41:47.862763+00:00",
+        "inspection": "2026-12-30T10:42:03.676210+00:00",
+        "brief": "2026-12-30T10:42:10.989594+00:00",
+        "rss": "2026-12-30T10:42:11.122496+00:00"
+      },
+      "report_age_seconds": {
+        "coverage": 120,
+        "inspection": 105,
+        "brief": 97,
+        "rss": 97
+      },
+      "reports_fresh_now": true,
+      "reports_coherent": true,
       "rss_failures": [
         {
           "source": "Jack Morton",
@@ -53294,18 +53750,106 @@
           "source": "BP&O",
           "url": "https://bpando.org/feed",
           "error": "HTTP Error 403: Forbidden"
-        },
-        {
-          "source": "Effie Worldwide",
-          "url": "https://www.effie.org/feed",
-          "error": "The read operation timed out"
         }
       ],
-      "new_visual_review_during_alert": false,
-      "previous_visual_review_at": "2026-12-29T19:16:22.507Z",
+      "last_actual_publication_recheck": {
+        "slot": "2026-12-29-20h",
+        "checked_at": "2026-12-30T10:42:02.754Z",
+        "head": "d07e613f09b72eadb111ee9f3455fae880650e63",
+        "base": "c02f9161f77004377b890cbb9c24048100834a5f",
+        "publication_at": "2026-12-29T19:12:54.084Z",
+        "projects": [
+          "sza-low-cercles-corps-decor-2026",
+          "soyeon-kian84-mbc-2026-salle-devient-scene",
+          "pippp-my-vibe-camera-entre-amies-2026"
+        ],
+        "count": 3,
+        "feed_count": 459,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18174294108,
+        "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52593880548,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
+          },
+          {
+            "id": 52593881511,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "d07e613f09b72eadb111ee9f3455fae880650e63"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "4c8f22519ec13dc9f887a12fa12371f669951385",
+        "current_report_dates": {
+          "coverage": "2026-12-29T21:20:33.995014+00:00",
+          "inspection": "2026-12-29T21:20:50.783799+00:00",
+          "brief": "2026-12-29T21:20:59.473189+00:00",
+          "rss": "2026-12-29T21:32:53.433846+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 48089,
+          "inspection": 48072,
+          "brief": 48063,
+          "rss": 47349
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": false,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52618353306,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:32:42Z"
+          },
+          {
+            "id": 52616295840,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:20:34Z"
+          },
+          {
+            "id": 52616262270,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:20:23Z"
+          },
+          {
+            "id": 52614059065,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:07:46Z"
+          }
+        ],
+        "sources_opened": 159,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "new_visual_review_during_alert": false,
+        "previous_visual_review_at": "2026-12-29T19:16:22.507Z",
+        "counts_for_current_slot": false
+      },
       "user_action_required": false,
       "notification_required": false,
-      "note": "Suivi de 20 h 30 repris après déclenchement à 20 h 32 : commit des trois JSON et trois identités exactes relus, verification.json relu directement dans le ZIP, empreinte concordante avec GitHub, Pages et Chromium réussis pour le SHA éditorial. Les trois JSON publics et HEAD correspondent à la publication. Rapports encore frais et cohérents, 161/182 ouvertures mécaniques, RSS 40/43 ; aucune collecte active ou relance nécessaire. Pas nouvelle capture ni nouvelle publication dans cette alerte. Prochaine veille le 30 décembre à 6 h Paris ; retards historiques, bandeau fixe et définition limitée de la vignette Soyeon restent consignés."
+      "note": "Suivi du matin déclenché à 11 h 40 Paris, après le créneau de 6 h 30. Aucune exécution éditoriale ni publication du 30 à 6 h trouvée dans le registre ; ne pas assimiler cette absence à une sélection terminée sans sujet. Dernière publication réelle du 29 à 20 h recontrôlée : trois fichiers, trois identités et preuve ZIP Chromium exacte, SHA et empreinte GitHub concordants, Pages et Chromium réussis, trois JSON publics égaux au commit et à HEAD. Cette preuve ne compte pas pour le matin. Rapports du 29 au soir périmés et aucun collecteur actif : repli local autorisé achevé, rapports désormais frais et cohérents. Aucune nouvelle fiche publiée par l’alerte, reprise éditoriale requise."
     }
   },
   "next_wave_preparation_history": [
@@ -58332,6 +58876,99 @@
       ],
       "last_followup_checked_at": "2026-12-29T15:33:38.655Z",
       "last_followup_slot": "2026-12-29-16h"
+    },
+    {
+      "slot": "2026-12-30-06h",
+      "previous_slot": "2026-12-29-20h",
+      "checked_at": "2026-12-29T19:16:23.435Z",
+      "status": "29_december_four_waves_verified_next_morning_research_pending",
+      "previous_day_published": [
+        "anastasya-snow-falls-cadre-ornement-2026",
+        "kennedy-honors-2026-cadre-ceremonie-portraits",
+        "lipstickerz-gravity-piece-effacee-lumiere-2026",
+        "bae-jin-young-26-bureau-fete-meme-decor-2026",
+        "jisoo-gayo-rehearsal-cadres-corps-visage-2026",
+        "wooah-strange-noir-reflets-silhouettes-2026",
+        "utah-nice-gwamo-danse-corps-collage-2026",
+        "metallica-creeping-death-sphere-paysage-echelle-2026",
+        "nikanor-le-temps-objets-transmission-memoire-2026",
+        "sza-low-cercles-corps-decor-2026",
+        "soyeon-kian84-mbc-2026-salle-devient-scene",
+        "pippp-my-vibe-camera-entre-amies-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "7leO9iMg_Rs",
+        "wrl-a4I83ZA",
+        "JeGiV5k04sI",
+        "rEdmRpd1LOA",
+        "NNYhxCPh6Ss",
+        "G2GjPlVD1Sw",
+        "4qVrnqQXFLo",
+        "CKp5SXqR8bc",
+        "JGJJ68NG2Sk",
+        "4kdaKZnRtLQ",
+        "4mcaQquALkA",
+        "y2e1IQUYwuM"
+      ],
+      "candidate_handoff": [
+        {
+          "project": "Mia Guisse DEMANDEZ-LE",
+          "status": "hold_full_clip_not_found",
+          "source": "https://www.youtube.com/channel/UC-F37PsWVJVCzmsK9H48Csw/videos",
+          "note": "Chaîne officielle inspectée à 20 h : seule annonce tdnfYg0FjoQ de 14 secondes trouvée. Rechercher un clip complet nouvellement publié sans fabriquer sa disponibilité ni son intention à partir des spéculations du teaser."
+        },
+        {
+          "project": "Helena Hélé Tour TFX",
+          "status": "hold_new_broadcast_documentation",
+          "source": "https://verbalt.fr/actus/helena-hele-tour-la-derniere-tfx-29-decembre-2026",
+          "note": "Diffusion annoncée le 29 à 21 h 10 Paris, encore future pendant la veille de 20 h. Rechercher une captation ou replay officiel désormais accessible et le vrai dispositif ; le clip Mauvais Garçon intégré à l’annonce n’est pas le concert."
+        },
+        {
+          "project": "A2O LITE NEON aux MBC Awards",
+          "status": "not_visually_reviewed",
+          "source": "https://www.youtube.com/watch?v=gL50LTKNAbw",
+          "note": "Vidéo officielle du 29 à 12:52:34 UTC, 224 secondes. Métadonnées lues, treize planches téléchargées NON examinées. Reste à regarder et à juger : aucun score DA acquis. Autre numéro que Soyeon déjà publié."
+        },
+        {
+          "project": "TEXAS IN PARIS / JUST IN TIME sur TODAY",
+          "status": "unreviewed_rss_candidates",
+          "sources": [
+            "https://www.broadwayworld.com/article/Exclusive-Video-Lillias-White-and-Reeve-Carney-Perform-Songs-From-TEXAS-IN-PARIS-20261229",
+            "https://www.broadwayworld.com/article/Video-Nicholas-Christopher-Performs-Once-in-a-Lifetime-From-JUST-IN-TIME-on-TODAY-20261229"
+          ],
+          "note": "Nouveaux titres du RSS du 29, pas d’images ou article intégral examinés ici. Vérifier dates primaires, mécanisme scénique et visuel, pas publication automatique."
+        },
+        {
+          "project": "ST.VAN / Galileo / THE BOYZ / Harry Styles / Bazart",
+          "status": "prior_holds_preserved",
+          "note": "Angles DA insuffisants ou archives déjà documentées ; pas de relèvement de score sans preuve nouvelle. Bazart reste référence historique, pas nouveauté du 28."
+        }
+      ],
+      "historical_resume_priority": [
+        "2026-12-27-16h",
+        "2026-12-27-20h",
+        "2026-12-28-06h",
+        "2026-12-28-12h"
+      ],
+      "next_action": "Au prochain créneau 6 h Paris, vérifier les collectes et exécutions actives, prospecter deux clips et au moins un spectacle, juger les preuves et images puis publier 3–7 fiches avec contrôle Chromium exact et examen visuel. Le suivi de 20 h 30 reprend d’abord le commit de 20 h, sans nouvelle publication.",
+      "visual_quality_handoff": "Visuels authentiques, sobres et crédités. Pas schémas, images générées ou substitution. Bandeau fixe encore superposé aux captures longues. Vignette Soyeon hq2 choisie pour sa pertinence spatiale, définition limitée.",
+      "proof_recovery_handoff": {
+        "slot": "2026-12-29-20h",
+        "publication_commit": "d07e613f09b72eadb111ee9f3455fae880650e63",
+        "render_run": 52593881511,
+        "artifact": 18174294108,
+        "artifact_sha256": "470dc55a991eec464336d5dc14f3096346b5c900ed145141006494e23358dbee",
+        "verified_at": "2026-12-29T19:14:02.983Z"
+      },
+      "collection_refresh_required": false,
+      "user_action_required": false,
+      "do_not_republish": [
+        "sza-low-cercles-corps-decor-2026",
+        "soyeon-kian84-mbc-2026-salle-devient-scene",
+        "pippp-my-vibe-camera-entre-amies-2026"
+      ],
+      "last_followup_checked_at": "2026-12-29T19:33:14.188Z",
+      "last_followup_slot": "2026-12-29-20h"
     }
   ]
 }
