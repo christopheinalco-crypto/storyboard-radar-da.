@@ -5885,6 +5885,47 @@
             "text": "Le costume règle la présence du corps parce qu’il est conçu en relation avec ce qui l’entoure."
           }
         ]
+      },
+      {
+        "id": "2026-12-31-16h",
+        "slot": "2026-12-31-16h",
+        "status": "public_verified",
+        "projects": [
+          "minjeong-ringing-camescope-deux-temps-2026",
+          "ini-lose-to-love-me-costume-ecran-echelles-2026",
+          "kim-heesoo-om-soom-images-memoire-2026"
+        ],
+        "count": 3,
+        "publication_commit": "bb6b8008b863410f5892a45e66a11b6678193b29",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 475,
+        "published_at": "2026-12-31T16:24:04.282Z",
+        "verified_at": "2026-12-31T16:25:19.193Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52999023029",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52999025131",
+        "artifact_id": 18343947766,
+        "artifact_sha256": "a08734acf887f17251018413e65c4a3e2a90c3128806204b09f070688119ac07",
+        "proof_head": "bb6b8008b863410f5892a45e66a11b6678193b29",
+        "proof_base": "91894fa1538db8e0a15d41ae45fa73f082e6361e",
+        "verified_new_projects": [
+          "minjeong-ringing-camescope-deux-temps-2026",
+          "ini-lose-to-love-me-costume-ecran-echelles-2026",
+          "kim-heesoo-om-soom-images-memoire-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "minjeong-ringing-camescope-deux-temps-2026",
+            "text": "Un accessoire donne une place dans le récit à ce qui pourrait rester un simple changement de style."
+          },
+          {
+            "project_id": "ini-lose-to-love-me-costume-ecran-echelles-2026",
+            "text": "Le détail porté à l’échelle du corps devient un motif à l’échelle du plateau."
+          },
+          {
+            "project_id": "kim-heesoo-om-soom-images-memoire-2026",
+            "text": "Le film différencie ses niveaux de récit par la manière de montrer les lieux autant que par les lieux eux-mêmes."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -49784,12 +49825,12 @@
       "slot": "2026-12-31-16h",
       "due_at": "2026-12-31T15:00:00Z",
       "scheduled_checkin_at": "2026-12-31T16:19:25.030Z",
-      "checked_at": "2026-12-31T16:23:42.342Z",
-      "status": "incomplete",
-      "stage": "editorial_review_complete_pending_publication",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "checked_at": "2026-12-31T16:26:33.044Z",
+      "status": "completed",
+      "stage": "public_verified",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "repository_identity": {
         "full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184
@@ -49813,7 +49854,7 @@
         "note": "Collecteurs publics exécutés après vérification :aucune collecte active. ConnexionGitHub conservée, aucun identifiant extrait. Les ouvertures mécaniques ne sont pas182lectures éditoriales."
       },
       "research_audit": {
-        "status": "selected_pending_exact_public_proof",
+        "status": "completed_with_exact_public_proof",
         "checked_at": "2026-12-31T16:23:42.342Z",
         "reviewed_candidates": [
           {
@@ -49858,7 +49899,7 @@
             "image": "https://i.ytimg.com/vi/iDZ3BxoSlgI/maxresdefault.jpg",
             "imageSource": "https://www.youtube.com/watch?v=iDZ3BxoSlgI",
             "credit": "POCLANOS — vignette officielle du projet ; droits réservés.",
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "total": 17,
             "cover_sha256": "ac92de690b54887ad9a7632ea89af3aa7226449195e4649091dffd24a1a0fe11"
           },
@@ -49905,7 +49946,7 @@
             "image": "https://i.ytimg.com/vi/93zxaHe0x_Y/maxresdefault.jpg",
             "imageSource": "https://www.youtube.com/watch?v=93zxaHe0x_Y",
             "credit": "INI — vignette officielle du projet ; droits réservés.",
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "total": 16,
             "cover_sha256": "15797a9e47129ea3ba715a46f70444ca8422dbd4f29eef0b2fb6db1c9e5f0da8"
           },
@@ -49951,7 +49992,7 @@
             "image": "https://i.ytimg.com/vi/Je-iTEcUm5k/hq3.jpg",
             "imageSource": "https://www.youtube.com/watch?v=Je-iTEcUm5k",
             "credit": "POCLANOS — vignette officielle du projet ; droits réservés.",
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "total": 16,
             "cover_sha256": "0f9441816f09989fe3c0d47f5e71997a3379fbee2b93b7d575f4699e4b656abe"
           }
@@ -50017,12 +50058,111 @@
       },
       "resume_plan": {
         "slot": "2026-12-31-16h",
-        "first_step": "publish_three_editorial_json_together_then_exact_public_proof",
+        "first_step": "completed",
+        "completed_at": "2026-12-31T16:25:19.193Z"
+      },
+      "publication": {
+        "id": "2026-12-31-16h",
+        "slot": "2026-12-31-16h",
+        "status": "public_verified",
         "projects": [
           "minjeong-ringing-camescope-deux-temps-2026",
           "ini-lose-to-love-me-costume-ecran-echelles-2026",
           "kim-heesoo-om-soom-images-memoire-2026"
+        ],
+        "count": 3,
+        "publication_commit": "bb6b8008b863410f5892a45e66a11b6678193b29",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 475,
+        "published_at": "2026-12-31T16:24:04.282Z",
+        "verified_at": "2026-12-31T16:25:19.193Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52999023029",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52999025131",
+        "artifact_id": 18343947766,
+        "artifact_sha256": "a08734acf887f17251018413e65c4a3e2a90c3128806204b09f070688119ac07",
+        "proof_head": "bb6b8008b863410f5892a45e66a11b6678193b29",
+        "proof_base": "91894fa1538db8e0a15d41ae45fa73f082e6361e",
+        "verified_new_projects": [
+          "minjeong-ringing-camescope-deux-temps-2026",
+          "ini-lose-to-love-me-costume-ecran-echelles-2026",
+          "kim-heesoo-om-soom-images-memoire-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "minjeong-ringing-camescope-deux-temps-2026",
+            "text": "Un accessoire donne une place dans le récit à ce qui pourrait rester un simple changement de style."
+          },
+          {
+            "project_id": "ini-lose-to-love-me-costume-ecran-echelles-2026",
+            "text": "Le détail porté à l’échelle du corps devient un motif à l’échelle du plateau."
+          },
+          {
+            "project_id": "kim-heesoo-om-soom-images-memoire-2026",
+            "text": "Le film différencie ses niveaux de récit par la manière de montrer les lieux autant que par les lieux eux-mêmes."
+          }
         ]
+      },
+      "committed_project_count": 3,
+      "notes": "Reprise du16h après déclenchement17h19Paris. Trois nouvellesidentités dans un seulcommit :Minjeong,INI etKimHeesoo. Contrôle public exact etvisuels requis, sans compter midi interrompu avec cette vague. verification.json lu directement dansleZIP :headetbase exacts, troisidentités exactes, empreinte concordante etquatre captures réellement examinées.",
+      "publication_verification": {
+        "pages": {
+          "run_id": 52999023029,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "bb6b8008b863410f5892a45e66a11b6678193b29"
+        },
+        "chromium": {
+          "run_id": 52999025131,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "bb6b8008b863410f5892a45e66a11b6678193b29"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-31T16:26:33.044Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 52999025131,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "minjeong-ringing-camescope-deux-temps-2026",
+          "ini-lose-to-love-me-costume-ecran-echelles-2026",
+          "kim-heesoo-om-soom-images-memoire-2026"
+        ],
+        "result": "Trois cartes etflux réellement vus :couverturesofficielles Minjeong/INI chargées, portraitauthentique habillé OmSoom chargé, trois décryptages ouverts, intérêtsDA identiques auxanalyses etsurlignages présents. Le bandeaufixe recouvreencore une bande des captureslongues, dont une partie deL’essentiel ;limite conservée, pas correctif interface revendiqué.",
+        "capture_limit": "Minjeong etINI maxresofficielles1280px ;OmSoomhq3officielle480px, définitionmodeste. Imagesdécodées dansChromium. Bandeaufixe recouvrantpartiellement lescaptureslongues conservé comme limite."
+      },
+      "latest_check": {
+        "automation_id": "radar-da-veille-ditoriale",
+        "slot": "2026-12-31-16h",
+        "checked_at": "2026-12-31T16:26:34.130Z",
+        "head": "bb6b8008b863410f5892a45e66a11b6678193b29",
+        "base": "91894fa1538db8e0a15d41ae45fa73f082e6361e",
+        "projects": [
+          "minjeong-ringing-camescope-deux-temps-2026",
+          "ini-lose-to-love-me-costume-ecran-echelles-2026",
+          "kim-heesoo-om-soom-images-memoire-2026"
+        ],
+        "count": 3,
+        "status": "public_verified",
+        "verified_at": "2026-12-31T16:25:19.193Z",
+        "artifact_id": 18343947766,
+        "artifact_digest_matches_github": true,
+        "verification_json_read_directly_from_zip": true,
+        "exact_verified_new_projects": true,
+        "public_three_json_equal_editorial_commit": true,
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "reports_fresh_at_publication": true,
+        "user_action_required": false,
+        "notification_required": false
       }
     }
   },
@@ -50110,7 +50250,7 @@
       "sosocamo-face-tat-croix-source-lumiere-2026"
     ]
   },
-  "updated_at": "2026-12-31T16:23:42.342Z",
+  "updated_at": "2026-12-31T16:26:34.130Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -51030,25 +51170,25 @@
       "notes": "Trois créneaux du30 vérifiés :matin repris tardivement, midi etsoir contrôlé finalement le31, soit dix identités uniques.116vagues régulières suivies.16h du30 reste incomplet et hors décompte ;aucun quatre-sur-quatre ni ponctualité quotidienne revendiqués. Les trois fiches du soir n’ajoutent aucun projet au créneau du31 matin."
     },
     "2026-12-31": {
-      "checked_at": "2026-12-31T09:16:48.894Z",
+      "checked_at": "2026-12-31T16:26:33.044Z",
       "verified_slots": [
-        "2026-12-31-06h"
-      ],
-      "verified_new_projects": 3,
-      "incomplete_slots": [
-        "2026-12-31-12h",
+        "2026-12-31-06h",
         "2026-12-31-16h"
+      ],
+      "verified_new_projects": 6,
+      "incomplete_slots": [
+        "2026-12-31-12h"
       ],
       "upcoming_slots": [
         "2026-12-31-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": null,
+      "resume_priority": "2026-12-31-12h",
       "last_followup_checked_at": "2026-12-31T09:06:09.805Z",
       "last_followup_slot": "2026-12-31-06h",
       "last_followup_status": "editorial_pass_not_recorded_before_delayed_followup",
-      "notes": "Une vague du31 vérifiée, trois identités uniques. Créneau6h livré à10h15Paris après déclenchement retardé ; pas ponctualité quotidienne ni quatre-sur-quatre revendiqués.12h,16h et20h encore àvenir.16h du30 reste séparément incomplet."
+      "notes": "Deux créneaux du31 vérifiés :6h et16h repris tardivement, sixidentités uniques. Midi interrompu restehors décompte,20h àvenir ;pas ponctualité ou quatre-sur-quatre revendiqués."
     }
   },
   "public_render_format_recovery": {
@@ -51394,9 +51534,9 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-31T09:17:25.592Z",
-    "slot": "2026-12-31-06h",
-    "priority": "2026-12-31-16h",
+    "checked_at": "2026-12-31T16:26:34.130Z",
+    "slot": "2026-12-31-16h",
+    "priority": null,
     "other_incomplete_slots": [
       "2026-11-26-20h",
       "2026-11-29-20h",
@@ -51419,17 +51559,18 @@
       "2026-12-16-16h",
       "2026-12-19-12h",
       "2026-12-19-16h",
-      "2026-12-30-16h"
+      "2026-12-30-16h",
+      "2026-12-31-12h"
     ],
-    "next_action": "Publier les troisJSON ensemble puis vérifierla preuve publiqueexacte. Midi resteouvert séparément.",
+    "next_action": "Préparer20h etreprendre séparément12hinterrompu,16hdu30etautrescréneauxhistoriques. PistesMrsGREENAPPLEBrandNew,CouldaBeenUs,Jarod,nerdina conservéesavec leurslimites. Ne pasrecompterlesfichesde16h.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "current_morning_public_verified",
-    "last_verified_publication_commit": "a45034783aac900b242cfc4de40fb6210dcb0273",
+    "status": "current_afternoon_public_verified",
+    "last_verified_publication_commit": "bb6b8008b863410f5892a45e66a11b6678193b29",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "La vague6h du31 est vérifiée avec trois nouvelles identités après reprise retardée. Le suivi6h30quiobservait son absence reste conservé. Pas nouvelle annonce de la validation historique3vagues/9fiches et pas preuve de ponctualité des quatre horaires.",
+    "note": "Trois fichesde16h vérifiées. Sixnouvellesidentités du31, maismidi resteincomplet etlescréneauxlivrésenretard. Aucun quatre-sur-quatre ou nouvellevalidationhistorique3/9 revendiqués.",
     "resolution": {
       "status": "resolved_by_later_editorial_wave",
       "slot": "2026-12-31-06h",
@@ -51442,15 +51583,15 @@
       "original_followup_preserved": true
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-31-06h",
-      "publication_commit": "a45034783aac900b242cfc4de40fb6210dcb0273",
+      "slot": "2026-12-31-16h",
+      "publication_commit": "bb6b8008b863410f5892a45e66a11b6678193b29",
       "projects": [
-        "ebichu-nakayoshi-classe-cadre-circulaire-2026",
-        "cherry-filter-mbc-gala-tables-micro-2026",
-        "rema-velvet-costumes-fonds-presence-2026"
+        "minjeong-ringing-camescope-deux-temps-2026",
+        "ini-lose-to-love-me-costume-ecran-echelles-2026",
+        "kim-heesoo-om-soom-images-memoire-2026"
       ],
-      "verified_at": "2026-12-31T09:15:38.230Z",
-      "artifact_id": 18317359731
+      "verified_at": "2026-12-31T16:25:19.193Z",
+      "artifact_id": 18343947766
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -56895,108 +57036,112 @@
         "notification_required": false,
         "user_action_required": false,
         "note": "Reprise du suivi6h30 retardé : aucune publication ni décision éditoriale validée pour le31 matin. La preuve retrouvée du30 soir ne compte pas pour ce créneau. Reprendre le passage éditorial et ses pistes au prochain passage ; cette alerte ne publie aucune fiche."
+      },
+      {
+        "automation_id": "radar-da-veille-ditoriale",
+        "slot": "2026-12-31-06h",
+        "checked_at": "2026-12-31T09:17:25.592Z",
+        "triggered_at": "2026-12-31T09:06:42.662Z",
+        "due_at": "2026-12-31T05:00:00Z",
+        "head": "a45034783aac900b242cfc4de40fb6210dcb0273",
+        "base": "ce77e215a818de72f5a05ac3a5d6a24ded1f8bed",
+        "projects": [
+          "ebichu-nakayoshi-classe-cadre-circulaire-2026",
+          "cherry-filter-mbc-gala-tables-micro-2026",
+          "rema-velvet-costumes-fonds-presence-2026"
+        ],
+        "count": 3,
+        "feed_count": 472,
+        "status": "public_verified",
+        "publication_at": "2026-12-31T09:14:25.219Z",
+        "verified_at": "2026-12-31T09:15:38.230Z",
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18317359731,
+        "artifact_sha256": "09479579d8a90c29ed5b9e1a2d1e3c9a6759cdd82e21686a12ac1d7b11f6d0e0",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "pages": {
+          "run_id": 52937787241,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a45034783aac900b242cfc4de40fb6210dcb0273"
+        },
+        "chromium": {
+          "run_id": 52937789441,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "a45034783aac900b242cfc4de40fb6210dcb0273"
+        },
+        "public_three_json_equal_editorial_commit": true,
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "reports_fresh_at_publication": true,
+        "publications_during_editorial_wave": 3,
+        "notification_required": false,
+        "user_action_required": false
       }
     ],
     "latest_check": {
       "automation_id": "radar-da-veille-ditoriale",
-      "slot": "2026-12-31-06h",
-      "checked_at": "2026-12-31T09:17:25.592Z",
-      "triggered_at": "2026-12-31T09:06:42.662Z",
-      "due_at": "2026-12-31T05:00:00Z",
-      "head": "a45034783aac900b242cfc4de40fb6210dcb0273",
-      "base": "ce77e215a818de72f5a05ac3a5d6a24ded1f8bed",
+      "slot": "2026-12-31-16h",
+      "checked_at": "2026-12-31T16:26:34.130Z",
+      "head": "bb6b8008b863410f5892a45e66a11b6678193b29",
+      "base": "91894fa1538db8e0a15d41ae45fa73f082e6361e",
       "projects": [
-        "ebichu-nakayoshi-classe-cadre-circulaire-2026",
-        "cherry-filter-mbc-gala-tables-micro-2026",
-        "rema-velvet-costumes-fonds-presence-2026"
+        "minjeong-ringing-camescope-deux-temps-2026",
+        "ini-lose-to-love-me-costume-ecran-echelles-2026",
+        "kim-heesoo-om-soom-images-memoire-2026"
       ],
       "count": 3,
-      "feed_count": 472,
       "status": "public_verified",
-      "publication_at": "2026-12-31T09:14:25.219Z",
-      "verified_at": "2026-12-31T09:15:38.230Z",
-      "commit_exactly_three_editorial_files": true,
-      "registry_wave_exact": true,
-      "unique_registration": true,
-      "verification_json_read_directly_from_zip": true,
-      "artifact_id": 18317359731,
-      "artifact_sha256": "09479579d8a90c29ed5b9e1a2d1e3c9a6759cdd82e21686a12ac1d7b11f6d0e0",
+      "verified_at": "2026-12-31T16:25:19.193Z",
+      "artifact_id": 18343947766,
       "artifact_digest_matches_github": true,
+      "verification_json_read_directly_from_zip": true,
       "exact_verified_new_projects": true,
-      "pages": {
-        "run_id": 52937787241,
-        "status": "completed",
-        "conclusion": "success",
-        "head": "a45034783aac900b242cfc4de40fb6210dcb0273"
-      },
-      "chromium": {
-        "run_id": 52937789441,
-        "status": "completed",
-        "conclusion": "success",
-        "head": "a45034783aac900b242cfc4de40fb6210dcb0273"
-      },
       "public_three_json_equal_editorial_commit": true,
       "screenshots_viewed": 3,
       "flux_screenshots_viewed": 1,
       "reports_fresh_at_publication": true,
-      "publications_during_editorial_wave": 3,
-      "notification_required": false,
-      "user_action_required": false
+      "user_action_required": false,
+      "notification_required": false
     },
-    "last_editorial_update_at": "2026-12-31T09:17:25.592Z",
-    "last_verified_slot": "2026-12-31-06h",
-    "next_editorial_slot": "2026-12-31-12h",
-    "resume_editorial_slot": "2026-12-31-16h",
-    "resolved_slot": "2026-12-31-06h",
-    "latest_editorial_verified_slot": "2026-12-31-06h",
+    "last_editorial_update_at": "2026-12-31T16:26:34.130Z",
+    "last_verified_slot": "2026-12-31-16h",
+    "next_editorial_slot": "2026-12-31-20h",
+    "resume_editorial_slot": null,
+    "resolved_slot": "2026-12-31-16h",
+    "latest_editorial_verified_slot": "2026-12-31-16h",
     "last_check": {
       "automation_id": "radar-da-veille-ditoriale",
-      "slot": "2026-12-31-06h",
-      "checked_at": "2026-12-31T09:17:25.592Z",
-      "triggered_at": "2026-12-31T09:06:42.662Z",
-      "due_at": "2026-12-31T05:00:00Z",
-      "head": "a45034783aac900b242cfc4de40fb6210dcb0273",
-      "base": "ce77e215a818de72f5a05ac3a5d6a24ded1f8bed",
+      "slot": "2026-12-31-16h",
+      "checked_at": "2026-12-31T16:26:34.130Z",
+      "head": "bb6b8008b863410f5892a45e66a11b6678193b29",
+      "base": "91894fa1538db8e0a15d41ae45fa73f082e6361e",
       "projects": [
-        "ebichu-nakayoshi-classe-cadre-circulaire-2026",
-        "cherry-filter-mbc-gala-tables-micro-2026",
-        "rema-velvet-costumes-fonds-presence-2026"
+        "minjeong-ringing-camescope-deux-temps-2026",
+        "ini-lose-to-love-me-costume-ecran-echelles-2026",
+        "kim-heesoo-om-soom-images-memoire-2026"
       ],
       "count": 3,
-      "feed_count": 472,
       "status": "public_verified",
-      "publication_at": "2026-12-31T09:14:25.219Z",
-      "verified_at": "2026-12-31T09:15:38.230Z",
-      "commit_exactly_three_editorial_files": true,
-      "registry_wave_exact": true,
-      "unique_registration": true,
-      "verification_json_read_directly_from_zip": true,
-      "artifact_id": 18317359731,
-      "artifact_sha256": "09479579d8a90c29ed5b9e1a2d1e3c9a6759cdd82e21686a12ac1d7b11f6d0e0",
+      "verified_at": "2026-12-31T16:25:19.193Z",
+      "artifact_id": 18343947766,
       "artifact_digest_matches_github": true,
+      "verification_json_read_directly_from_zip": true,
       "exact_verified_new_projects": true,
-      "pages": {
-        "run_id": 52937787241,
-        "status": "completed",
-        "conclusion": "success",
-        "head": "a45034783aac900b242cfc4de40fb6210dcb0273"
-      },
-      "chromium": {
-        "run_id": 52937789441,
-        "status": "completed",
-        "conclusion": "success",
-        "head": "a45034783aac900b242cfc4de40fb6210dcb0273"
-      },
       "public_three_json_equal_editorial_commit": true,
       "screenshots_viewed": 3,
       "flux_screenshots_viewed": 1,
       "reports_fresh_at_publication": true,
-      "publications_during_editorial_wave": 3,
-      "notification_required": false,
-      "user_action_required": false
+      "user_action_required": false,
+      "notification_required": false
     },
     "publications_during_editorial_wave": 3,
-    "historical_resume_priority": "2026-12-30-16h"
+    "historical_resume_priority": "2026-12-31-12h"
   },
   "next_wave_preparation_history": [
     {
