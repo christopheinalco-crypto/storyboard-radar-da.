@@ -48756,9 +48756,9 @@
       "slot": "2026-12-31-06h",
       "due_at": "2026-12-31T05:00:00Z",
       "scheduled_checkin_at": "2026-12-31T08:56:42.505Z",
-      "checked_at": "2026-12-31T09:06:09.805Z",
+      "checked_at": "2026-12-31T09:14:07.785Z",
       "status": "incomplete",
-      "stage": "editorial_pass_not_recorded_before_delayed_followup",
+      "stage": "editorial_review_complete_pending_publication",
       "published_count": 0,
       "public_render_verified": false,
       "resume_required": true,
@@ -49209,9 +49209,352 @@
       "last_followup_status": "editorial_pass_not_recorded_before_delayed_followup",
       "resume_plan": {
         "slot": "2026-12-31-06h",
-        "first_step": "resume_editorial_research_with_fresh_sources_and_recorded_holds"
+        "first_step": "publish_three_editorial_json_together_then_exact_public_proof",
+        "projects": [
+          "ebichu-nakayoshi-classe-cadre-circulaire-2026",
+          "cherry-filter-mbc-gala-tables-micro-2026",
+          "rema-velvet-costumes-fonds-presence-2026"
+        ]
       },
-      "notes": "Reprise du suivi6h30 retardé : aucune publication ni décision éditoriale validée pour le31 matin. La preuve retrouvée du30 soir ne compte pas pour ce créneau. Reprendre le passage éditorial et ses pistes au prochain passage ; cette alerte ne publie aucune fiche."
+      "notes": "Trois analyses prêtes et couvertures officielles examinées. Aucune publication encore comptée. Contrôle public exact requis après commit.",
+      "baseline": {
+        "head": "1ae34982657a0d43f16e729f42bf8a9c697d0a34",
+        "feed_count": 469,
+        "analyses_count": 483,
+        "social_count": 13
+      },
+      "research_audit": {
+        "status": "selected_pending_exact_public_proof",
+        "checked_at": "2026-12-31T09:14:07.785Z",
+        "collection": {
+          "checked_at": "2026-12-31T09:01:51.034Z",
+          "report_dates": {
+            "coverage": "2026-12-31T08:58:40.316039+00:00",
+            "inspection": "2026-12-31T08:58:56.192768+00:00",
+            "brief": "2026-12-31T08:59:02.604050+00:00",
+            "rss": "2026-12-31T08:59:02.731446+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 191,
+            "inspection": 175,
+            "brief": 168,
+            "rss": 168
+          },
+          "reports_fresh": true,
+          "reports_coherent": true,
+          "method": "authorized_local_collection_fallback",
+          "report_commit": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+          "sources_attempted": 182,
+          "sources_opened": 160,
+          "source_errors": 22,
+          "links_collected": 6868,
+          "project_pages_attempted": 160,
+          "project_pages_opened": 159,
+          "image_candidates_unverified": 106,
+          "brief_candidates_unapproved": 36,
+          "rss_checked": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_candidates": 47,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 52837768704,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-30T20:52:49Z"
+            },
+            {
+              "id": 52837128816,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-30T20:48:50Z"
+            },
+            {
+              "id": 52837107576,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-30T20:48:42Z"
+            },
+            {
+              "id": 52835362933,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-30T20:38:05Z"
+            }
+          ],
+          "note": "Ouvertures mécaniques et candidats non approuvés ; aucune analyse éditoriale de182sources revendiquée. Deux RSS HTTP403 conservés sans contournement."
+        },
+        "source_scope": "Catalogue182 tentatives mécaniques,160ouvertures,159pages inspectées ; pas182lectures éditoriales. Brief36pistes et RSS47candidats relus, puis prospection web et sources primaires ci-dessous. Rapports du31 à08h58–08h59 issus du repli déjà exécuté, frais au début de cette vague.",
+        "primary_sources_opened": [
+          "https://www.youtube.com/watch?v=dMIEAmPR23Y",
+          "https://www.youtube.com/watch?v=tHaQK-Sk79M",
+          "https://www.youtube.com/watch?v=GpRMQnKPZ5I",
+          "https://www.youtube.com/watch?v=Je-iTEcUm5k",
+          "https://www.youtube.com/watch?v=iDZ3BxoSlgI",
+          "https://www.youtube.com/watch?v=aYReB7nY5Ds",
+          "https://www.youtube.com/watch?v=TdM6zMrTcPY",
+          "https://www.youtube.com/watch?v=oYGvfn9Fdsk",
+          "https://www.youtube.com/watch?v=2_Q6hbEgXLY",
+          "https://www.youtube.com/watch?v=ze8nPYg-w0Y",
+          "https://www.youtube.com/watch?v=gKgCjc2rktk",
+          "https://www.youtube.com/watch?v=4BYDxssepEg"
+        ],
+        "additional_sources_opened": [
+          "https://tvfan.kyodo.co.jp/music/news-music/1535819",
+          "https://www.newsen.com/news_view.php?code=999999&uid=202612302147341710",
+          "https://stupiddope.com/2026/12/rema-velvet-official-video-the-255-austin-banks-film-lands-december-30/",
+          "https://gayo.wiki/new?days=30",
+          "https://femmusic.com/2026/12/30/esther-kohl-winner/",
+          "https://femmusic.com/2026/12/30/chasing-vices-ftff/",
+          "https://femmusic.com/2026/12/30/emilia-van-der-laan-where-did-i-go/",
+          "https://femmusic.com/2026/12/30/ghostgirl-ecstasy/",
+          "https://plsn.com/articles/showtime/some-top-tour-designs-of-2026/",
+          "https://plsn.com/articles/showtime/bon-jovi/"
+        ],
+        "reviewed_candidates": [
+          {
+            "id": "ebichu-nakayoshi-classe-cadre-circulaire-2026",
+            "title": "Ebichu : une salle de classe qui change de sens dans le cadre",
+            "url": "https://www.youtube.com/watch?v=dMIEAmPR23Y",
+            "video": "dMIEAmPR23Y",
+            "date": "2026-12-30T11:00:09Z",
+            "source": "Shiritsu Ebisu Chugaku / Kyodo OVO",
+            "publisher": "https://tvfan.kyodo.co.jp/music/news-music/1535819",
+            "publisherLocator": "Annonce du30 décembre lue : sortie audio le25, première du clip le30 à20hJST, format vertical et jeux de mots, personnage d’ours nouvel élève. La date du film est recoupée avec les métadonnées primaires. Aucun texte des paroles reproduit.",
+            "primaryLocator": "Film officiel de222secondes, publié le30 décembre à11:00:09UTC. Treize planches et113images espacées de2secondes toutes examinées. Description primaire : réalisation et photographie FAN TAJIO, lumière Yutaro Meguro, stylisme OKAMOTO KENTARO, production FAB. Les changements d’orientation sont observés dans les images ; aucune synchronisation musicale déduite.",
+            "image": "https://i.ytimg.com/vi/dMIEAmPR23Y/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=dMIEAmPR23Y",
+            "credit": "Shiritsu Ebisu Chugaku — vignette officielle du clip, réalisation et photographie FAN TAJIO, production FAB ; droits réservés.",
+            "alt": "Vignette officielle : membres d’Ebichu et ours en uniforme scolaire disposés sur les côtés, autour du titre circulaire rose et bleu.",
+            "summary": "Dans le nouveau clip vertical de Shiritsu Ebisu Chugaku, une classe accueille un élève à tête d’ours. Bureaux, visages et caractères composent ensuite des images renversées ou circulaires : les jeux de langage deviennent une manière d’organiser le cadre.",
+            "essential": "Une porte de classe, des bureaux et des uniformes installent une situation immédiatement reconnaissable. L’arrivée d’un personnage à tête d’ours introduit un décalage. Le film conserve ce petit vocabulaire scolaire, puis en redistribue les éléments : rangée frontale, visages sur les bords, cercle de bureaux vu d’en haut.\n\nRéalisé et photographié par FAN TAJIO, le clip de Nakayoshi ni naro Nani shiyo kana a été publié le30 décembre. La chanson était disponible depuis le25. La nouveauté visuelle tient au traitement vertical et à cette classe dont la disposition change avec le sens de lecture de l’image.",
+            "intention": "L’annonce du clip relie son format aux jeux de mots et au titre construit comme un palindrome. Le film donne une traduction visuelle à cette idée de circulation : des personnes se retrouvent tête en bas ou sur le côté, tandis que des caractères occupent plusieurs directions du cadre.\n\nOn peut lire la classe comme une règle familière que l’image s’amuse à déplacer. Les uniformes et les bureaux maintiennent la reconnaissance du lieu, même lorsque son organisation devient graphique. L’ours appartient à cette fiction scolaire ; aucune identité réelle ou signification psychologique ne lui est attribuée.",
+            "da": "Les premiers plans donnent des repères simples : un seuil, un tableau, un pupitre. Plus loin, les mêmes bureaux sont disposés en couronne dans une vue du dessus. Le mobilier reste identifiable, mais sa répétition produit un motif qui organise les personnes autour d’un centre vide. Le décor peut ainsi passer d’un lieu de fiction à une composition abstraite.\n\nLe format vertical participe à ce jeu. Les visages peuvent entrer depuis le haut ou les côtés, et des groupes apparaissent sous des orientations différentes. Les caractères blancs traversent aussi cet espace et se combinent avec les corps. ^^Le changement de sens de lecture devient la règle commune du décor, des personnes et du graphisme.^^\n\nLa continuité vient des éléments qui reviennent : vestes bleu sombre, bureaux clairs, fond pâle et personnages d’ours. Ces constantes rendent les images comparables malgré leurs réorganisations. Le clip construit une identité visuelle par une même opération appliquée à plusieurs matières, plutôt que par l’accumulation de lieux nouveaux.",
+            "lesson": "^^Une idée de langage peut donner une règle de composition à tout un film.^^ Ici, le retour et le renversement se retrouvent dans les bureaux en cercle, les corps orientés différemment et les caractères répartis dans l’image. Leur cohérence reste lisible parce que le vocabulaire scolaire demeure stable.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=dMIEAmPR23Y&t=6s",
+                "locator": "6–52secondes, planches0–2 : entrée dans la classe, ours au tableau, bureaux alignés, puis portraits et bulles graphiques ; vocabulaire de départ identifiable."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=dMIEAmPR23Y&t=58s",
+                "locator": "58–100secondes, planches3–5 : visages latéraux ou renversés et bureaux disposés en couronne dans une vue du dessus ; passage du lieu à un motif circulaire."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=dMIEAmPR23Y&t=144s",
+                "locator": "144–206secondes, planches8–11 : bureaux, groupes et caractères sous plusieurs orientations, retour de la classe et des ours ; cohérence des accessoires malgré les changements de composition."
+              }
+            ],
+            "reread": "Relecture selon la synthèse BASE_ANALYSE_DA : Block pour formes, orientations et répétition ; Barnwell pour la fonction des accessoires dans la reconnaissance du lieu. Treize planches réellement vues. Pas écoute, découpage à la note ou traduction/reproduction de paroles. Le lien au palindrome vient de l’annonce Kyodo, les compositions du film primaire. Les bureaux circulaires sont décrits comme une image, sans attribuer un procédé de fabrication ou une rotation physique de la pièce. Crédits établis dans la description officielle. Maxres authentique, habillée et réellement vue ; pas schéma généré malgré la présence de graphisme dans l’œuvre originale. L’angle porte sur une règle commune et son effet de continuité, pas sur la seule présence d’une mascotte.",
+            "decision": "selected_pending_exact_public_proof",
+            "total": 18,
+            "cover_sha256": "11b5ffe1d5eaf638c198120c97f21db71081ba84853501cce733d34dc89ff66b"
+          },
+          {
+            "id": "cherry-filter-mbc-gala-tables-micro-2026",
+            "title": "Cherry Filter aux MBC Awards : les tables entrent dans le numéro",
+            "url": "https://www.youtube.com/watch?v=tHaQK-Sk79M",
+            "video": "tHaQK-Sk79M",
+            "category": "02 TV Broadcast",
+            "date": "2026-12-30T12:13:46Z",
+            "source": "MBCdrama / Newsen",
+            "publisher": "https://www.newsen.com/news_view.php?code=999999&uid=202612302147341710",
+            "publisherLocator": "Compte rendu du30 décembre21h48KST, HTTP200, texte relu après décodage euc-kr. Gala au MBC Media Center de Sangam ; ouverture Cherry Filter sur Romantic Cat, échanges de microphone avec des acteurs commentés ensuite par les présentateurs. Aucun entretien de concepteur trouvé.",
+            "primaryLocator": "Captation officielle MBCdrama publiée le30 décembre à12:13:46UTC,266secondes. Quinze planches et134images à2secondes toutes examinées. Groupe d’abord sur le plateau ; Jo Yoo-jin ensuite entre l’avant-scène et les tables, microphone dirigé vers certains invités ; retour devant le groupe. Pas écoute ou spontanéité certifiée.",
+            "image": "https://i.ytimg.com/vi/tHaQK-Sk79M/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=tHaQK-Sk79M",
+            "credit": "MBC / iMBC — vignette officielle de Cherry Filter aux MBC Drama Awards du30 décembre2026 ; droits réservés.",
+            "alt": "Jo Yoo-jin de Cherry Filter, microphone en main et veste blanche à taches noires, dans la vignette officielle MBC du gala.",
+            "summary": "Pour l’ouverture des MBC Drama Awards, Cherry Filter reste installé sur le plateau tandis que Jo Yoo-jin rejoint les tables des invités. Le microphone désigne de nouveaux participants : la salle devient une partie visible du numéro sans perdre le groupe comme point d’ancrage.",
+            "essential": "Le groupe joue sur une scène surélevée, devant des écrans et entre de grandes colonnes lumineuses. Au pied du plateau, les invités sont réunis autour de tables. Dans la seconde partie de l’extrait, Jo Yoo-jin se trouve au milieu de ces places assises et présente son microphone à certaines personnes.\n\nCette ouverture sur Romantic Cat a été diffusée aux MBC Drama Awards le30 décembre. La scène conserve le groupe ; les tables accueillent une autre forme de présence. Le numéro fait coexister une image de concert et les relations très proches d’un gala.",
+            "intention": "Le dispositif peut se lire comme une invitation à faire participer les personnes que l’on voit habituellement recevoir ou remettre les prix. Le compte rendu de Newsen rapporte que les présentateurs ont ensuite commenté ces échanges de microphone. La participation fait donc partie du moment public retenu du gala.\n\nLes images permettent de situer cette invitation : elle a lieu auprès des tables, au niveau des invités. Elles ne suffisent pas à établir ce qui était préparé, la réponse sonore de chacun ou le sentiment de toute la salle. L’analyse porte sur la place donnée aux personnes dans le numéro.",
+            "da": "L’écart de hauteur organise d’abord deux espaces : les musiciens au-dessus, les invités assis en contrebas. Les plans larges montrent que les tables sont proches de l’avancée de scène. Lorsque la chanteuse les rejoint, le décor du concert reste visible derrière elle et permet de garder le groupe comme origine de l’action.\n\nSa veste claire à grandes taches noires donne un repère facile à retrouver parmi les costumes de soirée. Le microphone, lui, indique vers qui se déplace l’attention. Il permet de désigner une personne à une table sans ajouter un nouveau pupitre ou changer tout le décor. ^^La salle entre dans le numéro quand un geste donne un rôle précis à une place de spectateur.^^\n\nLe cadrage télévisé rend ce changement particulièrement lisible : vues du plateau, proximité avec les tables, visages visés par le microphone et retour vers le groupe. Ces images ne prouvent pas la perception de tous les sièges, mais elles montrent comment la captation compose un ensemble à partir de deux zones qui avaient des fonctions différentes au début.",
+            "lesson": "^^Un parcours peut redistribuer les rôles dans un espace déjà installé.^^ Ici, la proximité des tables, la silhouette repérable de la chanteuse et la direction du microphone font passer certains invités de la réaction à la participation. Le groupe resté sur le plateau conserve un point d’appui au numéro.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=tHaQK-Sk79M&t=18s",
+                "locator": "18–52secondes, planches1–2 : plans larges situant groupe surélevé, avancée et tables en contrebas ; plans d’invités assis distincts du plateau."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=tHaQK-Sk79M&t=150s",
+                "locator": "150–196secondes, planches8–10 : chanteuse auprès des tables, contraste de la veste claire, invités et groupe visibles dans le même environnement."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=tHaQK-Sk79M&t=204s",
+                "locator": "204–232secondes, planches11–12 : microphone tendu successivement vers des personnes à table, puis chanteuse près des marches. Délégation du point d’attention observable, sans réponse sonore attribuée."
+              }
+            ],
+            "reread": "Seconde lecture selon BASE_ANALYSE_DA : Howard pour relation entre plateau et places du public, Auslander pour distinguer action en salle et effet de captation. Quinze planches réellement vues, pas écoute ou synchronisation certifiées. Le microphone adressé aux invités est visible et recoupé par le compte rendu du gala. Pas interaction dite spontanée, plan de circulation de sécurité, accord de chaque invité ou réception générale inventés. Le vêtement est décrit par son aspect, sans matière ou créateur attribués. La leçon porte sur la redistribution des rôles et le maintien d’un ancrage scénique. Maxres officielle habillée réellement vue ; aucun visuel de substitution.",
+            "decision": "selected_pending_exact_public_proof",
+            "total": 17,
+            "cover_sha256": "e910833dc35b89071ef07c4694b17fcc4404b0a9c1d0e89854c437431df46a43"
+          },
+          {
+            "id": "rema-velvet-costumes-fonds-presence-2026",
+            "title": "Rema, Velvet : le costume relie trois degrés de présence",
+            "url": "https://www.youtube.com/watch?v=GpRMQnKPZ5I",
+            "video": "GpRMQnKPZ5I",
+            "date": "2026-12-30T14:59:53Z",
+            "source": "Rema / STUPIDDOPE",
+            "publisher": "https://stupiddope.com/2026/12/rema-velvet-official-video-the-255-austin-banks-film-lands-december-30/",
+            "publisherLocator": "Article du30 décembre entièrement ouvert : nouveau film de2min55 réalisé par Austin Banks, pour un morceau paru le20 novembre. Réalisation recoupée avec le carton du film. Les avis sur la musique et les réactions de fans ne justifient pas l’angle DA.",
+            "primaryLocator": "Film officiel Rema publié le30 décembre à14:59:53UTC,175secondes. Accès de nouveau disponible le31 après UNPLAYABLE constaté le30, sans contournement. Dix planches et89images à2secondes toutes vues. Carton initial : Director Austin Banks. Trois configurations comparées : noir et vêtements brillants, blanc et tenue blanche, espace meublé et chemise brun doré.",
+            "image": "https://i.ytimg.com/vi/GpRMQnKPZ5I/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=GpRMQnKPZ5I",
+            "credit": "Rema — vignette officielle du clip Velvet réalisé par Austin Banks ; droits réservés.",
+            "alt": "Rema en tee-shirt et couvre-chef blancs sur fond blanc, mains de part et d’autre du visage, dans la vignette officielle de Velvet.",
+            "summary": "Dans Velvet, Austin Banks associe chaque état du décor à une tenue de Rema : noir brillant dans l’obscurité, blanc sur blanc, brun doré dans un espace meublé. Le vêtement organise la quantité de corps et de lieu que l’image laisse voir.",
+            "essential": "Sur fond presque noir, le vêtement sombre de Rema apparaît par reflets et fragments de contour. Sur fond blanc, un tee-shirt et un couvre-chef blancs se rapprochent de l’environnement tandis que le visage et les bras ressortent. Dans une autre situation, une chemise brun doré s’inscrit parmi des surfaces textiles et un paysage nocturne.\n\nLe clip Velvet, réalisé par Austin Banks, a été publié le30 décembre pour un titre déjà disponible depuis novembre. Ses tableaux associent le costume et l’environnement au lieu de traiter le vêtement comme un élément indépendant du décor.",
+            "intention": "Le film peut se lire comme plusieurs manières de rendre la même présence accessible : presque absorbée par le noir, isolée dans une image très claire, puis située dans un espace plus fourni. La variation vient du rapport entre les surfaces autour du corps et celles qu’il porte.\n\nCette lecture ne suppose pas de donner une émotion fixe à chaque couleur. Les images montrent des degrés différents de visibilité et de contexte. Les sources consultées identifient le réalisateur, sans fournir une note qui attribuerait un sens psychologique précis à ces trois configurations.",
+            "da": "Le tableau noir laisse de grandes zones sans détail. Le vêtement brillant capte quelques accents, suffisants pour retrouver une épaule ou un bras. Le corps reste présent par une série de signes partiels. Le cadrage serré sous lumière bleue donne une autre densité au visage, avec très peu d’informations sur son environnement.\n\nDans le tableau blanc, le rapport change : les vêtements clairs rejoignent la valeur du fond, tandis que la peau, les cheveux et les bijoux conservent des points d’attention. Dans les images meublées, la chemise chaude se distingue parmi les textures et les petits points clairs du paysage. ^^Le costume règle la présence du corps parce qu’il est conçu en relation avec ce qui l’entoure.^^\n\nL’intérêt tient à cette coordination. Le noir brillant, le blanc et le brun doré ne constituent pas seulement trois changements de look. Chaque tenue accompagne une autre quantité d’espace visible et une autre façon d’isoler l’interprète. Le film conserve son centre humain tout en faisant varier fortement les conditions de son apparition.",
+            "lesson": "^^La lisibilité d’une silhouette se décide avec son environnement.^^ Velvet répartit cette lisibilité entre reflets, contraste de peau et matière du vêtement selon le tableau. La continuité de l’artiste permet de comparer ces traitements et d’en percevoir les différences.",
+            "scores": {
+              "choice": 3,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=GpRMQnKPZ5I&t=2s",
+                "locator": "2–32secondes, planches0–1 : corps presque absorbé par le fond noir, reflets sur le vêtement ; portrait en lumière bleue et raréfaction des repères de lieu."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=GpRMQnKPZ5I&t=56s",
+                "locator": "56–82secondes, planches3–4 : décor blanc et tenue blanche, visage et bras détachés, surface du mobilier claire. Comparaison de valeur avec la configuration noire."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=GpRMQnKPZ5I&t=104s",
+                "locator": "104–152secondes, planches5–8 : espace textile et fond de ville, chemise brun doré, retours de la tenue blanche et du vêtement sombre ; trois relations costume/environnement comparables."
+              }
+            ],
+            "reread": "Relecture selon BASE_ANALYSE_DA : Block pour valeurs et contraste, Landis et Albers pour costume perçu dans un environnement. Dix planches réellement vues et quatre couvertures officielles examinées. Pas écoute, tempo, intention amoureuse précise, matière certifiée ou technologie des reflets attribués. Les vues de mobilier de dessus ne sont pas déclarées lévitation. L’accès UNPLAYABLE du30 reste dans l’historique ; les images sont disponibles et vues seulement au31. Le projet diffère du Feel Alright déjà publié, contrôlé contre les trois JSON. Maxres en tee-shirt blanc retenue ; scènes plus dénudées du film exclues de la couverture. Note16 : coordination lisible et utile, pas singularité exceptionnelle inventée.",
+            "decision": "selected_pending_exact_public_proof",
+            "total": 16,
+            "cover_sha256": "fb3517dc8ede1cdb7df103cfbe6b090d86f775c6f0801f3a510bcce28deffed8"
+          }
+        ],
+        "visual_review": {
+          "ebichu": "13/13planches,113images à2secondes toutes vues ; classe, bureaux circulaires, orientations et ours comparés. Description de crédits lue. Maxres officielle habillée1280 réellement vue.",
+          "cherryfilter": "15/15planches,134images à2secondes toutes vues ; plateau, tables, déplacement et micro dirigé vers invités comparés. ArticleNewsen HTTP200 décodé en euc-kr et texte lu. Maxres officielle habillée1280 réellement vue.",
+          "rema": "10/10planches,89images à2secondes toutes vues ; configurations noir/blanc/meublée comparées. Titre créditAustinBanks vu. Maxres et hq1/hq2/hq3 vues, maxres habillée1280 retenue. Source primaire àprésent disponible, après impossibilité du30 conservée dans historique.",
+          "other_inspections": "KimHeesoo planches0,1,5seulement vues (3/10) ; Minjeong0,5,10 (3/14) ; nerdina0,5 (2/12) ; Jarod0,6,11 (3/13). RESCENE nouvellesplanches5,10vues enplus0–2du30 (5/13). Aucun decesfilms déclaré entièrement examiné ou approuvé.",
+          "audio_listened": false
+        },
+        "excluded_candidates": [
+          {
+            "project": "Esther Kohl Winner",
+            "decision": "outside_72h",
+            "primary_date": "2026-10-22T04:00:38Z",
+            "reason": "ArticleFEMMUSIC du30 récent, film primaire21octobre21hPDT, pas nouvelle sortie. Pas de planches après contrôle de date."
+          },
+          {
+            "project": "Chasing Vices FTFF",
+            "decision": "outside_72h",
+            "primary_date": "2026-10-23T03:56:22Z",
+            "reason": "Film primaire22octobre20hPDT, article du30 ne le rend pas nouveau. Pas de planches après veto."
+          },
+          {
+            "project": "Emilia van der Laan Where Did I Go",
+            "decision": "outside_72h",
+            "primary_date": "2026-12-25T10:00:19Z",
+            "reason": "Film du25, hors72h, pas dateFEMMUSIC du30 substituée."
+          },
+          {
+            "project": "GhostGirl Ecstasy",
+            "decision": "outside_72h_and_official_audio",
+            "primary_date": "2026-12-20T10:03:31Z",
+            "reason": "UploadTopic du20, pas nouveau clip attesté, pas audio téléchargé."
+          },
+          {
+            "project": "Lanz Pierce Like That",
+            "decision": "outside_72h",
+            "primary_date": "2026-12-28T03:39:43Z",
+            "reason": "Uploadprimaire du27à19h39PST, hors72h au31matin ; pas datearticle30 substituée."
+          },
+          {
+            "project": "Kim Heesoo Om · Soom",
+            "url": "https://www.youtube.com/watch?v=Je-iTEcUm5k",
+            "primary_date": "2026-12-30T10:00:26Z",
+            "decision": "hold_partial_visual_review",
+            "reason": "3/10planches vues ; scène d’eau, pièce avec personnages, examen corporel et grand espace vide. Piste àpoursuivre ; aucune intention médicale, récit entier ou méthode de conception certifiés."
+          },
+          {
+            "project": "Minjeong Ringing",
+            "url": "https://www.youtube.com/watch?v=iDZ3BxoSlgI",
+            "primary_date": "2026-12-30T09:00:21Z",
+            "decision": "hold_partial_visual_review",
+            "reason": "3/14planches vues ; passage carrelé et extérieur en uniforme avec affichageREC. Relation entre deux états àapprofondir, pas récit ou bascule sonore inventés."
+          },
+          {
+            "project": "nerdina If Anyone Asks",
+            "url": "https://www.youtube.com/watch?v=aYReB7nY5Ds",
+            "primary_date": "2026-12-30T09:00:39Z",
+            "decision": "hold_stronger_da_angle_and_visual_review",
+            "reason": "2/12planches vues ; duo acoustique extérieur, tissus et fleurs en fond, parapluie. Les accessoires observés ne démontrent pas encore un angle DA suffisamment spécifique."
+          },
+          {
+            "project": "Jarod Termine 2026",
+            "url": "https://www.youtube.com/watch?v=TdM6zMrTcPY",
+            "primary_date": "2026-12-29T18:32:34Z",
+            "decision": "hold_stronger_da_angle_and_visual_review",
+            "reason": "3/13planches vues ; lieux urbains, champs et cadres déformés, cohérence d’ensemble non établie. Pas publication depuis trois effets ou une célébrité."
+          },
+          {
+            "project": "RESCENE Pretty Girl SBS",
+            "url": "https://www.youtube.com/watch?v=gCvNleRiO3M",
+            "decision": "prior_hold_retained_partial_visual_review",
+            "reason": "Nouvellesplanches5et10 vues après0–2du30,5/13total. Motifs ornementaux, groupes en noir/blanc et réactions ; pas mécanisme DA distinct suffisamment démontré. Ne pas monter la note pour compléter5fiches."
+          },
+          {
+            "project": "PLSN Some Top Tour Designs / Bon Jovi",
+            "decision": "retrospective_without_new_da_revelation",
+            "reason": "DeuxarticlesHTTP200 et texte lus ; bilan du30 renvoie explicitement àcouvertureaoût2026 pourBonJovi. Pas nouveauté2026 de projet assimilée àrévélation72h."
+          },
+          {
+            "project": "STARLIGHT EXPRESS capture / autres RSS théâtre",
+            "decision": "hold_new_staging_evidence",
+            "reason": "Articledu30ouvert sur nouveau streaming de capture ; pas accès et séquence de nouvelle conception scénique examinés. Annonce seule hors sélection."
+          },
+          {
+            "project": "La Rvfleuze Poupée",
+            "decision": "future_release_teaser_only",
+            "reason": "Annonce31 pour sortie1janvier18h, teaser ne remplace pas film complet ; pas publication anticipée."
+          },
+          {
+            "project": "SZA Low / Ken Carson deaf note / Samba BaeYaw / Spice MissWorldBody / WIISHES OverSpirit / MrsGreenApple lulu",
+            "decision": "duplicates_already_published",
+            "reason": "Repérés dans prospection, dédoublonnés sur historique des trois JSON. Aucune nouvelle fiche depuis une autre source."
+          },
+          {
+            "project": "Natalie Ebichu",
+            "decision": "source_human_verification_not_bypassed",
+            "reason": "HTTP405 écranCAPTCHA ; aucun contournement. Recoupement disponible par Kyodo et description officielle ; articleNatalie non déclaré lu."
+          }
+        ],
+        "novelty": "Créneau6h repris après déclenchement10h06Paris, sans substitution par le midi futur. Trois nouvelles identités, toutes films officiels du30dans24h, ordre clip/showTV/clip. Sélection élargie àdouzeprimaires et aux attentes déjà consignées ; autres pistes conservées, aucune quatrième fiche faible pour volume.",
+        "historical_recovery": "Preuve exacte du30soir résolue dans suivi précédent et conservée.16hdu30 et autrescréneauxhistoriques restent ouverts, séparés et hors décompte. RemaVelvet retenu seulement après nouvel accès public et examen effectif ; ancienne indisponibilité conservée."
+      }
     }
   },
   "next_wave_preparation": {
@@ -49298,7 +49641,7 @@
       "sosocamo-face-tat-croix-source-lumiere-2026"
     ]
   },
-  "updated_at": "2026-12-31T09:06:09.805Z",
+  "updated_at": "2026-12-31T09:14:07.785Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -50608,10 +50951,10 @@
       "2026-12-19-16h",
       "2026-12-30-16h"
     ],
-    "next_action": "Reprendre le créneau6h du31 : sélection éditoriale et analyse des pistes, contrôle des visuels et de la nouveauté, publication seulement après validation puis preuve publique exacte. Le créneau16h du30 reste séparément ouvert.",
+    "next_action": "Publier les trois JSON éditoriaux ensemble pour6h puis vérifier Pages, artefactChromium exact et captures ; ne compter la vague qu’après cette preuve.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "editorial_pass_not_recorded_before_delayed_followup",
+    "status": "editorial_review_complete_pending_publication",
     "last_verified_publication_commit": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
@@ -56083,7 +56426,7 @@
       "user_action_required": false,
       "note": "Reprise du suivi6h30 retardé : aucune publication ni décision éditoriale validée pour le31 matin. La preuve retrouvée du30 soir ne compte pas pour ce créneau. Reprendre le passage éditorial et ses pistes au prochain passage ; cette alerte ne publie aucune fiche."
     },
-    "last_editorial_update_at": "2026-12-30T11:26:31.172Z",
+    "last_editorial_update_at": "2026-12-31T09:14:07.785Z",
     "last_verified_slot": "2026-12-30-20h",
     "next_editorial_slot": "2026-12-31-12h",
     "resume_editorial_slot": "2026-12-31-06h",
