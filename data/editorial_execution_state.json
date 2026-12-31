@@ -50140,30 +50140,203 @@
         "capture_limit": "Minjeong etINI maxresofficielles1280px ;OmSoomhq3officielle480px, définitionmodeste. Imagesdécodées dansChromium. Bandeaufixe recouvrantpartiellement lescaptureslongues conservé comme limite."
       },
       "latest_check": {
-        "automation_id": "radar-da-veille-ditoriale",
         "slot": "2026-12-31-16h",
-        "checked_at": "2026-12-31T16:26:34.130Z",
+        "checked_at": "2026-12-31T16:27:39.597Z",
         "head": "bb6b8008b863410f5892a45e66a11b6678193b29",
         "base": "91894fa1538db8e0a15d41ae45fa73f082e6361e",
+        "publication_at": "2026-12-31T16:24:04.282Z",
         "projects": [
           "minjeong-ringing-camescope-deux-temps-2026",
           "ini-lose-to-love-me-costume-ecran-echelles-2026",
           "kim-heesoo-om-soom-images-memoire-2026"
         ],
         "count": 3,
-        "status": "public_verified",
-        "verified_at": "2026-12-31T16:25:19.193Z",
-        "artifact_id": 18343947766,
-        "artifact_digest_matches_github": true,
+        "feed_count": 475,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
         "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18343947766,
+        "artifact_sha256": "a08734acf887f17251018413e65c4a3e2a90c3128806204b09f070688119ac07",
+        "artifact_digest_matches_github": true,
         "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52999023029,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "bb6b8008b863410f5892a45e66a11b6678193b29"
+          },
+          {
+            "id": 52999025131,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "bb6b8008b863410f5892a45e66a11b6678193b29"
+          }
+        ],
         "public_three_json_equal_editorial_commit": true,
-        "screenshots_viewed": 3,
-        "flux_screenshots_viewed": 1,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "b8f825f4192504baaa931973f91f9f0ddf951126",
+        "current_report_dates": {
+          "coverage": "2026-12-31T16:20:28.882505+00:00",
+          "inspection": "2026-12-31T16:20:44.639542+00:00",
+          "brief": "2026-12-31T16:20:51.522443+00:00",
+          "rss": "2026-12-31T16:20:51.630942+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 431,
+          "inspection": 415,
+          "brief": 408,
+          "rss": 408
+        },
         "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52966702612,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-31T12:42:55Z"
+          },
+          {
+            "id": 52964816638,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-31T12:29:37Z"
+          },
+          {
+            "id": 52964804026,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-31T12:29:32Z"
+          },
+          {
+            "id": 52961555830,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-31T12:06:16Z"
+          }
+        ],
+        "sources_opened": 160,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "automation_id": "radar-da-alerte-de-suivi",
+        "triggered_at": "2026-12-31T16:27:07.917Z",
+        "nominal_followup_at": "2026-12-31T15:30:00Z",
+        "status": "public_verified",
         "user_action_required": false,
         "notification_required": false
-      }
+      },
+      "followup": {
+        "slot": "2026-12-31-16h",
+        "checked_at": "2026-12-31T16:27:39.597Z",
+        "head": "bb6b8008b863410f5892a45e66a11b6678193b29",
+        "base": "91894fa1538db8e0a15d41ae45fa73f082e6361e",
+        "publication_at": "2026-12-31T16:24:04.282Z",
+        "projects": [
+          "minjeong-ringing-camescope-deux-temps-2026",
+          "ini-lose-to-love-me-costume-ecran-echelles-2026",
+          "kim-heesoo-om-soom-images-memoire-2026"
+        ],
+        "count": 3,
+        "feed_count": 475,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18343947766,
+        "artifact_sha256": "a08734acf887f17251018413e65c4a3e2a90c3128806204b09f070688119ac07",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52999023029,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "bb6b8008b863410f5892a45e66a11b6678193b29"
+          },
+          {
+            "id": 52999025131,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "bb6b8008b863410f5892a45e66a11b6678193b29"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "b8f825f4192504baaa931973f91f9f0ddf951126",
+        "current_report_dates": {
+          "coverage": "2026-12-31T16:20:28.882505+00:00",
+          "inspection": "2026-12-31T16:20:44.639542+00:00",
+          "brief": "2026-12-31T16:20:51.522443+00:00",
+          "rss": "2026-12-31T16:20:51.630942+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 431,
+          "inspection": 415,
+          "brief": 408,
+          "rss": 408
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52966702612,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-31T12:42:55Z"
+          },
+          {
+            "id": 52964816638,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-31T12:29:37Z"
+          },
+          {
+            "id": 52964804026,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-31T12:29:32Z"
+          },
+          {
+            "id": 52961555830,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-31T12:06:16Z"
+          }
+        ],
+        "sources_opened": 160,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "automation_id": "radar-da-alerte-de-suivi",
+        "triggered_at": "2026-12-31T16:27:07.917Z",
+        "nominal_followup_at": "2026-12-31T15:30:00Z",
+        "status": "public_verified",
+        "user_action_required": false,
+        "notification_required": false
+      },
+      "last_followup_checked_at": "2026-12-31T16:27:39.597Z",
+      "last_followup_status": "public_verified"
     }
   },
   "next_wave_preparation": {
@@ -50250,7 +50423,7 @@
       "sosocamo-face-tat-croix-source-lumiere-2026"
     ]
   },
-  "updated_at": "2026-12-31T16:26:34.130Z",
+  "updated_at": "2026-12-31T16:27:39.597Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -51185,9 +51358,9 @@
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": "2026-12-31-12h",
-      "last_followup_checked_at": "2026-12-31T09:06:09.805Z",
-      "last_followup_slot": "2026-12-31-06h",
-      "last_followup_status": "editorial_pass_not_recorded_before_delayed_followup",
+      "last_followup_checked_at": "2026-12-31T16:27:39.597Z",
+      "last_followup_slot": "2026-12-31-16h",
+      "last_followup_status": "public_verified",
       "notes": "Deux créneaux du31 vérifiés :6h et16h repris tardivement, sixidentités uniques. Midi interrompu restehors décompte,20h àvenir ;pas ponctualité ou quatre-sur-quatre revendiqués."
     }
   },
@@ -51534,7 +51707,7 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-31T16:26:34.130Z",
+    "checked_at": "2026-12-31T16:27:39.597Z",
     "slot": "2026-12-31-16h",
     "priority": null,
     "other_incomplete_slots": [
@@ -51565,12 +51738,12 @@
     "next_action": "Préparer20h etreprendre séparément12hinterrompu,16hdu30etautrescréneauxhistoriques. PistesMrsGREENAPPLEBrandNew,CouldaBeenUs,Jarod,nerdina conservéesavec leurslimites. Ne pasrecompterlesfichesde16h.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "current_afternoon_public_verified",
+    "status": "afternoon_followup_public_verified",
     "last_verified_publication_commit": "bb6b8008b863410f5892a45e66a11b6678193b29",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Trois fichesde16h vérifiées. Sixnouvellesidentités du31, maismidi resteincomplet etlescréneauxlivrésenretard. Aucun quatre-sur-quatre ou nouvellevalidationhistorique3/9 revendiqués.",
+    "note": "Suivi16h30 déclenché tardivement17h27Paris. TroisJSONpublics identiques au commit éditorial ;PagesetChromium réussis,verification.json reludansZIP etidentités exactes, rapports frais etcohérents. Aucuncollecteuractif, aucune nouvellepublication par cettealerte. Midi resteouvert séparément.",
     "resolution": {
       "status": "resolved_by_later_editorial_wave",
       "slot": "2026-12-31-06h",
@@ -57082,30 +57255,128 @@
         "publications_during_editorial_wave": 3,
         "notification_required": false,
         "user_action_required": false
+      },
+      {
+        "automation_id": "radar-da-veille-ditoriale",
+        "slot": "2026-12-31-16h",
+        "checked_at": "2026-12-31T16:26:34.130Z",
+        "head": "bb6b8008b863410f5892a45e66a11b6678193b29",
+        "base": "91894fa1538db8e0a15d41ae45fa73f082e6361e",
+        "projects": [
+          "minjeong-ringing-camescope-deux-temps-2026",
+          "ini-lose-to-love-me-costume-ecran-echelles-2026",
+          "kim-heesoo-om-soom-images-memoire-2026"
+        ],
+        "count": 3,
+        "status": "public_verified",
+        "verified_at": "2026-12-31T16:25:19.193Z",
+        "artifact_id": 18343947766,
+        "artifact_digest_matches_github": true,
+        "verification_json_read_directly_from_zip": true,
+        "exact_verified_new_projects": true,
+        "public_three_json_equal_editorial_commit": true,
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "reports_fresh_at_publication": true,
+        "user_action_required": false,
+        "notification_required": false
       }
     ],
     "latest_check": {
-      "automation_id": "radar-da-veille-ditoriale",
       "slot": "2026-12-31-16h",
-      "checked_at": "2026-12-31T16:26:34.130Z",
+      "checked_at": "2026-12-31T16:27:39.597Z",
       "head": "bb6b8008b863410f5892a45e66a11b6678193b29",
       "base": "91894fa1538db8e0a15d41ae45fa73f082e6361e",
+      "publication_at": "2026-12-31T16:24:04.282Z",
       "projects": [
         "minjeong-ringing-camescope-deux-temps-2026",
         "ini-lose-to-love-me-costume-ecran-echelles-2026",
         "kim-heesoo-om-soom-images-memoire-2026"
       ],
       "count": 3,
-      "status": "public_verified",
-      "verified_at": "2026-12-31T16:25:19.193Z",
-      "artifact_id": 18343947766,
-      "artifact_digest_matches_github": true,
+      "feed_count": 475,
+      "commit_exactly_three_editorial_files": true,
+      "registry_wave_exact": true,
+      "unique_registration": true,
       "verification_json_read_directly_from_zip": true,
+      "artifact_id": 18343947766,
+      "artifact_sha256": "a08734acf887f17251018413e65c4a3e2a90c3128806204b09f070688119ac07",
+      "artifact_digest_matches_github": true,
       "exact_verified_new_projects": true,
+      "runs": [
+        {
+          "id": 52999023029,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "head": "bb6b8008b863410f5892a45e66a11b6678193b29"
+        },
+        {
+          "id": 52999025131,
+          "name": "RADAR DA — rendu public",
+          "status": "completed",
+          "conclusion": "success",
+          "head": "bb6b8008b863410f5892a45e66a11b6678193b29"
+        }
+      ],
       "public_three_json_equal_editorial_commit": true,
-      "screenshots_viewed": 3,
-      "flux_screenshots_viewed": 1,
+      "current_head_three_json_equal_editorial_commit": true,
+      "current_head": "b8f825f4192504baaa931973f91f9f0ddf951126",
+      "current_report_dates": {
+        "coverage": "2026-12-31T16:20:28.882505+00:00",
+        "inspection": "2026-12-31T16:20:44.639542+00:00",
+        "brief": "2026-12-31T16:20:51.522443+00:00",
+        "rss": "2026-12-31T16:20:51.630942+00:00"
+      },
+      "report_age_seconds": {
+        "coverage": 431,
+        "inspection": 415,
+        "brief": 408,
+        "rss": 408
+      },
       "reports_fresh_at_publication": true,
+      "reports_fresh_now": true,
+      "reports_coherent": true,
+      "active_collectors": [],
+      "latest_collectors": [
+        {
+          "id": 52966702612,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-31T12:42:55Z"
+        },
+        {
+          "id": 52964816638,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-31T12:29:37Z"
+        },
+        {
+          "id": 52964804026,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-31T12:29:32Z"
+        },
+        {
+          "id": 52961555830,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-31T12:06:16Z"
+        }
+      ],
+      "sources_opened": 160,
+      "sources_attempted": 182,
+      "rss_parsed": 41,
+      "rss_failed": 2,
+      "publications_during_alert": 0,
+      "automation_id": "radar-da-alerte-de-suivi",
+      "triggered_at": "2026-12-31T16:27:07.917Z",
+      "nominal_followup_at": "2026-12-31T15:30:00Z",
+      "status": "public_verified",
       "user_action_required": false,
       "notification_required": false
     },
@@ -57116,27 +57387,100 @@
     "resolved_slot": "2026-12-31-16h",
     "latest_editorial_verified_slot": "2026-12-31-16h",
     "last_check": {
-      "automation_id": "radar-da-veille-ditoriale",
       "slot": "2026-12-31-16h",
-      "checked_at": "2026-12-31T16:26:34.130Z",
+      "checked_at": "2026-12-31T16:27:39.597Z",
       "head": "bb6b8008b863410f5892a45e66a11b6678193b29",
       "base": "91894fa1538db8e0a15d41ae45fa73f082e6361e",
+      "publication_at": "2026-12-31T16:24:04.282Z",
       "projects": [
         "minjeong-ringing-camescope-deux-temps-2026",
         "ini-lose-to-love-me-costume-ecran-echelles-2026",
         "kim-heesoo-om-soom-images-memoire-2026"
       ],
       "count": 3,
-      "status": "public_verified",
-      "verified_at": "2026-12-31T16:25:19.193Z",
-      "artifact_id": 18343947766,
-      "artifact_digest_matches_github": true,
+      "feed_count": 475,
+      "commit_exactly_three_editorial_files": true,
+      "registry_wave_exact": true,
+      "unique_registration": true,
       "verification_json_read_directly_from_zip": true,
+      "artifact_id": 18343947766,
+      "artifact_sha256": "a08734acf887f17251018413e65c4a3e2a90c3128806204b09f070688119ac07",
+      "artifact_digest_matches_github": true,
       "exact_verified_new_projects": true,
+      "runs": [
+        {
+          "id": 52999023029,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "head": "bb6b8008b863410f5892a45e66a11b6678193b29"
+        },
+        {
+          "id": 52999025131,
+          "name": "RADAR DA — rendu public",
+          "status": "completed",
+          "conclusion": "success",
+          "head": "bb6b8008b863410f5892a45e66a11b6678193b29"
+        }
+      ],
       "public_three_json_equal_editorial_commit": true,
-      "screenshots_viewed": 3,
-      "flux_screenshots_viewed": 1,
+      "current_head_three_json_equal_editorial_commit": true,
+      "current_head": "b8f825f4192504baaa931973f91f9f0ddf951126",
+      "current_report_dates": {
+        "coverage": "2026-12-31T16:20:28.882505+00:00",
+        "inspection": "2026-12-31T16:20:44.639542+00:00",
+        "brief": "2026-12-31T16:20:51.522443+00:00",
+        "rss": "2026-12-31T16:20:51.630942+00:00"
+      },
+      "report_age_seconds": {
+        "coverage": 431,
+        "inspection": 415,
+        "brief": 408,
+        "rss": 408
+      },
       "reports_fresh_at_publication": true,
+      "reports_fresh_now": true,
+      "reports_coherent": true,
+      "active_collectors": [],
+      "latest_collectors": [
+        {
+          "id": 52966702612,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-31T12:42:55Z"
+        },
+        {
+          "id": 52964816638,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-31T12:29:37Z"
+        },
+        {
+          "id": 52964804026,
+          "name": "RADAR DA - collecte RSS et audit",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-31T12:29:32Z"
+        },
+        {
+          "id": 52961555830,
+          "name": "RADAR DA — collecte des sources",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-31T12:06:16Z"
+        }
+      ],
+      "sources_opened": 160,
+      "sources_attempted": 182,
+      "rss_parsed": 41,
+      "rss_failed": 2,
+      "publications_during_alert": 0,
+      "automation_id": "radar-da-alerte-de-suivi",
+      "triggered_at": "2026-12-31T16:27:07.917Z",
+      "nominal_followup_at": "2026-12-31T15:30:00Z",
+      "status": "public_verified",
       "user_action_required": false,
       "notification_required": false
     },
