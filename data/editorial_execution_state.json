@@ -5799,6 +5799,49 @@
             "text": "Les lumières du public donnent un volume au stade, tandis que les écrans rendent aux artistes une échelle humaine."
           }
         ]
+      },
+      {
+        "id": "2026-12-30-20h",
+        "slot": "2026-12-30-20h",
+        "status": "public_verified",
+        "projects": [
+          "spice-miss-world-body-podium-parade-2026",
+          "sbs-top6-ballad-images-parcours-groupe-2026",
+          "wiishes-over-spirit-contours-lumiere-noir-2026"
+        ],
+        "count": 3,
+        "publication_commit": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 469,
+        "published_at": "2026-12-30T19:18:17.416Z",
+        "pages_run_id": 52821868728,
+        "render_run_id": 52821870378,
+        "verified_at": "2026-12-31T08:58:53.354Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52821868728",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52821870378",
+        "artifact_id": 18317618195,
+        "artifact_sha256": "9d76ba39fa31a5f69c9ecabbe4033555f3d6d2c624a0d5b5dbdcb3ba5944eaec",
+        "proof_head": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+        "proof_base": "6a68801536e35fe2e39772b2934f4f510c61d20d",
+        "verified_new_projects": [
+          "spice-miss-world-body-podium-parade-2026",
+          "sbs-top6-ballad-images-parcours-groupe-2026",
+          "wiishes-over-spirit-contours-lumiere-noir-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "spice-miss-world-body-podium-parade-2026",
+            "text": "Les mêmes signes d’appartenance servent d’abord à distinguer les participantes, puis à composer un rassemblement."
+          },
+          {
+            "project_id": "sbs-top6-ballad-images-parcours-groupe-2026",
+            "text": "L’écran apporte une mémoire individuelle au tableau, tandis que le plateau donne une forme commune au présent."
+          },
+          {
+            "project_id": "wiishes-over-spirit-contours-lumiere-noir-2026",
+            "text": "L’espace du groupe tient à un ensemble de fragments visibles, sans qu’il soit nécessaire de dévoiler tout le lieu."
+          }
+        ]
       }
     ],
     "current_recovery": {
@@ -48049,12 +48092,12 @@
     "2026-12-30-20h": {
       "scheduled_checkin_at": "2026-12-30T19:02:00.731Z",
       "due_at": "2026-12-30T19:00:00Z",
-      "status": "in_progress",
-      "stage": "editorial_review_complete_pending_publication",
-      "checked_at": "2026-12-30T19:17:50.384Z",
-      "resume_required": true,
-      "public_render_verified": false,
-      "published_count": 0,
+      "status": "completed",
+      "stage": "public_verified",
+      "checked_at": "2026-12-31T09:01:13.278Z",
+      "resume_required": false,
+      "public_render_verified": true,
+      "published_count": 3,
       "repository_identity": {
         "repository_full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184,
@@ -48085,7 +48128,7 @@
         "fresh_at_preparation": true
       },
       "research_audit": {
-        "status": "completed_pending_publication_and_exact_public_proof",
+        "status": "published_public_verified",
         "dispatch_available": false,
         "credential_access_not_retried": true,
         "collection": "Au démarrage, rapports de11h59–12h15UTC périmés et aucun collecteur actif sur100 exécutions publiques. Connecteur sans workflow_dispatch ; repli public local existant utilisé pour les deux groupes périmés, sans accès aux identifiants. Rapports rafraîchis vers19h03UTC :162/182 ouvertures mécaniques,20erreurs,7016liens ;159/160 inspections et106candidats images ;36titres du brief et34titres RSS parcourus. Pas162lectures éditoriales. RSS41/43 :JackMorton etBP&O403, aucun contournement.",
@@ -48116,7 +48159,7 @@
               "freshness": 2
             },
             "total": 17,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture selon BASE_ANALYSE_DA, synthèse locale : Landis et Street pour costume et place dans le groupe ; Barnwell pour attribut qui change de fonction avec le lieu. Onze planches réellement examinées, pas écoute ou propos des paroles déduits. Pas concours réel, nationalité réelle de chaque participante, classement, victoire, intention politique ou psychologie des personnes attribués. La lecture porte sur des codes de mise en scène observés. Cover maxres et hq1 trop dénudées pour la carte : hq2 de 480 pixels réellement vue et retenue, portrait en hauts blancs ; définition modeste assumée. Pas génération ou substitution. Crédits Derek Baines et Roland Banks établis par la description primaire.",
             "evidence": [
@@ -48143,7 +48186,7 @@
               "freshness": 3
             },
             "total": 17,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture à partir de la synthèse BASE_ANALYSE_DA : Auslander pour distinguer corps présents, écran de salle et cadrage télévisé ; Block pour unité par couleur et différences de cadrage. Quinze planches réellement vues. Pas écoute des deux chansons, synchronisation entre image projetée et voix, ni récit de chaque extrait reconstitués. Images d’autres prestations reconnues par leurs costumes et leur cadrage distincts ; pas datation précise inventée. Pas groupe permanent, nouveau classement ou nouvelle finale annoncé : prestation des six finalistes dans un autre événement. La réception émue de tous les invités n’est pas généralisée depuis les plans de réactions. Maxres officielle habillée réellement examinée.",
             "evidence": [
@@ -48174,7 +48217,7 @@
               "freshness": 3
             },
             "total": 15,
-            "decision": "selected_pending_exact_public_proof",
+            "decision": "published_public_verified",
             "veto_pass": true,
             "reread": "Seconde lecture depuis BASE_ANALYSE_DA, synthèse locale : Palmer pour ce que la lumière fait apparaître ou disparaître ; Block pour valeurs, contours et intervalles. Douze planches réellement examinées, pas écoute, dynamique d’interprétation ou rythme de montage inventés. Le noir décrit l’image, pas un matériau de plateau ou un studio physiquement certifié. Aucun nombre de projecteurs, marque, technologie, plan lumière ou bascule continue déduits. Le film ne prouve pas l’identité de chaque personnage de rue ou une histoire de dépassement ; ces lectures restent hors de la fiche. Choix modeste noté15, analyse limitée au mécanisme de lisibilité effectivement observable. Maxres habillée réellement vue, crédit du diffuseur enregistré, aucune équipe visuelle inventée.",
             "evidence": [
@@ -48277,15 +48320,416 @@
       },
       "resume_plan": {
         "slot": "2026-12-30-20h",
-        "first_step": "publish_three_editorial_json_then_verify_exact_public_artifact",
+        "first_step": "completed",
+        "completed_at": "2026-12-31T08:58:53.354Z"
+      },
+      "notes": "Reprise du créneau du30 décembre20h pendant le suivi retardé du31. Trois fiches du commit original c1dc0950826ed11973db48bff24a3a80bb128d2b, aucune republication ni nouvelle identité. Pages initialement annulé et premier contrôle échoué sur Version publique différente pour feed ; reprise ciblée des tâches existantes, désormais réussies. verification.json relu directement dans leZIP, SHA et trois identités exactes, empreinte GitHub concordante, trois JSON publics égaux au commit, quatre captures réellement examinées. Vague comptée seulement après la preuve du31 à08:58:53UTC.16h du30 et6h du31 restent séparés et incomplets.",
+      "publication": {
+        "id": "2026-12-30-20h",
+        "slot": "2026-12-30-20h",
+        "status": "public_verified",
         "projects": [
           "spice-miss-world-body-podium-parade-2026",
           "sbs-top6-ballad-images-parcours-groupe-2026",
           "wiishes-over-spirit-contours-lumiere-noir-2026"
         ],
-        "zero_publication_decision_validated": false
+        "count": 3,
+        "publication_commit": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+        "trigger": "scheduled_editorial_wave",
+        "feed_count": 469,
+        "published_at": "2026-12-30T19:18:17.416Z",
+        "pages_run_id": 52821868728,
+        "render_run_id": 52821870378,
+        "verified_at": "2026-12-31T08:58:53.354Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52821868728",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/52821870378",
+        "artifact_id": 18317618195,
+        "artifact_sha256": "9d76ba39fa31a5f69c9ecabbe4033555f3d6d2c624a0d5b5dbdcb3ba5944eaec",
+        "proof_head": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+        "proof_base": "6a68801536e35fe2e39772b2934f4f510c61d20d",
+        "verified_new_projects": [
+          "spice-miss-world-body-podium-parade-2026",
+          "sbs-top6-ballad-images-parcours-groupe-2026",
+          "wiishes-over-spirit-contours-lumiere-noir-2026"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "spice-miss-world-body-podium-parade-2026",
+            "text": "Les mêmes signes d’appartenance servent d’abord à distinguer les participantes, puis à composer un rassemblement."
+          },
+          {
+            "project_id": "sbs-top6-ballad-images-parcours-groupe-2026",
+            "text": "L’écran apporte une mémoire individuelle au tableau, tandis que le plateau donne une forme commune au présent."
+          },
+          {
+            "project_id": "wiishes-over-spirit-contours-lumiere-noir-2026",
+            "text": "L’espace du groupe tient à un ensemble de fragments visibles, sans qu’il soit nécessaire de dévoiler tout le lieu."
+          }
+        ]
       },
-      "notes": "Sélection et seconde lecture achevées ; aucune vague comptée avant preuve Chromium exacte et examen visuel."
+      "committed_project_count": 3,
+      "publication_verification": {
+        "pages": {
+          "run_id": 52821868728,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+        },
+        "chromium": {
+          "run_id": 52821870378,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "followup": {
+        "slot": "2026-12-30-20h",
+        "checked_at": "2026-12-31T09:01:51.034Z",
+        "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+        "base": "6a68801536e35fe2e39772b2934f4f510c61d20d",
+        "publication_at": "2026-12-30T19:18:17.416Z",
+        "projects": [
+          "spice-miss-world-body-podium-parade-2026",
+          "sbs-top6-ballad-images-parcours-groupe-2026",
+          "wiishes-over-spirit-contours-lumiere-noir-2026"
+        ],
+        "count": 3,
+        "feed_count": 469,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18317618195,
+        "artifact_sha256": "9d76ba39fa31a5f69c9ecabbe4033555f3d6d2c624a0d5b5dbdcb3ba5944eaec",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52821868728,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+          },
+          {
+            "id": 52821870378,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+        "current_report_dates": {
+          "coverage": "2026-12-31T08:58:40.316039+00:00",
+          "inspection": "2026-12-31T08:58:56.192768+00:00",
+          "brief": "2026-12-31T08:59:02.604050+00:00",
+          "rss": "2026-12-31T08:59:02.731446+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 191,
+          "inspection": 175,
+          "brief": 168,
+          "rss": 168
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52837768704,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:52:49Z"
+          },
+          {
+            "id": 52837128816,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:48:50Z"
+          },
+          {
+            "id": 52837107576,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:48:42Z"
+          },
+          {
+            "id": 52835362933,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:38:05Z"
+          }
+        ],
+        "sources_opened": 160,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "automation_id": "radar-da-alerte-de-suivi",
+        "status": "public_verified_after_original_jobs_retry",
+        "artifact_available": true,
+        "verification_counted": true,
+        "verified_at": "2026-12-31T08:58:53.354Z",
+        "user_action_required": false,
+        "notification_required": false
+      },
+      "latest_check": {
+        "slot": "2026-12-30-20h",
+        "checked_at": "2026-12-31T09:01:51.034Z",
+        "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+        "base": "6a68801536e35fe2e39772b2934f4f510c61d20d",
+        "publication_at": "2026-12-30T19:18:17.416Z",
+        "projects": [
+          "spice-miss-world-body-podium-parade-2026",
+          "sbs-top6-ballad-images-parcours-groupe-2026",
+          "wiishes-over-spirit-contours-lumiere-noir-2026"
+        ],
+        "count": 3,
+        "feed_count": 469,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18317618195,
+        "artifact_sha256": "9d76ba39fa31a5f69c9ecabbe4033555f3d6d2c624a0d5b5dbdcb3ba5944eaec",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52821868728,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+          },
+          {
+            "id": 52821870378,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+        "current_report_dates": {
+          "coverage": "2026-12-31T08:58:40.316039+00:00",
+          "inspection": "2026-12-31T08:58:56.192768+00:00",
+          "brief": "2026-12-31T08:59:02.604050+00:00",
+          "rss": "2026-12-31T08:59:02.731446+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 191,
+          "inspection": 175,
+          "brief": 168,
+          "rss": 168
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52837768704,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:52:49Z"
+          },
+          {
+            "id": 52837128816,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:48:50Z"
+          },
+          {
+            "id": 52837107576,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:48:42Z"
+          },
+          {
+            "id": 52835362933,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:38:05Z"
+          }
+        ],
+        "sources_opened": 160,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "automation_id": "radar-da-alerte-de-suivi",
+        "status": "public_verified_after_original_jobs_retry",
+        "artifact_available": true,
+        "verification_counted": true,
+        "verified_at": "2026-12-31T08:58:53.354Z",
+        "user_action_required": false,
+        "notification_required": false
+      },
+      "last_followup_checked_at": "2026-12-31T09:01:51.034Z",
+      "last_followup_status": "public_verified_after_original_jobs_retry",
+      "recovery_checkpoint": {
+        "branch": "radar-recovery/2026-12-30-20h-proof-wait",
+        "publication_commit": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+        "main_head_kept_at_publication": true,
+        "reason": "Conserver une preuve distante de reprise sans pousser un nouvel état sur main pendant que la construction Pages originale attend son runner.",
+        "commit": "3a931732e53631d262d934cc2f19f14db65e5159",
+        "status": "resolved_by_exact_original_publication_proof",
+        "resolved_at": "2026-12-31T09:06:09.805Z",
+        "artifact_id": 18317618195,
+        "note": "Branche conservée en archive ; état final reporté sur main après succès des reprises."
+      },
+      "public_visual_review": {
+        "checked_at": "2026-12-31T09:01:13.278Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 52821870378,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "spice-miss-world-body-podium-parade-2026",
+          "sbs-top6-ballad-images-parcours-groupe-2026",
+          "wiishes-over-spirit-contours-lumiere-noir-2026"
+        ],
+        "result": "Trois cartes et flux réellement vus : portrait habillé de Spice en hq2 chargé, photos officielles TOP6 etWIISHES chargées, décryptages ouverts, intérêts DA identiques aux analyses et surlignages lisibles. Pas schéma ou substitution. Le bandeau fixe recouvre toujours une partie des captures longues ; pas de réparation de l’interface dans ce suivi.",
+        "capture_limit": "Le bandeau fixe recouvre une bande des captures longues, dont une partie de L’essentiel. Spice : vignette officielle hq2 de480pixels, agrandie et de définition modeste. TOP6 etWIISHES : maxres officielles de1280pixels. Images chargées et décryptages ouverts réellement examinés ; aucune correction d’interface dans ce suivi."
+      },
+      "followup_checks": [
+        {
+          "automation_id": "radar-da-alerte-de-suivi",
+          "slot": "2026-12-30-20h",
+          "checked_at": "2026-12-30T19:31:13.996Z",
+          "triggered_at": "2026-12-30T19:29:31.013Z",
+          "nominal_followup_at": "2026-12-30T19:30:00Z",
+          "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+          "base": "6a68801536e35fe2e39772b2934f4f510c61d20d",
+          "publication_at": "2026-12-30T19:18:17.416Z",
+          "projects": [
+            "spice-miss-world-body-podium-parade-2026",
+            "sbs-top6-ballad-images-parcours-groupe-2026",
+            "wiishes-over-spirit-contours-lumiere-noir-2026"
+          ],
+          "count": 3,
+          "committed_feed_count": 469,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": false,
+          "artifact_available": false,
+          "verification_counted": false,
+          "runs": [
+            {
+              "id": 52821868728,
+              "name": "pages build and deployment",
+              "status": "pending",
+              "conclusion": null,
+              "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+            },
+            {
+              "id": 52821870378,
+              "name": "RADAR DA — rendu public",
+              "status": "queued",
+              "conclusion": null,
+              "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+            }
+          ],
+          "public_data_checks": [
+            {
+              "name": "feed",
+              "equal_editorial_commit": false,
+              "equal_current_head": false,
+              "count": 466,
+              "found_project_ids": []
+            },
+            {
+              "name": "analyses",
+              "equal_editorial_commit": false,
+              "equal_current_head": false
+            },
+            {
+              "name": "published-projects",
+              "equal_editorial_commit": false,
+              "equal_current_head": false
+            }
+          ],
+          "current_report_dates": {
+            "coverage": "2026-12-30T19:03:05.550714+00:00",
+            "inspection": "2026-12-30T19:03:21.642743+00:00",
+            "brief": "2026-12-30T19:03:29.206060+00:00",
+            "rss": "2026-12-30T19:03:29.339484+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 1688,
+            "inspection": 1672,
+            "brief": 1665,
+            "rss": 1665
+          },
+          "reports_fresh_at_publication": true,
+          "reports_fresh_now": true,
+          "reports_coherent": true,
+          "active_collectors": [],
+          "sources_opened": 162,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "publications_during_alert": 0,
+          "status": "waiting_original_pages_and_chromium_runners",
+          "user_action_required": false
+        }
+      ],
+      "recovery_attempts": [
+        {
+          "checked_at": "2026-12-31T09:06:09.805Z",
+          "original_pages_run": 52821868728,
+          "original_render_run": 52821870378,
+          "original_pages_job": 163651628195,
+          "original_pages_conclusion": "cancelled",
+          "original_render_job": 163509381946,
+          "original_render_conclusion": "failure",
+          "observed_failure": "AssertionError [ERR_ASSERTION]: Version publique différente pour feed",
+          "observed_failure_at": "2026-12-30T23:43:22.6536998Z",
+          "rerun_pages_job": 163888562897,
+          "rerun_render_job": 163888580302,
+          "retry_attempt": 2,
+          "conclusion": "success",
+          "same_editorial_commit": true,
+          "new_publications": 0,
+          "artifact_id": 18317618195,
+          "verified_at": "2026-12-31T08:58:53.354Z",
+          "guard_run_historical": {
+            "run": 52838332452,
+            "job": 163565249977,
+            "data_validation": "success",
+            "freshness_validation": "failure_on_original_head",
+            "rerun": false,
+            "note": "Ancien commit avec rapports anciens ; rapports courants rafraîchis et validés séparément."
+          },
+          "collector_failure_causes_not_established": [
+            52837768704,
+            52837128816
+          ]
+        }
+      ]
     },
     "2026-12-30-16h": {
       "slot": "2026-12-30-16h",
@@ -48307,6 +48751,467 @@
         "slot": "2026-12-30-16h"
       },
       "notes": "Créneau séparé de20h, non compté et àreprendre. Ne pas traiter la vague du soir comme rattrapage de16h."
+    },
+    "2026-12-31-06h": {
+      "slot": "2026-12-31-06h",
+      "due_at": "2026-12-31T05:00:00Z",
+      "scheduled_checkin_at": "2026-12-31T08:56:42.505Z",
+      "checked_at": "2026-12-31T09:06:09.805Z",
+      "status": "incomplete",
+      "stage": "editorial_pass_not_recorded_before_delayed_followup",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "zero_publication_decision_validated": false,
+      "repository_identity": {
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184
+      },
+      "collection": {
+        "checked_at": "2026-12-31T09:01:51.034Z",
+        "report_dates": {
+          "coverage": "2026-12-31T08:58:40.316039+00:00",
+          "inspection": "2026-12-31T08:58:56.192768+00:00",
+          "brief": "2026-12-31T08:59:02.604050+00:00",
+          "rss": "2026-12-31T08:59:02.731446+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 191,
+          "inspection": 175,
+          "brief": 168,
+          "rss": 168
+        },
+        "reports_fresh": true,
+        "reports_coherent": true,
+        "method": "authorized_local_collection_fallback",
+        "report_commit": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+        "sources_attempted": 182,
+        "sources_opened": 160,
+        "source_errors": 22,
+        "links_collected": 6868,
+        "project_pages_attempted": 160,
+        "project_pages_opened": 159,
+        "image_candidates_unverified": 106,
+        "brief_candidates_unapproved": 36,
+        "rss_checked": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_candidates": 47,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52837768704,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:52:49Z"
+          },
+          {
+            "id": 52837128816,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:48:50Z"
+          },
+          {
+            "id": 52837107576,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:48:42Z"
+          },
+          {
+            "id": 52835362933,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:38:05Z"
+          }
+        ],
+        "note": "Ouvertures mécaniques et candidats non approuvés ; aucune analyse éditoriale de182sources revendiquée. Deux RSS HTTP403 conservés sans contournement."
+      },
+      "evidence": {
+        "head": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+        "registry_has_wave": false,
+        "note": "Aucun enregistrement du créneau6h du31 dans le registre ; cause du passage manquant non établie."
+      },
+      "followup": {
+        "automation_id": "radar-da-alerte-de-suivi",
+        "slot": "2026-12-31-06h",
+        "checked_at": "2026-12-31T09:06:09.805Z",
+        "triggered_at": "2026-12-31T08:56:42.505Z",
+        "due_at": "2026-12-31T05:00:00Z",
+        "nominal_followup_at": "2026-12-31T05:30:00Z",
+        "status": "editorial_pass_not_recorded_before_delayed_followup",
+        "repository_identity": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184
+        },
+        "current_head": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+        "registry_has_wave": false,
+        "published_count": 0,
+        "public_render_verified": false,
+        "zero_publication_decision_validated": false,
+        "resume_required": true,
+        "collection": {
+          "checked_at": "2026-12-31T09:01:51.034Z",
+          "report_dates": {
+            "coverage": "2026-12-31T08:58:40.316039+00:00",
+            "inspection": "2026-12-31T08:58:56.192768+00:00",
+            "brief": "2026-12-31T08:59:02.604050+00:00",
+            "rss": "2026-12-31T08:59:02.731446+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 191,
+            "inspection": 175,
+            "brief": 168,
+            "rss": 168
+          },
+          "reports_fresh": true,
+          "reports_coherent": true,
+          "method": "authorized_local_collection_fallback",
+          "report_commit": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+          "sources_attempted": 182,
+          "sources_opened": 160,
+          "source_errors": 22,
+          "links_collected": 6868,
+          "project_pages_attempted": 160,
+          "project_pages_opened": 159,
+          "image_candidates_unverified": 106,
+          "brief_candidates_unapproved": 36,
+          "rss_checked": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_candidates": 47,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 52837768704,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-30T20:52:49Z"
+            },
+            {
+              "id": 52837128816,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-30T20:48:50Z"
+            },
+            {
+              "id": 52837107576,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-30T20:48:42Z"
+            },
+            {
+              "id": 52835362933,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-30T20:38:05Z"
+            }
+          ],
+          "note": "Ouvertures mécaniques et candidats non approuvés ; aucune analyse éditoriale de182sources revendiquée. Deux RSS HTTP403 conservés sans contournement."
+        },
+        "previous_publication_recovery": {
+          "slot": "2026-12-30-20h",
+          "checked_at": "2026-12-31T09:01:51.034Z",
+          "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+          "base": "6a68801536e35fe2e39772b2934f4f510c61d20d",
+          "publication_at": "2026-12-30T19:18:17.416Z",
+          "projects": [
+            "spice-miss-world-body-podium-parade-2026",
+            "sbs-top6-ballad-images-parcours-groupe-2026",
+            "wiishes-over-spirit-contours-lumiere-noir-2026"
+          ],
+          "count": 3,
+          "feed_count": 469,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 18317618195,
+          "artifact_sha256": "9d76ba39fa31a5f69c9ecabbe4033555f3d6d2c624a0d5b5dbdcb3ba5944eaec",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 52821868728,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+            },
+            {
+              "id": 52821870378,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+          "current_report_dates": {
+            "coverage": "2026-12-31T08:58:40.316039+00:00",
+            "inspection": "2026-12-31T08:58:56.192768+00:00",
+            "brief": "2026-12-31T08:59:02.604050+00:00",
+            "rss": "2026-12-31T08:59:02.731446+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 191,
+            "inspection": 175,
+            "brief": 168,
+            "rss": 168
+          },
+          "reports_fresh_at_publication": true,
+          "reports_fresh_now": true,
+          "reports_coherent": true,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 52837768704,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-30T20:52:49Z"
+            },
+            {
+              "id": 52837128816,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-30T20:48:50Z"
+            },
+            {
+              "id": 52837107576,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-30T20:48:42Z"
+            },
+            {
+              "id": 52835362933,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-30T20:38:05Z"
+            }
+          ],
+          "sources_opened": 160,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "publications_during_alert": 0,
+          "automation_id": "radar-da-alerte-de-suivi",
+          "status": "public_verified_after_original_jobs_retry",
+          "artifact_available": true,
+          "verification_counted": true,
+          "verified_at": "2026-12-31T08:58:53.354Z",
+          "user_action_required": false,
+          "notification_required": false
+        },
+        "publications_during_alert": 0,
+        "notification_required": false,
+        "user_action_required": false,
+        "note": "Reprise du suivi6h30 retardé : aucune publication ni décision éditoriale validée pour le31 matin. La preuve retrouvée du30 soir ne compte pas pour ce créneau. Reprendre le passage éditorial et ses pistes au prochain passage ; cette alerte ne publie aucune fiche."
+      },
+      "latest_check": {
+        "automation_id": "radar-da-alerte-de-suivi",
+        "slot": "2026-12-31-06h",
+        "checked_at": "2026-12-31T09:06:09.805Z",
+        "triggered_at": "2026-12-31T08:56:42.505Z",
+        "due_at": "2026-12-31T05:00:00Z",
+        "nominal_followup_at": "2026-12-31T05:30:00Z",
+        "status": "editorial_pass_not_recorded_before_delayed_followup",
+        "repository_identity": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184
+        },
+        "current_head": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+        "registry_has_wave": false,
+        "published_count": 0,
+        "public_render_verified": false,
+        "zero_publication_decision_validated": false,
+        "resume_required": true,
+        "collection": {
+          "checked_at": "2026-12-31T09:01:51.034Z",
+          "report_dates": {
+            "coverage": "2026-12-31T08:58:40.316039+00:00",
+            "inspection": "2026-12-31T08:58:56.192768+00:00",
+            "brief": "2026-12-31T08:59:02.604050+00:00",
+            "rss": "2026-12-31T08:59:02.731446+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 191,
+            "inspection": 175,
+            "brief": 168,
+            "rss": 168
+          },
+          "reports_fresh": true,
+          "reports_coherent": true,
+          "method": "authorized_local_collection_fallback",
+          "report_commit": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+          "sources_attempted": 182,
+          "sources_opened": 160,
+          "source_errors": 22,
+          "links_collected": 6868,
+          "project_pages_attempted": 160,
+          "project_pages_opened": 159,
+          "image_candidates_unverified": 106,
+          "brief_candidates_unapproved": 36,
+          "rss_checked": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_candidates": 47,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 52837768704,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-30T20:52:49Z"
+            },
+            {
+              "id": 52837128816,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-30T20:48:50Z"
+            },
+            {
+              "id": 52837107576,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-30T20:48:42Z"
+            },
+            {
+              "id": 52835362933,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-30T20:38:05Z"
+            }
+          ],
+          "note": "Ouvertures mécaniques et candidats non approuvés ; aucune analyse éditoriale de182sources revendiquée. Deux RSS HTTP403 conservés sans contournement."
+        },
+        "previous_publication_recovery": {
+          "slot": "2026-12-30-20h",
+          "checked_at": "2026-12-31T09:01:51.034Z",
+          "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+          "base": "6a68801536e35fe2e39772b2934f4f510c61d20d",
+          "publication_at": "2026-12-30T19:18:17.416Z",
+          "projects": [
+            "spice-miss-world-body-podium-parade-2026",
+            "sbs-top6-ballad-images-parcours-groupe-2026",
+            "wiishes-over-spirit-contours-lumiere-noir-2026"
+          ],
+          "count": 3,
+          "feed_count": 469,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 18317618195,
+          "artifact_sha256": "9d76ba39fa31a5f69c9ecabbe4033555f3d6d2c624a0d5b5dbdcb3ba5944eaec",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 52821868728,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+            },
+            {
+              "id": 52821870378,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+          "current_report_dates": {
+            "coverage": "2026-12-31T08:58:40.316039+00:00",
+            "inspection": "2026-12-31T08:58:56.192768+00:00",
+            "brief": "2026-12-31T08:59:02.604050+00:00",
+            "rss": "2026-12-31T08:59:02.731446+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 191,
+            "inspection": 175,
+            "brief": 168,
+            "rss": 168
+          },
+          "reports_fresh_at_publication": true,
+          "reports_fresh_now": true,
+          "reports_coherent": true,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 52837768704,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-30T20:52:49Z"
+            },
+            {
+              "id": 52837128816,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-30T20:48:50Z"
+            },
+            {
+              "id": 52837107576,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-30T20:48:42Z"
+            },
+            {
+              "id": 52835362933,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-30T20:38:05Z"
+            }
+          ],
+          "sources_opened": 160,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "publications_during_alert": 0,
+          "automation_id": "radar-da-alerte-de-suivi",
+          "status": "public_verified_after_original_jobs_retry",
+          "artifact_available": true,
+          "verification_counted": true,
+          "verified_at": "2026-12-31T08:58:53.354Z",
+          "user_action_required": false,
+          "notification_required": false
+        },
+        "publications_during_alert": 0,
+        "notification_required": false,
+        "user_action_required": false,
+        "note": "Reprise du suivi6h30 retardé : aucune publication ni décision éditoriale validée pour le31 matin. La preuve retrouvée du30 soir ne compte pas pour ce créneau. Reprendre le passage éditorial et ses pistes au prochain passage ; cette alerte ne publie aucune fiche."
+      },
+      "last_followup_checked_at": "2026-12-31T09:06:09.805Z",
+      "last_followup_status": "editorial_pass_not_recorded_before_delayed_followup",
+      "resume_plan": {
+        "slot": "2026-12-31-06h",
+        "first_step": "resume_editorial_research_with_fresh_sources_and_recorded_holds"
+      },
+      "notes": "Reprise du suivi6h30 retardé : aucune publication ni décision éditoriale validée pour le31 matin. La preuve retrouvée du30 soir ne compte pas pour ce créneau. Reprendre le passage éditorial et ses pistes au prochain passage ; cette alerte ne publie aucune fiche."
     }
   },
   "next_wave_preparation": {
@@ -48393,7 +49298,7 @@
       "sosocamo-face-tat-croix-source-lumiere-2026"
     ]
   },
-  "updated_at": "2026-12-30T19:17:50.384Z",
+  "updated_at": "2026-12-31T09:06:09.805Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -49293,25 +50198,44 @@
       "notes": "Quatre créneaux du 29 décembre vérifiés, douze nouvelles identités uniques et 113 vagues régulières suivies. Journée complète en publications vérifiées, sans être ponctuelle : délais réels conservés, matin repris tardivement. Suivi de 20 h 30 achevé à 20:33:14 : preuve exacte et fraîcheur recontrôlées, zéro publication supplémentaire. Retards historiques ouverts, validations historiques inchangées. Prochaine veille le 30 décembre à 6 h Paris."
     },
     "2026-12-30": {
-      "checked_at": "2026-12-30T19:17:50.384Z",
+      "checked_at": "2026-12-31T09:01:13.278Z",
       "verified_slots": [
         "2026-12-30-06h",
-        "2026-12-30-12h"
+        "2026-12-30-12h",
+        "2026-12-30-20h"
       ],
-      "verified_new_projects": 7,
+      "verified_new_projects": 10,
       "incomplete_slots": [
         "2026-12-30-16h"
       ],
-      "upcoming_slots": [
-        "2026-12-30-20h"
-      ],
+      "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": "2026-12-30-16h",
-      "last_followup_checked_at": "2026-12-30T11:30:37.388Z",
-      "last_followup_slot": "2026-12-30-12h",
-      "last_followup_status": "verified_no_action_required",
-      "notes": "Matin et midi vérifiés, sept identités uniques. Vague de20h en préparation ;16h séparé, incomplet et hors décompte. Aucun total de quatre créneaux revendiqué."
+      "last_followup_checked_at": "2026-12-31T09:01:51.034Z",
+      "last_followup_slot": "2026-12-30-20h",
+      "last_followup_status": "public_verified_after_original_jobs_retry",
+      "notes": "Trois créneaux du30 vérifiés :matin repris tardivement, midi etsoir contrôlé finalement le31, soit dix identités uniques.116vagues régulières suivies.16h du30 reste incomplet et hors décompte ;aucun quatre-sur-quatre ni ponctualité quotidienne revendiqués. Les trois fiches du soir n’ajoutent aucun projet au créneau du31 matin."
+    },
+    "2026-12-31": {
+      "checked_at": "2026-12-31T09:06:09.805Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2026-12-31-06h"
+      ],
+      "upcoming_slots": [
+        "2026-12-31-12h",
+        "2026-12-31-16h",
+        "2026-12-31-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": "2026-12-31-06h",
+      "last_followup_checked_at": "2026-12-31T09:06:09.805Z",
+      "last_followup_slot": "2026-12-31-06h",
+      "last_followup_status": "editorial_pass_not_recorded_before_delayed_followup",
+      "notes": "Le suivi retardé reprend6h. Aucune nouvelle fiche du31 validée ; les trois fiches du30 soir restent comptées au30."
     }
   },
   "public_render_format_recovery": {
@@ -49657,9 +50581,9 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2026-12-30T11:30:37.388Z",
-    "slot": "2026-12-30-12h",
-    "priority": "2026-12-30-16h",
+    "checked_at": "2026-12-31T09:06:09.805Z",
+    "slot": "2026-12-31-06h",
+    "priority": "2026-12-31-06h",
     "other_incomplete_slots": [
       "2026-11-26-20h",
       "2026-11-29-20h",
@@ -49684,35 +50608,35 @@
       "2026-12-19-16h",
       "2026-12-30-16h"
     ],
-    "next_action": "Poursuivre la veille régulière de16h après rafraîchissement des rapports devenus périmés ; ne pas republier les quatre fiches de midi.",
+    "next_action": "Reprendre le créneau6h du31 : sélection éditoriale et analyse des pistes, contrôle des visuels et de la nouveauté, publication seulement après validation puis preuve publique exacte. Le créneau16h du30 reste séparément ouvert.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "midday_verified_followup",
-    "last_verified_publication_commit": "a14cd4656b0d2ee4e74eada1d329c519e37c9108",
-    "last_verified_publication_count": 4,
+    "status": "editorial_pass_not_recorded_before_delayed_followup",
+    "last_verified_publication_commit": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+    "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi de midi à12h30Paris : quatre nouvelles fiches, trois JSON du commit exact, Pages et Chromium réussis, artefact et quatre identités exactes relus. Rapports frais et cohérents ;161/182 ouvertures mécaniques et41/43RSS, aucun collecteur actif. Aucune nouvelle publication ni hausse du décompte pendant cette alerte. Limite du bandeau sur captures longues et reprises historiques conservées.",
+    "note": "Reprise du suivi6h30 retardé : aucune publication ni décision éditoriale validée pour le31 matin. La preuve retrouvée du30 soir ne compte pas pour ce créneau. Reprendre le passage éditorial et ses pistes au prochain passage ; cette alerte ne publie aucune fiche.",
     "resolution": {
-      "status": "resolved_by_later_editorial_wave",
-      "resolved_at": "2026-12-30T10:58:21.106Z",
-      "slot": "2026-12-30-06h",
-      "publication_commit": "7c67f5702e8f73216370ca424e458d31842725b2",
-      "verified_at": "2026-12-30T10:56:25.447Z",
-      "render_run": 52735213692,
+      "status": "resolved_by_exact_original_publication_proof_after_targeted_retry",
+      "slot": "2026-12-30-20h",
+      "resolved_at": "2026-12-31T09:06:09.805Z",
+      "publication_commit": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+      "verified_at": "2026-12-31T08:58:53.354Z",
+      "artifact_id": 18317618195,
       "count": 3,
       "original_followup_preserved": true
     },
     "latest_editorial_verified": {
-      "slot": "2026-12-30-12h",
-      "publication_commit": "a14cd4656b0d2ee4e74eada1d329c519e37c9108",
+      "slot": "2026-12-30-20h",
+      "publication_commit": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
       "projects": [
-        "samba-peuzzi-bae-yaw-costumes-duo-2026",
-        "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
-        "ritmo-dos-crias-appel-presence-collective-2026",
-        "mrs-green-apple-lulu-stade-lumieres-public-2026"
+        "spice-miss-world-body-podium-parade-2026",
+        "sbs-top6-ballad-images-parcours-groupe-2026",
+        "wiishes-over-spirit-contours-lumiere-noir-2026"
       ],
-      "verified_at": "2026-12-30T11:24:55.530Z"
+      "verified_at": "2026-12-31T08:58:53.354Z",
+      "artifact_id": 18317618195
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -54793,209 +55717,562 @@
           "count": 3,
           "original_followup_preserved": true
         }
+      },
+      {
+        "slot": "2026-12-30-12h",
+        "checked_at": "2026-12-30T11:30:37.388Z",
+        "head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108",
+        "base": "78d217c23dad314f6fc57e63a2f9c8e3234057f1",
+        "publication_at": "2026-12-30T11:23:32.473Z",
+        "projects": [
+          "samba-peuzzi-bae-yaw-costumes-duo-2026",
+          "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
+          "ritmo-dos-crias-appel-presence-collective-2026",
+          "mrs-green-apple-lulu-stade-lumieres-public-2026"
+        ],
+        "count": 4,
+        "feed_count": 466,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18235123660,
+        "artifact_sha256": "254cdaec701c28edb9aed1d527ae5ab5a6d37fb2518cde731822a754c9329df8",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52739784788,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108"
+          },
+          {
+            "id": 52739786633,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "595a3d8fc75e3b49959bcad993d5100d12291924",
+        "current_report_dates": {
+          "coverage": "2026-12-30T10:41:47.862763+00:00",
+          "inspection": "2026-12-30T10:42:03.676210+00:00",
+          "brief": "2026-12-30T10:42:10.989594+00:00",
+          "rss": "2026-12-30T10:42:11.122496+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 2930,
+          "inspection": 2914,
+          "brief": 2906,
+          "rss": 2906
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52618353306,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:32:42Z"
+          },
+          {
+            "id": 52616295840,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:20:34Z"
+          },
+          {
+            "id": 52616262270,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:20:23Z"
+          },
+          {
+            "id": 52614059065,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-29T21:07:46Z"
+          }
+        ],
+        "sources_opened": 161,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "automation_id": "radar-da-alerte-de-suivi",
+        "triggered_at": "2026-12-30T11:27:42.408Z",
+        "nominal_followup_at": "2026-12-30T11:30:00Z",
+        "status": "verified_no_action_required",
+        "trigger_preparation_note": "Déclenchement anticipé, premier contrôle préparatoire à11h28UTC, puis preuve recontrôlée àpartir de11h30UTC. Aucune publication durant cette alerte."
+      },
+      {
+        "automation_id": "radar-da-alerte-de-suivi",
+        "slot": "2026-12-30-20h",
+        "checked_at": "2026-12-30T19:31:13.996Z",
+        "triggered_at": "2026-12-30T19:29:31.013Z",
+        "nominal_followup_at": "2026-12-30T19:30:00Z",
+        "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+        "base": "6a68801536e35fe2e39772b2934f4f510c61d20d",
+        "publication_at": "2026-12-30T19:18:17.416Z",
+        "projects": [
+          "spice-miss-world-body-podium-parade-2026",
+          "sbs-top6-ballad-images-parcours-groupe-2026",
+          "wiishes-over-spirit-contours-lumiere-noir-2026"
+        ],
+        "count": 3,
+        "committed_feed_count": 469,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": false,
+        "artifact_available": false,
+        "verification_counted": false,
+        "runs": [
+          {
+            "id": 52821868728,
+            "name": "pages build and deployment",
+            "status": "pending",
+            "conclusion": null,
+            "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+          },
+          {
+            "id": 52821870378,
+            "name": "RADAR DA — rendu public",
+            "status": "queued",
+            "conclusion": null,
+            "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+          }
+        ],
+        "public_data_checks": [
+          {
+            "name": "feed",
+            "equal_editorial_commit": false,
+            "equal_current_head": false,
+            "count": 466,
+            "found_project_ids": []
+          },
+          {
+            "name": "analyses",
+            "equal_editorial_commit": false,
+            "equal_current_head": false
+          },
+          {
+            "name": "published-projects",
+            "equal_editorial_commit": false,
+            "equal_current_head": false
+          }
+        ],
+        "current_report_dates": {
+          "coverage": "2026-12-30T19:03:05.550714+00:00",
+          "inspection": "2026-12-30T19:03:21.642743+00:00",
+          "brief": "2026-12-30T19:03:29.206060+00:00",
+          "rss": "2026-12-30T19:03:29.339484+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 1688,
+          "inspection": 1672,
+          "brief": 1665,
+          "rss": 1665
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "sources_opened": 162,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "status": "waiting_original_pages_and_chromium_runners",
+        "user_action_required": false
       }
     ],
     "latest_check": {
-      "slot": "2026-12-30-12h",
-      "checked_at": "2026-12-30T11:30:37.388Z",
-      "head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108",
-      "base": "78d217c23dad314f6fc57e63a2f9c8e3234057f1",
-      "publication_at": "2026-12-30T11:23:32.473Z",
-      "projects": [
-        "samba-peuzzi-bae-yaw-costumes-duo-2026",
-        "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
-        "ritmo-dos-crias-appel-presence-collective-2026",
-        "mrs-green-apple-lulu-stade-lumieres-public-2026"
-      ],
-      "count": 4,
-      "feed_count": 466,
-      "commit_exactly_three_editorial_files": true,
-      "registry_wave_exact": true,
-      "unique_registration": true,
-      "verification_json_read_directly_from_zip": true,
-      "artifact_id": 18235123660,
-      "artifact_sha256": "254cdaec701c28edb9aed1d527ae5ab5a6d37fb2518cde731822a754c9329df8",
-      "artifact_digest_matches_github": true,
-      "exact_verified_new_projects": true,
-      "runs": [
-        {
-          "id": 52739784788,
-          "name": "pages build and deployment",
-          "status": "completed",
-          "conclusion": "success",
-          "head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108"
-        },
-        {
-          "id": 52739786633,
-          "name": "RADAR DA — rendu public",
-          "status": "completed",
-          "conclusion": "success",
-          "head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108"
-        }
-      ],
-      "public_three_json_equal_editorial_commit": true,
-      "current_head_three_json_equal_editorial_commit": true,
-      "current_head": "595a3d8fc75e3b49959bcad993d5100d12291924",
-      "current_report_dates": {
-        "coverage": "2026-12-30T10:41:47.862763+00:00",
-        "inspection": "2026-12-30T10:42:03.676210+00:00",
-        "brief": "2026-12-30T10:42:10.989594+00:00",
-        "rss": "2026-12-30T10:42:11.122496+00:00"
-      },
-      "report_age_seconds": {
-        "coverage": 2930,
-        "inspection": 2914,
-        "brief": 2906,
-        "rss": 2906
-      },
-      "reports_fresh_at_publication": true,
-      "reports_fresh_now": true,
-      "reports_coherent": true,
-      "active_collectors": [],
-      "latest_collectors": [
-        {
-          "id": 52618353306,
-          "name": "RADAR DA - collecte RSS et audit",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T21:32:42Z"
-        },
-        {
-          "id": 52616295840,
-          "name": "RADAR DA - collecte RSS et audit",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T21:20:34Z"
-        },
-        {
-          "id": 52616262270,
-          "name": "RADAR DA — collecte des sources",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T21:20:23Z"
-        },
-        {
-          "id": 52614059065,
-          "name": "RADAR DA — collecte des sources",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T21:07:46Z"
-        }
-      ],
-      "sources_opened": 161,
-      "sources_attempted": 182,
-      "rss_parsed": 41,
-      "rss_failed": 2,
-      "publications_during_alert": 0,
       "automation_id": "radar-da-alerte-de-suivi",
-      "triggered_at": "2026-12-30T11:27:42.408Z",
-      "nominal_followup_at": "2026-12-30T11:30:00Z",
-      "status": "verified_no_action_required",
-      "trigger_preparation_note": "Déclenchement anticipé, premier contrôle préparatoire à11h28UTC, puis preuve recontrôlée àpartir de11h30UTC. Aucune publication durant cette alerte."
+      "slot": "2026-12-31-06h",
+      "checked_at": "2026-12-31T09:06:09.805Z",
+      "triggered_at": "2026-12-31T08:56:42.505Z",
+      "due_at": "2026-12-31T05:00:00Z",
+      "nominal_followup_at": "2026-12-31T05:30:00Z",
+      "status": "editorial_pass_not_recorded_before_delayed_followup",
+      "repository_identity": {
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184
+      },
+      "current_head": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+      "registry_has_wave": false,
+      "published_count": 0,
+      "public_render_verified": false,
+      "zero_publication_decision_validated": false,
+      "resume_required": true,
+      "collection": {
+        "checked_at": "2026-12-31T09:01:51.034Z",
+        "report_dates": {
+          "coverage": "2026-12-31T08:58:40.316039+00:00",
+          "inspection": "2026-12-31T08:58:56.192768+00:00",
+          "brief": "2026-12-31T08:59:02.604050+00:00",
+          "rss": "2026-12-31T08:59:02.731446+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 191,
+          "inspection": 175,
+          "brief": 168,
+          "rss": 168
+        },
+        "reports_fresh": true,
+        "reports_coherent": true,
+        "method": "authorized_local_collection_fallback",
+        "report_commit": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+        "sources_attempted": 182,
+        "sources_opened": 160,
+        "source_errors": 22,
+        "links_collected": 6868,
+        "project_pages_attempted": 160,
+        "project_pages_opened": 159,
+        "image_candidates_unverified": 106,
+        "brief_candidates_unapproved": 36,
+        "rss_checked": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_candidates": 47,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52837768704,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:52:49Z"
+          },
+          {
+            "id": 52837128816,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:48:50Z"
+          },
+          {
+            "id": 52837107576,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:48:42Z"
+          },
+          {
+            "id": 52835362933,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:38:05Z"
+          }
+        ],
+        "note": "Ouvertures mécaniques et candidats non approuvés ; aucune analyse éditoriale de182sources revendiquée. Deux RSS HTTP403 conservés sans contournement."
+      },
+      "previous_publication_recovery": {
+        "slot": "2026-12-30-20h",
+        "checked_at": "2026-12-31T09:01:51.034Z",
+        "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+        "base": "6a68801536e35fe2e39772b2934f4f510c61d20d",
+        "publication_at": "2026-12-30T19:18:17.416Z",
+        "projects": [
+          "spice-miss-world-body-podium-parade-2026",
+          "sbs-top6-ballad-images-parcours-groupe-2026",
+          "wiishes-over-spirit-contours-lumiere-noir-2026"
+        ],
+        "count": 3,
+        "feed_count": 469,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18317618195,
+        "artifact_sha256": "9d76ba39fa31a5f69c9ecabbe4033555f3d6d2c624a0d5b5dbdcb3ba5944eaec",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52821868728,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+          },
+          {
+            "id": 52821870378,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+        "current_report_dates": {
+          "coverage": "2026-12-31T08:58:40.316039+00:00",
+          "inspection": "2026-12-31T08:58:56.192768+00:00",
+          "brief": "2026-12-31T08:59:02.604050+00:00",
+          "rss": "2026-12-31T08:59:02.731446+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 191,
+          "inspection": 175,
+          "brief": 168,
+          "rss": 168
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52837768704,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:52:49Z"
+          },
+          {
+            "id": 52837128816,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:48:50Z"
+          },
+          {
+            "id": 52837107576,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:48:42Z"
+          },
+          {
+            "id": 52835362933,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:38:05Z"
+          }
+        ],
+        "sources_opened": 160,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "automation_id": "radar-da-alerte-de-suivi",
+        "status": "public_verified_after_original_jobs_retry",
+        "artifact_available": true,
+        "verification_counted": true,
+        "verified_at": "2026-12-31T08:58:53.354Z",
+        "user_action_required": false,
+        "notification_required": false
+      },
+      "publications_during_alert": 0,
+      "notification_required": false,
+      "user_action_required": false,
+      "note": "Reprise du suivi6h30 retardé : aucune publication ni décision éditoriale validée pour le31 matin. La preuve retrouvée du30 soir ne compte pas pour ce créneau. Reprendre le passage éditorial et ses pistes au prochain passage ; cette alerte ne publie aucune fiche."
     },
     "last_editorial_update_at": "2026-12-30T11:26:31.172Z",
-    "last_verified_slot": "2026-12-30-12h",
-    "next_editorial_slot": "2026-12-30-16h",
-    "resume_editorial_slot": null,
-    "resolved_slot": "2026-12-30-06h",
-    "latest_editorial_verified_slot": "2026-12-30-12h",
+    "last_verified_slot": "2026-12-30-20h",
+    "next_editorial_slot": "2026-12-31-12h",
+    "resume_editorial_slot": "2026-12-31-06h",
+    "resolved_slot": "2026-12-30-20h",
+    "latest_editorial_verified_slot": "2026-12-30-20h",
     "last_check": {
-      "slot": "2026-12-30-12h",
-      "checked_at": "2026-12-30T11:30:37.388Z",
-      "head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108",
-      "base": "78d217c23dad314f6fc57e63a2f9c8e3234057f1",
-      "publication_at": "2026-12-30T11:23:32.473Z",
-      "projects": [
-        "samba-peuzzi-bae-yaw-costumes-duo-2026",
-        "heo-kyung-hwan-mbc-itneunde-salle-plateau-2026",
-        "ritmo-dos-crias-appel-presence-collective-2026",
-        "mrs-green-apple-lulu-stade-lumieres-public-2026"
-      ],
-      "count": 4,
-      "feed_count": 466,
-      "commit_exactly_three_editorial_files": true,
-      "registry_wave_exact": true,
-      "unique_registration": true,
-      "verification_json_read_directly_from_zip": true,
-      "artifact_id": 18235123660,
-      "artifact_sha256": "254cdaec701c28edb9aed1d527ae5ab5a6d37fb2518cde731822a754c9329df8",
-      "artifact_digest_matches_github": true,
-      "exact_verified_new_projects": true,
-      "runs": [
-        {
-          "id": 52739784788,
-          "name": "pages build and deployment",
-          "status": "completed",
-          "conclusion": "success",
-          "head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108"
-        },
-        {
-          "id": 52739786633,
-          "name": "RADAR DA — rendu public",
-          "status": "completed",
-          "conclusion": "success",
-          "head": "a14cd4656b0d2ee4e74eada1d329c519e37c9108"
-        }
-      ],
-      "public_three_json_equal_editorial_commit": true,
-      "current_head_three_json_equal_editorial_commit": true,
-      "current_head": "595a3d8fc75e3b49959bcad993d5100d12291924",
-      "current_report_dates": {
-        "coverage": "2026-12-30T10:41:47.862763+00:00",
-        "inspection": "2026-12-30T10:42:03.676210+00:00",
-        "brief": "2026-12-30T10:42:10.989594+00:00",
-        "rss": "2026-12-30T10:42:11.122496+00:00"
-      },
-      "report_age_seconds": {
-        "coverage": 2930,
-        "inspection": 2914,
-        "brief": 2906,
-        "rss": 2906
-      },
-      "reports_fresh_at_publication": true,
-      "reports_fresh_now": true,
-      "reports_coherent": true,
-      "active_collectors": [],
-      "latest_collectors": [
-        {
-          "id": 52618353306,
-          "name": "RADAR DA - collecte RSS et audit",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T21:32:42Z"
-        },
-        {
-          "id": 52616295840,
-          "name": "RADAR DA - collecte RSS et audit",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T21:20:34Z"
-        },
-        {
-          "id": 52616262270,
-          "name": "RADAR DA — collecte des sources",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T21:20:23Z"
-        },
-        {
-          "id": 52614059065,
-          "name": "RADAR DA — collecte des sources",
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-29T21:07:46Z"
-        }
-      ],
-      "sources_opened": 161,
-      "sources_attempted": 182,
-      "rss_parsed": 41,
-      "rss_failed": 2,
-      "publications_during_alert": 0,
       "automation_id": "radar-da-alerte-de-suivi",
-      "triggered_at": "2026-12-30T11:27:42.408Z",
-      "nominal_followup_at": "2026-12-30T11:30:00Z",
-      "status": "verified_no_action_required",
-      "trigger_preparation_note": "Déclenchement anticipé, premier contrôle préparatoire à11h28UTC, puis preuve recontrôlée àpartir de11h30UTC. Aucune publication durant cette alerte."
+      "slot": "2026-12-31-06h",
+      "checked_at": "2026-12-31T09:06:09.805Z",
+      "triggered_at": "2026-12-31T08:56:42.505Z",
+      "due_at": "2026-12-31T05:00:00Z",
+      "nominal_followup_at": "2026-12-31T05:30:00Z",
+      "status": "editorial_pass_not_recorded_before_delayed_followup",
+      "repository_identity": {
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184
+      },
+      "current_head": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+      "registry_has_wave": false,
+      "published_count": 0,
+      "public_render_verified": false,
+      "zero_publication_decision_validated": false,
+      "resume_required": true,
+      "collection": {
+        "checked_at": "2026-12-31T09:01:51.034Z",
+        "report_dates": {
+          "coverage": "2026-12-31T08:58:40.316039+00:00",
+          "inspection": "2026-12-31T08:58:56.192768+00:00",
+          "brief": "2026-12-31T08:59:02.604050+00:00",
+          "rss": "2026-12-31T08:59:02.731446+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 191,
+          "inspection": 175,
+          "brief": 168,
+          "rss": 168
+        },
+        "reports_fresh": true,
+        "reports_coherent": true,
+        "method": "authorized_local_collection_fallback",
+        "report_commit": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+        "sources_attempted": 182,
+        "sources_opened": 160,
+        "source_errors": 22,
+        "links_collected": 6868,
+        "project_pages_attempted": 160,
+        "project_pages_opened": 159,
+        "image_candidates_unverified": 106,
+        "brief_candidates_unapproved": 36,
+        "rss_checked": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_candidates": 47,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52837768704,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:52:49Z"
+          },
+          {
+            "id": 52837128816,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:48:50Z"
+          },
+          {
+            "id": 52837107576,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:48:42Z"
+          },
+          {
+            "id": 52835362933,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:38:05Z"
+          }
+        ],
+        "note": "Ouvertures mécaniques et candidats non approuvés ; aucune analyse éditoriale de182sources revendiquée. Deux RSS HTTP403 conservés sans contournement."
+      },
+      "previous_publication_recovery": {
+        "slot": "2026-12-30-20h",
+        "checked_at": "2026-12-31T09:01:51.034Z",
+        "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b",
+        "base": "6a68801536e35fe2e39772b2934f4f510c61d20d",
+        "publication_at": "2026-12-30T19:18:17.416Z",
+        "projects": [
+          "spice-miss-world-body-podium-parade-2026",
+          "sbs-top6-ballad-images-parcours-groupe-2026",
+          "wiishes-over-spirit-contours-lumiere-noir-2026"
+        ],
+        "count": 3,
+        "feed_count": 469,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18317618195,
+        "artifact_sha256": "9d76ba39fa31a5f69c9ecabbe4033555f3d6d2c624a0d5b5dbdcb3ba5944eaec",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 52821868728,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+          },
+          {
+            "id": 52821870378,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "c1dc0950826ed11973db48bff24a3a80bb128d2b"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "c9d85a8fa5b6151ed9516c133100b4f1f0169ec9",
+        "current_report_dates": {
+          "coverage": "2026-12-31T08:58:40.316039+00:00",
+          "inspection": "2026-12-31T08:58:56.192768+00:00",
+          "brief": "2026-12-31T08:59:02.604050+00:00",
+          "rss": "2026-12-31T08:59:02.731446+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 191,
+          "inspection": 175,
+          "brief": 168,
+          "rss": 168
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 52837768704,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:52:49Z"
+          },
+          {
+            "id": 52837128816,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "failure",
+            "created_at": "2026-12-30T20:48:50Z"
+          },
+          {
+            "id": 52837107576,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:48:42Z"
+          },
+          {
+            "id": 52835362933,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-30T20:38:05Z"
+          }
+        ],
+        "sources_opened": 160,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "automation_id": "radar-da-alerte-de-suivi",
+        "status": "public_verified_after_original_jobs_retry",
+        "artifact_available": true,
+        "verification_counted": true,
+        "verified_at": "2026-12-31T08:58:53.354Z",
+        "user_action_required": false,
+        "notification_required": false
+      },
+      "publications_during_alert": 0,
+      "notification_required": false,
+      "user_action_required": false,
+      "note": "Reprise du suivi6h30 retardé : aucune publication ni décision éditoriale validée pour le31 matin. La preuve retrouvée du30 soir ne compte pas pour ce créneau. Reprendre le passage éditorial et ses pistes au prochain passage ; cette alerte ne publie aucune fiche."
     }
   },
   "next_wave_preparation_history": [
