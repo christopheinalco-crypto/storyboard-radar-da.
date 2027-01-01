@@ -6134,12 +6134,10 @@
       }
     ],
     "current_recovery": {
-      "slot": "2027-01-01-16h",
-      "status": "public_verified",
-      "published_count": 3,
-      "public_render_verified": true,
-      "publication_commit": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
-      "verified_at": "2027-01-01T15:15:28.409Z"
+      "slot": "2027-01-01-20h",
+      "status": "editorial_reviewed_pending_publication",
+      "published_count": 0,
+      "public_render_verified": false
     }
   },
   "scheduled_wave_recovery": {
@@ -50023,10 +50021,10 @@
       "zero_publication_decision_validated": false,
       "notes": "Prospection amorcée avec collecte locale10:58UTC. Interruption àla lecture réseau de la noticePOCLANOS :revue automatique non exécutée, limite d’usage annoncée jusqu’à14h56. Aucune publication éditoriale. Accès réseau autorisé de nouveau àla reprise16h ; incident conservé sans le présenter comme rejet de sécurité. Pistes reprises dans nouveaucréneau, midi reste séparé et hors décompte.",
       "latest_research_recheck": {
-        "checked_at": "2027-01-01T15:13:47.343Z",
-        "active_slot": "2027-01-01-16h",
+        "checked_at": "2027-01-01T19:13:33.213Z",
+        "active_slot": "2027-01-01-20h",
         "decision": "historical_slot_remains_incomplete",
-        "note": "Ancienne interruption consignée préservée. Pistes neuves JJLin/Sydney appartiennent au créneau16h courant, pas au midi31. Pas rattrapage fictif."
+        "note": "Ancienne interruption etpistes conservées. Lescinqnouveautés appartiennentau20hcourant,pasàunrattrapage rétrodaté."
       }
     },
     "2026-12-31-16h": {
@@ -52842,6 +52840,382 @@
         "publication_commit": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
         "public_render_verified": true
       }
+    },
+    "2027-01-01-20h": {
+      "slot": "2027-01-01-20h",
+      "due_at": "2027-01-01T19:00:00Z",
+      "scheduled_checkin_at": "2027-01-01T19:00:36.199Z",
+      "checked_at": "2027-01-01T19:13:33.213Z",
+      "status": "incomplete",
+      "stage": "editorial_reviewed_pending_publication",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "repository_identity": {
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184
+      },
+      "collection": {
+        "coverage_checked_at": "2027-01-01T19:01:40.896181+00:00",
+        "inspection_updated_at": "2027-01-01T19:01:56.338350+00:00",
+        "brief_prepared_at": "2027-01-01T19:02:02.793540+00:00",
+        "rss_collected_at": "2027-01-01T19:02:02.914340+00:00",
+        "report_commit": "5295a47ee5fa788c6688130c39fed59937282b2c",
+        "sources_attempted": 182,
+        "sources_opened": 163,
+        "source_errors": 19,
+        "links_collected": 6977,
+        "project_pages_attempted": 160,
+        "project_pages_opened": 158,
+        "image_candidates_unverified": 105,
+        "brief_candidates_unapproved": 36,
+        "rss_checked": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_candidates": 43,
+        "method": "authorized_local_collection_fallback",
+        "note": "Quatre rapports périmés au début ;API GitHub vérifiée,aucun collecteur actif. Repli local AGENTS exécuté, deux groupes rafraîchis19h01–19h02UTC. Aucun identifiant local extrait ni répétition du refus historique. Couverture mécanique séparée de la lecture éditoriale."
+      },
+      "research_audit": {
+        "status": "editorial_reviewed_pending_publication",
+        "reviewed_at": "2027-01-01T19:13:33.213Z",
+        "reviewed_candidates": [
+          {
+            "id": "hali-lee-dont-look-at-me-hublot-regards-2027",
+            "title": "HALI LEE : le décor prend part au jeu des regards",
+            "video": "o43JJbVFza0",
+            "date": "2027-01-01T03:59:09Z",
+            "source": "CHAN SAI GAAN STUDIO",
+            "publisher": "https://chansaigaan.com/home-9aae1cbe-8b4a-45e1-b6a9-30eccfa2ca1e/blog/7909215/news-2027-01-01-hali-lee-makes-her-pop-rock-debut-with-don-t-look-at-me-now",
+            "publisherLocator": "Article officiel1janvier lu dans page /news puis lien permanent extrait. Début de HALILEE, production vidéo CHANSAIGAAN, partenaire ZIONSONG ; laverie, photomaton et bulles avec yeux explicitement décrits par studio.",
+            "primaryLocator": "Film officiel136secondes publié1janvier03:59:09UTC. Huit planches70images à2secondes toutes vues, générique compris. Publication vers midiHongKong. Aucun audio ou fichier vidéo téléchargé.",
+            "variant": "maxresdefault",
+            "alt": "HALI LEE photographiée dans le cercle du hublot d’une machine de la laverie rose, vignette officielle du clip.",
+            "summary": "Dans (don’t) look at me, HALI LEE croise un regard dans une laverie rose, partage une boisson et entre dans un photomaton. Des bulles portant des yeux prolongent ce jeu. Le décor donne une forme visible à l’envie contradictoire d’être remarquée et de se cacher.",
+            "essential": "Le visage de HALI LEE apparaît dans le cercle d’un hublot de machine à laver. Plus loin, le photomaton rapproche les deux personnages dans un petit cadre ; une bande de quatre photos en garde la trace. Sur le toit, l’artiste retrouve le micro et des bulles qui portent des yeux.\n\nCe premier clip en anglais, publié le 1er janvier, est produit par CHAN SAI GAAN STUDIO. ZION SONG y joue le partenaire de HALI.",
+            "intention": "Le studio présente le projet autour d’une hésitation : vouloir attirer le regard de la personne qui plaît, tout en redoutant d’en montrer trop. Il précise aussi avoir construit le film depuis le point de vue de la jeune femme.\n\nCette direction devient perceptible dans les cadres qui entourent les visages. Le hublot isole un portrait ; le photomaton impose la proximité ; les bulles font du regard un motif qui occupe l’espace autour des personnages.",
+            "da": "La laverie fournit davantage qu’une couleur rose. Les portes rondes offrent des cadres déjà présents dans le lieu. Le visage de l’artiste y devient une petite image à observer, tandis que le reste de la pièce garde ses machines et ses reflets. L’élément ordinaire du décor acquiert une fonction de mise en scène.\n\nLe photomaton apporte un autre rapport : deux personnes doivent partager une image étroite. La bande de photos transforme ensuite cette proximité en objet que l’on peut garder. Le film relie ainsi regard, distance et souvenir par des éléments concrets.\n\n^^Le décor prolonge le sujet lorsqu’il organise lui-même les façons de regarder.^^ Les yeux placés dans les bulles poussent cette idée vers l’étrange, au milieu d’un univers doux et familier. Le motif traverse donc plusieurs lieux et plusieurs échelles : portrait dans le hublot, duo dans la cabine, regards dispersés autour de la scène sur le toit.",
+            "lesson": "^^Un motif gagne en portée lorsqu’il agit sur la composition, les accessoires et l’espace.^^ Dans ce film, le regard détermine comment les personnages sont encadrés et rapprochés. La cohérence du projet tient à ces relations précises, autant qu’à sa palette rose.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=o43JJbVFza0&t=0s",
+                "locator": "0–16s, planche0 : laverie rose, portrait encadré par hublot, regards des deux personnages et bulles."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=o43JJbVFza0&t=54s",
+                "locator": "54–70s, planche3 : photomaton, photos du duo imprimées en bande, proximité construite par petit cadre."
+              },
+              {
+                "url": "https://chansaigaan.com/news",
+                "locator": "Article1janvier, paragraphes vidéo : studio décrit les bulles portant des yeux et le point de vue féminin ; ces motifs recoupent les images du toit des planches1–2et5–6."
+              }
+            ],
+            "reread": "Barnwell : objets du lieu devenant mise en scène ; Block : cadre et proximité. Huit planches intégrales vues. Intention attribuée au studio ; pas romance réelle ni séquences déclarées souvenirs réels. Pas mouvement des bulles, rythme du montage ou relations musicales inférés. Couverture1280 photographique officielle sobre examinée. Les faits de production viennent du studio ; analyse originale des cadres et distances, pas reprise de ses formulations.",
+            "url": "https://www.youtube.com/watch?v=o43JJbVFza0",
+            "image": "https://i.ytimg.com/vi/o43JJbVFza0/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=o43JJbVFza0",
+            "credit": "CHAN SAI GAAN STUDIO — image officielle de cette prestation ou de ce film ; droits réservés.",
+            "cover_sha256": "4393e1d4245dee716894a40f299a58b132fe7a5dbc194d0fb61130b364f452da",
+            "total": 18,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "raye-amma-absolutely-joy-ligne-partagee-nye-2027",
+            "title": "RAYE, Amma et Absolutely : ouvrir le premier plan aux invitées",
+            "video": "c30wS05Zm4s",
+            "date": "2027-01-01T04:20:56Z",
+            "category": "01 Spectacle Concert",
+            "source": "Dick Clark’s New Year’s Rockin’ Eve / ABC",
+            "publisher": "https://voicesofgold.com/news/new-years-rockin-eve-2027-raye-sisters-chaka-khan-boyz-ii-men/",
+            "publisherLocator": "Article31décembre ouvertHTTP200 et lu : participation annoncée des sœursAmma etAbsolutely avecRAYE surJoy ; précédentMacy identifié comme autre scène, pas première collaboration revendiquée. Le film officiel est la preuve de ce nouveau plateau.",
+            "primaryLocator": "Captation officielle220secondes publiée1janvier04:20:56UTC, titréeRAYEwithAmmaandAbsolutelyJoy. Treize planches112images à2secondes toutes vues : présence solo, duo puis trio au premier plan. Aucun son écouté, aucune chanson ni synchronisation analysée.",
+            "variant": "hq1",
+            "alt": "RAYE en robe rouge au premier plan, avec des instrumentistes derrière elle sur le plateau de New Year’s Rockin’ Eve ; image officielle de cette prestation.",
+            "summary": "La captation de Joy montre RAYE seule au premier plan, puis avec Amma et Absolutely sur la même ligne. Sa robe rouge reste un repère, auprès des deux tenues claires. Le grand plateau garde une identité commune tout en donnant aux invitées une place très proche.",
+            "essential": "Le plateau dispose les instrumentistes derrière une zone dégagée à l’avant. RAYE y apparaît en robe rouge, devant un grand écran portant son nom. Les images montrent ensuite Amma, puis Absolutely à ses côtés, chacune avec son micro, dans cette même zone de premier plan.\n\nLa captation officielle, intitulée Joy, a été publiée pour New Year’s Rockin’ Eve 2027. Les trois chanteuses sont sœurs et avaient déjà présenté ce titre ensemble sur une autre scène.",
+            "intention": "Le dispositif peut se lire comme une manière d’accueillir les invitées au cœur de la présence de RAYE. Elles partagent une même profondeur de scène et peuvent être vues ensemble, tout en gardant des silhouettes très différentes.\n\nLa robe rouge, les tenues claires et les coiffures offrent des repères individuels. Le fond rouge, les matières brillantes des instruments et la lumière chaude maintiennent un environnement commun autour du trio.",
+            "da": "Au début de la captation, la séparation entre premier plan et ensemble instrumental organise une figure centrale. Quand les partenaires apparaissent à ses côtés, la largeur de ce premier plan prend une autre fonction : elle permet de montrer une relation entre plusieurs présences. Le décor principal reste reconnaissable.\n\n^^La proximité des invitées devient visible parce qu’elles partagent la même ligne que l’artiste qui les accueille.^^ Les cadres réunissant les trois visages et les micros donnent une importance à leurs échanges de regards et à leurs orientations réciproques. Les plans plus larges conservent le groupe instrumental derrière elles.\n\nLe costume contribue à cet équilibre. RAYE garde sa couleur distincte ; ses sœurs apportent deux silhouettes claires, avec leurs propres matières et leurs propres coiffures. On peut identifier chacune tout en lisant un ensemble. Les vues rapprochées relèvent du choix de la captation ; l’alignement et la proximité appartiennent, eux, à la disposition sur le plateau.",
+            "lesson": "^^Accueillir un partenaire peut se jouer dans la profondeur de scène autant que dans le nombre de projecteurs.^^ Ici, la place sur une même ligne rend la relation visible. Les différences de costume maintiennent les identités individuelles au sein de cette présence partagée.",
+            "scores": {
+              "choice": 3,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=c30wS05Zm4s&t=18s",
+                "locator": "18–52s, planches1–2 : RAYE au premier plan, groupe instrumental derrière, fond rouge et nomRAYE."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=c30wS05Zm4s&t=126s",
+                "locator": "126–160s, planches7–8 : arrivée visuelle des partenaires dans les cadres, passage du duo au trio sur même ligne."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=c30wS05Zm4s&t=180s",
+                "locator": "180–216s, planches10–12 : trois silhouettes, regards et micros proches, orientations réciproques puis ensemble final."
+              }
+            ],
+            "reread": "Howard : profondeur et relations entre interprètes ; Landis : distinction des silhouettes ; Auslander : partage du plateau distingué des gros plans TV. Treize planches intégrales vues, pas conclusion musicale tirée du seul titreJoy ni notion de synchronisation. Pas première réunion familiale, pas reprise deMacy vendue comme nouveauté ; nouvelle prestation31décembre. Maxres trio et3hq vus ;hq1 est une vue de RAYE avec groupe, plus large et sobre, retenue avec définition limitée480. Note15 après seconde lecture : intérêt tient à la relation et au plan partagé, pas seule palette rouge.",
+            "url": "https://www.youtube.com/watch?v=c30wS05Zm4s",
+            "image": "https://i.ytimg.com/vi/c30wS05Zm4s/hq1.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=c30wS05Zm4s",
+            "credit": "Dick Clark’s New Year’s Rockin’ Eve / ABC — image officielle de cette prestation ou de ce film ; droits réservés.",
+            "cover_sha256": "f678786aa4340112bcc5877bf82ecf96fe051d38c1efa72bf10af232864d7181",
+            "total": 15,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "jokair-linema-tout-est-ko-spectateur-ecrans-2027",
+            "title": "Jok’Air et Linema : mettre le spectateur dans le décor",
+            "video": "Hao21HDjGs0",
+            "date": "2027-01-01T11:00:44Z",
+            "source": "Jok’Air / La Dictature",
+            "publisher": "https://vszik.fr/clip/jok-air-tout-est-k-o-Hao21HDjGs0",
+            "publisherLocator": "Fiche ouverteHTTP200 et lue :1janvier2027, JokAiravecLinema, réalisationJulienGauthier, productionDésinvolte, imageThomasLeloup. Ces crédits sont recoupés dans description officielle. Durée musicale2:39 distincte du film265secondes.",
+            "primaryLocator": "Film officiel265secondes publié1janvier11:00:44UTC. Quinze planches134images à2secondes toutes vues, y compris sortie révélant plateau puis générique. Description officielle : JulienGauthier/Désinvolte. Aucun audio ou vidéo téléchargé.",
+            "variant": "maxresdefault",
+            "alt": "Un personnage tient un fumigène orange face à une rangée de policiers représentés dans le clip Tout est K.O ; vignette officielle du film.",
+            "summary": "Tout est K.O installe des scènes de rue et une pièce remplie d’écrans d’information. Un homme assis y regarde ces images, tandis que le film montre aussi ses propres dispositifs de tournage. La position de celui qui observe devient un élément du récit visuel.",
+            "essential": "Des personnages occupent une rue sombre, avec drapeaux, fumigènes et policiers. Ailleurs, un homme est assis face à un mur d’écrans où apparaissent des plateaux d’information. Vers la fin, les images révèlent des projecteurs, des pieds et le volume du lieu de tournage.\n\nPublié le 1er janvier, Tout est K.O réunit Jok’Air et Linema. Julien Gauthier réalise ce film produit par Désinvolte, dont le décor met plusieurs positions de regard en relation.",
+            "intention": "L’ensemble peut se lire comme une réflexion sur la distance entre une situation et les images que l’on en reçoit. Le personnage assis devant les écrans donne une place visible à cette réception. Les scènes de rue, elles, montrent des corps qui occupent directement l’espace représenté.\n\nLa révélation du plateau ajoute un autre niveau : le film laisse voir les moyens qui fabriquent ses propres images. Cette lecture repose sur les espaces montrés ; elle ne suppose pas de prêter une déclaration précise au réalisateur.",
+            "da": "Le mur d’écrans remplit une grande partie du champ autour de l’homme assis. Une lampe et un siège suffisent à identifier sa place de spectateur, face à une multiplicité d’images. La différence d’échelle entre cette personne et la surface occupée par les écrans rend leur relation immédiatement lisible.\n\nDans la rue, l’artiste apparaît aussi assis sur un banc, devant une structure vitrée. D’autres personnes se trouvent derrière lui. La répétition de cette position assise relie deux situations différentes : être au milieu d’une scène et regarder une scène à distance.\n\n^^Le film donne une place dans le décor à celui qui reçoit les images.^^ Il peut alors confronter cette place à d’autres façons de voir. Les vues finales où figurent éclairages, supports et espace de tournage poursuivent la question : ce qui paraissait être un monde contient aussi les traces de sa fabrication. Le dispositif s’applique ainsi au film lui-même, au lieu de ne concerner que les écrans d’information.",
+            "lesson": "^^Pour interroger une image, le décor peut montrer la relation entre ce qui est vu, celui qui regarde et les moyens de fabrication.^^ Tout est K.O donne une forme concrète à ces trois places. Le sujet tient à leur mise en regard, au-delà de l’apparence sombre de la rue.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=Hao21HDjGs0&t=84s",
+                "locator": "84–124s, planches4–6 : portraits, mur d’écrans, homme assis face aux images et lampe ; place du récepteur."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=Hao21HDjGs0&t=144s",
+                "locator": "144–176s, planches8–9 : banc et structure vitrée devant groupe, rencontre avecLinema et téléphone."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=Hao21HDjGs0&t=180s",
+                "locator": "180–246s, planches10–13 : recul visuel sur plateau, projecteurs, pieds et décor dans volume plus large."
+              }
+            ],
+            "reread": "Barnwell : siège, vitre et objets définissant une position ; Block : échelles du cadre ; Auslander : représentation et dispositifs visibles. Quinze planches intégrales vues. Analyse interprétative, aucune parole ou accusation contre un personnage public reproduite, aucun contenu de journal télévisé certifié depuis la seule image. Pas scènes affirmées documentaires, pas vitesse du montage ou bande-son inférées. Couverture1280 officielle sobre, fumigène sans blessure visible, examinée. CréditThomasLeloup vérifié dansVSZik ; pas attribution de choix individuel sans entretien.",
+            "url": "https://www.youtube.com/watch?v=Hao21HDjGs0",
+            "image": "https://i.ytimg.com/vi/Hao21HDjGs0/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=Hao21HDjGs0",
+            "credit": "Jok’Air / La Dictature — image officielle de cette prestation ou de ce film ; droits réservés.",
+            "cover_sha256": "0cc026a5254fc01fef8e02cda8d5dea0ce4073f2727c378b7d3965ae52fc59d0",
+            "total": 17,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "yujin-woochan-only-one-cercle-solo-mbc-2026",
+            "title": "Yujin et Woochan : la lumière donne au partenaire son propre espace",
+            "video": "6xw7inF1GiE",
+            "date": "2026-12-31T14:17:10Z",
+            "category": "01 Spectacle Concert",
+            "source": "MBCkpop / MBC Gayo Daejejeon",
+            "publisher": "https://www.slist.kr/news/articleView.html?idxno=794148",
+            "publisherLocator": "Article1janvier ouvertHTTP200 et lu : AnYujin dIVE etWoochan dALLDAYPROJECT dans OnlyOne, prestationMBC31décembre. Ne pas confondre avec BangBang du groupeIVE. Source primaire syndiquéeDonga6521929 recoupée.",
+            "primaryLocator": "Captation officielleMBC184secondes publiée31décembre14:17:10UTC. Onze planches93images à2secondes toutes vues : ensembleblanc autourYujin, duo, partenaire seul danscerclebleu puis duo final. Ni audio ni fichier vidéo téléchargé.",
+            "variant": "maxresdefault",
+            "alt": "Portraits officiels d’An Yujin et Woochan, en haut blanc et veste noire, pour leur prestation Only One au MBC Gayo Daejejeon.",
+            "summary": "Only One montre An Yujin entourée de danseurs en blanc, puis un duo avec Woochan. Un passage place ensuite ce dernier seul dans un cercle bleu, avant le retour des deux partenaires. La lumière réserve à chacun une forme de présence dans la même scène.",
+            "essential": "Yujin se détache par son pantalon noir au milieu de danseurs habillés en blanc. Woochan apparaît en veste sombre pour les tableaux à deux. Plus tard, il est seul dans un cercle lumineux bleu, sous des faisceaux croisés, avant que les partenaires se retrouvent dans un espace plus chaud.\n\nCette reprise de Only One a été présentée au MBC Gayo Daejejeon le 31 décembre. Elle associe une chanteuse d’IVE et un artiste d’ALLDAY PROJECT.",
+            "intention": "Le dispositif peut se lire comme une façon de donner plusieurs statuts au partenaire : présence dans le duo, figure autonome, puis retour dans la relation à deux. Le solo dispose d’un espace visuel distinct, très facile à reconnaître.\n\nLe contraste ne repose pas sur une signification automatique du bleu. Il vient de la réduction du nombre de corps, de l’espace délimité au sol et de la différence avec les tableaux plus remplis qui l’entourent.",
+            "da": "Les costumes aident d’abord à distinguer les rôles. Le blanc rapproche les danseurs en un ensemble, tandis que le noir des pantalons et de la veste garde des repères pour les deux figures principales. Les cadres larges permettent de lire ces distributions.\n\nPendant le passage consacré à Woochan, le fond devient sombre et un cercle bleu dessine une petite scène dans la grande. ^^La lumière lui donne un territoire propre, au lieu de le définir uniquement par sa place auprès de Yujin.^^ La réduction des informations autour rend sa présence autonome dans l’image.\n\nLe retour au duo rétablit une autre échelle et une autre densité. Les surfaces chaudes, les deux corps proches et les plans qui les réunissent font retrouver la relation après cet espace individuel. Le contraste entre ces états fournit une structure au numéro. La captation en propose plusieurs lectures, en passant des formations entières aux visages et aux positions des partenaires.",
+            "lesson": "^^Un partenaire peut gagner une existence scénique propre grâce à un espace et à un état de lumière qui lui sont réservés.^^ Ici, le cercle bleu rend l’autonomie de Woochan visible entre deux configurations du duo. La lumière contribue à distribuer les rôles, au même titre que les costumes et les places.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=6xw7inF1GiE&t=0s",
+                "locator": "0–34s, planches0–1 : Yujin, groupe habilléblanc, repère pantalonnoir, entrée visuelle du partenaire."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=6xw7inF1GiE&t=140s",
+                "locator": "140–160s, planches7–8 : Woochan seul dans cerclebleu au sol, fond plus sombre, faisceauxcroisés."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=6xw7inF1GiE&t=160s",
+                "locator": "160–182s, planches8–10 : retour au duo dans tableauxchauds, partenaires réunis, derniercadre en directionsdistinctes."
+              }
+            ],
+            "extraSources": [
+              {
+                "url": "https://voda.donga.com/3/all/39/6521929/1",
+                "locator": "Fiche de diffusionMBC syndiquée :31décembre2026,3:04, nomsdespartenaires etprogramme."
+              }
+            ],
+            "reread": "Howard : distribution de l’espace ; Palmer : lumière qui change les présences ; Landis : costumes et lisibilité des rôles. Onze planches intégrales vues. Ne pas déduire vitesse, qualité d’exécution ou synchronisation ; pas romance réelle. Angle distinct des cercles Soobin/ChoiYuree publiésmatin : ici partenaire reçoit solo autonome entre deux présences du duo, sans paysage commun ni doublecercle. Couverture1280 deuxportraits sobre vraimentvue. Projetnouveau distinct desautresnumérosMBC déjàpubliés.",
+            "url": "https://www.youtube.com/watch?v=6xw7inF1GiE",
+            "image": "https://i.ytimg.com/vi/6xw7inF1GiE/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=6xw7inF1GiE",
+            "credit": "MBCkpop / MBC Gayo Daejejeon — image officielle de cette prestation ou de ce film ; droits réservés.",
+            "cover_sha256": "bbde4d85580dbf2eb0adb1b62e2a40ea62f06b486abc0425023be82fed84460a",
+            "total": 16,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "wienners-raikou-costumes-deux-registres-2027",
+            "title": "Wienners : deux costumes pour relier pèlerinage et groupe de scène",
+            "video": "72z7qM3Cgws",
+            "date": "2027-01-01T11:00:01Z",
+            "source": "Wienners / Nippon Columbia / FIXION",
+            "publisher": "https://prtimes.com/main/html/rd/p/000005279.000019470.html",
+            "publisherLocator": "Communiqué NipponColumbia1janvier20hJapon ouvertHTTP200 et lu : nouveau filmRaikou, pèlerinage vers leverdusoleil et KASICOdirection. Créditspublics du film recoupés :KASICO/FIXION, imageRyoMinekawa/TatsuyaKawasaki, lumièreDaikiTanaka. Photographie officielle de groupe publiée dans ce même communiqué.",
+            "primaryLocator": "Film officiel184secondes publié1janvier11:00:01UTC. Onze planches93images à2secondes toutes vues. Description signale usagepartiel d’IAgénérative MiniMaxH3 ; ni ce procédé ni une écoute ne sont inférés. Aucun fichier musique/vidéo téléchargé.",
+            "variant": "artist-context",
+            "imageKind": "contextual",
+            "image": "https://prcdn.freetls.fastly.net/release_image/19470/5279/19470-5279-409ffe13d371bb562aad6e2fb593838f-900x600.jpg",
+            "imageSource": "https://prtimes.com/main/html/rd/p/000005279.000019470.html",
+            "credit": "Nippon Columbia / Wienners — photographie promotionnelle officielle du groupe publiée avec le communiqué Raikou ; droits réservés.",
+            "alt": "Photographie promotionnelle contextuelle de Wienners, avec vêtements colorés et graphisme autour du groupe ; ce portrait ne représente pas les décors du clip Raikou.",
+            "summary": "Raikou montre trois figures en vêtements blancs de pèlerins, puis un groupe filmé dans des tenues à grands motifs colorés. Le voyage fantastique et la performance gardent des codes distincts. Les costumes rendent le passage entre ces deux registres facile à suivre.",
+            "essential": "Trois figures portent des vêtements blancs et de larges chapeaux dans des paysages de montagnes. Ailleurs, les mêmes visages apparaissent avec les instruments et des tenues à grands motifs rouges, bleus et orangés, devant des étoffes très ornées.\n\nPublié le 1er janvier, Raikou est réalisé par KASICO pour Wienners. Le communiqué de Nippon Columbia présente le film comme un pèlerinage fantastique vers le lever du soleil, traversé de rencontres et d’épreuves.",
+            "intention": "Les deux ensembles de costumes peuvent se lire comme deux places proposées au groupe. Le blanc réunit les personnages dans une même quête ; les tenues de performance rendent davantage visibles leurs différences de couleur et de silhouette.\n\nCette distinction fournit un repère au milieu des paysages et des images fantastiques. Les visages permettent de retrouver les personnes, tandis que les vêtements indiquent dans quel registre de représentation elles se trouvent.",
+            "da": "Le vêtement blanc et le chapeau donnent aux trois figures une forme commune, particulièrement lisible dans les vues larges des montagnes. Leur petite place dans l’étendue renforce l’idée d’un voyage à accomplir. Les images de performance ramènent les instruments, les visages et les matières plus près du regard.\n\n^^Le costume sert de passage entre le personnage du récit et la présence du groupe.^^ Les grands motifs des tenues se répondent avec les tissus suspendus derrière les interprètes. Le décor et les corps appartiennent alors à une même abondance de couleurs, qui contraste avec l’unité des vêtements de pèlerins.\n\nVers la fin, les figures en blanc sont encore présentes dans les paysages, tandis que les tenues colorées accompagnent les images du groupe avec ses instruments. Le film conserve donc ses deux registres. Leur différence permet de multiplier les tableaux sans demander au spectateur de retrouver à chaque fois les règles de lecture.",
+            "lesson": "^^Des costumes distincts peuvent rendre lisibles plusieurs modes de présence des mêmes personnes.^^ Dans Raikou, l’unité blanche identifie les figures de la quête ; les motifs colorés caractérisent le groupe en représentation. Cette règle donne une continuité à un univers visuellement très changeant.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=72z7qM3Cgws&t=0s",
+                "locator": "0–32s, planches0–1 : costumesblancs/chapeaux surmontagnes comparés au groupe en motifs devant étoffes."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=72z7qM3Cgws&t=54s",
+                "locator": "54–88s, planches3–4 :retours entre performancecolorée et troisfiguresblanches danslieux dupèlerinage."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=72z7qM3Cgws&t=144s",
+                "locator": "144–180s, planches8–10 : personnagesblancs,paysages et groupeenmotifs avecinstruments, deuxregistresmaintenus."
+              }
+            ],
+            "reread": "Landis : costume et statuts ; Block : contraste et continuité ; Barnwell : tissus/décor reliés aux personnes. Onze planches intégrales vues. Production explicitement partiellementgénérative selon description, ne pas annoncer un film sansIA. Maxres et3hq vues : couverturefantastique non retenue. Photographie promotionnelle officielle900x600 du vrai groupe ouverte et vue, publiée avec communiqué, retenue comme contextuelle avec graphisme éditorial d’origine, sans la faire passer pour un décor filmé. Pas schéma ou image de substitution générée ajoutée. Pas lieu de tournage, oiseaux/mythologie détaillée ou procédés de chaque plan certifiés. Aucun rythme musical analysé.",
+            "url": "https://www.youtube.com/watch?v=72z7qM3Cgws",
+            "cover_sha256": "ebe8af14195f45133f0f89a6ecd6044bb19daa926e36a103d355deabcce2b20e",
+            "total": 17,
+            "decision": "approved_pending_publication"
+          }
+        ],
+        "visual_review": {
+          "hali": "8/8planches70images à2secondes vues ; hublot, laverie, photomaton, bandephotos et toit. Maxres1280vue et retenue.",
+          "raye": "13/13planches112images à2secondes vues ; premierplan solo/duo/trio, costumes, groupeinstrumental et final. Maxres et3hq vues, hq1large480retenue pour sobriété, sans faire croire que les3sœurs figurent sur couverture.",
+          "jokair": "15/15planches134images à2secondes vues ; rue,murd’écrans,spectateur,bancavecLinema et révélationduplateau puisgénérique. Maxres1280vue et retenue, aucuneblessurevisible.",
+          "only_one": "11/11planches93images à2secondes vues ; groupeblanc,duo,solocerclebleu puisduo. Maxres1280doubleportrait vue etretenue.",
+          "wienners": "11/11planches93images à2secondes vues ; deuxcostumes/pèlerinage/performance. Maxres et3hq vues. Crédits annoncent usagepartielgénératif, couverturefantastique écartée. Photographieofficiellecontextuelle900x600 du groupe, publiée aucommuniqué etréellementvue, retenue avecalt exact. Pasdécorclip revendiqué pourportrait.",
+          "rvfleuze": "12/12planches102images à2secondes vues ; neige,hélicoptère,feu,motoneige,ski etchalet. Angle sousseuil aprèsrelecture.",
+          "hong_kong": "23/23planches206images à10secondes vues,34min05CRUXreprenantAPTV. KellyChen,feux,présentateurs et répétitionenfin ;aucunnumérorobots démontré malgréle titre. Aucunveto depreuve contourné.",
+          "wooyoung_bailey": "9/9planches78images à2secondes vues ; duo,costumes contrastés,groupesnoirs,lumièrejaune/rouge. Autreprojet mais angle tropinterchangeable.",
+          "hyunjin_shotaro": "MétadonnéesMBC etmaxres ouvertevue ;playabilityUNPLAYABLE, aucuneplanche disponible. Aucuncontournement, aucunfilm complet revendiqué.",
+          "audio_listened": false,
+          "video_or_audio_downloaded": false
+        },
+        "additional_candidates": [
+          {
+            "project": "La Rvfleuze Poupée",
+            "url": "https://www.youtube.com/watch?v=CURa7CoR6pY",
+            "date": "2027-01-01T16:59:35Z",
+            "decision": "hold_stronger_project_specific_da",
+            "score": 13,
+            "reason": "Douze planches intégrales vues. SaadMoon réalisé ; contraste neige/feu et signesdeluxe,hélicoptère/motoneige/ski. Décor cohérent, mais enseignement DA encore tropgénéral pourpublier. Teaser30pas confondu avecfilmcomplet sorti18hParis."
+          },
+          {
+            "project": "Hong Kong robots NewYear2027",
+            "url": "https://www.youtube.com/watch?v=MeqndRUbR34",
+            "decision": "hold_actual_robot_visual_evidence",
+            "reason": "23planches intégrales deCRUX/APTV vues. Le titreannonce desrobotsmais lecontenu observé présenteKellyChen,feuxetprésentateurs,avec répétition enfindu fichier. CommuniquésHKTBprévisionnels ne prouventpaslexécutiondu numérorobots. Pasannonce transformée enanalysedeperformancevue."
+          },
+          {
+            "project": "Hyunjin x Shotaro SmackTalk MBC",
+            "url": "https://www.youtube.com/watch?v=hLPsesOjMGQ",
+            "date": "2027-01-01T10:52:26Z",
+            "decision": "hold_full_visual_review_required",
+            "reason": "Filmofficiel retrouvéparrecherchecoréenne, résout identitémais paslecture : métadonnéesUNPLAYABLE sansstoryboard, maxres seulevue. Pascontournement ; textesdécrivantmouvements ne remplacentpaslectureprimaire."
+          },
+          {
+            "project": "Wooyoung x Bailey I Need A Girl",
+            "url": "https://www.youtube.com/watch?v=c-ptjM-CkvY",
+            "date": "2026-12-31T13:26:45Z",
+            "decision": "hold_stronger_project_specific_da",
+            "score": 13,
+            "reason": "Neufplanches intégrales vues. Costumesduo etlumière permettentdedécrire formations, mais enseignement spécifique insuffisant ; pasremplissagepouratteindresept."
+          },
+          {
+            "project": "PLSN NoahKahan / TransSiberianOrchestraat30",
+            "decision": "hold_design_report_still_unverified",
+            "reason": "Pistesdéjàconsignées reprises :liensédition875620p38/44 etdernierHTTP202sanslectureintégrale conservés. Pasnouvellelecture ni nouveautéDA annoncée surseule dated’article."
+          },
+          {
+            "project": "Catalogue36brief /43RSS",
+            "decision": "triage_not_new_publication",
+            "reason": "Listes etextraitsmécaniques relus :bilansDirectorsNotes/Promonews/Stash,produitsPLSN,annoncesetportfoliosnondatés. LesprojetsSayHi2027/Hanoi25–26décembre repérésparrecherche sont hors72h,pasrajeunisparletitre2027."
+          },
+          {
+            "project": "GenesisOwusu /YoungLyric /LilTjay /Intence",
+            "decision": "prior_quality_holds_preserved",
+            "reason": "Veto13/20 transmisà20h relu ;pasnouvellepreuve forte découverte,aucunanciencandidat remontéau-dessusduseuil pourquota."
+          }
+        ],
+        "additional_sources_opened": [
+          {
+            "url": "https://chansaigaan.com/home-9aae1cbe-8b4a-45e1-b6a9-30eccfa2ca1e/blog/7909215/news-2027-01-01-hali-lee-makes-her-pop-rock-debut-with-don-t-look-at-me-now",
+            "note": "Article officiel1janvier lu dans page /news puis lien permanent extrait. Début de HALILEE, production vidéo CHANSAIGAAN, partenaire ZIONSONG ; laverie, photomaton et bulles avec yeux explicitement décrits par studio."
+          },
+          {
+            "url": "https://voicesofgold.com/news/new-years-rockin-eve-2027-raye-sisters-chaka-khan-boyz-ii-men/",
+            "note": "Article31décembre ouvertHTTP200 et lu : participation annoncée des sœursAmma etAbsolutely avecRAYE surJoy ; précédentMacy identifié comme autre scène, pas première collaboration revendiquée. Le film officiel est la preuve de ce nouveau plateau."
+          },
+          {
+            "url": "https://vszik.fr/clip/jok-air-tout-est-k-o-Hao21HDjGs0",
+            "note": "Fiche ouverteHTTP200 et lue :1janvier2027, JokAiravecLinema, réalisationJulienGauthier, productionDésinvolte, imageThomasLeloup. Ces crédits sont recoupés dans description officielle. Durée musicale2:39 distincte du film265secondes."
+          },
+          {
+            "url": "https://www.slist.kr/news/articleView.html?idxno=794148",
+            "note": "Article1janvier ouvertHTTP200 et lu : AnYujin dIVE etWoochan dALLDAYPROJECT dans OnlyOne, prestationMBC31décembre. Ne pas confondre avec BangBang du groupeIVE. Source primaire syndiquéeDonga6521929 recoupée."
+          },
+          {
+            "url": "https://prtimes.com/main/html/rd/p/000005279.000019470.html",
+            "note": "Communiqué NipponColumbia1janvier20hJapon ouvertHTTP200 et lu : nouveau filmRaikou, pèlerinage vers leverdusoleil et KASICOdirection. Créditspublics du film recoupés :KASICO/FIXION, imageRyoMinekawa/TatsuyaKawasaki, lumièreDaikiTanaka. Photographie officielle de groupe publiée dans ce même communiqué."
+          }
+        ],
+        "novelty": "Cinq nouvellesidentités :troisclips1janvier etdeuxprestations31décembrepubliéescaptation1janvierou31. Alternanceclip/spectacle/clip/spectacle/clip. Dédoublonnage parURL/vidéo/registre etnomsdesprojets : aucunprojetlié déjàpublié. Huitfilmscomplets parimagesfixes examinés plusunnuméro inaccessible gardéenattente.",
+        "collection_scope": "182tentatives,163ouverturesmécaniques,158inspections,36brief,43RSS triés. Huitfilmscomplets parimagesfixes examinés ;cinqanalyses approuvées. Lesautres ne passentpasqualitéoupreuve. Pas182analyses profondes revendiquées."
+      },
+      "resume_plan": {
+        "slot": "2027-01-01-20h",
+        "first_step": "publish_five_projects_then_exact_public_render",
+        "selected_project_ids": [
+          "hali-lee-dont-look-at-me-hublot-regards-2027",
+          "raye-amma-absolutely-joy-ligne-partagee-nye-2027",
+          "jokair-linema-tout-est-ko-spectateur-ecrans-2027",
+          "yujin-woochan-only-one-cercle-solo-mbc-2026",
+          "wienners-raikou-costumes-deux-registres-2027"
+        ]
+      },
+      "notes": "Déclenchement20h00Paris. Cinqanalysesetvisuelsprêts,publicationetpreuvepubliqueexacte encoreàfaire. Pasvaguecomplèteavantcontrôle."
     }
   },
   "next_wave_preparation": {
@@ -52913,7 +53287,7 @@
     "first_step": "À20hParis vérifier fraîcheur et rechercher de nouvelles identités ; conserver veto qualité des pistes faibles et poursuivre recherche des scènes récentes. JJLin et Sydney ont déjà été publiés, ne pas recycler.",
     "historical_recovery_separate": true
   },
-  "updated_at": "2027-01-01T15:28:01.134Z",
+  "updated_at": "2027-01-01T19:13:33.213Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -53878,10 +54252,10 @@
         "2027-01-01-16h"
       ],
       "verified_new_projects": 10,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+      "incomplete_slots": [
         "2027-01-01-20h"
       ],
+      "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
