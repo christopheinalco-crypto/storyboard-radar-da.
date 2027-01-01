@@ -6083,13 +6083,10 @@
       }
     ],
     "current_recovery": {
-      "slot": "2027-01-01-12h",
-      "status": "public_verified",
-      "publication_commit": "aaa604223a05ff29d8b20dcd8007175cdbe1c771",
-      "published_count": 3,
-      "verified_at": "2027-01-01T11:09:49.335Z",
-      "artifact_id": 18396554685,
-      "public_render_verified": true
+      "slot": "2027-01-01-16h",
+      "status": "editorial_reviewed_pending_publication",
+      "published_count": 0,
+      "public_render_verified": false
     }
   },
   "scheduled_wave_recovery": {
@@ -49971,7 +49968,13 @@
       "public_render_verified": false,
       "resume_required": true,
       "zero_publication_decision_validated": false,
-      "notes": "Prospection amorcée avec collecte locale10:58UTC. Interruption àla lecture réseau de la noticePOCLANOS :revue automatique non exécutée, limite d’usage annoncée jusqu’à14h56. Aucune publication éditoriale. Accès réseau autorisé de nouveau àla reprise16h ; incident conservé sans le présenter comme rejet de sécurité. Pistes reprises dans nouveaucréneau, midi reste séparé et hors décompte."
+      "notes": "Prospection amorcée avec collecte locale10:58UTC. Interruption àla lecture réseau de la noticePOCLANOS :revue automatique non exécutée, limite d’usage annoncée jusqu’à14h56. Aucune publication éditoriale. Accès réseau autorisé de nouveau àla reprise16h ; incident conservé sans le présenter comme rejet de sécurité. Pistes reprises dans nouveaucréneau, midi reste séparé et hors décompte.",
+      "latest_research_recheck": {
+        "checked_at": "2027-01-01T15:13:47.343Z",
+        "active_slot": "2027-01-01-16h",
+        "decision": "historical_slot_remains_incomplete",
+        "note": "Ancienne interruption consignée préservée. Pistes neuves JJLin/Sydney appartiennent au créneau16h courant, pas au midi31. Pas rattrapage fictif."
+      }
     },
     "2026-12-31-16h": {
       "slot": "2026-12-31-16h",
@@ -52331,6 +52334,280 @@
       },
       "last_followup_checked_at": "2027-01-01T11:27:55.754Z",
       "last_followup_status": "public_verified"
+    },
+    "2027-01-01-16h": {
+      "slot": "2027-01-01-16h",
+      "due_at": "2027-01-01T15:00:00Z",
+      "scheduled_checkin_at": "2027-01-01T15:04:31.604Z",
+      "checked_at": "2027-01-01T15:13:47.343Z",
+      "status": "incomplete",
+      "stage": "editorial_reviewed_pending_publication",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "repository_identity": {
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184
+      },
+      "collection": {
+        "coverage_checked_at": "2027-01-01T15:05:26.405747+00:00",
+        "inspection_updated_at": "2027-01-01T15:05:41.773516+00:00",
+        "brief_prepared_at": "2027-01-01T15:05:49.558344+00:00",
+        "rss_collected_at": "2027-01-01T15:05:49.676215+00:00",
+        "report_commit": "85d7e4b7ac8e69303f0066f168c781f4b89ac1e6",
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_errors": 20,
+        "links_collected": 6966,
+        "project_pages_attempted": 160,
+        "project_pages_opened": 158,
+        "image_candidates_unverified": 105,
+        "brief_candidates_unapproved": 36,
+        "rss_checked": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_candidates": 45,
+        "method": "authorized_local_collection_fallback",
+        "note": "Quatre rapports périmés au début, aucun collecteur actif vérifié via API GitHub. Repli local prévu AGENTS exécuté : sources et RSS rafraîchis15h05UTC. Aucun identifiant local extrait ni répétition du refus antérieur. Couverture mécanique séparée de la lecture éditoriale."
+      },
+      "research_audit": {
+        "status": "editorial_reviewed_pending_publication",
+        "reviewed_at": "2027-01-01T15:13:47.343Z",
+        "reviewed_candidates": [
+          {
+            "id": "monaki-gloryday-coffre-miroir-amitie-2027",
+            "title": "Monaki : le trésor renvoie le groupe à sa propre image",
+            "video": "duza_VBS01Y",
+            "date": "2026-12-31T23:00:09Z",
+            "source": "Monaki / モナキ",
+            "publisher": "https://monaki.jp/news/detail/101071",
+            "publisherLocator": "Annonce officielle du 30 décembre lue : film publié le 1 janvier à 8h au Japon, lien exact du film. Le single physique sort le 13 janvier, date distincte.",
+            "primaryLocator": "Film officiel de 329 secondes, 31 décembre 23:00:09 UTC, soit 1 janvier 8h Japon. Huit planches, 67 images à cinq secondes toutes examinées. Aucune piste audio ou vidéo téléchargée.",
+            "variant": "maxresdefault",
+            "alt": "Les quatre membres de Monaki endormis ensemble sur une banquette de bus, dans la vignette officielle de GloryDay.",
+            "summary": "GloryDay suit les quatre membres de Monaki dans une chasse au trésor. Carte, paysages rocheux et coffre rouge installent les codes de l’aventure. Mais le coffre contient un miroir : le groupe devient lui-même ce que le voyage a permis de trouver.",
+            "essential": "Une carte passe entre les mains des quatre membres de Monaki. Ils traversent des paysages ouverts, puis découvrent un coffre rouge entre des rochers. À l’intérieur, un miroir doré renvoie leurs visages. Le film se termine notamment sur les quatre hommes endormis les uns contre les autres dans un bus.\n\nPublié le 1er janvier au Japon, GloryDay est réalisé par Masaki Toyama. Nikkan Sports présente l’amitié comme le thème du film et la chasse au trésor comme sa forme narrative.",
+            "intention": "Le thème annoncé prend une forme concrète grâce au contenu du coffre. Ce que les personnages recherchent au loin leur renvoie leurs propres visages rapprochés. L’image permet de lire la valeur de leur lien sans avoir besoin de la représenter par un autre objet précieux.\n\nLes vêtements gardent quatre personnalités visibles : maille rouge à fleurs, veste verte, blouson brodé et grand manteau clair. Le groupe existe dans le même voyage, avec des silhouettes qui restent distinctes.",
+            "da": "La carte et le coffre rendent l’objectif immédiatement compréhensible. Ils appartiennent au vocabulaire familier de l’aventure, comme les grands paysages et l’explosion orange visible derrière les quatre hommes. Cette ampleur prépare une découverte que le miroir ramène à une échelle très proche.\n\n^^Le retournement tient au choix du trésor, pas à l’accumulation des péripéties.^^ Un coffre rempli d’or confirmerait la quête matérielle ; le miroir rassemble les regards autour de leur propre image. L’accessoire devient une façon de représenter le thème.\n\nLa banquette du bus apporte une autre réponse, plus quotidienne : les mêmes costumes colorés sont réunis dans un cadre serré, les corps reposent les uns contre les autres. Le lien du groupe se lit alors dans une disposition très simple. L’aventure spectaculaire et cette proximité ordinaire ont des échelles différentes, mais elles donnent une place au même sujet.",
+            "lesson": "^^Un accessoire devient décisif lorsqu’il change ce que l’on comprend de la quête.^^ Ici, le miroir transforme la chasse au trésor en image du groupe. Les costumes distincts et la proximité sur la banquette prolongent cette idée : être ensemble garde une valeur sans effacer les individualités.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=duza_VBS01Y&t=135s",
+                "locator": "135–175s, planche3 : carte, quatre costumes différenciés, paysages et rapprochements du groupe."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=duza_VBS01Y&t=205s",
+                "locator": "205–245s, planches4–5 : découverte du coffre rouge, ouverture, miroir et visages reflétés ; explosion derrière le groupe."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=duza_VBS01Y&t=300s",
+                "locator": "300–325s, fin planche6 et planche7 : groupe endormi sur banquette de bus puis quatre silhouettes en extérieur."
+              }
+            ],
+            "extraSources": [
+              {
+                "url": "https://www.nikkansports.com/entertainment/news/202612310001413.html",
+                "locator": "Article 1 janvier8h lu, lignes89–93 : réalisateur 遠山正樹, thème amitié, chasse au trésor et personnalités différentes."
+              }
+            ],
+            "reread": "Barnwell : objet qui révèle un sujet ; Landis : costumes et individualités ; Block : changement d’échelle entre quête et proximité. Huit planches intégrales vues, dont coffre/miroir puis banquette réexaminés. Intention amitié attribuée au média, lecture du miroir explicitée sans citation du réalisateur inventée. Pas hommage à un film nommé sans source, pas mouvement, vitesse du montage ou musique déduits des JPEG. Image officielle du film, sobre et réellement vue, 1280x720. Date locale1janvier distincte du31UTC ; Tubetre date2028 incohérente écartée.",
+            "url": "https://www.youtube.com/watch?v=duza_VBS01Y",
+            "image": "https://i.ytimg.com/vi/duza_VBS01Y/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=duza_VBS01Y",
+            "credit": "Monaki / モナキ — vignette officielle du projet ; droits réservés.",
+            "cover_sha256": "68330c25296067a198b5be5357c8d145236e817e5cd1b844668eb6271c5f3bf3",
+            "total": 18,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "sydney-nouvel-an-2027-pont-rideau-lumiere",
+            "title": "Sydney 2027 : le pont devient un rideau de lumière",
+            "video": "AqN4OWOlQkA",
+            "date": "2026-12-31T13:20:30Z",
+            "category": "01 Spectacle Concert",
+            "source": "ABC Entertainment / City of Sydney",
+            "publisher": "https://www.vritimes.com/au/articles/b71298cf-21f6-40d3-b662-637113c40cef/85a042c2-3e6b-42f9-9ff4-bdde651d42a3",
+            "publisherLocator": "Communiqué City of Sydney du31décembre ouvert et lu, lignes35–61 : fête accueillant2027, Foti International, annonce double cascade au pont et retransmission ABC. Les effets annoncés ne remplacent pas le contrôle des images de minuit.",
+            "primaryLocator": "Retransmission officielle ABC de739secondes publiée31décembre13:20:30UTC, après minuit à Sydney. Six planches,149images à5secondes toutes vues, introduction/feu/final compris. Titre programme NYE2026 = passage2026 vers2027 ; aucun son écouté.",
+            "variant": "maxresdefault",
+            "alt": "Vignette promotionnelle officielle ABC du feu de minuit de Sydney NYE2026, avec pont éclairé, feux et titre du programme.",
+            "summary": "Le feu de minuit de Sydney utilise le Harbour Bridge comme une surface changeante. Son arche apparaît en contour coloré, puis une grande cascade dorée remplit l’espace sous le pont. Le monument passe du rôle de ligne à celui de matière lumineuse.",
+            "essential": "Dans les vues larges, l’arche du Harbour Bridge se détache au-dessus de l’eau, avec des feux répartis autour du port. D’autres tableaux font apparaître une cascade dorée sous le tablier. Le pont est toujours reconnaissable, mais le vide situé dessous change d’apparence.\n\nLa retransmission ABC montre le spectacle du passage à 2027. Foti International signe les feux ; son directeur créatif Fortunato Foti avait annoncé une double cascade comme l’un des temps forts de cette édition.",
+            "intention": "L’annonce donne une place particulière à un effet attaché au monument lui-même. Dans les images, la cascade permet de lire le pont autrement : une structure qui laisse normalement voir à travers elle prend l’apparence d’un long rideau lumineux.\n\nCette lecture prolonge le rôle du site. L’eau reçoit les reflets ; l’arche conserve une forme facile à identifier ; les feux plus hauts ouvrent le spectacle à une autre échelle. Le choix du support compte autant que la quantité d’effets.",
+            "da": "Les tableaux où l’arche apparaît en bleu ou en violet rendent son contour très net. Des zones noires restent autour et sous la structure. Le regard peut suivre cette courbe comme un dessin, au milieu d’un espace plus vaste.\n\nÀ proximité du final, les vues du pont montrent une longue masse dorée sous le tablier, avec des éventails et des gerbes autour. ^^La lumière ne souligne plus seulement la construction : elle donne une présence au vide qu’elle encadre.^^ Cette différence change la densité de l’image, même lorsque la forme générale du pont reste lisible.\n\nLes points de vue de la captation rendent la comparaison possible : les vues éloignées situent le rideau dans le port ; les cadres plus proches en montrent la masse et les reflets. L’effet appartient au spectacle sur le site, tandis que son échelle dans l’image dépend du cadre choisi pour la télévision. Les deux décisions contribuent à la manière dont ce monument est perçu.",
+            "lesson": "^^Une structure peut fournir davantage qu’un contour : ses vides peuvent devenir la matière du spectacle.^^ À Sydney, la cascade transforme la lecture de l’espace sous le pont. La force du dispositif vient de cette relation précise entre effet, architecture et point de vue.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=AqN4OWOlQkA&t=335s",
+                "locator": "335–370s, planche2 : arche en couleur, espace sombre sous le pont, vues larges comparables du port."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=AqN4OWOlQkA&t=530s",
+                "locator": "530–565s, planche4 : pont et effets dorés, comparaison aux tableaux en contour coloré."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=AqN4OWOlQkA&t=650s",
+                "locator": "650–725s, planche5 : grande masse dorée/cascade sous le tablier, reflets sur eau, cadres proches et éloignés."
+              }
+            ],
+            "reread": "Howard : relation entre architecture et perception ; Palmer : lumière qui change ce qui devient visible ; Auslander : effet du site distinct du cadrage télévisuel. Six planches149images réellement vues. Angle différent du LondonEye publié12h : transformation du vide sous une construction en rideau, plutôt que centre circulaire et étendue latérale. Aucun son, synchronisation ou cadence inféré des images fixes. Ne pas mélanger CallingCountry/9pm avec feu minuit ; pas paroles reprises. Couverture ABC authentique1280 promotionnelle avec titre NYE2026 réellement vue, pas photo exclusive2027 certifiée. Date événement et contexte recoupés communiqué officiel.",
+            "url": "https://www.youtube.com/watch?v=AqN4OWOlQkA",
+            "image": "https://i.ytimg.com/vi/AqN4OWOlQkA/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=AqN4OWOlQkA",
+            "credit": "ABC Entertainment / City of Sydney — vignette officielle du projet ; droits réservés.",
+            "cover_sha256": "520f52ac4d2e85778d594fb65a1f59b90b132f82ea3a80be8014a8072716060f",
+            "total": 17,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "jj-lin-promise-dawn-glace-coulisses-2027",
+            "title": "JJ Lin : une chambre de glace met la présence à l’épreuve",
+            "video": "SZcACWEpHO8",
+            "date": "2026-12-31T16:00:23Z",
+            "source": "JJ Lin / JFJ Productions",
+            "publisher": "https://www.ttshow.tw/article/114582",
+            "publisherLocator": "Article31décembre lu, lignes28–41 : annonce du film complet le1janvier00hTaïwan et message de lumière après la tempête, paraphrasé. Ne pas confondre teaser30décembre avec film complet identifié cette vague.",
+            "primaryLocator": "Film officiel215secondes publié31décembre16:00:23UTC, soit1janvier00hTaïwan. Treize planches109images à2secondes toutes vues. Description : réalisateurBambooLee, DPEnTsai, artdirector江益源, productionI’mSuperLucky.Ltd. Aucun fichier audio/vidéo téléchargé.",
+            "variant": "maxresdefault",
+            "alt": "Silhouette de JJ Lin dans une chambre de glace bleue éclairée par une grande ouverture, vignette officielle The Promise of Dawn.",
+            "summary": "The Promise of Dawn place JJ Lin dans une pièce bleue aux parois gelées. Le même artiste apparaît aussi en coulisses et sur scène. La petite chambre isolée donne une forme visible à l’épreuve intérieure, face à la présence publique du chanteur.",
+            "essential": "JJ Lin se tient dans une chambre aux parois couvertes de givre, devant une grande ouverture lumineuse. Sa silhouette sombre contraste avec les surfaces bleues et blanches. Le film montre aussi loge, couloirs techniques et scènes de concert, où l’artiste retrouve d’autres espaces et d’autres personnes.\n\nThe Promise of Dawn a été publié le 1er janvier à minuit à Taïwan. Bamboo Lee réalise le film ; les crédits officiels identifient le travail du décor et de l’image.",
+            "intention": "La communication de sortie présente la lumière après la tempête comme une promesse d’espoir. La chambre peut se lire dans ce sens : elle isole la figure tout en conservant une ouverture très lumineuse derrière elle. Une sortie reste visible dans un espace qui paraît la retenir.\n\nLes images de coulisses et de concert proposent un autre état de la présence. La même personne passe d’un espace presque vide, concentré sur son corps, à des lieux associés à la préparation et à la représentation publique.",
+            "da": "Le décor articule deux sensations opposées : la profondeur claire de l’ouverture attire le regard, tandis que les parois rapprochées maintiennent un cadre autour de la silhouette. Dans les plans où une main approche la surface gelée, cette limite devient concrète. Le froid est porté par une matière et par une relation entre le corps et l’espace.\n\n^^La pièce donne une forme à l’épreuve ; les coulisses la replacent dans une vie d’artiste.^^ Les flight-cases, la loge éclairée et les vues de scène apportent des repères ordinaires ou publics face au paysage de glace. Leur présence permet de lire ce dernier comme une image intérieure, sans imposer un récit réaliste de lieu polaire.\n\nLes vues plus larges révèlent les bords de la chambre et sa place dans un environnement noir. Cette dimension de décor assumé rapproche aussi le film du plateau : un espace fabriqué peut rendre une expérience sensible. La silhouette, les surfaces et l’ouverture portent l’idée ensemble, avec une place laissée à l’interprétation du spectateur.",
+            "lesson": "^^Un espace métaphorique gagne en force lorsqu’un autre registre lui donne un ancrage concret.^^ Ici, la chambre de glace représente une situation resserrée autour du corps ; les coulisses et la scène ouvrent cette image sur la présence publique de JJ Lin. Le décor devient un point de vue sur la personne.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=SZcACWEpHO8&t=18s",
+                "locator": "18–34s, planche1 : silhouette noire, ouverture lumineuse, main près de paroi et surface fissurée."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=SZcACWEpHO8&t=54s",
+                "locator": "54–88s, planches3–4 : loge, flight-cases, pièce de glace et espace public mis en regard."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=SZcACWEpHO8&t=126s",
+                "locator": "126–178s, planches7–9 : vues larges révélant bords du décor dans espace noir, figure et guitare ; retours aux espaces de scène."
+              }
+            ],
+            "reread": "Barnwell : seuil, matière et récit ; Block : contraste de valeurs et registre d’espace ; Auslander : présence scénique et image filmée distinguées. Treize planches intégrales109images vues. Pas diagnostic médical, lieu exact ou fabrication du givre attribués, pas synchronisation/rythme ou musique inférés. Intention espoir documentée, lecture intériorité explicitement interprétative. Credits consultés uniquement section équipe, paroles non reproduites. Premier teaser tenu en attente12h désormais résolu avec vrai film complet. Couverture1280 officielle sobre réellement vue.",
+            "url": "https://www.youtube.com/watch?v=SZcACWEpHO8",
+            "image": "https://i.ytimg.com/vi/SZcACWEpHO8/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=SZcACWEpHO8",
+            "credit": "JJ Lin / JFJ Productions — vignette officielle du projet ; droits réservés.",
+            "cover_sha256": "f910dbf1c53aa39600739b86b869ca4892261ab066a993bddc3d60df8a7f69a7",
+            "total": 17,
+            "decision": "approved_pending_publication"
+          }
+        ],
+        "visual_review": {
+          "monaki": "8/8planches67images à5secondes vues ; carte, costumes, coffre, miroir, explosion et banquette. Planches3–7 réexaminées, maxres1280 vue.",
+          "sydney": "6/6planches149images à5secondes vues ; intro, port, arche éclairée, cascade sous tablier et final. Maxres ABC1280 réellement vue ; pas images CallingCountry9pm confondues.",
+          "jj_lin": "13/13planches109images à2secondes vues ; chambre de glace, main sur paroi, coulisses/loge, scènes, bords du décor. Maxres1280 réellement vue.",
+          "genesis_owusu": "11/11planches93images à2secondes vues ; blazer blanc/écharpe motifs, groupe sombre, plancher réfléchissant et cadre TV. Relecture défavorable, pas remplissage.",
+          "young_lyric": "12/12planches104images à2secondes vues ; trône, sofa, or, forêt en feu et créature. Relecture défavorable, procédés numériques non certifiés.",
+          "lil_tjay": "12/12planches106images à2secondes vues ; chambre rouge, ombre, groupe rue, équations, archives. Relecture défavorable, aucun casino confirmé par images.",
+          "audio_listened": false,
+          "video_or_audio_downloaded": false
+        },
+        "additional_candidates": [
+          {
+            "project": "Genesis Owusu PaintItBlack ABC NYE",
+            "url": "https://www.youtube.com/watch?v=Vg4sU1OyTkw",
+            "date": "2026-12-31T14:52:43Z",
+            "decision": "hold_stronger_project_specific_da",
+            "score": 13,
+            "reason": "Onze planches intégrales vues. Costume clair distingue le chanteur du groupe sombre, mais analyse reste trop interchangeable pour publier une fiche de DA. Identité culturelle de l’écharpe non attribuée sans source."
+          },
+          {
+            "project": "Young Lyric JustSayin",
+            "url": "https://www.youtube.com/watch?v=GOK_SkzPkrQ",
+            "date": "2027-01-01T06:06:05Z",
+            "decision": "hold_stronger_project_specific_da",
+            "score": 13,
+            "reason": "Douze planches intégrales vues. Univers fantasy royal or/trône/sofa, forêt en feu et créature ; rapport entre ces signes et le propos encore trop général. Pas attribuer fabrication IA ou technique VFX sans preuve. Fraîcheur ne justifie pas publication."
+          },
+          {
+            "project": "Lil Tjay Nothing2Lose",
+            "url": "https://www.youtube.com/watch?v=59ePSyTIpI0",
+            "date": "2026-12-31T23:31:38Z",
+            "decision": "hold_stronger_project_specific_da",
+            "score": 13,
+            "reason": "Douze planches intégrales vues. Chambre rouge/ombre, groupe nocturne, équations et archives. Effets décrivables mais enseignement spécifique trop faible. Aucun casino confirmé : résumé secondaire ne remplace pas observation primaire."
+          },
+          {
+            "project": "Hyunjin x Shotaro SmackTalk MBC",
+            "url": "https://voda.donga.com/3/all/39/6522034/1",
+            "decision": "hold_full_visual_review_required",
+            "reason": "Prestation31décembre repérée ; pas film officiel complet identifié ni séquence visuelle examinée. Ne pas traiter casting de stars comme parti pris suffisant."
+          },
+          {
+            "project": "JJLin et Sydney tenus en attente à midi",
+            "decision": "resolved_primary_full_films_now_reviewed",
+            "reason": "JJ chaîne officielle analysée via lockupViewModel : vrai film SZcACWEpHO8 identifié et examiné13planches, teaser6feCEi76ns0 non publié. ABC feu minuit AqN4OWOlQkA identifié et examiné6planches. Deux sujets enfin approuvés dans16h, pas rétrodatés en rattrapage."
+          },
+          {
+            "project": "PLSN NoahKahan / TransSiberianOrchestraat30",
+            "decision": "hold_design_report_still_unverified",
+            "reason": "Liens et obstacles enregistrés12h conservés : édition875620 p38/44 ;HTTP202 sans article lisible lors du contrôle précédent. Pas nouvelle lecture intégrale revendiquée ni contournement."
+          },
+          {
+            "project": "Catalogue 36brief /45RSS",
+            "decision": "triage_not_new_publication",
+            "reason": "Listes et extraits mécaniques relus : rétrospectives annuelles, articles matériel, portfolios non datés, annonces et spectacles déjà connus. Pas date article utilisée pour rajeunir un projet. Couverture182 ne signifie pas182 analyses approfondies."
+          }
+        ],
+        "additional_sources_opened": [
+          {
+            "url": "https://monaki.jp/news/detail/101071",
+            "note": "Annonce officielle du 30 décembre lue : film publié le 1 janvier à 8h au Japon, lien exact du film. Le single physique sort le 13 janvier, date distincte."
+          },
+          {
+            "url": "https://www.vritimes.com/au/articles/b71298cf-21f6-40d3-b662-637113c40cef/85a042c2-3e6b-42f9-9ff4-bdde651d42a3",
+            "note": "Communiqué City of Sydney du31décembre ouvert et lu, lignes35–61 : fête accueillant2027, Foti International, annonce double cascade au pont et retransmission ABC. Les effets annoncés ne remplacent pas le contrôle des images de minuit."
+          },
+          {
+            "url": "https://www.ttshow.tw/article/114582",
+            "note": "Article31décembre lu, lignes28–41 : annonce du film complet le1janvier00hTaïwan et message de lumière après la tempête, paraphrasé. Ne pas confondre teaser30décembre avec film complet identifié cette vague."
+          },
+          {
+            "url": "https://www.nikkansports.com/entertainment/news/202612310001413.html",
+            "note": "Article lu : réalisateur, thème amitié, chasse au trésor et personnalités."
+          }
+        ],
+        "novelty": "Trois identités inédites : deux clips publiés31décembreUTC/1janvierAsie et spectacle du passage2027 à Sydney. Ordre clip/spectacle/clip. Les trois autres films complets examinés échouent à la relecture ; trois fiches solides plutôt que gonfler cinq avec deux angles faibles.",
+        "collection_scope": "182 tentatives,162 ouvertures mécaniques,158 inspections,36brief,45RSS triés. Six films complets par images fixes réellement examinés, trois approuvés avec sources/date/visuel/score/relecture. Pas182 lectures éditoriales profondes revendiquées."
+      },
+      "resume_plan": {
+        "slot": "2027-01-01-16h",
+        "first_step": "publish_three_projects_then_exact_public_render",
+        "selected_project_ids": [
+          "monaki-gloryday-coffre-miroir-amitie-2027",
+          "sydney-nouvel-an-2027-pont-rideau-lumiere",
+          "jj-lin-promise-dawn-glace-coulisses-2027"
+        ]
+      },
+      "notes": "Créneau16h échu, déclenchement16h04Paris. Trois analyses approuvées ; publication et contrôle public exact encore à exécuter. Ne pas compter vague avant preuve."
     }
   },
   "next_wave_preparation": {
@@ -52427,7 +52704,7 @@
     "next_action": "Préparer16h avec une sélectiondistincte. GarderIntenceà13/20etJJLin enattentedefilmcomplet ;PLSNédition875620renvoie202sansarticlelisible, nepasprétendrelureportage. Reprendrehistoriquesséparément sansrecyclerlesfichesde6hou12h.",
     "user_action_required": false
   },
-  "updated_at": "2027-01-01T11:27:55.754Z",
+  "updated_at": "2027-01-01T15:13:47.343Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -53373,9 +53650,10 @@
         "2027-01-01-12h"
       ],
       "verified_new_projects": 7,
-      "incomplete_slots": [],
+      "incomplete_slots": [
+        "2027-01-01-16h"
+      ],
       "upcoming_slots": [
-        "2027-01-01-16h",
         "2027-01-01-20h"
       ],
       "all_four_daily_slots_complete": false,
