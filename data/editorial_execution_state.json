@@ -1210,82 +1210,90 @@
     "notes": "Collecte réelle et reprise de collecte vérifiées. Sélection éditoriale de 4 à 6 nouveaux projets et vérification des nouveaux visuels non achevées."
   },
   "latest_scheduled_wave": {
-    "id": "2027-01-01-12h",
-    "slot": "2027-01-01-12h",
+    "id": "2027-01-01-16h",
+    "slot": "2027-01-01-16h",
+    "publication_commit": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
     "status": "public_verified",
+    "published_at": "2027-01-01T15:14:07.382Z",
     "projects": [
-      "adela-nasty-dirty-gross-cadres-proximite-2026",
-      "londres-nouvel-an-2027-roue-ligne-fleuve",
-      "lainey-wilson-ride-all-night-prairie-boule-disco-2026"
+      "monaki-gloryday-coffre-miroir-amitie-2027",
+      "sydney-nouvel-an-2027-pont-rideau-lumiere",
+      "jj-lin-promise-dawn-glace-coulisses-2027"
     ],
     "count": 3,
-    "publication_commit": "aaa604223a05ff29d8b20dcd8007175cdbe1c771",
-    "trigger": "scheduled_editorial_wave",
-    "feed_count": 485,
-    "published_at": "2027-01-01T11:08:35.201Z",
-    "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53129912198",
-    "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53129913378",
-    "verified_at": "2027-01-01T11:09:49.335Z",
-    "artifact_id": 18396554685,
-    "artifact_sha256": "cfeb81979d2f39eb61433f11079ae88a8d694ba5764f9a991cb0e6efcdfebf09",
-    "proof_head": "aaa604223a05ff29d8b20dcd8007175cdbe1c771",
-    "proof_base": "9d24eef0eb2aff9b8c45bc6cf8404cf8b1d49011",
+    "feed_count": 488,
+    "pages_run": 53157131305,
+    "render_run": 53157132388,
+    "verified_at": "2027-01-01T15:15:28.409Z",
+    "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53157131305",
+    "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53157132388",
+    "artifact_id": 18408846735,
+    "artifact_sha256": "8154d08c4b4e4de3195d8deb3950940f1c2e79fca6946f607ade48e6849a6b6f",
+    "proof_head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+    "proof_base": "8c5a2423cc0dfe8412749cda7795232ebce2f997",
     "verified_new_projects": [
-      "adela-nasty-dirty-gross-cadres-proximite-2026",
-      "londres-nouvel-an-2027-roue-ligne-fleuve",
-      "lainey-wilson-ride-all-night-prairie-boule-disco-2026"
+      "monaki-gloryday-coffre-miroir-amitie-2027",
+      "sydney-nouvel-an-2027-pont-rideau-lumiere",
+      "jj-lin-promise-dawn-glace-coulisses-2027"
     ],
     "verified_editorial_interest": [
       {
-        "project_id": "adela-nasty-dirty-gross-cadres-proximite-2026",
-        "text": "La continuité vient de la relation avec la caméra autant que des lieux montrés."
+        "project_id": "monaki-gloryday-coffre-miroir-amitie-2027",
+        "text": "Le retournement tient au choix du trésor, pas à l’accumulation des péripéties."
       },
       {
-        "project_id": "londres-nouvel-an-2027-roue-ligne-fleuve",
-        "text": "Le spectacle compose avec une forme centrale et une étendue latérale."
+        "project_id": "sydney-nouvel-an-2027-pont-rideau-lumiere",
+        "text": "La lumière ne souligne plus seulement la construction : elle donne une présence au vide qu’elle encadre."
       },
       {
-        "project_id": "lainey-wilson-ride-all-night-prairie-boule-disco-2026",
-        "text": "Un seul signe peut changer la fonction que l’on imagine pour un lieu."
+        "project_id": "jj-lin-promise-dawn-glace-coulisses-2027",
+        "text": "La pièce donne une forme à l’épreuve ; les coulisses la replacent dans une vie d’artiste."
       }
     ],
-    "published_count": 3,
-    "public_render_verified": true
+    "trigger": "scheduled_editorial_wave"
   },
   "latest_scheduled_wave_16h": {
-    "id": "2026-11-15-16h",
-    "status": "incomplete",
-    "stage": "visual_evidence",
-    "prior_report": {
-      "checked_at": "2026-11-15T12:06:35.798064+00:00",
-      "attempted": 182,
-      "opened": 159,
-      "failed": 23
-    },
-    "inherited_published_count": 4,
-    "inherited_public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/43719248033",
-    "candidates": [
+    "id": "2027-01-01-16h",
+    "slot": "2027-01-01-16h",
+    "publication_commit": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+    "status": "public_verified",
+    "published_at": "2027-01-01T15:14:07.382Z",
+    "projects": [
+      "monaki-gloryday-coffre-miroir-amitie-2027",
+      "sydney-nouvel-an-2027-pont-rideau-lumiere",
+      "jj-lin-promise-dawn-glace-coulisses-2027"
+    ],
+    "count": 3,
+    "feed_count": 488,
+    "pages_run": 53157131305,
+    "render_run": 53157132388,
+    "verified_at": "2027-01-01T15:15:28.409Z",
+    "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53157131305",
+    "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53157132388",
+    "artifact_id": 18408846735,
+    "artifact_sha256": "8154d08c4b4e4de3195d8deb3950940f1c2e79fca6946f607ade48e6849a6b6f",
+    "proof_head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+    "proof_base": "8c5a2423cc0dfe8412749cda7795232ebce2f997",
+    "verified_new_projects": [
+      "monaki-gloryday-coffre-miroir-amitie-2027",
+      "sydney-nouvel-an-2027-pont-rideau-lumiere",
+      "jj-lin-promise-dawn-glace-coulisses-2027"
+    ],
+    "verified_editorial_interest": [
       {
-        "project": "CHANMINA — History",
-        "source": "https://chanmina.com/news/detail/919",
-        "official_clip": "https://www.youtube.com/watch?v=Gq_IGTJ-AMw",
-        "date": "2026-11-13",
-        "pending": "Lecture du clip et contrôle du visuel intégrable."
+        "project_id": "monaki-gloryday-coffre-miroir-amitie-2027",
+        "text": "Le retournement tient au choix du trésor, pas à l’accumulation des péripéties."
       },
       {
-        "project": "Zinoleesky — Omo Ologo",
-        "source": "https://afrobeatkit.com/music-video/zinoleesky-omo-ologo-video/",
-        "linked_clip": "https://www.youtube.com/watch?v=9WBABEUlesg",
-        "pending": "Lecture du clip et contrôle du visuel intégrable."
+        "project_id": "sydney-nouvel-an-2027-pont-rideau-lumiere",
+        "text": "La lumière ne souligne plus seulement la construction : elle donne une présence au vide qu’elle encadre."
       },
       {
-        "project": "Shenseea — Garden",
-        "source": "https://iimitv.com/post/shenseea-releases-garden-music-video",
-        "date_reported": "2026-11-12",
-        "decision": "Écarté du créneau de 16 h, hors fenêtre de 72 h."
+        "project_id": "jj-lin-promise-dawn-glace-coulisses-2027",
+        "text": "La pièce donne une forme à l’épreuve ; les coulisses la replacent dans une vie d’artiste."
       }
     ],
-    "published_count": 0
+    "trigger": "scheduled_editorial_wave"
   },
   "latest_scheduled_wave_20h": {
     "id": "2026-12-31-20h",
@@ -6080,13 +6088,58 @@
             "text": "Un seul signe peut changer la fonction que l’on imagine pour un lieu."
           }
         ]
+      },
+      {
+        "id": "2027-01-01-16h",
+        "slot": "2027-01-01-16h",
+        "publication_commit": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+        "status": "public_verified",
+        "published_at": "2027-01-01T15:14:07.382Z",
+        "projects": [
+          "monaki-gloryday-coffre-miroir-amitie-2027",
+          "sydney-nouvel-an-2027-pont-rideau-lumiere",
+          "jj-lin-promise-dawn-glace-coulisses-2027"
+        ],
+        "count": 3,
+        "feed_count": 488,
+        "pages_run": 53157131305,
+        "render_run": 53157132388,
+        "verified_at": "2027-01-01T15:15:28.409Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53157131305",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53157132388",
+        "artifact_id": 18408846735,
+        "artifact_sha256": "8154d08c4b4e4de3195d8deb3950940f1c2e79fca6946f607ade48e6849a6b6f",
+        "proof_head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+        "proof_base": "8c5a2423cc0dfe8412749cda7795232ebce2f997",
+        "verified_new_projects": [
+          "monaki-gloryday-coffre-miroir-amitie-2027",
+          "sydney-nouvel-an-2027-pont-rideau-lumiere",
+          "jj-lin-promise-dawn-glace-coulisses-2027"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "monaki-gloryday-coffre-miroir-amitie-2027",
+            "text": "Le retournement tient au choix du trésor, pas à l’accumulation des péripéties."
+          },
+          {
+            "project_id": "sydney-nouvel-an-2027-pont-rideau-lumiere",
+            "text": "La lumière ne souligne plus seulement la construction : elle donne une présence au vide qu’elle encadre."
+          },
+          {
+            "project_id": "jj-lin-promise-dawn-glace-coulisses-2027",
+            "text": "La pièce donne une forme à l’épreuve ; les coulisses la replacent dans une vie d’artiste."
+          }
+        ],
+        "trigger": "scheduled_editorial_wave"
       }
     ],
     "current_recovery": {
       "slot": "2027-01-01-16h",
-      "status": "editorial_reviewed_pending_publication",
-      "published_count": 0,
-      "public_render_verified": false
+      "status": "public_verified",
+      "published_count": 3,
+      "public_render_verified": true,
+      "publication_commit": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+      "verified_at": "2027-01-01T15:15:28.409Z"
     }
   },
   "scheduled_wave_recovery": {
@@ -52339,12 +52392,12 @@
       "slot": "2027-01-01-16h",
       "due_at": "2027-01-01T15:00:00Z",
       "scheduled_checkin_at": "2027-01-01T15:04:31.604Z",
-      "checked_at": "2027-01-01T15:13:47.343Z",
-      "status": "incomplete",
-      "stage": "editorial_reviewed_pending_publication",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "checked_at": "2027-01-01T15:16:24.871Z",
+      "status": "completed",
+      "stage": "public_verified",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "repository_identity": {
         "full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184
@@ -52371,7 +52424,7 @@
         "note": "Quatre rapports périmés au début, aucun collecteur actif vérifié via API GitHub. Repli local prévu AGENTS exécuté : sources et RSS rafraîchis15h05UTC. Aucun identifiant local extrait ni répétition du refus antérieur. Couverture mécanique séparée de la lecture éditoriale."
       },
       "research_audit": {
-        "status": "editorial_reviewed_pending_publication",
+        "status": "completed_with_exact_public_proof",
         "reviewed_at": "2027-01-01T15:13:47.343Z",
         "reviewed_candidates": [
           {
@@ -52424,7 +52477,7 @@
             "credit": "Monaki / モナキ — vignette officielle du projet ; droits réservés.",
             "cover_sha256": "68330c25296067a198b5be5357c8d145236e817e5cd1b844668eb6271c5f3bf3",
             "total": 18,
-            "decision": "approved_pending_publication"
+            "decision": "published_public_verified"
           },
           {
             "id": "sydney-nouvel-an-2027-pont-rideau-lumiere",
@@ -52471,7 +52524,7 @@
             "credit": "ABC Entertainment / City of Sydney — vignette officielle du projet ; droits réservés.",
             "cover_sha256": "520f52ac4d2e85778d594fb65a1f59b90b132f82ea3a80be8014a8072716060f",
             "total": 17,
-            "decision": "approved_pending_publication"
+            "decision": "published_public_verified"
           },
           {
             "id": "jj-lin-promise-dawn-glace-coulisses-2027",
@@ -52517,7 +52570,7 @@
             "credit": "JJ Lin / JFJ Productions — vignette officielle du projet ; droits réservés.",
             "cover_sha256": "f910dbf1c53aa39600739b86b869ca4892261ab066a993bddc3d60df8a7f69a7",
             "total": 17,
-            "decision": "approved_pending_publication"
+            "decision": "published_public_verified"
           }
         ],
         "visual_review": {
@@ -52600,21 +52653,96 @@
       },
       "resume_plan": {
         "slot": "2027-01-01-16h",
-        "first_step": "publish_three_projects_then_exact_public_render",
-        "selected_project_ids": [
+        "first_step": "completed",
+        "completed_at": "2027-01-01T15:15:28.409Z"
+      },
+      "notes": "Créneau16h déclenché16h04Paris ; trois fiches inédites publiées et preuve exacte contrôlée16h15. verification.json réellement lu dans le ZIP : head/base exacts, trois identités et cartes exactes, empreinte concordante. Quatre captures réellement examinées. Six films complets étudiés par images fixes ; trois autres écartés pour intérêt DA insuffisant. Aucun rattrapage historique artificiellement soldé.",
+      "publication": {
+        "id": "2027-01-01-16h",
+        "slot": "2027-01-01-16h",
+        "publication_commit": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+        "status": "public_verified",
+        "published_at": "2027-01-01T15:14:07.382Z",
+        "projects": [
           "monaki-gloryday-coffre-miroir-amitie-2027",
           "sydney-nouvel-an-2027-pont-rideau-lumiere",
           "jj-lin-promise-dawn-glace-coulisses-2027"
-        ]
+        ],
+        "count": 3,
+        "feed_count": 488,
+        "pages_run": 53157131305,
+        "render_run": 53157132388,
+        "verified_at": "2027-01-01T15:15:28.409Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53157131305",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53157132388",
+        "artifact_id": 18408846735,
+        "artifact_sha256": "8154d08c4b4e4de3195d8deb3950940f1c2e79fca6946f607ade48e6849a6b6f",
+        "proof_head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+        "proof_base": "8c5a2423cc0dfe8412749cda7795232ebce2f997",
+        "verified_new_projects": [
+          "monaki-gloryday-coffre-miroir-amitie-2027",
+          "sydney-nouvel-an-2027-pont-rideau-lumiere",
+          "jj-lin-promise-dawn-glace-coulisses-2027"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "monaki-gloryday-coffre-miroir-amitie-2027",
+            "text": "Le retournement tient au choix du trésor, pas à l’accumulation des péripéties."
+          },
+          {
+            "project_id": "sydney-nouvel-an-2027-pont-rideau-lumiere",
+            "text": "La lumière ne souligne plus seulement la construction : elle donne une présence au vide qu’elle encadre."
+          },
+          {
+            "project_id": "jj-lin-promise-dawn-glace-coulisses-2027",
+            "text": "La pièce donne une forme à l’épreuve ; les coulisses la replacent dans une vie d’artiste."
+          }
+        ],
+        "trigger": "scheduled_editorial_wave"
       },
-      "notes": "Créneau16h échu, déclenchement16h04Paris. Trois analyses approuvées ; publication et contrôle public exact encore à exécuter. Ne pas compter vague avant preuve."
+      "committed_project_count": 3,
+      "publication_verification": {
+        "pages": {
+          "run_id": 53157131305,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38"
+        },
+        "chromium": {
+          "run_id": 53157132388,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2027-01-01T15:16:24.871Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 53157132388,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "monaki-gloryday-coffre-miroir-amitie-2027",
+          "sydney-nouvel-an-2027-pont-rideau-lumiere",
+          "jj-lin-promise-dawn-glace-coulisses-2027"
+        ],
+        "result": "Les trois cartes et le flux ont été réellement examinés dans les captures Chromium : couvertures officielles Monaki/ABC/JJLin chargées, décryptages ouverts, intérêts DA et surlignages présents, boutons visibles. Monaki est vu en grande largeur, Sydney/JJ dans cartes plus étroites. Couvertures1280 authentiques et sobres. Le bandeau fixe recouvre toujours une portion des captures longues, dont une partie de L’essentiel ; limite conservée.",
+        "capture_limit": "Le bandeau fixe recouvre toujours une portion des captures longues, dont une partie de L’essentiel. Les trois couvertures officielles1280x720 chargent et sont sobres ; aucune image de remplacement générée. Le contrôle automatisé vérifie aussi le contenu des décryptages dans le DOM. Pas de garantie de capture sans recouvrement."
+      }
     }
   },
   "next_wave_preparation": {
-    "slot": "2027-01-01-16h",
-    "previous_slot": "2027-01-01-12h",
-    "checked_at": "2027-01-01T11:11:20.083Z",
-    "status": "midday_verified_afternoon_research_pending",
+    "slot": "2027-01-01-20h",
+    "previous_slot": "2027-01-01-16h",
+    "checked_at": "2027-01-01T15:17:02.778Z",
+    "status": "afternoon_verified_evening_research_pending",
     "already_published_today": [
       "underscores-innuendo-hotel-accessoires-roles-2026",
       "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
@@ -52622,7 +52750,10 @@
       "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026",
       "adela-nasty-dirty-gross-cadres-proximite-2026",
       "londres-nouvel-an-2027-roue-ligne-fleuve",
-      "lainey-wilson-ride-all-night-prairie-boule-disco-2026"
+      "lainey-wilson-ride-all-night-prairie-boule-disco-2026",
+      "monaki-gloryday-coffre-miroir-amitie-2027",
+      "sydney-nouvel-an-2027-pont-rideau-lumiere",
+      "jj-lin-promise-dawn-glace-coulisses-2027"
     ],
     "excluded_existing_primary_ids": [
       "IpqFRbfoCkM",
@@ -52631,80 +52762,52 @@
       "cQDC8U5HQwU",
       "pBAsgq4C7y0",
       "M-HzzLqE8O0",
-      "5TJ66tBa8nU"
+      "5TJ66tBa8nU",
+      "duza_VBS01Y",
+      "AqN4OWOlQkA",
+      "SZcACWEpHO8"
     ],
     "candidate_handoff": [
       {
-        "project": "Intence CashCode 2027",
-        "url": "https://www.youtube.com/watch?v=GUYTlcOK__Y",
-        "date": "2027-01-01T05:00:13Z",
-        "decision": "hold_stronger_da_angle",
+        "project": "Genesis Owusu PaintItBlack ABC NYE",
+        "url": "https://www.youtube.com/watch?v=Vg4sU1OyTkw",
+        "date": "2026-12-31T14:52:43Z",
+        "decision": "hold_stronger_project_specific_da",
         "score": 13,
-        "reason": "10/10planches84imagesvues. Escalier,patio,piscine,voituresetportraits formentunlieuunifié,maischoix→effet→enseignementresteinsuffisantau-delàdescodesdeluxeetconvivialité. Pasfraîcheurdeseulejustification."
+        "reason": "Onze planches intégrales vues. Costume clair distingue le chanteur du groupe sombre, mais analyse reste trop interchangeable pour publier une fiche de DA. Identité culturelle de l’écharpe non attribuée sans source."
+      },
+      {
+        "project": "Young Lyric JustSayin",
+        "url": "https://www.youtube.com/watch?v=GOK_SkzPkrQ",
+        "date": "2027-01-01T06:06:05Z",
+        "decision": "hold_stronger_project_specific_da",
+        "score": 13,
+        "reason": "Douze planches intégrales vues. Univers fantasy royal or/trône/sofa, forêt en feu et créature ; rapport entre ces signes et le propos encore trop général. Pas attribuer fabrication IA ou technique VFX sans preuve. Fraîcheur ne justifie pas publication."
+      },
+      {
+        "project": "Lil Tjay Nothing2Lose",
+        "url": "https://www.youtube.com/watch?v=59ePSyTIpI0",
+        "date": "2026-12-31T23:31:38Z",
+        "decision": "hold_stronger_project_specific_da",
+        "score": 13,
+        "reason": "Douze planches intégrales vues. Chambre rouge/ombre, groupe nocturne, équations et archives. Effets décrivables mais enseignement spécifique trop faible. Aucun casino confirmé : résumé secondaire ne remplace pas observation primaire."
+      },
+      {
+        "project": "Hyunjin x Shotaro SmackTalk MBC",
+        "url": "https://voda.donga.com/3/all/39/6522034/1",
+        "decision": "hold_full_visual_review_required",
+        "reason": "Prestation31décembre repérée ; pas film officiel complet identifié ni séquence visuelle examinée. Ne pas traiter casting de stars comme parti pris suffisant."
       },
       {
         "project": "PLSN NoahKahan / TransSiberianOrchestraat30",
-        "sources": [
-          "https://plsn.com/articles/production-spotlight/noah-kahan/",
-          "https://plsn.com/archives/january-2027/trans-siberian-orchestra-at-30/",
-          "https://mydigitalpublication.com/publication/?i=875620&p=38&view=issueViewer"
-        ],
-        "decision": "hold_full_design_report_access",
-        "reason": "ReprisefournieparlesliensCLICKHERE :édition875620,pages38et44. Page38renvoieHTTP202sansarticlelisible ;pastexteintégrallupascontournement. Teasers31déjàlusneprouventpaslarévélationDAfraîche,validation etimagesàpoursuivre."
-      },
-      {
-        "project": "JJLin PromiseofDawn",
-        "url": "https://www.youtube.com/watch?v=6feCEi76ns0",
-        "decision": "hold_full_official_mv_not_identified",
-        "reason": "Teaser30etannonce1janvierrepérés ;chaîneofficielleoEmbed/@jjlin/videosHTTP200sanslisteexploitable. Aucunfilmcompletdatéconfirmé ;pasteaserannoncécommefilmcomplet."
-      },
-      {
-        "project": "LanaDelRey Stove / YouveGotAFriend",
-        "decision": "future_album_announcement_not_clip",
-        "reason": "Plusieursarticles31ouvertsparoutilweb :albumsprévus16avril,prochainsingle14janvier. Pasnouveauclipcompletpourlaveille."
-      },
-      {
-        "project": "LaineyWilson NYEmedley / Sydneyfireworks",
-        "sources": [
-          "https://www.youtube.com/watch?v=w7_NihOaoa8",
-          "https://www.abc.net.au/news/2027-01-01/sydney-s-2027-new-year-s-eve-fireworks/107548854"
-        ],
-        "decision": "hold_full_visual_review_required",
-        "reason": "Prestationofficiale etpageABCidentifiées,dateindexée, maispas séquenceentièreexaminée. Ne pas compterdeuxversions deRideAllNight sansautremécanisme scénique démontré."
-      },
-      {
-        "project": "UKNIP London",
-        "url": "https://uknip.co.uk/news/uk/uk-news/london-new-year-fireworks-2027-thames-celebrations/",
-        "decision": "source_inaccessible_no_bypass",
-        "reason": "HTTP403direct conservé ;sourceprimaireBBCetcontexteofficielCityHall accessiblesutilisés."
-      },
-      {
-        "project": "Morningfour / SleepySong / ancienBostonADÉLA / CMA Lainey",
-        "decision": "existing_projects_excluded",
-        "reason": "Quatrefichesmatindu1janvieretLabädaBu31soirnonrepubliées. ADÉLABoston/JingleBall etLaineyJustAWomanCMA déjàregistrées, comparéesetdistinctesdesnouveauxfilmsNastyDirtyGross/RideAllNight."
-      },
-      {
-        "project": "CatalogueRSSannualrecaps/products/portfolios",
-        "decision": "not_new_editorial_projects",
-        "reason": "46RSSet36briefrelus, nombreusesrétrospectivesPromonews/Stash/DirectorsNotes,annoncesetproduitsPLSN. PasdatearticleconfondueavecnouveautéDA."
+        "decision": "hold_design_report_still_unverified",
+        "reason": "Liens et obstacles enregistrés12h conservés : édition875620 p38/44 ;HTTP202 sans article lisible lors du contrôle précédent. Pas nouvelle lecture intégrale revendiquée ni contournement."
       }
     ],
-    "do_not_republish": [
-      "adela-nasty-dirty-gross-cadres-proximite-2026",
-      "londres-nouvel-an-2027-roue-ligne-fleuve",
-      "lainey-wilson-ride-all-night-prairie-boule-disco-2026"
-    ],
-    "collection_refresh_required": true,
-    "collection_wave_id": "local-20270101T110120Z",
-    "historical_resume_priority": [
-      "2026-12-31-12h",
-      "2026-12-30-16h"
-    ],
-    "visual_quality_handoff": "Vignettesofficiellesauthentiqueset sobres ;pas schémasouillustrations de remplacement. Garderàpartlalimitedubandeaufixedanscaptureslongues. AucunesecondepublicationdenuméroLaineyNYEsansnouveauchoixscéniquedémontré.",
-    "next_action": "Préparer16h avec une sélectiondistincte. GarderIntenceà13/20etJJLin enattentedefilmcomplet ;PLSNédition875620renvoie202sansarticlelisible, nepasprétendrelureportage. Reprendrehistoriquesséparément sansrecyclerlesfichesde6hou12h.",
-    "user_action_required": false
+    "first_step": "À20hParis vérifier fraîcheur et rechercher de nouvelles identités ; conserver veto qualité des pistes faibles et poursuivre recherche des scènes récentes. JJLin et Sydney ont déjà été publiés, ne pas recycler.",
+    "historical_recovery_separate": true
   },
-  "updated_at": "2027-01-01T15:13:47.343Z",
+  "updated_at": "2027-01-01T15:17:02.778Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -52939,6 +53042,24 @@
       "rss_failed": 2,
       "github_credentials_accessed": false,
       "freshness_gate_passed": true
+    },
+    "latest_execution": {
+      "checked_at": "2027-01-01T15:17:02.778Z",
+      "slot": "2027-01-01-16h",
+      "commit": "85d7e4b7ac8e69303f0066f168c781f4b89ac1e6",
+      "entrypoint": "scripts/run-local-collection.py",
+      "sources_successfully_executed": true,
+      "rss_successfully_executed": true,
+      "freshness_gate_passed": true,
+      "github_credentials_accessed": false,
+      "publication_verified_after_recovery": {
+        "slot": "2027-01-01-16h",
+        "publication_commit": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+        "proof_run": 53157132388,
+        "artifact_id": 18408846735,
+        "verified_at": "2027-01-01T15:15:28.409Z",
+        "required_user_action": false
+      }
     }
   },
   "daily_summary": {
@@ -53644,15 +53765,14 @@
       "notes": "Troiscréneauxdu31 vérifiés :6h,16h et20h, neufnouvellesidentités uniques. Midiinterrompu resteincomplet ;matin etaprès-midi tardifs,pasjournée4/4ni ponctualitéparfaite revendiquée."
     },
     "2027-01-01": {
-      "checked_at": "2027-01-01T11:10:47.082Z",
+      "checked_at": "2027-01-01T15:16:24.871Z",
       "verified_slots": [
         "2027-01-01-06h",
-        "2027-01-01-12h"
-      ],
-      "verified_new_projects": 7,
-      "incomplete_slots": [
+        "2027-01-01-12h",
         "2027-01-01-16h"
       ],
+      "verified_new_projects": 10,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2027-01-01-20h"
       ],
@@ -53662,7 +53782,7 @@
       "last_followup_checked_at": "2027-01-01T11:27:55.754Z",
       "last_followup_slot": "2027-01-01-12h",
       "last_followup_status": "public_verified",
-      "notes": "Deuxcréneauxdu1janvier vérifiés :6h repris tardivement avec4projets,12h avec3projetsnouveaux. Septidentitésuniques ;16h et20h àvenir. Pasjournée4/4ni ponctualitéparfaite revendiquée."
+      "notes": "Trois créneaux du1janvier vérifiés : 6h repris tardivement avec4projets,12h avec3 et16h avec3. Dix identités uniques.20h reste à venir. Pas journée4/4 ni ponctualité parfaite revendiquée."
     }
   },
   "public_render_format_recovery": {
@@ -54036,7 +54156,7 @@
       "2026-12-30-16h",
       "2026-12-31-12h"
     ],
-    "next_action": "Préparer16h avec une sélectiondistincte. GarderIntenceà13/20etJJLin enattentedefilmcomplet ;PLSNédition875620renvoie202sansarticlelisible, nepasprétendrelureportage. Reprendrehistoriquesséparément sansrecyclerlesfichesde6hou12h.",
+    "next_action": "Préparer le créneau20h avec nouveautés distinctes. Les pistes JJLin et Sydney de midi sont désormais publiées et vérifiées16h. GenesisOwusu,YoungLyric,LilTjay et Intence restent sous seuil éditorial. Reprendre historiques séparément ; aucune fiche du jour ne solde le midi31.",
     "publications_during_alert": 0,
     "notification_required": false,
     "status": "midday_followup_public_verified",
@@ -54057,15 +54177,15 @@
       "original_followup_preserved": true
     },
     "latest_editorial_verified": {
-      "slot": "2027-01-01-12h",
-      "publication_commit": "aaa604223a05ff29d8b20dcd8007175cdbe1c771",
+      "slot": "2027-01-01-16h",
+      "publication_commit": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
       "projects": [
-        "adela-nasty-dirty-gross-cadres-proximite-2026",
-        "londres-nouvel-an-2027-roue-ligne-fleuve",
-        "lainey-wilson-ride-all-night-prairie-boule-disco-2026"
+        "monaki-gloryday-coffre-miroir-amitie-2027",
+        "sydney-nouvel-an-2027-pont-rideau-lumiere",
+        "jj-lin-promise-dawn-glace-coulisses-2027"
       ],
-      "verified_at": "2027-01-01T11:09:49.335Z",
-      "artifact_id": 18396554685
+      "verified_at": "2027-01-01T15:15:28.409Z",
+      "artifact_id": 18408846735
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -60163,7 +60283,7 @@
     },
     "last_editorial_update_at": "2027-01-01T11:11:20.083Z",
     "last_verified_slot": "2027-01-01-12h",
-    "next_editorial_slot": "2027-01-01-16h",
+    "next_editorial_slot": "2027-01-01-20h",
     "resume_editorial_slot": null,
     "resolved_slot": "2027-01-01-06h",
     "latest_editorial_verified_slot": "2027-01-01-12h",
@@ -65732,6 +65852,100 @@
       "visual_quality_handoff": "Images authentiques sobres etcréditées. PourSZA unevignette de personnagehabillé dumêmefilm a remplacé lacouverture trop exposée. Ne pas réutiliser les quatreidentitésdu matin. Améliorer ultérieurementlacapturelongue masquéepartiellementparlebandeaufixe.",
       "next_action": "Préparer midi1janvier avec une autre sélection ;reprendre séparément midi31décembre etlesancienscréneaux. Lire les reportages complets PLSN etvérifier lefilmADÉLA sanspréapprobation. Ne pasrecompter lesquatrefichesdu matin.",
       "user_action_required": false
+    },
+    {
+      "slot": "2027-01-01-16h",
+      "previous_slot": "2027-01-01-12h",
+      "checked_at": "2027-01-01T11:11:20.083Z",
+      "status": "midday_verified_afternoon_research_pending",
+      "already_published_today": [
+        "underscores-innuendo-hotel-accessoires-roles-2026",
+        "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
+        "sza-scorsese-baby-daddy-aerobic-protheses-2026",
+        "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026",
+        "adela-nasty-dirty-gross-cadres-proximite-2026",
+        "londres-nouvel-an-2027-roue-ligne-fleuve",
+        "lainey-wilson-ride-all-night-prairie-boule-disco-2026"
+      ],
+      "excluded_existing_primary_ids": [
+        "IpqFRbfoCkM",
+        "fKRtoKhg8Qw",
+        "qkyh-S0oG58",
+        "cQDC8U5HQwU",
+        "pBAsgq4C7y0",
+        "M-HzzLqE8O0",
+        "5TJ66tBa8nU"
+      ],
+      "candidate_handoff": [
+        {
+          "project": "Intence CashCode 2027",
+          "url": "https://www.youtube.com/watch?v=GUYTlcOK__Y",
+          "date": "2027-01-01T05:00:13Z",
+          "decision": "hold_stronger_da_angle",
+          "score": 13,
+          "reason": "10/10planches84imagesvues. Escalier,patio,piscine,voituresetportraits formentunlieuunifié,maischoix→effet→enseignementresteinsuffisantau-delàdescodesdeluxeetconvivialité. Pasfraîcheurdeseulejustification."
+        },
+        {
+          "project": "PLSN NoahKahan / TransSiberianOrchestraat30",
+          "sources": [
+            "https://plsn.com/articles/production-spotlight/noah-kahan/",
+            "https://plsn.com/archives/january-2027/trans-siberian-orchestra-at-30/",
+            "https://mydigitalpublication.com/publication/?i=875620&p=38&view=issueViewer"
+          ],
+          "decision": "hold_full_design_report_access",
+          "reason": "ReprisefournieparlesliensCLICKHERE :édition875620,pages38et44. Page38renvoieHTTP202sansarticlelisible ;pastexteintégrallupascontournement. Teasers31déjàlusneprouventpaslarévélationDAfraîche,validation etimagesàpoursuivre."
+        },
+        {
+          "project": "JJLin PromiseofDawn",
+          "url": "https://www.youtube.com/watch?v=6feCEi76ns0",
+          "decision": "hold_full_official_mv_not_identified",
+          "reason": "Teaser30etannonce1janvierrepérés ;chaîneofficielleoEmbed/@jjlin/videosHTTP200sanslisteexploitable. Aucunfilmcompletdatéconfirmé ;pasteaserannoncécommefilmcomplet."
+        },
+        {
+          "project": "LanaDelRey Stove / YouveGotAFriend",
+          "decision": "future_album_announcement_not_clip",
+          "reason": "Plusieursarticles31ouvertsparoutilweb :albumsprévus16avril,prochainsingle14janvier. Pasnouveauclipcompletpourlaveille."
+        },
+        {
+          "project": "LaineyWilson NYEmedley / Sydneyfireworks",
+          "sources": [
+            "https://www.youtube.com/watch?v=w7_NihOaoa8",
+            "https://www.abc.net.au/news/2027-01-01/sydney-s-2027-new-year-s-eve-fireworks/107548854"
+          ],
+          "decision": "hold_full_visual_review_required",
+          "reason": "Prestationofficiale etpageABCidentifiées,dateindexée, maispas séquenceentièreexaminée. Ne pas compterdeuxversions deRideAllNight sansautremécanisme scénique démontré."
+        },
+        {
+          "project": "UKNIP London",
+          "url": "https://uknip.co.uk/news/uk/uk-news/london-new-year-fireworks-2027-thames-celebrations/",
+          "decision": "source_inaccessible_no_bypass",
+          "reason": "HTTP403direct conservé ;sourceprimaireBBCetcontexteofficielCityHall accessiblesutilisés."
+        },
+        {
+          "project": "Morningfour / SleepySong / ancienBostonADÉLA / CMA Lainey",
+          "decision": "existing_projects_excluded",
+          "reason": "Quatrefichesmatindu1janvieretLabädaBu31soirnonrepubliées. ADÉLABoston/JingleBall etLaineyJustAWomanCMA déjàregistrées, comparéesetdistinctesdesnouveauxfilmsNastyDirtyGross/RideAllNight."
+        },
+        {
+          "project": "CatalogueRSSannualrecaps/products/portfolios",
+          "decision": "not_new_editorial_projects",
+          "reason": "46RSSet36briefrelus, nombreusesrétrospectivesPromonews/Stash/DirectorsNotes,annoncesetproduitsPLSN. PasdatearticleconfondueavecnouveautéDA."
+        }
+      ],
+      "do_not_republish": [
+        "adela-nasty-dirty-gross-cadres-proximite-2026",
+        "londres-nouvel-an-2027-roue-ligne-fleuve",
+        "lainey-wilson-ride-all-night-prairie-boule-disco-2026"
+      ],
+      "collection_refresh_required": true,
+      "collection_wave_id": "local-20270101T110120Z",
+      "historical_resume_priority": [
+        "2026-12-31-12h",
+        "2026-12-30-16h"
+      ],
+      "visual_quality_handoff": "Vignettesofficiellesauthentiqueset sobres ;pas schémasouillustrations de remplacement. Garderàpartlalimitedubandeaufixedanscaptureslongues. AucunesecondepublicationdenuméroLaineyNYEsansnouveauchoixscéniquedémontré.",
+      "next_action": "Préparer16h avec une sélectiondistincte. GarderIntenceà13/20etJJLin enattentedefilmcomplet ;PLSNédition875620renvoie202sansarticlelisible, nepasprétendrelureportage. Reprendrehistoriquesséparément sansrecyclerlesfichesde6hou12h.",
+      "user_action_required": false
     }
   ],
   "latest_scheduled_wave_06h": {
@@ -65825,5 +66039,42 @@
     ],
     "published_count": 3,
     "public_render_verified": true
-  }
+  },
+  "latest_scheduled_wave_16h_history": [
+    {
+      "id": "2026-11-15-16h",
+      "status": "incomplete",
+      "stage": "visual_evidence",
+      "prior_report": {
+        "checked_at": "2026-11-15T12:06:35.798064+00:00",
+        "attempted": 182,
+        "opened": 159,
+        "failed": 23
+      },
+      "inherited_published_count": 4,
+      "inherited_public_render_check": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/43719248033",
+      "candidates": [
+        {
+          "project": "CHANMINA — History",
+          "source": "https://chanmina.com/news/detail/919",
+          "official_clip": "https://www.youtube.com/watch?v=Gq_IGTJ-AMw",
+          "date": "2026-11-13",
+          "pending": "Lecture du clip et contrôle du visuel intégrable."
+        },
+        {
+          "project": "Zinoleesky — Omo Ologo",
+          "source": "https://afrobeatkit.com/music-video/zinoleesky-omo-ologo-video/",
+          "linked_clip": "https://www.youtube.com/watch?v=9WBABEUlesg",
+          "pending": "Lecture du clip et contrôle du visuel intégrable."
+        },
+        {
+          "project": "Shenseea — Garden",
+          "source": "https://iimitv.com/post/shenseea-releases-garden-music-video",
+          "date_reported": "2026-11-12",
+          "decision": "Écarté du créneau de 16 h, hors fenêtre de 72 h."
+        }
+      ],
+      "published_count": 0
+    }
+  ]
 }
