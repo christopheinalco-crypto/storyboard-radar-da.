@@ -5996,11 +5996,9 @@
     ],
     "current_recovery": {
       "slot": "2027-01-01-06h",
-      "status": "incomplete",
-      "stage": "collection_refresh_required",
+      "status": "editorial_reviewed_pending_publication",
       "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true
+      "public_render_verified": false
     }
   },
   "scheduled_wave_recovery": {
@@ -50951,10 +50949,10 @@
     "2027-01-01-06h": {
       "slot": "2027-01-01-06h",
       "due_at": "2027-01-01T05:00:00Z",
-      "scheduled_checkin_at": "2027-01-01T08:56:26.019Z",
-      "checked_at": "2027-01-01T08:57:15.292Z",
+      "scheduled_checkin_at": "2027-01-01T08:58:25.923Z",
+      "checked_at": "2027-01-01T09:06:11.784Z",
       "status": "incomplete",
-      "stage": "collection_refresh_required",
+      "stage": "editorial_reviewed_pending_publication",
       "published_count": 0,
       "public_render_verified": false,
       "resume_required": true,
@@ -50963,64 +50961,25 @@
         "id": 1449156184
       },
       "collection": {
-        "checked_at": "2027-01-01T08:57:15.292Z",
-        "report_dates": {
-          "coverage": "2026-12-31T20:57:30.941739+00:00",
-          "inspection": "2026-12-31T20:57:52.528027+00:00",
-          "brief": "2026-12-31T20:58:01.116895+00:00",
-          "rss": "2026-12-31T21:02:54.448660+00:00"
-        },
-        "report_age_seconds": {
-          "coverage": 43184,
-          "inspection": 43163,
-          "brief": 43154,
-          "rss": 42861
-        },
-        "reports_fresh": false,
-        "reports_coherent": true,
-        "refresh_required": true,
+        "coverage_checked_at": "2027-01-01T08:59:03.205231+00:00",
+        "inspection_updated_at": "2027-01-01T08:59:18.586419+00:00",
+        "brief_prepared_at": "2027-01-01T08:59:24.635701+00:00",
+        "rss_collected_at": "2027-01-01T08:59:24.755356+00:00",
+        "report_commit": "7db89c4794b7ff62f3de4ff173a5dd6ffdf74c62",
         "sources_attempted": 182,
-        "sources_opened": 158,
-        "source_errors": 24,
+        "sources_opened": 161,
+        "source_errors": 21,
+        "links_collected": 6935,
         "project_pages_attempted": 160,
-        "project_pages_opened": 156,
+        "project_pages_opened": 157,
+        "image_candidates_unverified": 106,
         "brief_candidates_unapproved": 36,
         "rss_checked": 43,
         "rss_parsed": 41,
         "rss_failed": 2,
-        "rss_candidates": 46,
-        "active_collectors": [],
-        "latest_collectors": [
-          {
-            "id": 53037852557,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-31T21:02:49Z"
-          },
-          {
-            "id": 53037150146,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-31T20:57:26Z"
-          },
-          {
-            "id": 53037148889,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-31T20:57:25Z"
-          },
-          {
-            "id": 53036343254,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2026-12-31T20:51:00Z"
-          }
-        ],
-        "note": "Rapports de la veille au soir vieux de presque12heures, cohérents mais périmés pour la veille du1janvier. check-collection-freshness signale les quatre dates. Aucune collecte active. Cette alerte ne relance pas une publication et ne transforme pas les candidats mécaniques en sélection éditoriale."
+        "rss_candidates": 45,
+        "method": "authorized_local_collection_fallback",
+        "note": "Rapports périmés au début, contrôle API :aucun collecteur actif. Connecteur sansworkflow_dispatch, extractionGitlocaleprécédemmentrefusée nonréessayée. Repli prévuAGENTS exécuté :lesdeuxgroupesrafraîchis08h59UTC, fraîcheurcohérenteconfirmée. Pas161lecturesapprofondies revendiquées."
       },
       "followup": {
         "automation_id": "radar-da-alerte-de-suivi",
@@ -51204,11 +51163,458 @@
       "last_followup_status": "editorial_pass_not_recorded_before_delayed_followup",
       "resume_plan": {
         "slot": "2027-01-01-06h",
-        "first_step": "refresh_missing_or_stale_collection_then_editorial_research",
-        "next_scheduled_slot": "2027-01-01-12h",
-        "note": "Reprendre le créneau6h échu sans le renommer12h ;aucune identité existante à recompter."
+        "first_step": "publish_four_projects_then_exact_public_render",
+        "selected_project_ids": [
+          "underscores-innuendo-hotel-accessoires-roles-2026",
+          "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
+          "sza-scorsese-baby-daddy-aerobic-protheses-2026",
+          "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026"
+        ]
       },
-      "notes": "Suivi6h30 déclenché tardivement9h56Paris. Aucun commit éditorial ni décision de zéro sujet validé consigné pour6h. La publication du31soir reste visible et vérifiée mais ne compte pas pour ce créneau. Reprendre6h à la collecte fraîche et à la sélection au prochain passage éditorial ;pas de fiche publiée par cette alerte."
+      "notes": "Créneau6h repris aprèsdéclenchement9h58Paris. Quatreprojetsapprouvés,aucunencore publiéparcepassage ;preuvepubliqueexacte requise. Midi31 etautresrattrapages séparés.",
+      "initial_followup": {
+        "automation_id": "radar-da-alerte-de-suivi",
+        "slot": "2027-01-01-06h",
+        "checked_at": "2027-01-01T08:57:15.292Z",
+        "triggered_at": "2027-01-01T08:56:26.019Z",
+        "due_at": "2027-01-01T05:00:00Z",
+        "nominal_followup_at": "2027-01-01T05:30:00Z",
+        "status": "editorial_pass_not_recorded_before_delayed_followup",
+        "repository_identity": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184
+        },
+        "current_head": "ccc440e712a074474acf96e336407b250f80c234",
+        "registry_has_wave": false,
+        "published_count": 0,
+        "public_render_verified": false,
+        "zero_publication_decision_validated": false,
+        "resume_required": true,
+        "collection": {
+          "checked_at": "2027-01-01T08:57:15.292Z",
+          "report_dates": {
+            "coverage": "2026-12-31T20:57:30.941739+00:00",
+            "inspection": "2026-12-31T20:57:52.528027+00:00",
+            "brief": "2026-12-31T20:58:01.116895+00:00",
+            "rss": "2026-12-31T21:02:54.448660+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 43184,
+            "inspection": 43163,
+            "brief": 43154,
+            "rss": 42861
+          },
+          "reports_fresh": false,
+          "reports_coherent": true,
+          "refresh_required": true,
+          "sources_attempted": 182,
+          "sources_opened": 158,
+          "source_errors": 24,
+          "project_pages_attempted": 160,
+          "project_pages_opened": 156,
+          "brief_candidates_unapproved": 36,
+          "rss_checked": 43,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "rss_candidates": 46,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 53037852557,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-31T21:02:49Z"
+            },
+            {
+              "id": 53037150146,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-31T20:57:26Z"
+            },
+            {
+              "id": 53037148889,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-31T20:57:25Z"
+            },
+            {
+              "id": 53036343254,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-31T20:51:00Z"
+            }
+          ],
+          "note": "Rapports de la veille au soir vieux de presque12heures, cohérents mais périmés pour la veille du1janvier. check-collection-freshness signale les quatre dates. Aucune collecte active. Cette alerte ne relance pas une publication et ne transforme pas les candidats mécaniques en sélection éditoriale."
+        },
+        "previous_publication_verification": {
+          "slot": "2026-12-31-20h",
+          "checked_at": "2027-01-01T08:57:15.292Z",
+          "head": "70cd958f76db379e76db585a422a94ffeb158676",
+          "base": "a9ca798ea03c0c2fed1dd9572c9f2c8f5b297f46",
+          "publication_at": "2026-12-31T19:14:22.684Z",
+          "projects": [
+            "joshua-24hours-chaise-absence-couleur-2026",
+            "plave-star-trace-cadres-plateau-virtuel-mbc-2026",
+            "labada-bu-sleepy-song-maison-costumes-duo-2026"
+          ],
+          "count": 3,
+          "feed_count": 478,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 18354162123,
+          "artifact_sha256": "5aeeae6a25d0bca924d1cdca5bfc849cfb4ce99f41997c92adb0ab3477ecc5d9",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 53023523074,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "70cd958f76db379e76db585a422a94ffeb158676"
+            },
+            {
+              "id": 53023524680,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "70cd958f76db379e76db585a422a94ffeb158676"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "ccc440e712a074474acf96e336407b250f80c234",
+          "current_report_dates": {
+            "coverage": "2026-12-31T20:57:30.941739+00:00",
+            "inspection": "2026-12-31T20:57:52.528027+00:00",
+            "brief": "2026-12-31T20:58:01.116895+00:00",
+            "rss": "2026-12-31T21:02:54.448660+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 43184,
+            "inspection": 43163,
+            "brief": 43154,
+            "rss": 42861
+          },
+          "reports_fresh_at_publication": true,
+          "reports_fresh_now": false,
+          "reports_coherent": true,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 53037852557,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-31T21:02:49Z"
+            },
+            {
+              "id": 53037150146,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-31T20:57:26Z"
+            },
+            {
+              "id": 53037148889,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-31T20:57:25Z"
+            },
+            {
+              "id": 53036343254,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-31T20:51:00Z"
+            }
+          ],
+          "sources_opened": 158,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "publications_during_alert": 0,
+          "status": "previous_evening_public_verified",
+          "verification_counted_for_current_slot": false,
+          "new_screenshot_review_during_alert": false
+        },
+        "publications_during_alert": 0,
+        "notification_required": false,
+        "user_action_required": false,
+        "note": "Suivi6h30 déclenché tardivement9h56Paris. Aucun commit éditorial ni décision de zéro sujet validé consigné pour6h. La publication du31soir reste visible et vérifiée mais ne compte pas pour ce créneau. Reprendre6h à la collecte fraîche et à la sélection au prochain passage éditorial ;pas de fiche publiée par cette alerte."
+      },
+      "research_audit": {
+        "status": "editorial_reviewed_pending_publication",
+        "reviewed_at": "2027-01-01T09:06:11.784Z",
+        "reviewed_candidates": [
+          {
+            "id": "underscores-innuendo-hotel-accessoires-roles-2026",
+            "title": "underscores : les accessoires d’hôtel deviennent des partenaires de jeu",
+            "video": "IpqFRbfoCkM",
+            "date": "2026-12-31T17:00:09Z",
+            "source": "underscores",
+            "publisher": "https://femmusic.com/2026/12/31/underscores-innuendo-i-get-u/",
+            "publisherLocator": "Article du31 décembre ouvert HTTP200 : nouvelle vidéo Innuendo (I Get U), titre issu de U. Réalisation, DA et équipe établies séparément sur la description officielle.",
+            "primaryLocator": "Film officiel de210secondes publié le31 décembre17:00:09UTC ;12planches,107images à2secondes toutes examinées. Crédits : Crystalline Structures Studio, direction créative underscores, décor Grace Surnow, stylisme Elle Hioe. Aucun fichier musical ou vidéo téléchargé.",
+            "variant": "maxresdefault",
+            "alt": "Portrait en noir et blanc d’underscores, vignette officielle du clip Innuendo (I Get U).",
+            "summary": "Innuendo (I Get U) transforme l’hôtel en terrain de jeu : le chariot, les valises, le comptoir et le lit donnent des places et des rôles aux personnages. Le noir et le blanc des vêtements redistribuent ensuite la figure centrale et ses deux partenaires.",
+            "essential": "Une chambre contient un grand lit, un plateau de service et un personnage au visage couvert. Plus loin, le hall réunit un comptoir, une sonnette, des valises et un chariot à bagages. Ces objets reviennent au milieu des compositions à trois.\n\nPublié le 31 décembre, Innuendo (I Get U) est réalisé par Crystalline Structures Studio, avec une direction créative d’underscores et des décors de Grace Surnow. L’hôtel fournit les éléments qui organisent les corps dans l’image.",
+            "intention": "Le lieu peut se lire comme un ensemble de rôles que l’on essaie et que l’on échange. Dans la chambre, underscores porte une tenue claire avec des détails sombres, entre deux partenaires en noir. Dans le hall, elle apparaît en tenue noire, avec une coiffure au carré blond ; ses partenaires portent des tenues claires et des coiffes de personnel hôtelier.\n\nLa relation entre les trois figures reste reconnaissable, tandis que leurs signes changent. Le décor permet de lire ce passage entre intimité, représentation de soi et service.",
+            "da": "Les objets possèdent d’abord une fonction évidente : transporter, accueillir, servir, dormir. Le film les fait entrer dans les positions des personnages. Le chariot devient une petite estrade autour de laquelle se compose le trio ; les valises donnent des appuis et des places ; le comptoir installe une relation entre celui qui accueille et celui qui arrive.\n\n^^Le décor fournit des règles de jeu aux corps, au lieu de rester derrière eux.^^ Cette précision permet de garder peu d’éléments dans le cadre. Un bagage ou une sonnette suffit à identifier le lieu et à préparer une situation.\n\nLe noir et blanc renforce la lecture des silhouettes. Le renversement des vêtements clairs et sombres change la figure qui se détache, sans perdre la structure du trio. Dans la chambre, le personnage au visage couvert introduit une présence plus difficile à lire. Le lit, les draps et le mobilier restent familiers ; la relation humaine devient, elle, plus ambiguë.",
+            "lesson": "^^Un accessoire devient utile à la DA lorsqu’il règle une relation entre les personnes.^^ Ici, chariot, bagages et comptoir distribuent les hauteurs, les places et les rôles. Le changement de costumes renouvelle ensuite ces rapports tout en conservant un lieu immédiatement identifiable.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=IpqFRbfoCkM&t=0s",
+                "locator": "0–70s,planches0–3 : lit, plateau de service, trio clair/noir et personne au visage couvert."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=IpqFRbfoCkM&t=72s",
+                "locator": "72–124s,planches4–6 : tenue noire et carré blond, partenaires en clair, comptoir/sonnette, chariot et valises comme appuis."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=IpqFRbfoCkM&t=144s",
+                "locator": "144–208s,planches8–11 : retour aux vêtements de chambre, présence masquée et longue surface de tissu reliée au lit."
+              }
+            ],
+            "reread": "Barnwell : fonction narrative des accessoires ; Landis/Street : rôles lisibles par costume ; Block : contraste de valeurs.12/12planches vues. Pas tempo, continuité de déplacement, raccord sonore ou intention psychologique attribués. Crédits lus dans la description officielle ; comparaison de deux systèmes de costumes et de trois objets concrets, pas noir et blanc loué pour lui-même. Portrait maxres sobre réellement examiné.",
+            "url": "https://www.youtube.com/watch?v=IpqFRbfoCkM",
+            "image": "https://i.ytimg.com/vi/IpqFRbfoCkM/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=IpqFRbfoCkM",
+            "credit": "underscores — vignette officielle du projet ; droits réservés.",
+            "cover_sha256": "d02cb19dc9b7c0c4a1066f914b38a73577b50d9a119c2b7f6a8220394436444c",
+            "total": 17,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
+            "title": "Soobin et Choi Yu-ree : de deux cercles de lumière à un paysage partagé",
+            "video": "fKRtoKhg8Qw",
+            "date": "2026-12-31T13:57:33Z",
+            "category": "01 Spectacle Concert",
+            "source": "MBCkpop",
+            "publisher": "https://voda.donga.com/3/all/39/6521893/1",
+            "publisherLocator": "Publication MBC syndiquée VODA ouverte HTTP200 : noms TXT Soobin et Choi Yu-ree, titre 잘 지내자 우리, diffusion31 décembre2026. La date primaire YouTube est contrôlée séparément.",
+            "primaryLocator": "Prestation officielle MBC de231secondes publiée31 décembre13:57:33UTC ;13planches,117images à2secondes toutes examinées. Programme MBC Gayo Daejejeon261231. Pas dispositif de projection ou créateur de contenu déduit des images.",
+            "variant": "maxresdefault",
+            "alt": "Soobin et Choi Yu-ree au micro, portrait double de la vignette officielle MBCkpop.",
+            "summary": "Au début du duo de Soobin et Choi Yu-ree, deux cercles bleus donnent à chacun sa place dans le noir. Un paysage hivernal occupe ensuite les écrans et le sol. Les positions changent peu ; c’est l’espace visible autour d’eux qui transforme la relation.",
+            "essential": "Les deux interprètes apparaissent chacun dans un cercle bleu, sous un faisceau distinct. Des panneaux suspendus prolongent cette géométrie au-dessus d’eux. Le reste du plateau demeure largement sombre. Puis une rue enneigée, ses arbres et ses réverbères remplissent le fond.\n\nMBC a publié cette prestation de Soobin, membre de TXT, et Choi Yu-ree le 31 décembre. Le tableau fait passer deux présences séparées à une image commune, en changeant ce qui les entoure.",
+            "intention": "Cette progression peut se lire comme une manière de construire un duo sans commencer par rapprocher physiquement les personnes. Chacun possède d’abord sa zone, puis les mêmes arbres, lumières et couleurs les placent dans un monde partagé.\n\nLe costume accompagne ce rapprochement : chemise et maille bleu clair, jupe ou pantalon blancs. Ces teintes donnent une parenté aux silhouettes et restent lisibles lorsque le fond devient beaucoup plus rempli.",
+            "da": "Au départ, les deux cercles et les faisceaux isolent des emplacements. Le vide entre eux est visible. Les vues larges permettent de comprendre ce rapport avant que les portraits ne montrent chaque visage.\n\nLe paysage modifie ensuite l’échelle de lecture. Les arbres et les façades apparaissent derrière les deux personnes ; les images et les taches de lumière s’étendent aussi sur le sol. Le tableau fournit davantage de repères communs, alors que les interprètes gardent une distance comparable. ^^La relation évolue parce que le décor entre les personnes devient plus présent.^^\n\nLes panneaux suspendus conservent leur découpe dans ce paysage. La scénographie fait donc cohabiter une architecture de spectacle et une image de rue. Les tenues claires maintiennent la priorité sur les corps au milieu de ces détails. Le retour final aux faisceaux et aux motifs de neige permet de retrouver la géométrie initiale après l’image plus narrative.",
+            "lesson": "^^La quantité d’espace que l’on rend visible peut faire évoluer une relation.^^ Ici, deux zones individuelles deviennent les parties d’un même paysage, sans exiger un grand déplacement. La lumière isole d’abord les personnes ; le décor les inscrit ensuite dans une situation commune.",
+            "scores": {
+              "choice": 3,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=fKRtoKhg8Qw&t=0s",
+                "locator": "0–56s,planches0–3 : deux cercles bleus, faisceaux distincts et panneaux suspendus sur fond noir."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=fKRtoKhg8Qw&t=60s",
+                "locator": "60–104s,planches3–5 : apparition de rue enneigée, arbres/réverbères et vues larges du même duo dans un espace désormais rempli."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=fKRtoKhg8Qw&t=216s",
+                "locator": "216–230s,planches12 : retour aux faisceaux bleus, aux cercles et aux motifs neigeux."
+              }
+            ],
+            "reread": "Howard : relation entre personnes et espace ; Palmer : état avant/après de la lumière ; Block : densité et contraste.13/13planches réellement vues. Lecture spatiale, pas couple réel, intention de romance, technologie, animation précise ou synchronisation musicale certifiés. Pas prétention de vue identique pour tout le public. Maxres double portrait habillé réellement vue.",
+            "url": "https://www.youtube.com/watch?v=fKRtoKhg8Qw",
+            "image": "https://i.ytimg.com/vi/fKRtoKhg8Qw/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=fKRtoKhg8Qw",
+            "credit": "MBCkpop — vignette officielle du projet ; droits réservés.",
+            "cover_sha256": "8b0c205dd92c21273a9c95047e753e6d9298c9e810c5e43ecff43223b59505c2",
+            "total": 15,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "sza-scorsese-baby-daddy-aerobic-protheses-2026",
+            "title": "SZA : garder les codes du cours de sport pour rendre l’étrange familier",
+            "video": "qkyh-S0oG58",
+            "date": "2026-12-31T17:00:06Z",
+            "source": "SZA",
+            "publisher": "https://soulbounce.com/2026/12/sza-low-and-scorsese-baby-daddy-videos/",
+            "publisherLocator": "Article du31 décembre ouvert et lu : nouveau film Scorsese Baby Daddy, personnages de type insecte dans un cours d’aérobic. Low est un film distinct déjà publié ; aucune confusion des deux projets. Date primaire31 décembre vérifiée, pas fanrepost ou brouillon de juillet.",
+            "primaryLocator": "Film officiel SZA de155secondes publié31 décembre17:00:06UTC.9planches,79images à2secondes toutes vues. Description : réalisation Bradley J. Calder, décor Eric Hersey, chorégraphie Fullout Cortland, stylisme Alejandra Hernandez. Aucun son téléchargé ou écouté.",
+            "variant": "hq2",
+            "alt": "Personnage du clip de SZA en débardeur turquoise, visage transformé par des prothèses aux grands yeux, avec les mains d’un autre personnage sur ses épaules ; vignette officielle du projet.",
+            "summary": "Scorsese Baby Daddy installe des personnages aux visages d’insectes dans une salle d’aérobic très reconnaissable. Justaucorps colorés, guêtres, haltères et miroir conservent les codes du cours collectif. L’étrangeté vient des corps qui occupent ce cadre familier.",
+            "essential": "La salle possède des fenêtres hautes, des miroirs, des barres, des haltères et des machines de sport. Les participants portent des vêtements très colorés et des guêtres. Leurs visages, en revanche, sont transformés par de grands yeux, des reliefs et des antennes évoquant des insectes.\n\nRéalisé par Bradley J. Calder, Scorsese Baby Daddy a été publié par SZA le 31 décembre. Le clip organise sa différence autour de cette rencontre entre un lieu banal et des présences inhabituelles.",
+            "intention": "Le dispositif peut se lire comme la vie ordinaire d’un autre monde. La transformation ne touche pas seulement SZA : les autres participants partagent une même famille de visages et de matières. Le groupe rend cette apparence normale à l’intérieur du film.\n\nLe spectateur dispose pourtant de repères très simples pour comprendre les situations. Miroir, accessoires d’entraînement, rangs et vêtements de sport indiquent immédiatement ce que l’on fait dans cette salle. L’étrange conserve ainsi une structure sociale reconnaissable.",
+            "da": "Le décor d’Eric Hersey offre une base assez sobre : murs clairs, sol gris et matériel disposé autour d’une grande zone centrale. Les costumes dans une palette vive détachent les figures de ce fond. Le rouge, le bleu, le jaune et les bracelets colorés permettent de distinguer les personnes dans les vues de groupe.\n\nLes visages et les surfaces corporelles introduisent l’autre règle du monde. Les grands yeux, les reliefs et les reflets sombres reviennent chez plusieurs participants, avec des variations. ^^L’étrangeté devient cohérente parce qu’elle appartient à tout le groupe.^^ Elle peut alors traverser des situations familières : se regarder dans le miroir, tenir des haltères, se rapprocher d’une autre personne.\n\nLes vues larges montrent à la fois les différences individuelles et cette parenté. Les plans plus proches donnent de la présence aux prothèses. Le décor sportif, lui, reste identifiable tout au long du film. Ce partage entre cadre familier et anatomie transformée rend les images immédiatement compréhensibles tout en les déplaçant vers un autre univers.",
+            "lesson": "^^Un monde étrange devient lisible lorsqu’il conserve des usages que l’on reconnaît.^^ Ici, le cours de sport donne une règle commune aux personnages ; costumes et prothèses changent ceux qui l’habitent. La cohérence vient de la répartition des transformations, autant que de leur singularité.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=qkyh-S0oG58&t=8s",
+                "locator": "8–34s,planches0–1 : salle, miroir, fenêtres, costume rouge/guêtres et visage transformé."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=qkyh-S0oG58&t=38s",
+                "locator": "38–88s,planches2–4 : participants variés, palette vive, figures en rangs et au sol, même famille de transformations."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=qkyh-S0oG58&t=92s",
+                "locator": "92–142s,planches5–7 : rapprochement entre deux personnages aux visages transformés, puis retour au groupe ; usages familiers maintenus."
+              }
+            ],
+            "reread": "Barnwell : règles du lieu et accessoires ; Landis : costume comme famille de personnages ; Block : couleurs et contraste.9/9planches vues. Pas insecte biologique exact, procédé complet de fabrication, synchronisation ou dynamique de danse certifiés. Crédits de réalisation/décor/stylisme lus dans la description. Le maquillage visible est décrit comme prothèses sans attribuer chaque effet àunartiste nonidentifié. Maxres et3hq réellement vues :maxres trop exposée rejetée ;hq2,portrait habillé d’un personnage du même film,retenue.480px, définition modeste assumée. Le personnage de couverture n’est pas présenté comme un portrait deSZA. Seconde lecture : cohérence collective d’un monde et règles conservées, pas simple effet bizarre.",
+            "url": "https://www.youtube.com/watch?v=qkyh-S0oG58",
+            "image": "https://i.ytimg.com/vi/qkyh-S0oG58/hq2.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=qkyh-S0oG58",
+            "credit": "SZA — vignette officielle du projet ; droits réservés.",
+            "cover_sha256": "848cbee21c81b70848de61901d02b5a3d063e5f3709018b2de5c995f8eb3cda2",
+            "total": 17,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026",
+            "title": "Soyeon et Lee Sang-mi : le paysage accompagne une sortie du bureau",
+            "video": "cQDC8U5HQwU",
+            "date": "2026-12-31T15:44:15Z",
+            "category": "01 Spectacle Concert",
+            "source": "MBCkpop / SJB SejongTV",
+            "publisher": "https://www.sejongmedia.com/news/articleView.html?idxno=97761",
+            "publisherLocator": "Article du1janvier ouvert HTTP200 et lu : collaboration31 décembre, deux chansons reliant recherche d’emploi et départ du bureau, costumes chemise/cravate et veste àfourrure, passage vers espace extérieur. Observations primaires séparées. Pas paroles reproduites.",
+            "primaryLocator": "Captation officielle208secondes publiée31 décembre15:44:15UTC ;12planches,105images à2secondes toutes vues. Collaboration Soyeon et Lee Sang-mi(EX), Please Take Care of Me + I’m gonna TOESA, MBC Gayo261231. Distinct des numéros KBS18 etMBC Entertainment29 déjàpubliés, comparaison des analyses effectuée.",
+            "variant": "maxresdefault",
+            "alt": "Lee Sang-mi en chemise et cravate et Soyeon en veste àfourrure, dos àdos au final, vignette officielle MBCkpop.",
+            "summary": "Le duo de Soyeon et Lee Sang-mi passe d’images de bureau et de silhouettes pressées à des vues de trajet, de parc et de ville. Chemises et cravates donnent au groupe un rôle dans ce récit ; les deux artistes finissent réunies dans le même paysage.",
+            "essential": "Une grande horloge et des silhouettes avec des sacs occupent le fond du premier tableau. Plus loin, les chemises blanches et les cravates des musiciens s’inscrivent devant un intérieur de bureau. Des vues de parc, de transport puis de ville prennent ensuite la place du cadre de travail.\n\nSoyeon et Lee Sang-mi, chanteuse d’EX, ont présenté ce numéro commun le 31 décembre au MBC Gayo Daejejeon. La rencontre relie deux chansons autour de l’entrée dans le monde du travail et du désir d’en partir.",
+            "intention": "Le décor peut se lire comme un parcours hors du bureau. Il donne une direction aux changements d’images : les personnages quittent les signes du travail pour trouver des espaces ouverts. Ce lien gagne en précision grâce aux chemises et aux cravates que l’on continue à voir sur scène.\n\nLa différence de vêtements entre les deux artistes reste visible. Lee Sang-mi conserve la silhouette de chemise et cravate desserrée ; Soyeon porte du denim et une veste volumineuse. Elles peuvent partager une situation sans devenir le même personnage.",
+            "da": "Au début, le graphisme coloré donne une forme légère aux signes du quotidien : horloge, passants et géométrie des lieux. Le tableau de bureau introduit ensuite des fenêtres, une plante et un intérieur plus calme. Les vêtements du groupe prennent alors un sens commun avec l’image derrière eux.\n\nLes paysages suivants déplacent ce cadre. Le parc, l’intérieur de transport et la vue de ville forment plusieurs étapes d’un dehors à retrouver. ^^Le changement de décor devient un trajet parce que les costumes gardent la trace du point de départ.^^ Les personnes restent identifiables pendant que leur environnement se transforme.\n\nLe rapprochement des deux chanteuses donne une autre conclusion au parcours. Elles apparaissent côte à côte, se prennent par la main puis finissent dos à dos. Les vues larges montrent leur place dans le même paysage ; le dernier portrait conserve leurs deux silhouettes différentes. La rencontre se construit par la relation entre les personnes et les lieux, autant que par leur présence dans un même numéro.",
+            "lesson": "^^Une suite de fonds devient narrative lorsqu’elle transforme la situation de personnages reconnaissables.^^ Ici, les signes du bureau donnent un départ, les vêtements en gardent la mémoire et les paysages ouvrent une autre possibilité. Le décor accompagne ainsi la rencontre au lieu de seulement varier les couleurs.",
+            "scores": {
+              "choice": 3,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=cQDC8U5HQwU&t=0s",
+                "locator": "0–86s,planches0–4 : horloge, silhouettes au travail, band en chemises/cravates puis intérieur de bureau avec fenêtres et plante."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=cQDC8U5HQwU&t=90s",
+                "locator": "90–142s,planches5–7 : parc, transport puis espace extérieur et ville, chanteuses encore différenciées par leurs vêtements."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=cQDC8U5HQwU&t=144s",
+                "locator": "144–206s,planches8–11 : rapprochements, mains jointes et final dos àdos devant paysage de ville, manteau deSoyeon etchemise/cravate deLeeSang-mi conservés."
+              }
+            ],
+            "reread": "Barnwell pour la suite de lieux ; Landis pour continuité du personnage ; Howard pour relation entre deux figures.12/12planches vues. Seconde lecture indépendante : nouveau projet commun avec LeeSang-mi et trajet bureau/dehors ;pas reprise de la seule salle parmi invités MBC29, ni du chœur/costumes KBS18. Pas narrationKian84 supposée présent physiquement, vitesse de coupe ou synchronisation établie sansécoute. Les images de fond ne prouvent pas toutes les techniques de fabrication ;pas attribution de designer inconnue. Maxres officielle sobre réellement vue.",
+            "url": "https://www.youtube.com/watch?v=cQDC8U5HQwU",
+            "image": "https://i.ytimg.com/vi/cQDC8U5HQwU/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=cQDC8U5HQwU",
+            "credit": "MBCkpop — vignette officielle du projet ; droits réservés.",
+            "cover_sha256": "f8c143a2a1df932ae41dfaa40eb13799b57f40f02a164d7a3934e4c39b25e904",
+            "total": 16,
+            "decision": "approved_pending_publication"
+          }
+        ],
+        "visual_review": {
+          "underscores": "12/12planches107imagesà2secondes vues ;chambre,lobby,chariot,valises,contrepointcostumesetfiguremasquée. Maxres1280vue.",
+          "soobin": "13/13planches117imagesà2secondes vues ;deuxcercles etfaisceaux,paysagecommun,retourfinal. Maxres1280vue.",
+          "sza": "9/9planches79imagesà2secondes vues ;gy m,miroir,costumescollectif,visagestransformés. Maxres et3hq vues ;maxresexposée rejetée,hq2portraitdepersonnagehabillé retenue480px.",
+          "soyeon": "12/12planches105imagesà2secondes vues ;bureau,parc,transport,ville etrapprochementdesdeuxchanteuses. Maxres et2hq vues, maxres1280finalduo retenue.",
+          "audio_listened": false,
+          "video_or_audio_downloaded": false
+        },
+        "additional_candidates": [
+          {
+            "project": "SZA Scorsese Baby Daddy précédent hold",
+            "decision": "hold_resolved_by_primary_identification",
+            "reason": "Identifiantqkyh-S0oG58 retrouvé dans deuxarticlesouvertsThatGrapeJuice etSoulBounce ;dateprim aire31décembre17hUTC,filmcomplet examin é. Ancienrepostjuillet etbrouillon toujours exclus. Le nouveauf ilm seul estsélectionné."
+          },
+          {
+            "project": "PLSN NoahKahan / TransSiberianOrchestraat30",
+            "sources": [
+              "https://plsn.com/articles/production-spotlight/noah-kahan/",
+              "https://plsn.com/archives/january-2027/trans-siberian-orchestra-at-30/"
+            ],
+            "decision": "hold_full_new_design_report_not_read",
+            "reason": "Deuxpages31décembreHTTP200lues :nouvelarticleéditionjanvier,liensversarticlecomplet. Teasersdonnentéquipes etproduction, pas suffisants pour démontrerleschoix etleur nouveauté. Lireéditioncomplète etrecouperdates/doublonsavantattribution ;pas rétrospectiveprésumée."
+          },
+          {
+            "project": "ADÉLA NastyDirtyGross",
+            "sources": [
+              "https://kazimagazine.com/news/adela-nasty-dirty-gross-music-video",
+              "https://concerts.consequence.net/articles/adela-nasty-dirty-gross-new-song-stream"
+            ],
+            "decision": "hold_primary_full_visual_review_required",
+            "reason": "Deuxarticlesrecherchés ettextesindexés lus :film31ChrisHoran, stylecaméscope etréférence7/11. Pas primaireintégraleinspectée, pasnoteouapprobationautomatique. Troisièmeclip nonacquis, quatreprojetsvalidés plutôtqu’un cinquièmenonrelu."
+          },
+          {
+            "project": "NYEABC2027 / feux2027 LondresSydney",
+            "decision": "hold_performance_visual_sequence_required",
+            "reason": "Annonces etbilanactualiténeprouventpaschoixDAd’uneperformance. Pasconcertoufeux déclarés analysés àpartird’unseulprogramme."
+          },
+          {
+            "project": "Gayo nouveauclipSleepySong",
+            "decision": "duplicate_already_published",
+            "reason": "ClipLabädaBu déjàpublié31soir ;l’indexnecrée pasunenouvelleidentité."
+          },
+          {
+            "project": "BilansannuelsPromonews/Stash/DirectorsNotes etproduitsPLSN",
+            "decision": "not_new_editorial_projects",
+            "reason": "45RSSet36briefrelus, nombreusesrétrospectivesannuelles, pagesportfolio non datées,équipements etannoncesdépartagés ;pas nouvelarticle sur ancienprojetassimilé automatiquementànouveauté."
+          },
+          {
+            "project": "CouldaBeenUs/A2OLITE/Jarod/nerdina",
+            "decision": "prior_holds_preserved",
+            "reason": "Angles13oupreuvespartiellesdanslesauditsantérieurs restentconservés. Pas changementsdenotes sanspreuvesnouvelles."
+          }
+        ],
+        "additional_sources_opened": [
+          {
+            "url": "https://femmusic.com/2026/12/31/underscores-innuendo-i-get-u/",
+            "note": "Article du31 décembre ouvert HTTP200 : nouvelle vidéo Innuendo (I Get U), titre issu de U. Réalisation, DA et équipe établies séparément sur la description officielle."
+          },
+          {
+            "url": "https://voda.donga.com/3/all/39/6521893/1",
+            "note": "Publication MBC syndiquée VODA ouverte HTTP200 : noms TXT Soobin et Choi Yu-ree, titre 잘 지내자 우리, diffusion31 décembre2026. La date primaire YouTube est contrôlée séparément."
+          },
+          {
+            "url": "https://soulbounce.com/2026/12/sza-low-and-scorsese-baby-daddy-videos/",
+            "note": "Article du31 décembre ouvert et lu : nouveau film Scorsese Baby Daddy, personnages de type insecte dans un cours d’aérobic. Low est un film distinct déjà publié ; aucune confusion des deux projets. Date primaire31 décembre vérifiée, pas fanrepost ou brouillon de juillet."
+          },
+          {
+            "url": "https://www.sejongmedia.com/news/articleView.html?idxno=97761",
+            "note": "Article du1janvier ouvert HTTP200 et lu : collaboration31 décembre, deux chansons reliant recherche d’emploi et départ du bureau, costumes chemise/cravate et veste àfourrure, passage vers espace extérieur. Observations primaires séparées. Pas paroles reproduites."
+          }
+        ],
+        "novelty": "Quatreidentitésnouvelles, tousfilmsprimaires31décembre,fenêtre24h. Ordreclip/spectacle/clip/spectacle. NouvellecollaborationSoyeon/LeeSang-mi comparéeauxnumérosKBS18 etMBCEntertainment29, mécanismespécifiquebureau/dehors etduo, pasmêmeextraitrepoussé. SZA distinctdeLowdéjàpublié.",
+        "collection_scope": "182tentativescatalogue,161ouverturesmécaniques,157inspectionsprojets,36brief,45RSScandidatsrelus. Quatrefilms completsparimagesfixes examinés pluspistescomplémentairesdocumentées ;pas182analysesouécoute revendi quées. DeuxRSS403conservéssanscontournement."
+      }
     }
   },
   "next_wave_preparation": {
@@ -51305,7 +51711,7 @@
     "resume_priority": "2027-01-01-06h",
     "next_scheduled_slot": "2027-01-01-12h"
   },
-  "updated_at": "2027-01-01T08:57:15.292Z",
+  "updated_at": "2027-01-01T09:06:11.784Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
