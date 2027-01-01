@@ -52735,6 +52735,112 @@
         ],
         "result": "Les trois cartes et le flux ont été réellement examinés dans les captures Chromium : couvertures officielles Monaki/ABC/JJLin chargées, décryptages ouverts, intérêts DA et surlignages présents, boutons visibles. Monaki est vu en grande largeur, Sydney/JJ dans cartes plus étroites. Couvertures1280 authentiques et sobres. Le bandeau fixe recouvre toujours une portion des captures longues, dont une partie de L’essentiel ; limite conservée.",
         "capture_limit": "Le bandeau fixe recouvre toujours une portion des captures longues, dont une partie de L’essentiel. Les trois couvertures officielles1280x720 chargent et sont sobres ; aucune image de remplacement générée. Le contrôle automatisé vérifie aussi le contenu des décryptages dans le DOM. Pas de garantie de capture sans recouvrement."
+      },
+      "followup": {
+        "slot": "2027-01-01-16h",
+        "checked_at": "2027-01-01T15:28:01.134Z",
+        "head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+        "base": "8c5a2423cc0dfe8412749cda7795232ebce2f997",
+        "publication_at": "2027-01-01T15:14:07.382Z",
+        "projects": [
+          "monaki-gloryday-coffre-miroir-amitie-2027",
+          "sydney-nouvel-an-2027-pont-rideau-lumiere",
+          "jj-lin-promise-dawn-glace-coulisses-2027"
+        ],
+        "count": 3,
+        "feed_count": 488,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18408846735,
+        "artifact_sha256": "8154d08c4b4e4de3195d8deb3950940f1c2e79fca6946f607ade48e6849a6b6f",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 53157131305,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38"
+          },
+          {
+            "id": 53157132388,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "90f843c9919ef310b20236c55873ec047289c1f6",
+        "current_report_dates": {
+          "coverage": "2027-01-01T15:05:26.405747+00:00",
+          "inspection": "2027-01-01T15:05:41.773516+00:00",
+          "brief": "2027-01-01T15:05:49.558344+00:00",
+          "rss": "2027-01-01T15:05:49.676215+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 1355,
+          "inspection": 1339,
+          "brief": 1332,
+          "rss": 1331
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 53143215585,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T13:11:25Z"
+          },
+          {
+            "id": 53141625042,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T12:57:14Z"
+          },
+          {
+            "id": 53141610959,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T12:57:06Z"
+          },
+          {
+            "id": 53138586803,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T12:29:41Z"
+          }
+        ],
+        "sources_opened": 162,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "scheduled_checkin_at": "2027-01-01T15:27:31.673Z",
+        "status": "public_verified",
+        "user_action_required": false,
+        "visual_review": "Contrôle visuel initial des quatre captures conservé ; pas de nouveau visionnage revendiqué pendant cette alerte.",
+        "note": "Suivi déclenché16h27Paris pour la vague16h déjà publiée16h14 et vérifiée16h15. Relu verification.json directement dans son ZIP, SHA/identités exacts et empreinte GitHub concordante. Les troisJSON publics correspondent toujours au commit éditorial ;Pages et Chromium réussis. Rapports frais (~22minutes), aucun collecteur actif. Aucune publication, aucune nouvelle vague comptée. Dix identités uniques sur6h/12h/16h ;20h à venir. Rattrapages historiques séparés."
+      },
+      "last_followup_checked_at": "2027-01-01T15:28:01.134Z",
+      "last_followup_status": "public_verified",
+      "latest_check": {
+        "checked_at": "2027-01-01T15:28:01.134Z",
+        "status": "public_verified",
+        "stage": "exact_public_proof_rechecked",
+        "publication_commit": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+        "public_render_verified": true
       }
     }
   },
@@ -52807,7 +52913,7 @@
     "first_step": "À20hParis vérifier fraîcheur et rechercher de nouvelles identités ; conserver veto qualité des pistes faibles et poursuivre recherche des scènes récentes. JJLin et Sydney ont déjà été publiés, ne pas recycler.",
     "historical_recovery_separate": true
   },
-  "updated_at": "2027-01-01T15:17:02.778Z",
+  "updated_at": "2027-01-01T15:28:01.134Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -53779,8 +53885,8 @@
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "last_followup_checked_at": "2027-01-01T11:27:55.754Z",
-      "last_followup_slot": "2027-01-01-12h",
+      "last_followup_checked_at": "2027-01-01T15:28:01.134Z",
+      "last_followup_slot": "2027-01-01-16h",
       "last_followup_status": "public_verified",
       "notes": "Trois créneaux du1janvier vérifiés : 6h repris tardivement avec4projets,12h avec3 et16h avec3. Dix identités uniques.20h reste à venir. Pas journée4/4 ni ponctualité parfaite revendiquée."
     }
@@ -54128,8 +54234,8 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2027-01-01T11:27:55.754Z",
-    "slot": "2027-01-01-12h",
+    "checked_at": "2027-01-01T15:28:01.134Z",
+    "slot": "2027-01-01-16h",
     "priority": null,
     "other_incomplete_slots": [
       "2026-11-26-20h",
@@ -54156,15 +54262,15 @@
       "2026-12-30-16h",
       "2026-12-31-12h"
     ],
-    "next_action": "Préparer le créneau20h avec nouveautés distinctes. Les pistes JJLin et Sydney de midi sont désormais publiées et vérifiées16h. GenesisOwusu,YoungLyric,LilTjay et Intence restent sous seuil éditorial. Reprendre historiques séparément ; aucune fiche du jour ne solde le midi31.",
+    "next_action": "À20hParis vérifier fraîcheur et rechercher de nouvelles identités ; conserver veto qualité des pistes faibles et poursuivre recherche des scènes récentes. JJLin et Sydney ont déjà été publiés, ne pas recycler.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "midday_followup_public_verified",
-    "last_verified_publication_commit": "aaa604223a05ff29d8b20dcd8007175cdbe1c771",
+    "status": "afternoon_followup_public_verified",
+    "last_verified_publication_commit": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Suivi de midi déclenché à12h27Paris. Les troisJSON publics correspondent encore au commit éditorial aaa6042 ;Pages etChromium réussis, verification.json relu directement dans leZIP, identités exactes etempreinte concordante. Rapports frais (~26minutes)etcohérents, aucuncollecteur actif. Aucune nouvellefiche ni vague supplémentaire par cettealerte ;examenvisuel initial conservé sansnouveauvisionnage revendiqué. Septidentitésuniques sur6h/12h ;16h et20h restentàvenir. Rattrapages historiques séparés.",
+    "note": "Suivi déclenché16h27Paris pour la vague16h déjà publiée16h14 et vérifiée16h15. Relu verification.json directement dans son ZIP, SHA/identités exacts et empreinte GitHub concordante. Les troisJSON publics correspondent toujours au commit éditorial ;Pages et Chromium réussis. Rapports frais (~22minutes), aucun collecteur actif. Aucune publication, aucune nouvelle vague comptée. Dix identités uniques sur6h/12h/16h ;20h à venir. Rattrapages historiques séparés.",
     "resolution": {
       "status": "resolved_by_later_editorial_wave",
       "slot": "2026-12-31-06h",
@@ -60179,6 +60285,103 @@
         "notification_required": false,
         "original_public_visual_review_at": "2027-01-01T11:10:47.082Z",
         "new_screenshot_review_during_alert": false
+      },
+      {
+        "slot": "2027-01-01-16h",
+        "checked_at": "2027-01-01T15:28:01.134Z",
+        "head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38",
+        "base": "8c5a2423cc0dfe8412749cda7795232ebce2f997",
+        "publication_at": "2027-01-01T15:14:07.382Z",
+        "projects": [
+          "monaki-gloryday-coffre-miroir-amitie-2027",
+          "sydney-nouvel-an-2027-pont-rideau-lumiere",
+          "jj-lin-promise-dawn-glace-coulisses-2027"
+        ],
+        "count": 3,
+        "feed_count": 488,
+        "commit_exactly_three_editorial_files": true,
+        "registry_wave_exact": true,
+        "unique_registration": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_id": 18408846735,
+        "artifact_sha256": "8154d08c4b4e4de3195d8deb3950940f1c2e79fca6946f607ade48e6849a6b6f",
+        "artifact_digest_matches_github": true,
+        "exact_verified_new_projects": true,
+        "runs": [
+          {
+            "id": 53157131305,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38"
+          },
+          {
+            "id": 53157132388,
+            "name": "RADAR DA — rendu public",
+            "status": "completed",
+            "conclusion": "success",
+            "head": "0f5c51c6a0fcf0cc9301dfb1364ad66f0e690a38"
+          }
+        ],
+        "public_three_json_equal_editorial_commit": true,
+        "current_head_three_json_equal_editorial_commit": true,
+        "current_head": "90f843c9919ef310b20236c55873ec047289c1f6",
+        "current_report_dates": {
+          "coverage": "2027-01-01T15:05:26.405747+00:00",
+          "inspection": "2027-01-01T15:05:41.773516+00:00",
+          "brief": "2027-01-01T15:05:49.558344+00:00",
+          "rss": "2027-01-01T15:05:49.676215+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 1355,
+          "inspection": 1339,
+          "brief": 1332,
+          "rss": 1331
+        },
+        "reports_fresh_at_publication": true,
+        "reports_fresh_now": true,
+        "reports_coherent": true,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 53143215585,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T13:11:25Z"
+          },
+          {
+            "id": 53141625042,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T12:57:14Z"
+          },
+          {
+            "id": 53141610959,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T12:57:06Z"
+          },
+          {
+            "id": 53138586803,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T12:29:41Z"
+          }
+        ],
+        "sources_opened": 162,
+        "sources_attempted": 182,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "publications_during_alert": 0,
+        "scheduled_checkin_at": "2027-01-01T15:27:31.673Z",
+        "status": "public_verified",
+        "user_action_required": false,
+        "visual_review": "Contrôle visuel initial des quatre captures conservé ; pas de nouveau visionnage revendiqué pendant cette alerte.",
+        "note": "Suivi déclenché16h27Paris pour la vague16h déjà publiée16h14 et vérifiée16h15. Relu verification.json directement dans son ZIP, SHA/identités exacts et empreinte GitHub concordante. Les troisJSON publics correspondent toujours au commit éditorial ;Pages et Chromium réussis. Rapports frais (~22minutes), aucun collecteur actif. Aucune publication, aucune nouvelle vague comptée. Dix identités uniques sur6h/12h/16h ;20h à venir. Rattrapages historiques séparés."
       }
     ],
     "latest_check": {
