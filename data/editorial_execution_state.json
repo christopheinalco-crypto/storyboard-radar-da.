@@ -55810,7 +55810,124 @@
         "inspection_updated_at": "2027-01-02T19:18:07.314719+00:00",
         "project_pages_opened": 157,
         "note": "Poussée du registre refusée car collecteautomatiquedistante arrivéeentretemps. Cinqrapportsseulementmodifiés,aucunefiche ;rebase normal,pasforce. TroisJSON relus etcomparésaucommitéditorial,vaguesetpreuvepubliques inchangées."
-      }
+      },
+      "followup": {
+        "slot": "2027-01-02-20h",
+        "expected_followup_at": "2027-01-02T19:30:00Z",
+        "scheduled_checkin_at": "2027-01-02T19:34:52.873Z",
+        "checked_at": "2027-01-02T19:35:33.188Z",
+        "status": "public_verified",
+        "stage": "public_verified_rechecked",
+        "published_count": 3,
+        "public_render_verified": true,
+        "publications_during_alert": 0,
+        "repository_identity": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184
+        },
+        "publication_commit": "b5fba315a98a36de7f808f54fd69e528d6741ae9",
+        "latest_verified_publication_slot": "2027-01-02-20h",
+        "latest_verified_publication_count": 3,
+        "latest_verified_publication_rechecked": {
+          "slot": "2027-01-02-20h",
+          "checked_at": "2027-01-02T19:35:33.188Z",
+          "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9",
+          "base": "4dbc08f123d0867a35ffb0e727c9f5eba7684d4f",
+          "publication_at": "2027-01-02T19:13:07.601Z",
+          "projects": [
+            "yung-bans-standing-in-the-rain-meteo-interieure-2027",
+            "nmixx-birthday-wish-mbc-miroirs-corps-lies-2026",
+            "tyra-jutai-ultimate-fighting-championship-roles-ring-2026"
+          ],
+          "count": 3,
+          "feed_count": 505,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 18485450247,
+          "artifact_sha256": "3fa6d1915acf6506076800ba64e3cc6ee4ddb709f6a6a43e85ce69f80660d513",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 53344772926,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9"
+            },
+            {
+              "id": 53344773475,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "608d74de5d085b41621f850a61faa9b9c5b88541",
+          "current_report_dates": {
+            "coverage": "2027-01-02T19:31:02.447816+00:00",
+            "inspection": "2027-01-02T19:31:19.749078+00:00",
+            "brief": "2027-01-02T19:31:29.816275+00:00",
+            "rss": "2027-01-02T19:30:58.885752+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 271,
+            "inspection": 253,
+            "brief": 243,
+            "rss": 274
+          },
+          "reports_fresh_at_publication": true,
+          "reports_fresh_now": true,
+          "reports_coherent": true,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 53346857118,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-02T19:30:55Z"
+            },
+            {
+              "id": 53346852711,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-02T19:30:53Z"
+            },
+            {
+              "id": 53345264627,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-02T19:17:39Z"
+            },
+            {
+              "id": 53292728915,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-02T11:45:05Z"
+            }
+          ],
+          "sources_opened": 156,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "publications_during_alert": 0
+        },
+        "collection_reports_fresh": true,
+        "collection_reports_coherent": true,
+        "collection_refresh_required": false,
+        "active_collectors": [],
+        "user_action_required": false,
+        "note": "Suivi20h30déclenché20h34Paris. Vague20hdéjàpubliée20h13etpreuve20h18 :archiveZIP reluedirectement,cinqfichiersdontverification.json,headb5fba315 etexactement3identitéscartes confirmés,empreinteGitHub concordante,PagesetChromiumréussis. Les3JSONpublicsetduHEAD608d74dcorrespondentaucommitéditorial. Rapportsautomatiques19h30–19h31UTCfrais/cohérents,156sourcesouvertessur182 et41RSSexploitables,aucuncolllecteuractif. Aucunerelancenécessaire. Cettealertenepublierienetnecompteaucunenouvellevague. Limitesdecapturesdéjàconsignéespréservées."
+      },
+      "last_followup_at": "2027-01-02T19:35:33.188Z"
     }
   },
   "next_wave_preparation": {
@@ -55991,9 +56108,10 @@
     "first_step": "À6hParis vérifierfraîcheur etcollectesactives,rafraîchiruniquementgroupespérimés,puisreprendrerecherchenouvellesclips/spectacles. Vetosqualité/provenance maintenus,aucuneanciennepublicationrecomptée. NMIXXBirthdayWish etles11autresprojets2janvier déjàpubliés,preuve20hcomplète. PLSNreportagesencoreHTTP202bytes0,limitesàreconsignerlorsnouvellelecture.",
     "historical_recovery_separate": true,
     "previous_publication_rechecked": true,
-    "next_scheduled_slot": "2027-01-03-06h"
+    "next_scheduled_slot": "2027-01-03-06h",
+    "last_followup_checked_at": "2027-01-02T19:35:33.188Z"
   },
-  "updated_at": "2027-01-02T19:20:02.785Z",
+  "updated_at": "2027-01-02T19:36:15.771Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -56984,7 +57102,7 @@
       "notes": "Les quatre créneaux du1janvier sont vérifiés : 6h repris tardivement avec4projets,12h avec3,16h avec3 et20h avec5. Quinze identités uniques. Journée4/4 en publications vérifiées, sans ponctualité parfaite car6h a été repris tard. Les créneaux historiques incomplets restent séparés."
     },
     "2027-01-02": {
-      "checked_at": "2027-01-02T19:19:24.341Z",
+      "checked_at": "2027-01-02T19:36:15.771Z",
       "verified_slots": [
         "2027-01-02-06h",
         "2027-01-02-12h",
@@ -56997,9 +57115,9 @@
       "all_four_daily_slots_complete": true,
       "all_four_daily_slots_on_time": false,
       "resume_priority": null,
-      "last_followup_checked_at": "2027-01-02T17:17:48.268Z",
-      "last_followup_slot": "2027-01-02-16h",
-      "last_followup_status": "incomplete",
+      "last_followup_checked_at": "2027-01-02T19:35:33.188Z",
+      "last_followup_slot": "2027-01-02-20h",
+      "last_followup_status": "public_verified",
       "notes": "Quatrecréneaux distincts vérifiésle2janvier,3nouvellesfiches chacun,12identitésuniques.6het16hontnécessitéunrattrapagetardif,doncponctualitéparfaite nonrevendiquée.20hpreuveréelle20h18Paris. Cecomptejournaliern’estpasunenouvellevalidationhistorique3/9,aucunenotificationdesuccèsglobalrépétée. Historiquesincomplets séparés ;prochaincréneau3janvier6hParis.",
       "last_followup_resolution": {
         "slot": "2027-01-02-16h",
@@ -57013,7 +57131,14 @@
         "original_missing_observation_preserved": true
       },
       "last_followup_publications_during_alert": 0,
-      "next_scheduled_slot": "2027-01-03-06h"
+      "next_scheduled_slot": "2027-01-03-06h",
+      "last_verified_publication_rechecked": {
+        "slot": "2027-01-02-20h",
+        "checked_at": "2027-01-02T19:35:33.188Z",
+        "publication_commit": "b5fba315a98a36de7f808f54fd69e528d6741ae9",
+        "artifact_id": 18485450247,
+        "exact_verified_new_projects": true
+      }
     }
   },
   "public_render_format_recovery": {
@@ -57359,7 +57484,7 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2027-01-02T19:20:02.785Z",
+    "checked_at": "2027-01-02T19:36:15.771Z",
     "slot": "2027-01-02-20h",
     "priority": "2026-12-31-12h",
     "other_incomplete_slots": [
@@ -57411,15 +57536,15 @@
       "2026-12-30-16h",
       "2026-12-31-12h"
     ],
-    "next_action": "Préparer le créneau3janvier6hParis,à publier après05hUTC ;historiques incomplets restent séparés.",
+    "next_action": "Préparer le créneau3janvier6hParis ;aucunrattrapage20hnécessaire. Garderhistoriquesincompletsséparés.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "current_slot_public_verified",
+    "status": "current_slot_verified_no_recovery_needed",
     "last_verified_publication_commit": "b5fba315a98a36de7f808f54fd69e528d6741ae9",
     "last_verified_publication_count": 3,
     "collection_refresh_required": false,
     "user_action_required": false,
-    "note": "Créneau20hpublié20h13Paris,preuveexacte20h18 :archiveZIPdirectementlue,troisidentités/cartesexactes,empreinteGitHub et3JSONpublics concordants,quatre captures réellement vues. Aucunmanque20h n’aétéinventé ni ajoutéàl’historiqued’alertes. Ancienneobservation16h etrésolutiongardéesdanscheck_history/resolution_history. Journée4créneaux/12identités,ponctualitéparfaite nonrevendiquée. Prochaincréneau3janvier6h,anciensrattrapages séparés.",
+    "note": "Suivi20h30déclenché20h34Paris. Vague20hdéjàpubliée20h13etpreuve20h18 :archiveZIP reluedirectement,cinqfichiersdontverification.json,headb5fba315 etexactement3identitéscartes confirmés,empreinteGitHub concordante,PagesetChromiumréussis. Les3JSONpublicsetduHEAD608d74dcorrespondentaucommitéditorial. Rapportsautomatiques19h30–19h31UTCfrais/cohérents,156sourcesouvertessur182 et41RSSexploitables,aucuncolllecteuractif. Aucunerelancenécessaire. Cettealertenepublierienetnecompteaucunenouvellevague. Limitesdecapturesdéjàconsignéespréservées.",
     "resolution": {
       "slot": "2027-01-02-16h",
       "status": "resolved_by_later_editorial_wave",
@@ -64024,119 +64149,239 @@
         "active_collectors": [],
         "user_action_required": false,
         "note": "Suivi déclenché à18h16Paris pour le créneau16h échu. Aucun registre de publication16h ni projet associé observé après récupération distante. Dernière publication réelle12h toujours conforme : preuveZIP relue directement, trois identités exactes, empreinteGitHub et troisJSON publics concordants ; elle ne compte pas pour16h. Rapports cohérents mais périmés depuis environ5h30, aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire sur16h après rafraîchissement des rapports, sans intervention utilisateur ;20h reste distinct."
+      },
+      {
+        "slot": "2027-01-02-20h",
+        "expected_followup_at": "2027-01-02T19:30:00Z",
+        "scheduled_checkin_at": "2027-01-02T19:34:52.873Z",
+        "checked_at": "2027-01-02T19:35:33.188Z",
+        "status": "public_verified",
+        "stage": "public_verified_rechecked",
+        "published_count": 3,
+        "public_render_verified": true,
+        "publications_during_alert": 0,
+        "repository_identity": {
+          "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+          "id": 1449156184
+        },
+        "publication_commit": "b5fba315a98a36de7f808f54fd69e528d6741ae9",
+        "latest_verified_publication_slot": "2027-01-02-20h",
+        "latest_verified_publication_count": 3,
+        "latest_verified_publication_rechecked": {
+          "slot": "2027-01-02-20h",
+          "checked_at": "2027-01-02T19:35:33.188Z",
+          "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9",
+          "base": "4dbc08f123d0867a35ffb0e727c9f5eba7684d4f",
+          "publication_at": "2027-01-02T19:13:07.601Z",
+          "projects": [
+            "yung-bans-standing-in-the-rain-meteo-interieure-2027",
+            "nmixx-birthday-wish-mbc-miroirs-corps-lies-2026",
+            "tyra-jutai-ultimate-fighting-championship-roles-ring-2026"
+          ],
+          "count": 3,
+          "feed_count": 505,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 18485450247,
+          "artifact_sha256": "3fa6d1915acf6506076800ba64e3cc6ee4ddb709f6a6a43e85ce69f80660d513",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 53344772926,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9"
+            },
+            {
+              "id": 53344773475,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "608d74de5d085b41621f850a61faa9b9c5b88541",
+          "current_report_dates": {
+            "coverage": "2027-01-02T19:31:02.447816+00:00",
+            "inspection": "2027-01-02T19:31:19.749078+00:00",
+            "brief": "2027-01-02T19:31:29.816275+00:00",
+            "rss": "2027-01-02T19:30:58.885752+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 271,
+            "inspection": 253,
+            "brief": 243,
+            "rss": 274
+          },
+          "reports_fresh_at_publication": true,
+          "reports_fresh_now": true,
+          "reports_coherent": true,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 53346857118,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-02T19:30:55Z"
+            },
+            {
+              "id": 53346852711,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-02T19:30:53Z"
+            },
+            {
+              "id": 53345264627,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-02T19:17:39Z"
+            },
+            {
+              "id": 53292728915,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-02T11:45:05Z"
+            }
+          ],
+          "sources_opened": 156,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "publications_during_alert": 0
+        },
+        "collection_reports_fresh": true,
+        "collection_reports_coherent": true,
+        "collection_refresh_required": false,
+        "active_collectors": [],
+        "user_action_required": false,
+        "note": "Suivi20h30déclenché20h34Paris. Vague20hdéjàpubliée20h13etpreuve20h18 :archiveZIP reluedirectement,cinqfichiersdontverification.json,headb5fba315 etexactement3identitéscartes confirmés,empreinteGitHub concordante,PagesetChromiumréussis. Les3JSONpublicsetduHEAD608d74dcorrespondentaucommitéditorial. Rapportsautomatiques19h30–19h31UTCfrais/cohérents,156sourcesouvertessur182 et41RSSexploitables,aucuncolllecteuractif. Aucunerelancenécessaire. Cettealertenepublierienetnecompteaucunenouvellevague. Limitesdecapturesdéjàconsignéespréservées."
       }
     ],
     "latest_check": {
-      "slot": "2027-01-02-16h",
-      "expected_followup_at": "2027-01-02T15:30:00Z",
-      "scheduled_checkin_at": "2027-01-02T17:16:50.509Z",
-      "checked_at": "2027-01-02T17:17:48.268Z",
-      "status": "incomplete",
-      "stage": "editorial_publication_not_observed",
-      "published_count": 0,
-      "public_render_verified": false,
+      "slot": "2027-01-02-20h",
+      "expected_followup_at": "2027-01-02T19:30:00Z",
+      "scheduled_checkin_at": "2027-01-02T19:34:52.873Z",
+      "checked_at": "2027-01-02T19:35:33.188Z",
+      "status": "public_verified",
+      "stage": "public_verified_rechecked",
+      "published_count": 3,
+      "public_render_verified": true,
       "publications_during_alert": 0,
-      "latest_verified_publication_slot": "2027-01-02-12h",
-      "latest_verified_publication_commit": "0f14bdd402f4b9e6a93d47c48aaa7f4c18b98ab9",
+      "repository_identity": {
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184
+      },
+      "publication_commit": "b5fba315a98a36de7f808f54fd69e528d6741ae9",
+      "latest_verified_publication_slot": "2027-01-02-20h",
       "latest_verified_publication_count": 3,
       "latest_verified_publication_rechecked": {
-        "slot": "2027-01-02-12h",
-        "checked_at": "2027-01-02T17:17:48.268Z",
-        "head": "0f14bdd402f4b9e6a93d47c48aaa7f4c18b98ab9",
-        "base": "5a1dee8d756b6881aeefe12e776906c9e643df84",
-        "publication_at": "2027-01-02T11:09:04.352Z",
+        "slot": "2027-01-02-20h",
+        "checked_at": "2027-01-02T19:35:33.188Z",
+        "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9",
+        "base": "4dbc08f123d0867a35ffb0e727c9f5eba7684d4f",
+        "publication_at": "2027-01-02T19:13:07.601Z",
         "projects": [
-          "babyface-ray-bon-voyage-cadre-circulaire-ville-2026",
-          "vienne-ballet-2027-flora-miranda-costume-lieu",
-          "love-war-do-you-love-me-cabaret-frontiere-regard-2027"
+          "yung-bans-standing-in-the-rain-meteo-interieure-2027",
+          "nmixx-birthday-wish-mbc-miroirs-corps-lies-2026",
+          "tyra-jutai-ultimate-fighting-championship-roles-ring-2026"
         ],
         "count": 3,
-        "feed_count": 499,
+        "feed_count": 505,
         "commit_exactly_three_editorial_files": true,
         "registry_wave_exact": true,
         "unique_registration": true,
         "verification_json_read_directly_from_zip": true,
-        "artifact_id": 18462108237,
-        "artifact_sha256": "afc3eac974502908b0d17ee7e127ab0ae3535e364b06cacf83a4ec4e837762b4",
+        "artifact_id": 18485450247,
+        "artifact_sha256": "3fa6d1915acf6506076800ba64e3cc6ee4ddb709f6a6a43e85ce69f80660d513",
         "artifact_digest_matches_github": true,
         "exact_verified_new_projects": true,
         "runs": [
           {
-            "id": 53288951335,
+            "id": 53344772926,
             "name": "pages build and deployment",
             "status": "completed",
             "conclusion": "success",
-            "head": "0f14bdd402f4b9e6a93d47c48aaa7f4c18b98ab9"
+            "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9"
           },
           {
-            "id": 53288953057,
+            "id": 53344773475,
             "name": "RADAR DA — rendu public",
             "status": "completed",
             "conclusion": "success",
-            "head": "0f14bdd402f4b9e6a93d47c48aaa7f4c18b98ab9"
+            "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9"
           }
         ],
         "public_three_json_equal_editorial_commit": true,
         "current_head_three_json_equal_editorial_commit": true,
-        "current_head": "d1c7cacd1f430ae65b999097fac04f5191eb1bf8",
+        "current_head": "608d74de5d085b41621f850a61faa9b9c5b88541",
         "current_report_dates": {
-          "coverage": "2027-01-02T11:36:59.948016+00:00",
-          "inspection": "2027-01-02T11:37:17.080428+00:00",
-          "brief": "2027-01-02T11:37:34.835738+00:00",
-          "rss": "2027-01-02T11:45:12.758366+00:00"
+          "coverage": "2027-01-02T19:31:02.447816+00:00",
+          "inspection": "2027-01-02T19:31:19.749078+00:00",
+          "brief": "2027-01-02T19:31:29.816275+00:00",
+          "rss": "2027-01-02T19:30:58.885752+00:00"
         },
         "report_age_seconds": {
-          "coverage": 20448,
-          "inspection": 20431,
-          "brief": 20413,
-          "rss": 19956
+          "coverage": 271,
+          "inspection": 253,
+          "brief": 243,
+          "rss": 274
         },
         "reports_fresh_at_publication": true,
-        "reports_fresh_now": false,
+        "reports_fresh_now": true,
         "reports_coherent": true,
         "active_collectors": [],
         "latest_collectors": [
+          {
+            "id": 53346857118,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-02T19:30:55Z"
+          },
+          {
+            "id": 53346852711,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-02T19:30:53Z"
+          },
+          {
+            "id": 53345264627,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-02T19:17:39Z"
+          },
           {
             "id": 53292728915,
             "name": "RADAR DA - collecte RSS et audit",
             "status": "completed",
             "conclusion": "success",
             "created_at": "2027-01-02T11:45:05Z"
-          },
-          {
-            "id": 53291872942,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2027-01-02T11:36:53Z"
-          },
-          {
-            "id": 53291869506,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2027-01-02T11:36:51Z"
-          },
-          {
-            "id": 53289659468,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2027-01-02T11:16:00Z"
           }
         ],
-        "sources_opened": 158,
+        "sources_opened": 156,
         "sources_attempted": 182,
         "rss_parsed": 41,
         "rss_failed": 2,
         "publications_during_alert": 0
       },
-      "collection_reports_fresh": false,
+      "collection_reports_fresh": true,
       "collection_reports_coherent": true,
-      "collection_refresh_required": true,
+      "collection_refresh_required": false,
       "active_collectors": [],
       "user_action_required": false,
-      "note": "Suivi déclenché à18h16Paris pour le créneau16h échu. Aucun registre de publication16h ni projet associé observé après récupération distante. Dernière publication réelle12h toujours conforme : preuveZIP relue directement, trois identités exactes, empreinteGitHub et troisJSON publics concordants ; elle ne compte pas pour16h. Rapports cohérents mais périmés depuis environ5h30, aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire sur16h après rafraîchissement des rapports, sans intervention utilisateur ;20h reste distinct."
+      "note": "Suivi20h30déclenché20h34Paris. Vague20hdéjàpubliée20h13etpreuve20h18 :archiveZIP reluedirectement,cinqfichiersdontverification.json,headb5fba315 etexactement3identitéscartes confirmés,empreinteGitHub concordante,PagesetChromiumréussis. Les3JSONpublicsetduHEAD608d74dcorrespondentaucommitéditorial. Rapportsautomatiques19h30–19h31UTCfrais/cohérents,156sourcesouvertessur182 et41RSSexploitables,aucuncolllecteuractif. Aucunerelancenécessaire. Cettealertenepublierienetnecompteaucunenouvellevague. Limitesdecapturesdéjàconsignéespréservées."
     },
     "last_editorial_update_at": "2027-01-02T19:20:02.785Z",
     "last_verified_slot": "2027-01-02-20h",
@@ -64145,116 +64390,120 @@
     "resolved_slot": "2027-01-02-16h",
     "latest_editorial_verified_slot": "2027-01-02-20h",
     "last_check": {
-      "slot": "2027-01-02-16h",
-      "expected_followup_at": "2027-01-02T15:30:00Z",
-      "scheduled_checkin_at": "2027-01-02T17:16:50.509Z",
-      "checked_at": "2027-01-02T17:17:48.268Z",
-      "status": "incomplete",
-      "stage": "editorial_publication_not_observed",
-      "published_count": 0,
-      "public_render_verified": false,
+      "slot": "2027-01-02-20h",
+      "expected_followup_at": "2027-01-02T19:30:00Z",
+      "scheduled_checkin_at": "2027-01-02T19:34:52.873Z",
+      "checked_at": "2027-01-02T19:35:33.188Z",
+      "status": "public_verified",
+      "stage": "public_verified_rechecked",
+      "published_count": 3,
+      "public_render_verified": true,
       "publications_during_alert": 0,
-      "latest_verified_publication_slot": "2027-01-02-12h",
-      "latest_verified_publication_commit": "0f14bdd402f4b9e6a93d47c48aaa7f4c18b98ab9",
+      "repository_identity": {
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184
+      },
+      "publication_commit": "b5fba315a98a36de7f808f54fd69e528d6741ae9",
+      "latest_verified_publication_slot": "2027-01-02-20h",
       "latest_verified_publication_count": 3,
       "latest_verified_publication_rechecked": {
-        "slot": "2027-01-02-12h",
-        "checked_at": "2027-01-02T17:17:48.268Z",
-        "head": "0f14bdd402f4b9e6a93d47c48aaa7f4c18b98ab9",
-        "base": "5a1dee8d756b6881aeefe12e776906c9e643df84",
-        "publication_at": "2027-01-02T11:09:04.352Z",
+        "slot": "2027-01-02-20h",
+        "checked_at": "2027-01-02T19:35:33.188Z",
+        "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9",
+        "base": "4dbc08f123d0867a35ffb0e727c9f5eba7684d4f",
+        "publication_at": "2027-01-02T19:13:07.601Z",
         "projects": [
-          "babyface-ray-bon-voyage-cadre-circulaire-ville-2026",
-          "vienne-ballet-2027-flora-miranda-costume-lieu",
-          "love-war-do-you-love-me-cabaret-frontiere-regard-2027"
+          "yung-bans-standing-in-the-rain-meteo-interieure-2027",
+          "nmixx-birthday-wish-mbc-miroirs-corps-lies-2026",
+          "tyra-jutai-ultimate-fighting-championship-roles-ring-2026"
         ],
         "count": 3,
-        "feed_count": 499,
+        "feed_count": 505,
         "commit_exactly_three_editorial_files": true,
         "registry_wave_exact": true,
         "unique_registration": true,
         "verification_json_read_directly_from_zip": true,
-        "artifact_id": 18462108237,
-        "artifact_sha256": "afc3eac974502908b0d17ee7e127ab0ae3535e364b06cacf83a4ec4e837762b4",
+        "artifact_id": 18485450247,
+        "artifact_sha256": "3fa6d1915acf6506076800ba64e3cc6ee4ddb709f6a6a43e85ce69f80660d513",
         "artifact_digest_matches_github": true,
         "exact_verified_new_projects": true,
         "runs": [
           {
-            "id": 53288951335,
+            "id": 53344772926,
             "name": "pages build and deployment",
             "status": "completed",
             "conclusion": "success",
-            "head": "0f14bdd402f4b9e6a93d47c48aaa7f4c18b98ab9"
+            "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9"
           },
           {
-            "id": 53288953057,
+            "id": 53344773475,
             "name": "RADAR DA — rendu public",
             "status": "completed",
             "conclusion": "success",
-            "head": "0f14bdd402f4b9e6a93d47c48aaa7f4c18b98ab9"
+            "head": "b5fba315a98a36de7f808f54fd69e528d6741ae9"
           }
         ],
         "public_three_json_equal_editorial_commit": true,
         "current_head_three_json_equal_editorial_commit": true,
-        "current_head": "d1c7cacd1f430ae65b999097fac04f5191eb1bf8",
+        "current_head": "608d74de5d085b41621f850a61faa9b9c5b88541",
         "current_report_dates": {
-          "coverage": "2027-01-02T11:36:59.948016+00:00",
-          "inspection": "2027-01-02T11:37:17.080428+00:00",
-          "brief": "2027-01-02T11:37:34.835738+00:00",
-          "rss": "2027-01-02T11:45:12.758366+00:00"
+          "coverage": "2027-01-02T19:31:02.447816+00:00",
+          "inspection": "2027-01-02T19:31:19.749078+00:00",
+          "brief": "2027-01-02T19:31:29.816275+00:00",
+          "rss": "2027-01-02T19:30:58.885752+00:00"
         },
         "report_age_seconds": {
-          "coverage": 20448,
-          "inspection": 20431,
-          "brief": 20413,
-          "rss": 19956
+          "coverage": 271,
+          "inspection": 253,
+          "brief": 243,
+          "rss": 274
         },
         "reports_fresh_at_publication": true,
-        "reports_fresh_now": false,
+        "reports_fresh_now": true,
         "reports_coherent": true,
         "active_collectors": [],
         "latest_collectors": [
+          {
+            "id": 53346857118,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-02T19:30:55Z"
+          },
+          {
+            "id": 53346852711,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-02T19:30:53Z"
+          },
+          {
+            "id": 53345264627,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-02T19:17:39Z"
+          },
           {
             "id": 53292728915,
             "name": "RADAR DA - collecte RSS et audit",
             "status": "completed",
             "conclusion": "success",
             "created_at": "2027-01-02T11:45:05Z"
-          },
-          {
-            "id": 53291872942,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2027-01-02T11:36:53Z"
-          },
-          {
-            "id": 53291869506,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2027-01-02T11:36:51Z"
-          },
-          {
-            "id": 53289659468,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2027-01-02T11:16:00Z"
           }
         ],
-        "sources_opened": 158,
+        "sources_opened": 156,
         "sources_attempted": 182,
         "rss_parsed": 41,
         "rss_failed": 2,
         "publications_during_alert": 0
       },
-      "collection_reports_fresh": false,
+      "collection_reports_fresh": true,
       "collection_reports_coherent": true,
-      "collection_refresh_required": true,
+      "collection_refresh_required": false,
       "active_collectors": [],
       "user_action_required": false,
-      "note": "Suivi déclenché à18h16Paris pour le créneau16h échu. Aucun registre de publication16h ni projet associé observé après récupération distante. Dernière publication réelle12h toujours conforme : preuveZIP relue directement, trois identités exactes, empreinteGitHub et troisJSON publics concordants ; elle ne compte pas pour16h. Rapports cohérents mais périmés depuis environ5h30, aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire sur16h après rafraîchissement des rapports, sans intervention utilisateur ;20h reste distinct."
+      "note": "Suivi20h30déclenché20h34Paris. Vague20hdéjàpubliée20h13etpreuve20h18 :archiveZIP reluedirectement,cinqfichiersdontverification.json,headb5fba315 etexactement3identitéscartes confirmés,empreinteGitHub concordante,PagesetChromiumréussis. Les3JSONpublicsetduHEAD608d74dcorrespondentaucommitéditorial. Rapportsautomatiques19h30–19h31UTCfrais/cohérents,156sourcesouvertessur182 et41RSSexploitables,aucuncolllecteuractif. Aucunerelancenécessaire. Cettealertenepublierienetnecompteaucunenouvellevague. Limitesdecapturesdéjàconsignéespréservées."
     },
     "publications_during_editorial_wave": 3,
     "historical_resume_priority": "2026-12-31-12h",
@@ -64263,10 +64512,9 @@
     "next_scheduled_slot": "2027-01-03-06h",
     "current_slot_resolution": {
       "slot": "2027-01-02-20h",
-      "status": "public_verified_no_alert_recovery_needed",
+      "status": "no_recovery_needed_publication_already_verified",
       "publication_commit": "b5fba315a98a36de7f808f54fd69e528d6741ae9",
-      "verified_at": "2027-01-02T19:18:05.915Z",
-      "count": 3
+      "checked_at": "2027-01-02T19:35:33.188Z"
     },
     "previous_slot_resolution": {
       "slot": "2027-01-02-12h",
