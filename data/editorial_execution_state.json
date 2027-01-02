@@ -6214,7 +6214,7 @@
     ],
     "current_recovery": {
       "slot": "2027-01-02-06h",
-      "status": "incomplete",
+      "status": "editorial_reviewed_pending_publication",
       "published_count": 0,
       "public_render_verified": false
     }
@@ -49113,7 +49113,13 @@
         "first_step": "resume_recorded_holds_and_new_prospection_for_historical_slot",
         "slot": "2026-12-30-16h"
       },
-      "notes": "Créneau séparé de20h, non compté et àreprendre. Ne pas traiter la vague du soir comme rattrapage de16h."
+      "notes": "Créneau séparé de20h, non compté et àreprendre. Ne pas traiter la vague du soir comme rattrapage de16h.",
+      "latest_research_recheck": {
+        "checked_at": "2027-01-02T10:43:48.251Z",
+        "active_slot": "2027-01-02-06h",
+        "decision": "historical_slot_remains_incomplete",
+        "note": "Pistesdequalitéoupreuverestentbloquées. Lesnouveautésdu2janvier appartiennentau6hrepris,aucunrattrapagerétrodaté."
+      }
     },
     "2026-12-31-06h": {
       "slot": "2026-12-31-06h",
@@ -50100,10 +50106,10 @@
       "zero_publication_decision_validated": false,
       "notes": "Prospection amorcée avec collecte locale10:58UTC. Interruption àla lecture réseau de la noticePOCLANOS :revue automatique non exécutée, limite d’usage annoncée jusqu’à14h56. Aucune publication éditoriale. Accès réseau autorisé de nouveau àla reprise16h ; incident conservé sans le présenter comme rejet de sécurité. Pistes reprises dans nouveaucréneau, midi reste séparé et hors décompte.",
       "latest_research_recheck": {
-        "checked_at": "2027-01-01T19:13:33.213Z",
-        "active_slot": "2027-01-01-20h",
+        "checked_at": "2027-01-02T10:43:48.251Z",
+        "active_slot": "2027-01-02-06h",
         "decision": "historical_slot_remains_incomplete",
-        "note": "Ancienne interruption etpistes conservées. Lescinqnouveautés appartiennentau20hcourant,pasàunrattrapage rétrodaté."
+        "note": "Pistesdequalitéoupreuverestentbloquées. Lesnouveautésdu2janvier appartiennentau6hrepris,aucunrattrapagerétrodaté."
       }
     },
     "2026-12-31-16h": {
@@ -53495,9 +53501,9 @@
       "slot": "2027-01-02-06h",
       "due_at": "2027-01-02T05:00:00Z",
       "followup_triggered_at": "2027-01-02T10:31:11.756Z",
-      "checked_at": "2027-01-02T10:32:24.444Z",
+      "checked_at": "2027-01-02T10:43:48.251Z",
       "status": "incomplete",
-      "stage": "editorial_publication_not_observed",
+      "stage": "editorial_reviewed_pending_publication",
       "published_count": 0,
       "public_render_verified": false,
       "resume_required": true,
@@ -53506,60 +53512,26 @@
         "id": 1449156184
       },
       "collection": {
-        "report_dates": {
-          "coverage": "2027-01-01T21:23:28.334143+00:00",
-          "inspection": "2027-01-01T21:23:45.946847+00:00",
-          "brief": "2027-01-01T21:23:56.805808+00:00",
-          "rss": "2027-01-01T21:28:13.317390+00:00"
-        },
-        "report_age_seconds": {
-          "coverage": 47336,
-          "inspection": 47318,
-          "brief": 47308,
-          "rss": 47051
-        },
-        "reports_fresh": false,
-        "reports_coherent": true,
+        "coverage_checked_at": "2027-01-02T10:35:03.999174+00:00",
+        "inspection_updated_at": "2027-01-02T10:35:19.570935+00:00",
+        "brief_prepared_at": "2027-01-02T10:35:26.502126+00:00",
+        "rss_collected_at": "2027-01-02T10:35:26.629605+00:00",
+        "report_commit": "5c87e3673ff075d69cc991423536410f8ceb12da",
         "sources_attempted": 182,
-        "sources_opened": 157,
+        "sources_opened": 161,
+        "source_errors": 21,
+        "links_collected": 6900,
+        "project_pages_attempted": 160,
+        "project_pages_opened": 158,
+        "image_candidates_unverified": 106,
+        "brief_candidates_unapproved": 36,
+        "rss_checked": 43,
         "rss_parsed": 41,
         "rss_failed": 2,
-        "active_collectors": [],
-        "latest_collectors": [
-          {
-            "id": 53202304657,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2027-01-01T21:28:07Z"
-          },
-          {
-            "id": 53201748031,
-            "name": "RADAR DA - collecte RSS et audit",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2027-01-01T21:23:22Z"
-          },
-          {
-            "id": 53201743246,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2027-01-01T21:23:20Z"
-          },
-          {
-            "id": 53200629646,
-            "name": "RADAR DA — collecte des sources",
-            "status": "completed",
-            "conclusion": "success",
-            "created_at": "2027-01-01T21:14:12Z"
-          }
-        ],
-        "refresh_required": {
-          "sources": true,
-          "rss": true
-        },
-        "refresh_performed_by_alert": false
+        "rss_candidates": 38,
+        "method": "authorized_local_collection_fallback",
+        "reports_fresh": true,
+        "note": "Quatre rapports périmés au démarrage ; aucune collecte active dans API GitHub. Connecteur sans déclenchement disponible ; repli local autorisé AGENTS340–342, terminé10h35UTC. Aucun identifiant local extrait. Lecture des36pistes brief et38RSS séparée de couverture mécanique182sources."
       },
       "followup": {
         "slot": "2027-01-02-06h",
@@ -53678,48 +53650,303 @@
       "last_followup_status": "incomplete",
       "resume_plan": {
         "slot": "2027-01-02-06h",
-        "first_step": "refresh_stale_source_and_rss_reports_then_resume_editorial_selection",
-        "candidate_handoff": [
+        "first_step": "publish_three_projects_then_exact_public_render",
+        "selected_project_ids": [
+          "hinatazaka46-archive-memoire-objet-lumiere-2027",
+          "paris-infini-2027-corps-projete-echelle-monument",
+          "nikitha-tun-jotha-pavillon-costumes-regards-2027"
+        ]
+      },
+      "notes": "Rattrapage6h aprèssuivi11h31Paris ayantconstatéabsencedevague. Troisanalysesreluesprêtes ;publicationetpreuvepubliqueexacte encoreàfaire. Observationinitialeetfollowup conservés.12hrestedistinct.",
+      "check_history": [
+        {
+          "checked_at": "2027-01-02T10:32:24.444Z",
+          "status": "incomplete",
+          "stage": "editorial_publication_not_observed",
+          "published_count": 0,
+          "note": "Suivi déclenché11h31Paris : dernier créneau échu6h,12h encore à venir. Aucun registre de vague6h ni projet associé trouvé après récupération distante. Dernière publication réelle1janvier20h encore conforme : preuveZIP relue directement, cinq identités exactes, empreinte GitHub et troisJSON publics concordants ; elle ne compte pas pour2janvier6h. Rapports cohérents mais périmés depuis environ13heures,aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire, sans intervention utilisateur.",
+          "collection": {
+            "report_dates": {
+              "coverage": "2027-01-01T21:23:28.334143+00:00",
+              "inspection": "2027-01-01T21:23:45.946847+00:00",
+              "brief": "2027-01-01T21:23:56.805808+00:00",
+              "rss": "2027-01-01T21:28:13.317390+00:00"
+            },
+            "report_age_seconds": {
+              "coverage": 47336,
+              "inspection": 47318,
+              "brief": 47308,
+              "rss": 47051
+            },
+            "reports_fresh": false,
+            "reports_coherent": true,
+            "sources_attempted": 182,
+            "sources_opened": 157,
+            "rss_parsed": 41,
+            "rss_failed": 2,
+            "active_collectors": [],
+            "latest_collectors": [
+              {
+                "id": 53202304657,
+                "name": "RADAR DA - collecte RSS et audit",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2027-01-01T21:28:07Z"
+              },
+              {
+                "id": 53201748031,
+                "name": "RADAR DA - collecte RSS et audit",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2027-01-01T21:23:22Z"
+              },
+              {
+                "id": 53201743246,
+                "name": "RADAR DA — collecte des sources",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2027-01-01T21:23:20Z"
+              },
+              {
+                "id": 53200629646,
+                "name": "RADAR DA — collecte des sources",
+                "status": "completed",
+                "conclusion": "success",
+                "created_at": "2027-01-01T21:14:12Z"
+              }
+            ],
+            "refresh_required": {
+              "sources": true,
+              "rss": true
+            },
+            "refresh_performed_by_alert": false
+          }
+        }
+      ],
+      "editorial_checkin_at": "2027-01-02T10:34:11.738Z",
+      "research_audit": {
+        "status": "editorial_reviewed_pending_publication",
+        "reviewed_at": "2027-01-02T10:43:48.251Z",
+        "reviewed_candidates": [
           {
-            "project": "La Rvfleuze Poupée",
-            "url": "https://www.youtube.com/watch?v=CURa7CoR6pY",
-            "date": "2027-01-01T16:59:35Z",
-            "decision": "hold_stronger_project_specific_da",
-            "score": 13,
-            "reason": "Douze planches intégrales vues. SaadMoon réalisé ; contraste neige/feu et signesdeluxe,hélicoptère/motoneige/ski. Décor cohérent, mais enseignement DA encore tropgénéral pourpublier. Teaser30pas confondu avecfilmcomplet sorti18hParis."
+            "id": "hinatazaka46-archive-memoire-objet-lumiere-2027",
+            "title": "Hinatazaka46 : donner aux souvenirs un poids, puis une lumière",
+            "video": "psnFLHL3tJs",
+            "date": "2027-01-01T15:00:06Z",
+            "source": "Hinatazaka46 / IKERU inc.",
+            "publisher": "https://www.billboard-japan.com/d_news/detail/168959/2",
+            "publisherLocator": "Page entière ouverte HTTP200 et lue : article2janvier10h55Japon, hôtel recevant souvenirs dont les personnes veulent se séparer, souvenirs lumineux au climax, réalisation松岡芳佳 et feux réellement tirés. Aucun extrait de paroles reproduit.",
+            "primaryLocator": "Film officiel327secondes, huit planches67images à5secondes toutes vues. Métadonnées1janvier15hUTC, soit2janvier0hJapon, recoupées par actualité officielle2janvier. Date de description contradictoire ignorée au profit de ces deux preuves. Crédits : direction松岡芳佳, productionIKERUinc., chorégraphieTAKAHIRO. Images fixes uniquement, aucune écoute.",
+            "variant": "hq2",
+            "alt": "Des membres de Hinatazaka46 en uniforme sombre entourent un bloc translucide lumineux posé sur un chariot, image officielle du clip Archive.",
+            "summary": "Archive imagine un hôtel où l’on confie ses souvenirs. Des blocs translucides passent par un comptoir et un chariot avant de former un décor lumineux. Le même objet relie la mémoire personnelle, le travail des personnages et le tableau collectif final.",
+            "essential": "Une réception aux rideaux verts occupe un immense bâtiment industriel. Les membres de Hinatazaka46 y portent un uniforme sombre, avec un nœud vert pâle. Un chariot à bagages transporte des blocs translucides ; certains contiennent des images. Plus tard, le groupe apparaît en robes vert pâle devant un amoncellement éclairé.\n\nLe clip Archive, réalisé par 松岡芳佳 et produit par IKERU inc., est sorti le 2 janvier au Japon. Le single physique est annoncé pour le 20 janvier.",
+            "intention": "Le récit présenté par Billboard Japan donne une fonction précise à cet hôtel : ses employées reçoivent les souvenirs dont les visiteurs veulent se séparer. Le passé accumulé devient ensuite une source de lumière.\n\nLe film rend cette idée accessible par des gestes et des objets ordinaires : recevoir, transporter, conserver. Des images de trajet, de repas et de moments partagés élargissent ce que ces souvenirs peuvent contenir, sans demander d’identifier une histoire complète derrière chacun.",
+            "da": "Le comptoir et le chariot donnent une existence matérielle à une notion abstraite. Un souvenir devient un volume que des mains peuvent entourer, qu’un équipement peut porter et qu’un lieu peut accueillir. La grande halle donne une échelle collective à ces dépôts individuels.\n\n^^Le même objet change de valeur quand il passe du stockage à l’éclairage.^^ Les blocs ne servent plus seulement à contenir une image : leur présence lumineuse compose l’environnement des interprètes. Le passé occupe ainsi une place visible autour des personnes au lieu de rester un sujet évoqué.\n\nLe costume accompagne ce déplacement. L’uniforme sombre situe les personnages dans un service organisé ; les robes du dernier tableau installent une présence collective différente. Le vert pâle relie néanmoins le nœud de l’uniforme à ces nouvelles silhouettes. Cette continuité évite que le final ressemble à un autre univers simplement ajouté. La transformation concerne à la fois l’objet, son rôle dans le décor et la place des corps autour de lui.",
+            "lesson": "^^Un accessoire devient une idée de DA forte lorsque ses usages font avancer la lecture du projet.^^ Ici, le bloc donne d’abord un poids au souvenir, puis une présence lumineuse. Le décor final découle de ce que les personnages ont manipulé auparavant : l’émotion possède une origine matérielle lisible.",
+            "scores": {
+              "choice": 5,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=psnFLHL3tJs&t=0s",
+                "locator": "0–85s, planches0–1 : réception, uniforme sombre et nœud vert pâle, chariot et blocs translucides dans halle."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=psnFLHL3tJs&t=135s",
+                "locator": "135–220s, planches3–4 : mains entourant bloc lumineux, bureau et images de moments partagés."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=psnFLHL3tJs&t=225s",
+                "locator": "225–310s, planches5–6 : robes vert pâle et accumulation lumineuse derrière le groupe, feux visibles."
+              }
+            ],
+            "extraSources": [
+              {
+                "url": "https://www.hinatazaka46.com/s/official/news/detail/R00621?ima=0000",
+                "locator": "Actualité officielle ouverte HTTP200 et lue : publication MUSICVIDEO et streaming2janvier2027 ; lien de cette vidéo."
+              }
+            ],
+            "reread": "Barnwell : objet et fonction narrative ; Block : transformation et continuité ; Landis : changement de statut par costume. Huit planches intégrales réellement vues. Blocs dits translucides, pas glace réelle certifiée. Fonction de l’hôtel attribuée à la présentation documentaire ; effet du changement de valeur est une analyse originale. Aucune écoute ni rythme déduit. Quatre couvertures vues ;hq2 sobre montre le véritable accessoire,480pixels et bandes noires acceptées sans prétendre haute définition. Date civile japonaise et UTC distinguées. Score19 justifié par système objet/espace/costume, pas célébrité.",
+            "url": "https://www.youtube.com/watch?v=psnFLHL3tJs",
+            "image": "https://i.ytimg.com/vi/psnFLHL3tJs/hq2.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=psnFLHL3tJs",
+            "credit": "Hinatazaka46 / IKERU inc. — image officielle de cette vidéo ; droits réservés.",
+            "cover_sha256": "3ca7dbde9affc8739e515b2fa2fc9acc934e6cc30b05dc935e90a5398118adb8",
+            "total": 19,
+            "decision": "approved_pending_publication"
           },
           {
-            "project": "Hong Kong robots NewYear2027",
-            "url": "https://www.youtube.com/watch?v=MeqndRUbR34",
-            "decision": "hold_actual_robot_visual_evidence",
-            "reason": "23planches intégrales deCRUX/APTV vues. Le titreannonce desrobotsmais lecontenu observé présenteKellyChen,feuxetprésentateurs,avec répétition enfindu fichier. CommuniquésHKTBprévisionnels ne prouventpaslexécutiondu numérorobots. Pasannonce transformée enanalysedeperformancevue."
+            "id": "paris-infini-2027-corps-projete-echelle-monument",
+            "title": "Paris infini : le corps donne une mesure au monument",
+            "video": "GOQ4QHV-18Y",
+            "date": "2027-01-01T00:07:43Z",
+            "category": "01 Spectacle Concert",
+            "source": "Ville de Paris / France Télévisions",
+            "publisher": "https://presse.paris.fr/agenda/festivites-du-nouvel-an-2027-sur-les-champs-elysees",
+            "publisherLocator": "Page officielle ouverte et lue : thèmeParisinfini, mapping en cinq actes31décembre23h50–23h59, présence artistique deMarinaViotti/VictoriaDauberville/MathieuForget, puis pyrotechnieMaudeFurtado/MatthieuInfanti. Page prévisionnelle utilisée pour cadre et crédits, réalisation visible vérifiée dans captation.",
+            "primaryLocator": "Captation officielleFranceTV1222secondes publiée1janvier00:07:43UTC. Quatorze planches124images à10secondes toutes vues, mapping puis feux. Danseurs observés comme images projetées, jamais interprètes physiquement sur monument. Pas écoute ni synchronisation analysée.",
+            "variant": "hq1",
+            "alt": "Une figure humaine blanche projetée sur le côté droit de l’Arc de Triomphe, au milieu d’un mapping rouge et doré de Paris infini ; image officielle France Télévisions.",
+            "summary": "Pour le passage à 2027, Paris infini transforme l’Arc de Triomphe en surface de projection. Parmi les lignes architecturales apparaissent de grandes figures humaines. Leur échelle permet de regarder le monument autrement, tandis que l’avenue reste présente autour du spectacle.",
+            "essential": "L’Arc de Triomphe apparaît tantôt dessiné par des lignes lumineuses, tantôt couvert de couleurs et de figures. Des silhouettes humaines blanches occupent sa façade rouge et dorée. La captation montre aussi l’avenue bordée d’arbres éclairés, avec le monument au fond de la perspective.\n\nParis infini accompagnait le passage du 31 décembre au 1er janvier. France Télévisions a publié cette captation officielle du mapping et du spectacle pyrotechnique.",
+            "intention": "La Ville de Paris présente le projet comme une célébration des multiples facettes de la capitale, organisée en cinq actes. Elle associe notamment les artistes Victoria Dauberville et Mathieu Forget à cette fresque monumentale.\n\nDans les images, la présence du corps peut se lire comme un lien entre cette grande architecture et l’échelle humaine. Une façade patrimoniale devient le lieu d’une apparition, tout en conservant son ouverture centrale et sa silhouette reconnaissable.",
+            "da": "Le mapping utilise deux rapports au bâtiment. Certains tableaux soulignent corniches, lignes et volumes ; d’autres placent de grandes figures sur ses surfaces. Leur confrontation rend sensible un changement d’échelle : les traits de l’architecture servent de mesure à un corps devenu immense.\n\n^^Une figure humaine transforme l’échelle perçue d’un monument sans en effacer la forme.^^ L’ouverture centrale reste un vide identifiable, alors que les surfaces pleines portent les images. Cette différence donne des appuis à la composition : tout le bâtiment n’a pas la même capacité à recevoir une figure.\n\nLes vues frontales rendent ce rapport particulièrement lisible. Les angles obliques rappellent ensuite que l’image appartient à un volume réel. Enfin, les plans depuis l’avenue replacent l’Arc dans une profondeur occupée par le public et les arbres éclairés. La captation ajoute donc plusieurs points de vue à la proposition sur place ; elle ne prouve pas que chaque spectateur disposait de la même lecture. Les feux élargissent plus tard le champ au ciel, mais le moment des corps projetés propose déjà une relation précise entre présence humaine et architecture.",
+            "lesson": "^^Le support d’une image peut fournir sa propre règle de composition.^^ Ici, le plein, le vide et les proportions de l’Arc déterminent comment un corps devient monumental. Le choix de DA consiste aussi à préserver assez de repères du bâtiment pour que la transformation soit perceptible.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=GOQ4QHV-18Y&t=0s",
+                "locator": "0–80s, planche0 : lignes claires et bleues suivant silhouette et surfaces de l’Arc."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=GOQ4QHV-18Y&t=270s",
+                "locator": "270–350s, planches3–4 : grandes silhouettes blanches projetées sur surfaces rouges/dorées, ouverture centrale préservée."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=GOQ4QHV-18Y&t=540s",
+                "locator": "540–620s, planche6 : vues frontales et perspective depuis avenue, arbres éclairés puis début des feux."
+              }
+            ],
+            "reread": "Howard : corps, espace et échelle ; Block : plein/vide et proportions ; Auslander : expérience sur place distinguée du point de vue TV. Quatorze planches intégrales vues jusqu’au dernier tableau des feux. Projet différent des références Londres et Sydney déjà publiées : angle porte sur la figure projetée et le support architectural, pas simple monumentalité pyrotechnique. Ne pas attribuer une silhouette précise à un artiste sur seule ressemblance. Couverturesmaxres et3hq vues,hq1choisie pour montrer réellement la figure analysée, définition480 limitée. Aucune photo tierce non autorisée ou musique téléchargée.",
+            "url": "https://www.youtube.com/watch?v=GOQ4QHV-18Y",
+            "image": "https://i.ytimg.com/vi/GOQ4QHV-18Y/hq1.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=GOQ4QHV-18Y",
+            "credit": "Ville de Paris / France Télévisions — image officielle de cette vidéo ; droits réservés.",
+            "cover_sha256": "0dbd060f2e2e58c08ecc2c065b730b2abc0aa7b1f5ca5c82d3f7ce783985050f",
+            "total": 17,
+            "decision": "approved_pending_publication"
           },
           {
-            "project": "Hyunjin x Shotaro SmackTalk MBC",
-            "url": "https://www.youtube.com/watch?v=hLPsesOjMGQ",
-            "date": "2027-01-01T10:52:26Z",
-            "decision": "hold_full_visual_review_required",
-            "reason": "Filmofficiel retrouvéparrecherchecoréenne, résout identitémais paslecture : métadonnéesUNPLAYABLE sansstoryboard, maxres seulevue. Pascontournement ; textesdécrivantmouvements ne remplacentpaslectureprimaire."
-          },
-          {
-            "project": "Wooyoung x Bailey I Need A Girl",
-            "url": "https://www.youtube.com/watch?v=c-ptjM-CkvY",
-            "date": "2026-12-31T13:26:45Z",
-            "decision": "hold_stronger_project_specific_da",
-            "score": 13,
-            "reason": "Neufplanches intégrales vues. Costumesduo etlumière permettentdedécrire formations, mais enseignement spécifique insuffisant ; pasremplissagepouratteindresept."
-          },
-          {
-            "project": "PLSN NoahKahan / TransSiberianOrchestraat30",
-            "decision": "hold_design_report_still_unverified",
-            "reason": "Pistesdéjàconsignées reprises :liensédition875620p38/44 etdernierHTTP202sanslectureintégrale conservés. Pasnouvellelecture ni nouveautéDA annoncée surseule dated’article."
+            "id": "nikitha-tun-jotha-pavillon-costumes-regards-2027",
+            "title": "Tun Jotha : une scène commune, deux places dans le regard",
+            "video": "ltvCiW_BGyU",
+            "date": "2027-01-01T13:00:32Z",
+            "source": "Think Music India / PR Show / The Alpha Unit",
+            "publisher": "https://allpress.in/article/7b8fe607d910.html",
+            "publisherLocator": "Article IndianExpress syndiqué surIndiaNewsLive2janvier ouvertHTTP200 et lu : premier single vidéo dévoilé1janvier pourNikitha, MamithaBaiju/AnamikaMahi etapparitionSaiAbhyankkar, filmTheAlphaUnit, productionPRShow. Crédits recoupés dans description officielle et générique filmé.",
+            "primaryLocator": "Vidéo officielleThinkMusicIndia258secondes publiée1janvier13:00:32UTC. Quinze planches130images à2secondes toutes vues, y compris fabrication et générique. ProductiondesignAswinLara, costumesJobinaVincent/Jeevasriyarasi, chorégraphieAnushaViswanathan, imageDineshPurushothaman. Aucun audio/vidéo téléchargé.",
+            "variant": "hq3",
+            "alt": "Une interprète de Tun Jotha en costume noir à bordure dorée devant une personne de l’équipe, avec les lumières du décor derrière elle ; image officielle de la vidéo.",
+            "summary": "La vidéo de Tun Jotha réunit deux interprètes devant un pavillon rouge et doré, entourées d’un ensemble de danseuses. Le costume noir de l’une se distingue dans ce groupe très rouge. Des regards plus rapprochés donnent une relation à lire au sein du grand numéro collectif.",
+            "essential": "Un pavillon surélevé concentre des guirlandes lumineuses disposées en éventail. Les danseuses occupent son plateau et ses abords ; un public assis apparaît au-delà. Deux interprètes sont souvent réunies au premier plan, l’une en rouge, l’autre en noir à bordure dorée.\n\nPublié le 1er janvier par Think Music India, Tun Jotha accompagne la promotion du film Nikitha, de The Alpha Unit. Aswin Lara est crédité au décor ; Jobina Vincent et Jeevasriyarasi aux costumes.",
+            "intention": "La proposition peut se lire comme un double niveau d’attention : découvrir un grand tableau de fête, puis suivre une relation entre deux figures à l’intérieur de ce tableau. Les cadres larges donnent leur place dans le collectif ; les visages et les regards resserrent cette relation.\n\nCette lecture concerne la vidéo promotionnelle telle qu’elle est publiée. Elle ne permet pas de déduire le caractère des personnages ni la fonction de ce numéro dans le film encore annoncé pour février.",
+            "da": "Le pavillon organise la composition avant même les gros plans. Ses guirlandes convergent vers une zone haute centrale ; son soubassement et ses marches rendent les différents niveaux visibles. L’ensemble de danseuses prolonge sa symétrie autour des figures principales. Le décor fournit ainsi une structure que les cadres larges peuvent faire comprendre.\n\n^^Un costume peut appartenir à la palette commune tout en changeant la place d’une personne dans le regard.^^ Le noir distingue l’une des deux interprètes parmi les hauts rouges et les jupes sombres. Sa bordure dorée la relie pourtant aux lumières et aux ornements du pavillon. La différence ne rompt donc pas l’unité du numéro.\n\nLes cadres réunissant les deux visages donnent ensuite une autre densité à cette distinction. Une relation devient lisible dans le même espace où le collectif occupait toute l’image. Des vues de fabrication rappellent enfin que cette fête est aussi un dispositif de plateau, avec équipe et public organisé. Elles appartiennent au montage promotionnel : il serait excessif d’en faire une révélation narrative du long métrage.",
+            "lesson": "^^La cohérence d’un ensemble peut tenir à des liens partiels, plutôt qu’à l’identité de toutes les tenues.^^ Ici, le rouge rattache les figures au collectif ; le noir différencie une présence ; le doré relie costumes et décor. Ces trois rôles rendent possible une scène commune où deux personnes restent faciles à suivre.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=ltvCiW_BGyU&t=36s",
+                "locator": "36–88s, planches2–4 : entrée dans pavillon, ensemble rouge/noir, deux interprètes au premier plan et plusieurs niveaux de scène."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=ltvCiW_BGyU&t=126s",
+                "locator": "126–160s, planches7–8 : duo de visages/regards puis vues de plateau et fabrication, distinction rouge/noir dans même décor."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=ltvCiW_BGyU&t=216s",
+                "locator": "216–250s, planches12–13 : autres images d’équipe, figures au pavillon et vue en surplomb de la composition circulaire."
+              }
+            ],
+            "reread": "Landis et Albers : couleur du costume dans son voisinage ; Howard : niveaux et place des corps ; Barnwell : cohérence costume/décor. Quinze planches intégrales vues. Intention formulée en lecture, pas psychologie de personnage ou intrigue inventée. Images de fabrication identifiées comme telles ; pas scènes de longmétrage présumées. Quatre couvertures vues :maxres/hq1plusdénudées écartées,hq3portraitcostumenoir sobre retenu avecalt disant présenceéquipe, pas fauxarrêtdefiction. Définition480 limitée. Aucune qualité musicale ou synchronisation analysée. Score17 sur relation précise costume/espace/regard, pas simple rougeetdoré.",
+            "url": "https://www.youtube.com/watch?v=ltvCiW_BGyU",
+            "image": "https://i.ytimg.com/vi/ltvCiW_BGyU/hq3.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=ltvCiW_BGyU",
+            "credit": "Think Music India / PR Show / The Alpha Unit — image officielle de cette vidéo ; droits réservés.",
+            "cover_sha256": "40117e1c456ada4cfc6e322f5ffea8a94dd50f7c6a8d0e0fb884629030716307",
+            "total": 17,
+            "decision": "approved_pending_publication"
           }
         ],
-        "next_scheduled_slot": "2027-01-02-12h",
-        "separate_catchup_from_next_scheduled_wave": true,
-        "notes": "Reprendre les pistes déjà consignées sans relever les notes faibles par quota. Le créneau12h doit rester distinct du rattrapage6h. Contrôle public exact obligatoire après toute publication éditoriale."
-      },
-      "notes": "Suivi déclenché11h31Paris : dernier créneau échu6h,12h encore à venir. Aucun registre de vague6h ni projet associé trouvé après récupération distante. Dernière publication réelle1janvier20h encore conforme : preuveZIP relue directement, cinq identités exactes, empreinte GitHub et troisJSON publics concordants ; elle ne compte pas pour2janvier6h. Rapports cohérents mais périmés depuis environ13heures,aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire, sans intervention utilisateur."
+        "visual_review": {
+          "hinata": "8/8planches67imagesà5s vues. Réception,chariot,blocs,bureau,instantsquotidiens,robesvertes et final lumineux.4couvertures vues,hq2retenue.",
+          "paris": "14/14planches124imagesà10s vues,20min22. Mapping corporel etarchitectural puisfeux.4couvertures vues,hq1retenue surdanseurprojeté.",
+          "tun_jotha": "15/15planches130imagesà2s vues. Pavillon,duorouge/noir,collectif,regards,fabricationetgénérique.4couvertures vues,hq3portraitcostumenoirsobre retenu.",
+          "babyface": "9/9planches76imagesà2s vues. Silhouetteorange/cagouleblanche,vuescirculairesdéformées,ville etscène. Aucun modèle caméra certifié, articleHipHopNinja recoupé. Pisteàapprofondir avantprochaincréneau, paspubliéeauquota.",
+          "b2k": "12/12planches102imagesà2s vues. Quatrehommes enparc,tenuesdifférenciées,pergola/passants. Note13,enseignementencoretropgénéral.",
+          "hyunjin_shotaro": "Métadonnées retentéespublicsanscontournement :124s maisaucunstoryboard,ancienUNPLAYABLE. Aucunenouvellelecturevisuelleintégralerevendiquée.",
+          "fetty": "Métadonnéeset10planches téléchargées,aucuneplancheexaminéeàcestade ; pasfilmvu revendiqué.",
+          "audio_listened": false,
+          "video_or_audio_downloaded": false
+        },
+        "additional_candidates": [
+          {
+            "project": "B2K TODAY",
+            "url": "https://www.youtube.com/watch?v=0F2m_SpfR6k",
+            "date": "2027-01-02T01:01:34Z",
+            "score": 13,
+            "decision": "hold_stronger_project_specific_da",
+            "reason": "Parcoursintégralparimagesfixesvu. Apparences etlieu ne démontrentpasencore enseignementassezspécifique."
+          },
+          {
+            "project": "Babyface Ray BonVoyage",
+            "url": "https://www.youtube.com/watch?v=kxjUPYtdzzA",
+            "date": "2026-12-31T20:05:32Z",
+            "decision": "hold_second_reading_before_new_slot",
+            "reason": "Parcoursintégralvu. Distorsioncirculaire etsilhouetteidentifiable constituentpiste ; mieuxétayerrapportartiste/ville avantpublication. Pasajoutquatrièmeclip rompantalternance."
+          },
+          {
+            "project": "FettyPFranklin/TrapDickey RippinandRunnin",
+            "url": "https://www.youtube.com/watch?v=HIE5koojgeI",
+            "date": "2027-01-01T15:00:08Z",
+            "decision": "hold_full_visual_review_required",
+            "reason": "Métadonnéesetarticle lus ;planchesdisponiblesmaisnonexaminées. Pascritiqueformelle depuisseultexte."
+          },
+          {
+            "project": "HyunjinxShotaro SmackTalk",
+            "url": "https://www.youtube.com/watch?v=hLPsesOjMGQ",
+            "decision": "hold_full_visual_review_required",
+            "reason": "Nouvelessaimétadonnéespublic : toujoursaucunstoryboard. Aucuncontournement."
+          },
+          {
+            "project": "MykeTowersELPADRINO/JaneRemoverPush/AkinaNakamoriFAKE",
+            "decision": "excluded_outside_72h",
+            "reason": "Datesprimaires24/25/24décembre ;bilanhebdomadaire1janvier ne rajeunitpaslesfilms."
+          },
+          {
+            "project": "BoatOatCHANGE",
+            "decision": "hold_future_premiere_at_research",
+            "reason": "Premièreannoncée2janvier11hUTC,encorefutureaucontrôle10h34–10h42. Àrevérifierpour12h,aucuneprépublication."
+          },
+          {
+            "project": "36brief/38RSS",
+            "decision": "triage_not_new_publication",
+            "reason": "Listes etextraits relus. Bilansannuels,produits,annoncesetportfolios sansdatenouvelle ne deviennentpasautomatiquementnouvellesfiches. PLSNNoahKahan/Tso :ancienblocageHTTP202sanslectureintégraleconservé,pasnouvellenouveautéDAétablie."
+          }
+        ],
+        "additional_sources_opened": [
+          {
+            "url": "https://www.billboard-japan.com/d_news/detail/168959/2",
+            "note": "Page entière ouverte HTTP200 et lue : article2janvier10h55Japon, hôtel recevant souvenirs dont les personnes veulent se séparer, souvenirs lumineux au climax, réalisation松岡芳佳 et feux réellement tirés. Aucun extrait de paroles reproduit."
+          },
+          {
+            "url": "https://presse.paris.fr/agenda/festivites-du-nouvel-an-2027-sur-les-champs-elysees",
+            "note": "Page officielle ouverte et lue : thèmeParisinfini, mapping en cinq actes31décembre23h50–23h59, présence artistique deMarinaViotti/VictoriaDauberville/MathieuForget, puis pyrotechnieMaudeFurtado/MatthieuInfanti. Page prévisionnelle utilisée pour cadre et crédits, réalisation visible vérifiée dans captation."
+          },
+          {
+            "url": "https://allpress.in/article/7b8fe607d910.html",
+            "note": "Article IndianExpress syndiqué surIndiaNewsLive2janvier ouvertHTTP200 et lu : premier single vidéo dévoilé1janvier pourNikitha, MamithaBaiju/AnamikaMahi etapparitionSaiAbhyankkar, filmTheAlphaUnit, productionPRShow. Crédits recoupés dans description officielle et générique filmé."
+          }
+        ],
+        "novelty": "Troisidentitésinédites :Hinatazaka46Archive,Parisinfini2027,TunJothaNikitha. Deuxclips etunspectacle,ordreclip/spectacle/clip. DédoublonnageURL/vidéo etnoms dansles3JSON. Les3dates sontdans72heures.",
+        "collection_scope": "182sources tentées mécaniquement,161ouvertes,158pages inspectées,36pistes et38RSS relus. Cinqfilmscomplets étudiésparimagesfixes ;troisanalysesapprouvées. Paslectureprofonde182sourcesni3050ouvragesrevendiquée."
+      }
     }
   },
   "next_wave_preparation": {
@@ -53802,7 +54029,7 @@
     "last_followup_checked_at": "2027-01-02T10:32:24.444Z",
     "next_scheduled_slot": "2027-01-02-12h"
   },
-  "updated_at": "2027-01-02T10:32:24.444Z",
+  "updated_at": "2027-01-02T10:43:48.251Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
