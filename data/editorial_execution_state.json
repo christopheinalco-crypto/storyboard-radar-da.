@@ -6240,13 +6240,10 @@
       }
     ],
     "current_recovery": {
-      "slot": "2027-01-02-06h",
-      "status": "public_verified",
-      "publication_commit": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
-      "published_count": 3,
-      "public_render_verified": true,
-      "verified_at": "2027-01-02T10:45:08.087Z",
-      "proof": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53286325128"
+      "slot": "2027-01-02-12h",
+      "status": "editorial_reviewed_pending_publication",
+      "published_count": 0,
+      "public_render_verified": false
     }
   },
   "scheduled_wave_recovery": {
@@ -49145,10 +49142,10 @@
       },
       "notes": "Créneau séparé de20h, non compté et àreprendre. Ne pas traiter la vague du soir comme rattrapage de16h.",
       "latest_research_recheck": {
-        "checked_at": "2027-01-02T10:43:48.251Z",
-        "active_slot": "2027-01-02-06h",
+        "checked_at": "2027-01-02T11:09:03.802Z",
+        "active_slot": "2027-01-02-12h",
         "decision": "historical_slot_remains_incomplete",
-        "note": "Pistesdequalitéoupreuverestentbloquées. Lesnouveautésdu2janvier appartiennentau6hrepris,aucunrattrapagerétrodaté."
+        "note": "PistesPLSNreprises :deuxnoticespubliques relues, reportagescomplets pasencoreétablis ;autresvetoqualité/preuveconservés. Aucune rétrodatation des nouveautés du midi2janvier."
       }
     },
     "2026-12-31-06h": {
@@ -50136,10 +50133,10 @@
       "zero_publication_decision_validated": false,
       "notes": "Prospection amorcée avec collecte locale10:58UTC. Interruption àla lecture réseau de la noticePOCLANOS :revue automatique non exécutée, limite d’usage annoncée jusqu’à14h56. Aucune publication éditoriale. Accès réseau autorisé de nouveau àla reprise16h ; incident conservé sans le présenter comme rejet de sécurité. Pistes reprises dans nouveaucréneau, midi reste séparé et hors décompte.",
       "latest_research_recheck": {
-        "checked_at": "2027-01-02T10:43:48.251Z",
-        "active_slot": "2027-01-02-06h",
+        "checked_at": "2027-01-02T11:09:03.802Z",
+        "active_slot": "2027-01-02-12h",
         "decision": "historical_slot_remains_incomplete",
-        "note": "Pistesdequalitéoupreuverestentbloquées. Lesnouveautésdu2janvier appartiennentau6hrepris,aucunrattrapagerétrodaté."
+        "note": "PistesPLSNreprises :deuxnoticespubliques relues, reportagescomplets pasencoreétablis ;autresvetoqualité/preuveconservés. Aucune rétrodatation des nouveautés du midi2janvier."
       }
     },
     "2026-12-31-16h": {
@@ -54063,6 +54060,280 @@
       },
       "on_time": false,
       "delay_reason_observed": "Aucune publication6h observée au suivi11h31Paris, reprise éditoriale déclenchée11h34. Cause exacte du déclenchement tardif non établie."
+    },
+    "2027-01-02-12h": {
+      "slot": "2027-01-02-12h",
+      "due_at": "2027-01-02T11:00:00Z",
+      "scheduled_checkin_at": "2027-01-02T11:01:42.625Z",
+      "checked_at": "2027-01-02T11:09:03.802Z",
+      "status": "incomplete",
+      "stage": "editorial_reviewed_pending_publication",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "repository_identity": {
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184
+      },
+      "collection": {
+        "coverage_checked_at": "2027-01-02T10:35:03.999174+00:00",
+        "inspection_updated_at": "2027-01-02T10:35:19.570935+00:00",
+        "brief_prepared_at": "2027-01-02T10:35:26.502126+00:00",
+        "rss_collected_at": "2027-01-02T10:35:26.629605+00:00",
+        "report_commit": "5c87e3673ff075d69cc991423536410f8ceb12da",
+        "current_repository_head": "5a1dee8d756b6881aeefe12e776906c9e643df84",
+        "sources_attempted": 182,
+        "sources_opened": 161,
+        "source_errors": 21,
+        "links_collected": 6900,
+        "project_pages_attempted": 160,
+        "project_pages_opened": 158,
+        "image_candidates_unverified": 106,
+        "brief_candidates_unapproved": 36,
+        "rss_checked": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_candidates": 38,
+        "reports_fresh": true,
+        "refresh_required": false,
+        "refresh_dispatched": false,
+        "note": "Fraîcheur et cohérence contrôlées au début puis avant publication. Rapports du 2 janvier10h35UTC encore frais ; aucune relance de collecte nécessaire. Listes36brief/38RSS relues, recherches externes complémentaires effectuées. La couverture mécanique182sources ne vaut pas lecture éditoriale de toutes les pages."
+      },
+      "research_audit": {
+        "status": "editorial_reviewed_pending_publication",
+        "reviewed_at": "2027-01-02T11:09:03.802Z",
+        "reviewed_candidates": [
+          {
+            "id": "babyface-ray-bon-voyage-cadre-circulaire-ville-2026",
+            "title": "Babyface Ray : garder un repère quand la ville se déforme",
+            "video": "kxjUPYtdzzA",
+            "date": "2026-12-31T20:05:32Z",
+            "source": "BabyfaceRayVEVO / EMPIRE",
+            "publisher": "https://hiphop.ninja/article/babyface-ray-ends-2026-with-the-bon-voyage-video-the-closer-from-unfuckwitable-2-1704",
+            "publisherLocator": "Article31décembre ouvertHTTP200 et lu : nouveau filmBonVoyage publié15h05heureEst, morceau de clôtureUnfuckwitable2 déjà disponible depuisnovembre. Dateclip distincte de datealbum. Costume etbagages recoupésvisuellement. Pasréalisateurindiqué,aucunattribué.",
+            "primaryLocator": "Film officiel149secondes publié31décembre20:05:32UTC surBabyfaceRayVEVO. Neuf planches76images à2secondes toutes vues ce2janvier, après première lecturematinale. Quatre couverturesdirectes vues. Aucune écoute ni téléchargementmusique/vidéo.",
+            "variant": "maxresdefault",
+            "alt": "Babyface Ray assis dans une pièce à lumière chaude, en tee-shirt orange et cagoule blanche, avec des bagages à sa droite ; vignette officielle de Bon Voyage.",
+            "summary": "Bon Voyage associe des vues de ville à des cadres circulaires très déformés. Le tee-shirt orange et la cagoule blanche de Babyface Ray restent faciles à retrouver. Cette silhouette stable permet au film de changer la forme de l’espace sans perdre son personnage principal.",
+            "essential": "Une grande ville apparaît par ses immeubles, ses enseignes et ses carrefours. Dans plusieurs images circulaires, les façades et les intérieurs se courbent autour des personnes. Babyface Ray conserve son tee-shirt orange, sa cagoule blanche et ses chaînes dans de nombreux lieux du voyage.\n\nLe clip officiel de Bon Voyage est sorti le 31 décembre. Le titre figurait déjà sur l’album Unfuckwitable 2 : la nouveauté concerne ici le film.",
+            "intention": "Le dispositif peut se lire comme une manière de rapprocher deux expériences du voyage : observer une ville à distance et se trouver au milieu de ses espaces. Les vues plus ouvertes donnent des repères urbains ; les cadres déformés installent les personnes dans un environnement qui les enveloppe.\n\nCette lecture repose sur les compositions observées. Elle ne suppose ni un modèle précis de caméra, ni une déclaration du réalisateur sur les raisons de ce choix.",
+            "da": "Le cadre circulaire modifie les rapports habituels entre le centre et les bords. Dans la rue, les façades deviennent une enveloppe autour de la figure. Dans une vue à deux, les personnes assises et l’environnement proche semblent partager une même petite bulle. Le lieu garde ses détails, mais sa géométrie change.\n\n^^Une identité visuelle stable permet de faire varier fortement l’espace autour d’un personnage.^^ L’orange et le blanc fournissent ce repère dans plusieurs configurations. Le regard retrouve l’artiste avant d’avoir besoin de comprendre entièrement le lieu. Le costume participe donc à la continuité du film, au-delà de son apparence individuelle.\n\nLes vues rectangulaires de la pièce avec les planches de skate offrent un autre état : des murs, des objets et un corps retrouvent des proportions plus familières. Le contraste rend la déformation perceptible comme un choix de représentation. La dernière image de ville rassemble encore les bâtiments en une composition circulaire. Ce principe concerne ainsi le portrait, la relation à deux et le paysage.",
+            "lesson": "^^Un effet de cadre devient plus lisible lorsqu’un autre élément maintient la continuité.^^ Dans Bon Voyage, la silhouette orange et blanche joue ce rôle. Elle relie des espaces dont la forme change beaucoup et permet de regarder la déformation comme une expérience du lieu.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=kxjUPYtdzzA&t=18s",
+                "locator": "18–52s, planches1–2 : cadrescirculaires enville, duoassis etdéformationdel’environnement, silhouetteorange/blanche répétée."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=kxjUPYtdzzA&t=90s",
+                "locator": "90–124s, planches5–6 : portraitsrectangulaires danspièce auxplanchesdeskate, retoursdecadrescirculairesenintérieur."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=kxjUPYtdzzA&t=144s",
+                "locator": "144–148s, planche8 : paysageurbain regroupé encercle, reprise dumêmeprincipedeprojection."
+              }
+            ],
+            "reread": "Block : contrastedeformeetcontinuité ;Landis :silhouettecommerepère. Neufplanchesintégrales revues,pasnotedequalitémontéeparquota :angleprécisé surrelationrepèrestable/espacevariable, score16. DifférentADÉLA publié1janvier :icigéométriedel’environnement, pasfragmentationdescorps. PasTokyo ou rueexacte affirmésdepuisseulindice ;aucunmatériel360certifié,pasmouvementsniaccélérationsdéduits. AutrespersonnesdesscènesconcertpasidentifiéesàBabyfaceparsupposition. Couverture1280officiellehabillée réellementvue, sansremplacementgénéré.",
+            "url": "https://www.youtube.com/watch?v=kxjUPYtdzzA",
+            "image": "https://i.ytimg.com/vi/kxjUPYtdzzA/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=kxjUPYtdzzA",
+            "credit": "BabyfaceRayVEVO / EMPIRE — image officielle de cette vidéo ; droits réservés.",
+            "cover_sha256": "8aef3979174c3907279a7bb9bb0be8082cd781449873f827573759f35642ea52",
+            "total": 16,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "vienne-ballet-2027-flora-miranda-costume-lieu",
+            "title": "Vienne : le lieu entre dans la construction du costume",
+            "url": "https://tv.orf.at/stories/neujahrskonzertballett110.html",
+            "date": "2027-01-01T10:15:00Z",
+            "category": "01 Spectacle Concert",
+            "source": "ORF / Wiener Staatsballett / Flora Miranda",
+            "publisher": "https://on.orf.at/video/14354199/16214226/sophien-quadrille-op-75",
+            "publisherLocator": "Ficheofficielle ORFON ouverteHTTP200 etlue :diffusion1janvier2027à11h15CET,production2026, disponibilitéjanvier2027. Articlepostdiffusion5min1janvier13h40 recoupeballet etnage réellementdiffusés. Pasécouteetpasvidéotéléchargée.",
+            "primaryLocator": "Reportageofficiel ORFintégralouvertHTTP200 etlu :entretiensKaydanovskiy/FloraMiranda,chorégraphieetsilicone/tulldécrits. Neufphotos examinées :4reportageORF,3aperçuORFdont1salle2026horsanalyse,2imagesplateauÖAW. Donc8photoseffectivesduprojet2027 ;pasvisionnageintégraldesballetsrevendiqué. Métadonnéesdes2balletsORFON recoupées pourdiffusion1janvier, tournageété2026 conservé.",
+            "variant": "official-production",
+            "image": "https://tv.orf.at/program/orf2/orf-neujah230~_v-epg__large__16__9_-5412e775eb65789c908def5fa9fdf24a7b895a8f.jpg",
+            "imageSource": "https://tv.orf.at/stories/neujahrskonzertballett110.html",
+            "credit": "© ORF / Klaus Titzer — photographie de travail du ballet télévisé 2027, avec Kiyoka Hashimoto et Andrey Kaydanovskiy ; droits réservés.",
+            "alt": "Kiyoka Hashimoto en costume vert à jupe de tulle ondulée, avec Andrey Kaydanovskiy et des danseurs dans la salle de l’Académie des sciences ; photographie officielle de travail du ballet 2027.",
+            "summary": "Les ballets télévisés du Nouvel An viennois 2027 investissent une académie et une piscine historique. Flora Miranda construit leurs costumes par couches, lignes et reliefs. Le vêtement relie le corps à son environnement tout en lui donnant une forme propre.",
+            "essential": "À l’Académie des sciences, des hauts verts à col boutonné accompagnent de grandes jupes aux couches ondulées. Dans l’Amalienbad, des costumes associent des tracés géométriques à des reliefs colorés, devant les carreaux bleus et verts du bassin.\n\nCes deux ballets du Wiener Staatsballett, chorégraphiés par Andrey Kaydanovskiy, ont été diffusés le 1er janvier par l’ORF. Les costumes sont de Flora Miranda ; les images de travail permettent d’en examiner la construction.",
+            "intention": "Dans l’entretien de l’ORF, Miranda explique avoir travaillé depuis la blouse de laboratoire pour l’Académie, puis depuis l’eau et l’architecture du bain pour l’autre ballet. Le vêtement conserve donc un lien avec la fonction ou la matière du lieu.\n\nCette direction peut se lire comme une manière d’y inscrire les interprètes. Les costumes proposent des indices de personnes au travail, de formes organiques et de surfaces construites, au sein de bâtiments très reconnaissables.",
+            "da": "Les photos de l’Académie montrent un contraste précis. Le col, les boutons et les divisions du haut gardent une logique de vêtement organisé. Sous cette partie, la jupe gagne une grande épaisseur par l’accumulation de bandes. Sa surface colorée occupe un volume autour des jambes. Le corps porte alors une part du spectacle à sa propre échelle.\n\n^^Les lignes d’un lieu peuvent devenir une règle de construction du costume.^^ Au bain, les quadrillages des tenues répondent aux carreaux visibles derrière les personnes. Les reliefs sinueux autour des bustes des nageuses apportent une autre organisation, plus organique. Le groupe appartient au même environnement, avec des silhouettes différenciées.\n\nLes deux univers réunissent ainsi relief, segmentation et couleur, malgré des matières différentes. Le gros plan du tulle rend perceptible le travail de couches ; Miranda documente aussi l’usage de silicone pigmenté pour le bain. L’analyse peut porter sur cette construction visible et ces matériaux attestés. Les seules photographies ne permettraient pas de décrire exactement leur comportement pendant toute la danse.",
+            "lesson": "^^La matière peut relier un costume à un lieu tout en transformant la silhouette de celui qui l’habite.^^ Ici, blouse, carrelage et eau fournissent des points de départ précis. Le costume développe leurs règles de lignes et de surfaces à l’échelle du corps, ce qui donne au choix de matière une fonction dans la scène.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://tv.orf.at/program/orf2/orf-neujah230~_v-epg__large__16__9_-5412e775eb65789c908def5fa9fdf24a7b895a8f.jpg",
+                "locator": "PhotoKiyokaHashimoto etKaydanovskiy :hautstructuré,jupesàcouches,corpsenrépétitiondanssalleornée."
+              },
+              {
+                "url": "https://tv.orf.at/program/orf2/orf-neujah228~_v-epg__small__16__9_-b30663deff5630f32a0208e3ad4f8215ecfed184.jpg",
+                "locator": "Macrophotographie officielle desbandesdetulle coloré :couches,épaisseuretcontours."
+              },
+              {
+                "url": "https://tv.orf.at/program/orf2/orf-neujah226~_v-epg__large__16__9_-5412e775eb65789c908def5fa9fdf24a7b895a8f.jpg",
+                "locator": "Photodescinqinterprètes dansbassin :quadrillagestenues,reliefssinueux,etcouleursducarrelage environnant."
+              }
+            ],
+            "extraSources": [
+              {
+                "url": "https://on.orf.at/video/14354199/16214221/schatz-walzer-op-418",
+                "locator": "Ficheofficielle secondballet, diffusion1janvier11h15CET, production2026 ;annéeproductionnonremplacéepar2027."
+              },
+              {
+                "url": "https://www.5min.at/unterhaltung/5202701011340/ploetzlich-badeanzuege-im-orf-das-gab-es-beim-neujahrskonzert-noch-nie/",
+                "locator": "Compte-rendu1janvier13h40 ouvertetlu :balletdansbassin réellementdiffusé, nageusesAlexandri etquatre danseurs, matériauxetcréditORFKlausTitzer."
+              },
+              {
+                "url": "https://www.oeaw.ac.at/en/news/wissenschaft-bittet-zum-tanz-oeaw-drehort-fuer-neujahrskonzert",
+                "locator": "Pageacadémie lueparoutilweb ;terminal403consigné sanscontournement. Deuxphotographiespubliquesdepuisliens86/87 ouvertesHTTP200etvues :orf-neujah178.jpg et190.jpg, travail plateaupasimagefilmfinal."
+              },
+              {
+                "url": "https://tv.orf.at/program/orf2/2612kulturmontag158.html",
+                "locator": "Présentationofficielle ouverte,lueet2photos2027vues ;troisièmeimageMusikverein2026explicitementhorspreuvevisuelleduprojet."
+              }
+            ],
+            "reread": "Landis :costumeetstatut ;Barnwell :matière/lieu ;Albers :couleurdanssonvoisinage. Analyseoriginaledepuis8photosduprojet etentretiens, pasballetsintégralementvus. SourceORFpréparatoire14décembre,actualitédediffusion1janvierrecoupéepostérieurement,pasarticleancienrajeunipourquota. Pasblouselabointégraleobservée :archétypedocumentéparMiranda,hautàcolvisible. Pasmouvementdetulle,influenceaudiosynchronisationoupremièreuniverselledeladanseetnageaffirmés. Couverture1280authentique de travail choisieparmilessources,avecchorégrapheidentifiéetphotographecrédité ;pasimagegénérée. Réemploiconcept2016siliconedocumenté, pastechniqueinéditevendue.",
+            "cover_sha256": "031f5f3025462630185068f3bfa1c7699b12f12f64e338a94b9fea6b7b6be4e6",
+            "total": 17,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "love-war-do-you-love-me-cabaret-frontiere-regard-2027",
+            "title": "Love & War : faire entrer le spectateur dans le numéro",
+            "video": "QP9H4xAa4ro",
+            "date": "2027-01-02T06:33:11Z",
+            "source": "Saregama Music / Bhansali Productions",
+            "publisher": "https://www.bollywoodhungama.com/videos/movie-songs/do-you-love-me-like-a-dog-love-war-alia-bhatt-vicky-kaushal-sanjay-leela-bhansali-sunidhi-chauhan/",
+            "publisherLocator": "PageBollywoodHungama ouverteHTTP200 au terminal etlue :fiche2janvier12h07IST,filmLoveWar,AliaBhatt/VickyKaushal, lieniframeQP9H4xAa4ro. LewebopenéchouemaispageHTMLcomplète accessible sanscontournement. Crédits détaillésvérifiésdansdescriptionofficielle.",
+            "primaryLocator": "FilmofficielSaregama204secondes publié2janvier06:33:11UTC. Douzeplanches103imagesà2secondes toutesvues,jusqu’autitredefin. RéalisationSanjayLeelaBhansali,imageRaviVarman,productiondesignSubrataChakraborty/AmitRay,costumesVeeraKapurEE,chorégraphieKrutiMahesh. Aucunsonécouté,pasaudio/vidéotéléchargé.",
+            "variant": "hq2",
+            "alt": "Alia Bhatt en tenue rouge, entourée de danseurs habillés en noir et de faisceaux de lumière, image officielle du numéro Do You Love Me Like A Dog de Love & War.",
+            "summary": "Le nouveau numéro de Love & War commence sur une scène de cabaret, puis rapproche l’interprète des tables où se trouve un homme qui la regarde. Le décor conserve ses lignes de lumière et ses courbes. La frontière entre regarder un spectacle et y prendre part devient le sujet de la mise en scène.",
+            "essential": "Alia Bhatt apparaît en rouge devant une succession d’arcs en forme de cœur, entourée de danseurs en noir. Un homme, joué par Vicky Kaushal, est installé à une table. Plus loin, l’interprète occupe cet espace de tables avant que les images retrouvent la grande scène.\n\nCette vidéo de Do You Love Me Like A Dog, publiée le 2 janvier, accompagne Love & War. Sanjay Leela Bhansali la réalise ; Subrata Chakraborty et Amit Ray sont crédités au décor.",
+            "intention": "La disposition peut se lire comme un jeu sur la place de celui qui regarde. D’abord situé face au numéro, le personnage à la table se retrouve dans le même espace rapproché que l’interprète. Sa présence cesse d’être seulement une réaction montrée en contrechamp.\n\nCette lecture concerne les images publiées. Elle ne permet pas de déduire toute la relation des personnages dans le long métrage, annoncé pour le 21 janvier.",
+            "da": "La scène commence par une profondeur très organisée : arcs emboîtés, rangées de corps et bord lumineux. Ces couches conduisent le regard vers une figure centrale, facilement identifiable en rouge au milieu du noir. Le spectacle possède un cadre reconnaissable, que les vues de salle rendent encore plus net.\n\n^^Le déplacement vers les tables transforme la place du spectateur dans la composition.^^ Dans les images rapprochées, lampe, plateau de table et corps assis donnent d’autres repères d’échelle. Le regard se trouve pris dans une situation à deux, au sein d’un environnement qui reste celui du cabaret.\n\nLes lumières du fond et les courbes maintiennent le lien avec la scène. L’interprète peut donc changer de territoire sans que le film perde l’unité du lieu. Quand les vues larges réunissent de nouveau le groupe, elles redonnent toute leur importance à la frontalité et à la répétition des silhouettes. Le décor rend lisibles ces différentes distances entre numéro collectif et rencontre rapprochée.",
+            "lesson": "^^Faire participer un spectateur commence par modifier sa relation spatiale au spectacle.^^ Ici, la table fournit une place concrète à cette rencontre. Les repères du cabaret maintiennent la continuité pendant que la séparation entre scène et salle devient moins stable.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 3
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=QP9H4xAa4ro&t=18s",
+                "locator": "18–52s, planches1–2 :arcsencœur,groupenoir,figurecentrale rouge etvuesdesalleavecdistanceàlascène."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=QP9H4xAa4ro&t=126s",
+                "locator": "126–160s, planches7–8 :passagedansespace des tables,hommeassisetinterprèteauplusprès,lampeetmobilieraupremierplan."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=QP9H4xAa4ro&t=162s",
+                "locator": "162–196s, planches9–10 :relationàtablepuisretourauxvuesdugroupesurscène,courbesetbordlumineuxpersistants."
+              }
+            ],
+            "reread": "Howard :relationpublic/scène ;Barnwell :objetsdéfinissantpositions ;Block :profondeur/continuité. Douzeplanchesintégrales vues. Intentionformuléeenlecture,aucunepersonnalitéréelledesacteursoupouvoirrelationnelcertifié. Pasparolesreproduites,nimusique,niqualitérythmiqueanalysées. Quatrecouverturesvues :maxresjambesexposéesethq3tenueplusexposée écartées,hq2portraitgrouperouge/noirmodesteretenu. DifférentTunJotha publiématin :ici franchissementdesspacescène/tableetplaceduspectateur,pasdifférenciationducostumedanspavillon. Score18surchoixspatialrecoupé, passeulementluxeoucabaret.",
+            "url": "https://www.youtube.com/watch?v=QP9H4xAa4ro",
+            "image": "https://i.ytimg.com/vi/QP9H4xAa4ro/hq2.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=QP9H4xAa4ro",
+            "credit": "Saregama Music / Bhansali Productions — image officielle de cette vidéo ; droits réservés.",
+            "cover_sha256": "b5198524a456b3a27fbe20721822d0f8407b469d66baaadd058a10a8dfe0a92f",
+            "total": 18,
+            "decision": "approved_pending_publication"
+          }
+        ],
+        "visual_review": {
+          "babyface": "9/9 planches76images à2secondes revues. Cadres circulaires en rue, duo assis, pièce aux planches de skate, vues urbaines et final circulaire. Quatre couvertures vues, maxres1280retenue. Seconde lecture renforce le lien silhouette stable/espace variable, note16.",
+          "vienna": "Neuf photographies vues : quatre reportage ORF, trois aperçu ORF et deux ÖAW. Parmi les trois aperçus, une image Musikverein2026 est exclue ; huit vraies photos du projet2027 restent. Entretiens de fabrication lus intégralement, deux fiches de diffusion ORFON lues. Couverture de travail1280avecKiyokaHashimoto etKaydanovskiy retenue, sans prétendre image filmée finale ni ballets intégralement regardés.",
+          "love_war": "12/12planches103images à2secondes vues ; scène frontale, salle, homme assis, relation aux tables puis retour scène et générique. Quatre couvertures vues, hq2portraitgrouperouge/noirretenue pour sobriété.",
+          "boat_oat": "17/17planches151images à2secondes vues,299s, film officiel sorti2janvier11h00:28UTC après échéance12hParis. Paris/TourEiffel/quais, duo blanc/sombre, proximité et regards ; malgré sortie neuve, angleDA trop interchangeable. Quatre couvertures vues, aucune publication.",
+          "audio_listened": false,
+          "video_or_audio_downloaded": false
+        },
+        "additional_candidates": [
+          {
+            "project": "Boat Yongyut/Oat Pasakorn CHANGE",
+            "url": "https://www.youtube.com/watch?v=dGnxYaYt_TM",
+            "date": "2027-01-02T11:00:28Z",
+            "score": 13,
+            "decision": "hold_stronger_project_specific_da",
+            "reason": "Première réellement sortie, résout attente matinale. Parcours intégral17planchesvu. Paris et duo contrasté restent surtout cadre de proximité et regards ; pas enseignement suffisamment propre au projet pour publier."
+          },
+          {
+            "project": "B2K TODAY",
+            "url": "https://www.youtube.com/watch?v=0F2m_SpfR6k",
+            "score": 13,
+            "decision": "prior_quality_hold_preserved",
+            "reason": "Lecture matinale intégrale conservée ; aucune nouvelle preuve forte de parti pris trouvée. Pas republication pour quota."
+          },
+          {
+            "project": "FettyPFranklin/TrapDickey RippinandRunnin",
+            "url": "https://www.youtube.com/watch?v=HIE5koojgeI",
+            "decision": "hold_full_visual_review_required",
+            "reason": "Planches disponibles depuis matin mais non examinées ; film non déclaré vu ni approuvé."
+          },
+          {
+            "project": "HyunjinxShotaro SmackTalk",
+            "url": "https://www.youtube.com/watch?v=hLPsesOjMGQ",
+            "decision": "hold_full_visual_review_required",
+            "reason": "Veto de preuve du matin maintenu ; aucune nouvelle lecture intégrale disponible ni contournement tenté."
+          },
+          {
+            "project": "PLSN NoahKahan / TransSiberianOrchestraat30",
+            "decision": "hold_full_design_report_required",
+            "reason": "Deux pages publiques de présentation reluesHTTP200 ce midi,1minchacune. CréditsSTUFISH/ThePlayground/RawCereal etBryanHartley/ElliotSaltzman repérés. Liens vers édition875620pages38/44 ; notices ne remplacent pas reportages complets. Ancienne limitationHTTP202 conservée et nouvelle tentative consignée séparément avant prochaine veille."
+          },
+          {
+            "project": "36brief/38RSS",
+            "decision": "triage_not_new_publication",
+            "reason": "Bilans annuels, produits, annonces et portfolios sans date de nouvelle production restent hors sélection. Date d’article récente ne rajeunit pas un ancien projet."
+          }
+        ],
+        "additional_sources_opened": [
+          {
+            "url": "https://hiphop.ninja/article/babyface-ray-ends-2026-with-the-bon-voyage-video-the-closer-from-unfuckwitable-2-1704",
+            "note": "Article31décembre ouvertHTTP200 et lu : nouveau filmBonVoyage publié15h05heureEst, morceau de clôtureUnfuckwitable2 déjà disponible depuisnovembre. Dateclip distincte de datealbum. Costume etbagages recoupésvisuellement. Pasréalisateurindiqué,aucunattribué."
+          },
+          {
+            "url": "https://on.orf.at/video/14354199/16214226/sophien-quadrille-op-75",
+            "note": "Ficheofficielle ORFON ouverteHTTP200 etlue :diffusion1janvier2027à11h15CET,production2026, disponibilitéjanvier2027. Articlepostdiffusion5min1janvier13h40 recoupeballet etnage réellementdiffusés. Pasécouteetpasvidéotéléchargée."
+          },
+          {
+            "url": "https://www.bollywoodhungama.com/videos/movie-songs/do-you-love-me-like-a-dog-love-war-alia-bhatt-vicky-kaushal-sanjay-leela-bhansali-sunidhi-chauhan/",
+            "note": "PageBollywoodHungama ouverteHTTP200 au terminal etlue :fiche2janvier12h07IST,filmLoveWar,AliaBhatt/VickyKaushal, lieniframeQP9H4xAa4ro. LewebopenéchouemaispageHTMLcomplète accessible sanscontournement. Crédits détaillésvérifiésdansdescriptionofficielle."
+          }
+        ],
+        "novelty": "Trois nouvelles identités, distinctes des trois du6h : BonVoyage31décembre, deuxballets viennois première diffusion1janvier comptés comme un projet, LoveWar nouveaufilm2janvier. Deuxclips etunspectacle, alternance matérialisée. Dédoublonnage parURL/vidéo etnoms dans les3JSON.",
+        "collection_scope": "Rapports frais de182tentatives/161ouvertures,158inspections,36brief,38RSS réutilisés. Deux clips retenus étudiés intégralement par images fixes ;CHANGEétudié intégralement et écarté ;ballet par8photos et entretiens. Pas écoute musicale, pas3050ouvragesprétendumentlus."
+      },
+      "resume_plan": {
+        "slot": "2027-01-02-12h",
+        "first_step": "publish_three_projects_then_exact_public_render",
+        "selected_project_ids": [
+          "babyface-ray-bon-voyage-cadre-circulaire-ville-2026",
+          "vienne-ballet-2027-flora-miranda-costume-lieu",
+          "love-war-do-you-love-me-cabaret-frontiere-regard-2027"
+        ]
+      },
+      "notes": "Créneau12h déclenché12h01Paris. Trois analyses relues prêtes ; publication et contrôle public exact encore à effectuer. Le6h rattrapé reste une autre vague, aucun anciencréneau soldé par ces fiches."
     }
   },
   "next_wave_preparation": {
@@ -54128,7 +54399,7 @@
     "first_step": "À12h traiter unevaguedistincte :recontrôlerfraîcheur,dédoublonner3nouvellesidentités,examinerBabyface/Fettyetnouveauxspectacles ;BoatOat necomptequ’aprèsvraiepremière11hUTC. Lesvetoqualitéetpreuverestentactifs.",
     "historical_recovery_separate": true
   },
-  "updated_at": "2027-01-02T10:46:35.630Z",
+  "updated_at": "2027-01-02T11:09:03.802Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -55119,20 +55390,21 @@
       "notes": "Les quatre créneaux du1janvier sont vérifiés : 6h repris tardivement avec4projets,12h avec3,16h avec3 et20h avec5. Quinze identités uniques. Journée4/4 en publications vérifiées, sans ponctualité parfaite car6h a été repris tard. Les créneaux historiques incomplets restent séparés."
     },
     "2027-01-02": {
-      "checked_at": "2027-01-02T10:46:34.706Z",
+      "checked_at": "2027-01-02T11:09:03.802Z",
       "verified_slots": [
         "2027-01-02-06h"
       ],
       "verified_new_projects": 3,
-      "incomplete_slots": [],
+      "incomplete_slots": [
+        "2027-01-02-12h"
+      ],
       "upcoming_slots": [
-        "2027-01-02-12h",
         "2027-01-02-16h",
         "2027-01-02-20h"
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": null,
+      "resume_priority": "2027-01-02-12h",
       "last_followup_checked_at": "2027-01-02T10:32:24.444Z",
       "last_followup_slot": "2027-01-02-06h",
       "last_followup_status": "incomplete_observation_later_resolved",
