@@ -6213,12 +6213,10 @@
       }
     ],
     "current_recovery": {
-      "slot": "2027-01-01-20h",
-      "status": "public_verified",
-      "published_count": 5,
-      "public_render_verified": true,
-      "publication_commit": "e678ff5e64ba81bdd6565c420609035b6964b05a",
-      "verified_at": "2027-01-01T19:14:49.819Z"
+      "slot": "2027-01-02-06h",
+      "status": "incomplete",
+      "published_count": 0,
+      "public_render_verified": false
     }
   },
   "scheduled_wave_recovery": {
@@ -53492,13 +53490,243 @@
         "publication_commit": "e678ff5e64ba81bdd6565c420609035b6964b05a",
         "public_render_verified": true
       }
+    },
+    "2027-01-02-06h": {
+      "slot": "2027-01-02-06h",
+      "due_at": "2027-01-02T05:00:00Z",
+      "followup_triggered_at": "2027-01-02T10:31:11.756Z",
+      "checked_at": "2027-01-02T10:32:24.444Z",
+      "status": "incomplete",
+      "stage": "editorial_publication_not_observed",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "repository_identity": {
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184
+      },
+      "collection": {
+        "report_dates": {
+          "coverage": "2027-01-01T21:23:28.334143+00:00",
+          "inspection": "2027-01-01T21:23:45.946847+00:00",
+          "brief": "2027-01-01T21:23:56.805808+00:00",
+          "rss": "2027-01-01T21:28:13.317390+00:00"
+        },
+        "report_age_seconds": {
+          "coverage": 47336,
+          "inspection": 47318,
+          "brief": 47308,
+          "rss": 47051
+        },
+        "reports_fresh": false,
+        "reports_coherent": true,
+        "sources_attempted": 182,
+        "sources_opened": 157,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "active_collectors": [],
+        "latest_collectors": [
+          {
+            "id": 53202304657,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T21:28:07Z"
+          },
+          {
+            "id": 53201748031,
+            "name": "RADAR DA - collecte RSS et audit",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T21:23:22Z"
+          },
+          {
+            "id": 53201743246,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T21:23:20Z"
+          },
+          {
+            "id": 53200629646,
+            "name": "RADAR DA — collecte des sources",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2027-01-01T21:14:12Z"
+          }
+        ],
+        "refresh_required": {
+          "sources": true,
+          "rss": true
+        },
+        "refresh_performed_by_alert": false
+      },
+      "followup": {
+        "slot": "2027-01-02-06h",
+        "scheduled_checkin_at": "2027-01-02T10:31:11.756Z",
+        "checked_at": "2027-01-02T10:32:24.444Z",
+        "status": "incomplete",
+        "stage": "editorial_publication_not_observed",
+        "published_count": 0,
+        "public_render_verified": false,
+        "publications_during_alert": 0,
+        "latest_verified_publication_slot": "2027-01-01-20h",
+        "latest_verified_publication_commit": "e678ff5e64ba81bdd6565c420609035b6964b05a",
+        "latest_verified_publication_count": 5,
+        "latest_verified_publication_rechecked": {
+          "slot": "2027-01-01-20h",
+          "checked_at": "2027-01-02T10:32:24.444Z",
+          "head": "e678ff5e64ba81bdd6565c420609035b6964b05a",
+          "base": "fc17bda359d3bcd84923bc7bc0f67e8dd013ed71",
+          "publication_at": "2027-01-01T19:13:55.659Z",
+          "projects": [
+            "hali-lee-dont-look-at-me-hublot-regards-2027",
+            "raye-amma-absolutely-joy-ligne-partagee-nye-2027",
+            "jokair-linema-tout-est-ko-spectateur-ecrans-2027",
+            "yujin-woochan-only-one-cercle-solo-mbc-2026",
+            "wienners-raikou-costumes-deux-registres-2027"
+          ],
+          "count": 5,
+          "feed_count": 493,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 18420527041,
+          "artifact_sha256": "222496a7f55269486a0ca9ba983a025c1fa72340bea6a9830a677ec894be2bd0",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 53186193434,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "e678ff5e64ba81bdd6565c420609035b6964b05a"
+            },
+            {
+              "id": 53186195225,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "e678ff5e64ba81bdd6565c420609035b6964b05a"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "7118e19f47424ed250471fa2da6a9107de9f5453",
+          "current_report_dates": {
+            "coverage": "2027-01-01T21:23:28.334143+00:00",
+            "inspection": "2027-01-01T21:23:45.946847+00:00",
+            "brief": "2027-01-01T21:23:56.805808+00:00",
+            "rss": "2027-01-01T21:28:13.317390+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 47336,
+            "inspection": 47318,
+            "brief": 47308,
+            "rss": 47051
+          },
+          "reports_fresh_at_publication": true,
+          "reports_fresh_now": false,
+          "reports_coherent": true,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 53202304657,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-01T21:28:07Z"
+            },
+            {
+              "id": 53201748031,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-01T21:23:22Z"
+            },
+            {
+              "id": 53201743246,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-01T21:23:20Z"
+            },
+            {
+              "id": 53200629646,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-01T21:14:12Z"
+            }
+          ],
+          "sources_opened": 157,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "publications_during_alert": 0
+        },
+        "current_reports_fresh": false,
+        "current_reports_coherent": true,
+        "active_collectors": [],
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi déclenché11h31Paris : dernier créneau échu6h,12h encore à venir. Aucun registre de vague6h ni projet associé trouvé après récupération distante. Dernière publication réelle1janvier20h encore conforme : preuveZIP relue directement, cinq identités exactes, empreinte GitHub et troisJSON publics concordants ; elle ne compte pas pour2janvier6h. Rapports cohérents mais périmés depuis environ13heures,aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire, sans intervention utilisateur."
+      },
+      "last_followup_checked_at": "2027-01-02T10:32:24.444Z",
+      "last_followup_status": "incomplete",
+      "resume_plan": {
+        "slot": "2027-01-02-06h",
+        "first_step": "refresh_stale_source_and_rss_reports_then_resume_editorial_selection",
+        "candidate_handoff": [
+          {
+            "project": "La Rvfleuze Poupée",
+            "url": "https://www.youtube.com/watch?v=CURa7CoR6pY",
+            "date": "2027-01-01T16:59:35Z",
+            "decision": "hold_stronger_project_specific_da",
+            "score": 13,
+            "reason": "Douze planches intégrales vues. SaadMoon réalisé ; contraste neige/feu et signesdeluxe,hélicoptère/motoneige/ski. Décor cohérent, mais enseignement DA encore tropgénéral pourpublier. Teaser30pas confondu avecfilmcomplet sorti18hParis."
+          },
+          {
+            "project": "Hong Kong robots NewYear2027",
+            "url": "https://www.youtube.com/watch?v=MeqndRUbR34",
+            "decision": "hold_actual_robot_visual_evidence",
+            "reason": "23planches intégrales deCRUX/APTV vues. Le titreannonce desrobotsmais lecontenu observé présenteKellyChen,feuxetprésentateurs,avec répétition enfindu fichier. CommuniquésHKTBprévisionnels ne prouventpaslexécutiondu numérorobots. Pasannonce transformée enanalysedeperformancevue."
+          },
+          {
+            "project": "Hyunjin x Shotaro SmackTalk MBC",
+            "url": "https://www.youtube.com/watch?v=hLPsesOjMGQ",
+            "date": "2027-01-01T10:52:26Z",
+            "decision": "hold_full_visual_review_required",
+            "reason": "Filmofficiel retrouvéparrecherchecoréenne, résout identitémais paslecture : métadonnéesUNPLAYABLE sansstoryboard, maxres seulevue. Pascontournement ; textesdécrivantmouvements ne remplacentpaslectureprimaire."
+          },
+          {
+            "project": "Wooyoung x Bailey I Need A Girl",
+            "url": "https://www.youtube.com/watch?v=c-ptjM-CkvY",
+            "date": "2026-12-31T13:26:45Z",
+            "decision": "hold_stronger_project_specific_da",
+            "score": 13,
+            "reason": "Neufplanches intégrales vues. Costumesduo etlumière permettentdedécrire formations, mais enseignement spécifique insuffisant ; pasremplissagepouratteindresept."
+          },
+          {
+            "project": "PLSN NoahKahan / TransSiberianOrchestraat30",
+            "decision": "hold_design_report_still_unverified",
+            "reason": "Pistesdéjàconsignées reprises :liensédition875620p38/44 etdernierHTTP202sanslectureintégrale conservés. Pasnouvellelecture ni nouveautéDA annoncée surseule dated’article."
+          }
+        ],
+        "next_scheduled_slot": "2027-01-02-12h",
+        "separate_catchup_from_next_scheduled_wave": true,
+        "notes": "Reprendre les pistes déjà consignées sans relever les notes faibles par quota. Le créneau12h doit rester distinct du rattrapage6h. Contrôle public exact obligatoire après toute publication éditoriale."
+      },
+      "notes": "Suivi déclenché11h31Paris : dernier créneau échu6h,12h encore à venir. Aucun registre de vague6h ni projet associé trouvé après récupération distante. Dernière publication réelle1janvier20h encore conforme : preuveZIP relue directement, cinq identités exactes, empreinte GitHub et troisJSON publics concordants ; elle ne compte pas pour2janvier6h. Rapports cohérents mais périmés depuis environ13heures,aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire, sans intervention utilisateur."
     }
   },
   "next_wave_preparation": {
     "slot": "2027-01-02-06h",
     "previous_slot": "2027-01-01-20h",
     "checked_at": "2027-01-01T19:16:49.797Z",
-    "status": "evening_verified_next_morning_research_pending",
+    "status": "missing_morning_wave_editorial_recovery_required",
     "already_published_previous_day": [
       "underscores-innuendo-hotel-accessoires-roles-2026",
       "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
@@ -53569,10 +53797,12 @@
         "reason": "Pistesdéjàconsignées reprises :liensédition875620p38/44 etdernierHTTP202sanslectureintégrale conservés. Pasnouvellelecture ni nouveautéDA annoncée surseule dated’article."
       }
     ],
-    "first_step": "À6hParis vérifier fraîcheur des quatre rapports, dédoublonner contre tout le flux, poursuivre scènes et clips récents. Hyunjin/Shotaro a identité primaire mais métadonnéesUNPLAYABLE sans images suffisantes : pas contourner. RobotsHongKong non démontrés dansfilmCRUX malgré titre. Préserver veto qualité deLaRvfleuze etWooyoung/Bailey. Ne pas recycler les quinze projets du1janvier.",
-    "historical_recovery_separate": true
+    "first_step": "Rafraîchir les rapports périmés, reprendre la sélection6h puis vérifier toute publication ; préserver le créneau12h distinct.",
+    "historical_recovery_separate": true,
+    "last_followup_checked_at": "2027-01-02T10:32:24.444Z",
+    "next_scheduled_slot": "2027-01-02-12h"
   },
-  "updated_at": "2027-01-01T19:31:22.386Z",
+  "updated_at": "2027-01-02T10:32:24.444Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -54547,6 +54777,26 @@
       "last_followup_slot": "2027-01-01-20h",
       "last_followup_status": "public_verified",
       "notes": "Les quatre créneaux du1janvier sont vérifiés : 6h repris tardivement avec4projets,12h avec3,16h avec3 et20h avec5. Quinze identités uniques. Journée4/4 en publications vérifiées, sans ponctualité parfaite car6h a été repris tard. Les créneaux historiques incomplets restent séparés."
+    },
+    "2027-01-02": {
+      "checked_at": "2027-01-02T10:32:24.444Z",
+      "verified_slots": [],
+      "verified_new_projects": 0,
+      "incomplete_slots": [
+        "2027-01-02-06h"
+      ],
+      "upcoming_slots": [
+        "2027-01-02-12h",
+        "2027-01-02-16h",
+        "2027-01-02-20h"
+      ],
+      "all_four_daily_slots_complete": false,
+      "all_four_daily_slots_on_time": false,
+      "resume_priority": "2027-01-02-06h",
+      "last_followup_checked_at": "2027-01-02T10:32:24.444Z",
+      "last_followup_slot": "2027-01-02-06h",
+      "last_followup_status": "incomplete",
+      "notes": "Créneau6h échu sans publication observée au suivi11h31Paris. Aucune fiche du1janvier reportée au2janvier.12h/16h/20h restent à venir ; rattrapage6h séparé."
     }
   },
   "public_render_format_recovery": {
@@ -54892,10 +55142,20 @@
     ]
   },
   "followup_recovery": {
-    "checked_at": "2027-01-01T19:31:22.386Z",
-    "slot": "2027-01-01-20h",
-    "priority": null,
+    "checked_at": "2027-01-02T10:32:24.444Z",
+    "slot": "2027-01-02-06h",
+    "priority": "2027-01-02-06h",
     "other_incomplete_slots": [
+      "2026-11-18-06h",
+      "2026-11-18-12h",
+      "2026-11-18-20h",
+      "2026-11-19-12h",
+      "2026-11-19-16h",
+      "2026-11-21-12h",
+      "2026-11-22-12h",
+      "2026-11-23-12h",
+      "2026-11-24-20h",
+      "2026-11-25-20h",
       "2026-11-26-20h",
       "2026-11-29-20h",
       "2026-11-30-12h",
@@ -54917,18 +55177,32 @@
       "2026-12-16-16h",
       "2026-12-19-12h",
       "2026-12-19-16h",
+      "2026-12-24-12h",
+      "2026-12-24-16h",
+      "2026-12-24-20h",
+      "2026-12-25-06h",
+      "2026-12-25-12h",
+      "2026-12-25-16h",
+      "2026-12-25-20h",
+      "2026-12-26-06h",
+      "2026-12-26-12h",
+      "2026-12-26-16h",
+      "2026-12-27-16h",
+      "2026-12-27-20h",
+      "2026-12-28-06h",
+      "2026-12-28-12h",
       "2026-12-30-16h",
       "2026-12-31-12h"
     ],
-    "next_action": "À6hParis vérifier fraîcheur des quatre rapports, dédoublonner contre tout le flux, poursuivre scènes et clips récents. Hyunjin/Shotaro a identité primaire mais métadonnéesUNPLAYABLE sans images suffisantes : pas contourner. RobotsHongKong non démontrés dansfilmCRUX malgré titre. Préserver veto qualité deLaRvfleuze etWooyoung/Bailey. Ne pas recycler les quinze projets du1janvier.",
+    "next_action": "Reprendre6h avec rafraîchissement des sources/RSS puis sélection et publication contrôlée ; traiter12h séparément dès son échéance. Aucune fiche publiée par cette alerte.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "evening_followup_public_verified",
+    "status": "morning_followup_missing_editorial_wave",
     "last_verified_publication_commit": "e678ff5e64ba81bdd6565c420609035b6964b05a",
     "last_verified_publication_count": 5,
-    "collection_refresh_required": false,
+    "collection_refresh_required": true,
     "user_action_required": false,
-    "note": "Suivi20h30Paris : cinq fiches de20h publiées20h13 et vérifiées20h14. Relu verification.json directement dans son ZIP, SHA/identités exacts et empreinte GitHub concordante. Les troisJSON publics correspondent toujours au commit éditorial ;Pages et Chromium réussis. Rapports frais (~30minutes),aucun collecteur actif. Aucune publication,aucune nouvelle vague comptée. Quinze identités uniques sur les quatre créneaux du1janvier ;6h avait été repris tardivement, pas ponctualité parfaite. Prochaine veille2janvier6h. Rattrapages historiques séparés.",
+    "note": "Suivi déclenché11h31Paris : dernier créneau échu6h,12h encore à venir. Aucun registre de vague6h ni projet associé trouvé après récupération distante. Dernière publication réelle1janvier20h encore conforme : preuveZIP relue directement, cinq identités exactes, empreinte GitHub et troisJSON publics concordants ; elle ne compte pas pour2janvier6h. Rapports cohérents mais périmés depuis environ13heures,aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire, sans intervention utilisateur.",
     "resolution": {
       "status": "resolved_by_later_editorial_wave",
       "slot": "2026-12-31-06h",
@@ -61141,6 +61415,119 @@
         "user_action_required": false,
         "visual_review": "Contrôle visuel initial des six captures conservé ; pas de nouveau visionnage revendiqué pendant cette alerte.",
         "note": "Suivi20h30Paris : cinq fiches de20h publiées20h13 et vérifiées20h14. Relu verification.json directement dans son ZIP, SHA/identités exacts et empreinte GitHub concordante. Les troisJSON publics correspondent toujours au commit éditorial ;Pages et Chromium réussis. Rapports frais (~30minutes),aucun collecteur actif. Aucune publication,aucune nouvelle vague comptée. Quinze identités uniques sur les quatre créneaux du1janvier ;6h avait été repris tardivement, pas ponctualité parfaite. Prochaine veille2janvier6h. Rattrapages historiques séparés."
+      },
+      {
+        "slot": "2027-01-02-06h",
+        "scheduled_checkin_at": "2027-01-02T10:31:11.756Z",
+        "checked_at": "2027-01-02T10:32:24.444Z",
+        "status": "incomplete",
+        "stage": "editorial_publication_not_observed",
+        "published_count": 0,
+        "public_render_verified": false,
+        "publications_during_alert": 0,
+        "latest_verified_publication_slot": "2027-01-01-20h",
+        "latest_verified_publication_commit": "e678ff5e64ba81bdd6565c420609035b6964b05a",
+        "latest_verified_publication_count": 5,
+        "latest_verified_publication_rechecked": {
+          "slot": "2027-01-01-20h",
+          "checked_at": "2027-01-02T10:32:24.444Z",
+          "head": "e678ff5e64ba81bdd6565c420609035b6964b05a",
+          "base": "fc17bda359d3bcd84923bc7bc0f67e8dd013ed71",
+          "publication_at": "2027-01-01T19:13:55.659Z",
+          "projects": [
+            "hali-lee-dont-look-at-me-hublot-regards-2027",
+            "raye-amma-absolutely-joy-ligne-partagee-nye-2027",
+            "jokair-linema-tout-est-ko-spectateur-ecrans-2027",
+            "yujin-woochan-only-one-cercle-solo-mbc-2026",
+            "wienners-raikou-costumes-deux-registres-2027"
+          ],
+          "count": 5,
+          "feed_count": 493,
+          "commit_exactly_three_editorial_files": true,
+          "registry_wave_exact": true,
+          "unique_registration": true,
+          "verification_json_read_directly_from_zip": true,
+          "artifact_id": 18420527041,
+          "artifact_sha256": "222496a7f55269486a0ca9ba983a025c1fa72340bea6a9830a677ec894be2bd0",
+          "artifact_digest_matches_github": true,
+          "exact_verified_new_projects": true,
+          "runs": [
+            {
+              "id": 53186193434,
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "e678ff5e64ba81bdd6565c420609035b6964b05a"
+            },
+            {
+              "id": 53186195225,
+              "name": "RADAR DA — rendu public",
+              "status": "completed",
+              "conclusion": "success",
+              "head": "e678ff5e64ba81bdd6565c420609035b6964b05a"
+            }
+          ],
+          "public_three_json_equal_editorial_commit": true,
+          "current_head_three_json_equal_editorial_commit": true,
+          "current_head": "7118e19f47424ed250471fa2da6a9107de9f5453",
+          "current_report_dates": {
+            "coverage": "2027-01-01T21:23:28.334143+00:00",
+            "inspection": "2027-01-01T21:23:45.946847+00:00",
+            "brief": "2027-01-01T21:23:56.805808+00:00",
+            "rss": "2027-01-01T21:28:13.317390+00:00"
+          },
+          "report_age_seconds": {
+            "coverage": 47336,
+            "inspection": 47318,
+            "brief": 47308,
+            "rss": 47051
+          },
+          "reports_fresh_at_publication": true,
+          "reports_fresh_now": false,
+          "reports_coherent": true,
+          "active_collectors": [],
+          "latest_collectors": [
+            {
+              "id": 53202304657,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-01T21:28:07Z"
+            },
+            {
+              "id": 53201748031,
+              "name": "RADAR DA - collecte RSS et audit",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-01T21:23:22Z"
+            },
+            {
+              "id": 53201743246,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-01T21:23:20Z"
+            },
+            {
+              "id": 53200629646,
+              "name": "RADAR DA — collecte des sources",
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2027-01-01T21:14:12Z"
+            }
+          ],
+          "sources_opened": 157,
+          "sources_attempted": 182,
+          "rss_parsed": 41,
+          "rss_failed": 2,
+          "publications_during_alert": 0
+        },
+        "current_reports_fresh": false,
+        "current_reports_coherent": true,
+        "active_collectors": [],
+        "user_action_required": false,
+        "notification_required": false,
+        "note": "Suivi déclenché11h31Paris : dernier créneau échu6h,12h encore à venir. Aucun registre de vague6h ni projet associé trouvé après récupération distante. Dernière publication réelle1janvier20h encore conforme : preuveZIP relue directement, cinq identités exactes, empreinte GitHub et troisJSON publics concordants ; elle ne compte pas pour2janvier6h. Rapports cohérents mais périmés depuis environ13heures,aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire, sans intervention utilisateur."
       }
     ],
     "latest_check": {
@@ -61350,7 +61737,10 @@
       "new_screenshot_review_during_alert": false
     },
     "publications_during_editorial_wave": 3,
-    "historical_resume_priority": "2026-12-31-12h"
+    "historical_resume_priority": "2026-12-31-12h",
+    "current_slot_published_count": 0,
+    "last_verified_publication_slot": "2027-01-01-20h",
+    "next_scheduled_slot": "2027-01-02-12h"
   },
   "next_wave_preparation_history": [
     {
