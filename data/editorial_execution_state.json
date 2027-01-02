@@ -6321,14 +6321,10 @@
       }
     ],
     "current_recovery": {
-      "slot": "2027-01-02-16h",
-      "status": "public_verified",
-      "published_count": 3,
-      "public_render_verified": true,
-      "publication_commit": "0230c446433a74a6b7a9b8adfeb1b1caa23e4ecc",
-      "verified_at": "2027-01-02T17:33:36.908Z",
-      "render_run": 53332546497,
-      "artifact_id": 18479766462
+      "slot": "2027-01-02-20h",
+      "status": "editorial_reviewed_pending_publication",
+      "published_count": 0,
+      "public_render_verified": false
     }
   },
   "scheduled_wave_recovery": {
@@ -49227,10 +49223,25 @@
       },
       "notes": "Créneau séparé de20h, non compté et àreprendre. Ne pas traiter la vague du soir comme rattrapage de16h.",
       "latest_research_recheck": {
-        "checked_at": "2027-01-02T11:09:03.802Z",
-        "active_slot": "2027-01-02-12h",
+        "checked_at": "2027-01-02T19:13:07.165Z",
+        "active_slot": "2027-01-02-20h",
         "decision": "historical_slot_remains_incomplete",
-        "note": "PistesPLSNreprises :deuxnoticespubliques relues, reportagescomplets pasencoreétablis ;autresvetoqualité/preuveconservés. Aucune rétrodatation des nouveautés du midi2janvier."
+        "plsn_retry": {
+          "checked_at": "2027-01-02T19:11:55.108Z",
+          "results": [
+            {
+              "url": "https://mydigitalpublication.com/publication/?i=875620&p=38&view=issueViewer",
+              "status": 202,
+              "bytes": 0
+            },
+            {
+              "url": "https://mydigitalpublication.com/publication/?i=875620&p=44&view=issueViewer",
+              "status": 202,
+              "bytes": 0
+            }
+          ]
+        },
+        "note": "ReportagescompletsencoreHTTP202bytes0,pasdepublicationderattrapageparsubstitutiond’unprojetneuf."
       }
     },
     "2026-12-31-06h": {
@@ -50218,10 +50229,25 @@
       "zero_publication_decision_validated": false,
       "notes": "Prospection amorcée avec collecte locale10:58UTC. Interruption àla lecture réseau de la noticePOCLANOS :revue automatique non exécutée, limite d’usage annoncée jusqu’à14h56. Aucune publication éditoriale. Accès réseau autorisé de nouveau àla reprise16h ; incident conservé sans le présenter comme rejet de sécurité. Pistes reprises dans nouveaucréneau, midi reste séparé et hors décompte.",
       "latest_research_recheck": {
-        "checked_at": "2027-01-02T11:09:03.802Z",
-        "active_slot": "2027-01-02-12h",
+        "checked_at": "2027-01-02T19:13:07.165Z",
+        "active_slot": "2027-01-02-20h",
         "decision": "historical_slot_remains_incomplete",
-        "note": "PistesPLSNreprises :deuxnoticespubliques relues, reportagescomplets pasencoreétablis ;autresvetoqualité/preuveconservés. Aucune rétrodatation des nouveautés du midi2janvier."
+        "plsn_retry": {
+          "checked_at": "2027-01-02T19:11:55.108Z",
+          "results": [
+            {
+              "url": "https://mydigitalpublication.com/publication/?i=875620&p=38&view=issueViewer",
+              "status": 202,
+              "bytes": 0
+            },
+            {
+              "url": "https://mydigitalpublication.com/publication/?i=875620&p=44&view=issueViewer",
+              "status": 202,
+              "bytes": 0
+            }
+          ]
+        },
+        "note": "ReportagescompletsencoreHTTP202bytes0,pasdepublicationderattrapageparsubstitutiond’unprojetneuf."
       }
     },
     "2026-12-31-16h": {
@@ -55340,6 +55366,329 @@
         "result": "Les trois cartes etleflux réellementvus :RocMarciano avecinstallation devéhicule/atelier1280,portraitaespaenblanc1280,photoauthentiquecontextuelle des4membresdeSybreed500x375. Imageschargées,décryptagesouverts,paragraphesIntention/IdéeDA/conseil etdeuxsurlignagesparfiche présents. IntérêtDA descarte correspondauxanalyses. CouvertureSybreedest explicitementportraitdecontexte danslesdonnées etL’essentiel,pasimageissue duclip. Bandeaufixe recouvreuneportiondescaptureslongues,dontL’essentiel :limite conservée,pascapturesentièrementlisibles prétendues.",
         "capture_limit": "Le bandeau fixe recouvre une portion des captures longues, dont tout ou partie de L’essentiel. Les images, Intention, Idée & DA, conseil et surlignages sont réellement visibles. ImagecontextuelleSybreed500x375agrandie,doncdéfinitionlimitée ;aucunrendu sansrecouvrementprétendu."
       }
+    },
+    "2027-01-02-20h": {
+      "slot": "2027-01-02-20h",
+      "due_at": "2027-01-02T19:00:00Z",
+      "scheduled_checkin_at": "2027-01-02T19:04:52.264Z",
+      "checked_at": "2027-01-02T19:13:07.165Z",
+      "status": "incomplete",
+      "stage": "editorial_reviewed_pending_publication",
+      "published_count": 0,
+      "public_render_verified": false,
+      "resume_required": true,
+      "repository_identity": {
+        "full_name": "christopheinalco-crypto/storyboard-radar-da.",
+        "id": 1449156184
+      },
+      "collection": {
+        "coverage_checked_at": "2027-01-02T19:05:45.383847+00:00",
+        "inspection_updated_at": "2027-01-02T19:06:00.761693+00:00",
+        "brief_prepared_at": "2027-01-02T19:06:08.190757+00:00",
+        "rss_collected_at": "2027-01-02T19:06:08.318560+00:00",
+        "report_commit": "4dbc08f123d0867a35ffb0e727c9f5eba7684d4f",
+        "sources_attempted": 182,
+        "sources_opened": 162,
+        "source_errors": 20,
+        "links_collected": 6987,
+        "project_pages_attempted": 160,
+        "project_pages_opened": 156,
+        "image_candidates_unverified": 103,
+        "brief_candidates_unapproved": 36,
+        "rss_checked": 43,
+        "rss_parsed": 41,
+        "rss_failed": 2,
+        "rss_candidates": 33,
+        "reports_fresh": true,
+        "refresh_required": false,
+        "refresh_dispatched": false,
+        "refresh_local": true,
+        "refresh_local_completed": true,
+        "active_collectors_before_refresh": [],
+        "note": "Rapports17h19périmés,scriptfraîcheurexécutéaubutdelavague. Aucuncolllecteuractifparmi100runsAPI ;connecteursansdispatch,replipubliclocalautoriséAGENTSexécutésansidentifiants. 182tentatives/162ouvertures,6987liens,156inspections/103imagescandidates. Listes36brief/33RSSréellementrelues,nepasconfondreavec182lectureséditoriales. Sixrapportscommittésséparément4dbc08f."
+      },
+      "research_audit": {
+        "status": "editorial_reviewed_pending_publication",
+        "reviewed_at": "2027-01-02T19:13:07.165Z",
+        "reviewed_candidates": [
+          {
+            "id": "yung-bans-standing-in-the-rain-meteo-interieure-2027",
+            "title": "Yung Bans : faire entrer la météo dans les lieux du quotidien",
+            "video": "kOJh7zFfxUQ",
+            "date": "2027-01-01T18:00:25Z",
+            "source": "YungBansVEVO / Highdeas Productions",
+            "publisher": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DkOJh7zFfxUQ&format=json",
+            "publisherLocator": "Réponse publique oEmbed ouverteHTTP200 etlue :titreofficiel etchaîneYungBansVEVO. Date etcréditHighdeasProductions recoupés dansmétadonnées etdescription de la pageofficielle. L’articleHipHopDrops a renvoyé403,donc n’estpas déclarélu niutilisé comme preuve.",
+            "primaryLocator": "Filmofficiel174s publié1janvier18h00:25UTC. Dixplanches88images à2secondes toutes vues,générique etpréambulemétéocompris. Description créditeHighdeasProductions. Quatre couvertures directes vues,maxres1280forestière authentique retenue. Aucune écoute ni téléchargementaudio/vidéo.",
+            "variant": "maxresdefault",
+            "alt": "Yung Bans en doudoune sombre entre les arbres d’une forêt ; vignette officielle du clip Standing In The Rain.",
+            "summary": "Le clip commence comme un bulletin météo, avec présentatrice et carte de précipitations. Puis la pluie et les nuages accompagnent Yung Bans jusque dans un couloir. Un signe d’abord présenté comme une information extérieure devient le climat commun de plusieurs lieux.",
+            "essential": "Une carte autour d’Atlanta, un habillage d’actualité et une présentatrice installent les codes d’un bulletin météo. Le film retrouve ensuite Yung Bans dans une forêt, sur une aire de jeux et dans un couloir à casiers. Des traînées de pluie et des nuages apparaissent aussi dans les images d’intérieur.\n\nLa vidéo officielle de Standing In The Rain est sortie le 1er janvier. Sa description crédite Highdeas Productions à la réalisation.",
+            "intention": "Ce rapprochement peut se lire comme le passage d’une météo publique à un climat personnel. Au début, le temps paraît concerner un territoire montré sur une carte. Plus loin, les signes météorologiques restent liés à la présence du personnage, y compris dans un lieu abrité.\n\nCette lecture s’appuie sur la construction visuelle. Elle ne suppose pas de connaître un épisode précis de la vie de l’artiste ni d’attribuer une explication psychologique au réalisateur.",
+            "da": "Le bulletin initial donne une règle familière : une carte sert à situer des phénomènes réels. Son habillage et ses indications rendent cette convention immédiatement identifiable. Les images du personnage introduisent ensuite une autre logique, où les éléments atmosphériques peuvent dépasser les limites physiques d’un lieu.\n\n^^Un signe devient expressif lorsque le projet change l’endroit où l’on s’attend à le trouver.^^ Les nuages dans le couloir ne décrivent plus seulement le ciel au-dessus d’une forêt. Ils rapprochent un espace fermé et un paysage extérieur, avec la silhouette sombre de Yung Bans comme point commun.\n\nL’aire de jeux ajoute un contraste d’échelle : la cabane et le toboggan entourent un adulte presque seul. Les casiers du couloir proposent une autre forme d’environnement ordinaire et répétitif. Ces lieux gardent leurs usages reconnaissables ; le traitement atmosphérique leur donne un même état visuel. Le cadre quotidien demeure assez lisible pour que sa transformation soit sensible.",
+            "lesson": "^^Établir d’abord un code connu permet d’en déplacer ensuite le sens.^^ Le bulletin rend la météo concrète ; sa présence dans le couloir la rapproche du personnage. Un même motif peut ainsi relier plusieurs lieux tout en modifiant la façon dont on les regarde.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 3,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=kOJh7zFfxUQ&t=2s",
+                "locator": "2–26s,planches0–1 :habillageActionNews,présentatrice,carteautourAtlantaetprécipitations. Aucun texte de chanson repris."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=kOJh7zFfxUQ&t=54s",
+                "locator": "54–88s,planches3–4 :couloiràcasiers etsuperpositionsdenuages/pluie,retoursàlaforêt etairedejeux."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=kOJh7zFfxUQ&t=126s",
+                "locator": "126–158s,planches7–8 :couloirteintérosé,figures/traînéesdepluieetretoursairedejeux,continuitédumotif."
+              }
+            ],
+            "reread": "Block :continuité etcontraste d’unmotif ;Barnwell :lieuquotidien transforméparsontraitement. Dixplanchesintégrales88images réellementvues. Pas interprétationdesparoles nirytheme sonore. Métadonnéesdate1janvier18hUTC ;pasconfusionavecancien InTheRain2018retrouvéparrecherche. Bulletinobservécommefictionvisuelle,pas alerte météorologiqueréelle certifiée. Ne pasdéduireprocédétechnique,villeexactedetournageoumotiftraumatique. Quatrecouverturesvues,maxres1280authentique habilléeforêt retenue. Score16surcodeinitial/déplacementintérieur,pas simplepluieesthétique.",
+            "url": "https://www.youtube.com/watch?v=kOJh7zFfxUQ",
+            "image": "https://i.ytimg.com/vi/kOJh7zFfxUQ/maxresdefault.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=kOJh7zFfxUQ",
+            "credit": "YungBansVEVO / Highdeas Productions — image officielle de cette vidéo ; droits réservés.",
+            "cover_sha256": "5112924c6aea62b7f7cccb5b0d288182091b856178d92ae3f3111277ef4056e3",
+            "total": 16,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "nmixx-birthday-wish-mbc-miroirs-corps-lies-2026",
+            "title": "NMIXX : passer des reflets multipliés aux corps reliés",
+            "video": "Li1MW44YxfQ",
+            "date": "2026-12-31T15:03:38Z",
+            "category": "01 Spectacle Concert",
+            "source": "MBCkpop / NMIXX",
+            "publisher": "https://knote.fan/news/nmixx-birthday-wish-remixx-2026-mbc-gayo-daejejeon-mirrors-fireworks-stage-guide",
+            "publisherLocator": "Compte-renduKNOTE2janvier07h45KST ouvert etlu :introauxmiroirs,numéroBirthdayWishRemixx etlignefinalemainsjointes. Deuxcaptationsofficiellesrecoupées,pageprogrammeMBCdéjàlue. La chanson estplusancienne :nouveautéconcernenuméro31décembre,pasnouveautitre.",
+            "primaryLocator": "Captationofficielle248s publiée31décembre15h03:38UTC :14planches125images à2secondes toutesvues. FullCamofficielLNo3F0tQyZ8,258s,publié2janvier14h25:24UTC :15planches130images toutesvues. La vueensalle ne montre pasl’espacedemiroirs d’ouverture :nepas leprésentercommeunélémentphysiqueduplateau principal ni prétendreprouverprécaptationenstudio. Quatrecouverturesvues,hq3portraitblancsobre retenu.",
+            "variant": "hq3",
+            "alt": "Une membre de NMIXX en tenue blanche à col duveteux devant le plateau violet de Birthday Wish, avec les autres interprètes derrière ; image officielle de la captation MBC.",
+            "summary": "La version télévisée de Birthday Wish s’ouvre sur des jambes et des silhouettes démultipliées par des miroirs. Le final montre les six membres de NMIXX réunies en ligne, mains jointes. Le lien entre les personnes devient alors plus lisible que leur multiplication dans l’image.",
+            "essential": "Dans l’ouverture télévisée, des miroirs répètent une silhouette en tenue argentée et fragmentent les corps. Plus loin, le grand plateau accueille le groupe, ses danseurs et des images de fête. Au final, les six membres forment une ligne en se tenant par la main.\n\nCette version de Birthday Wish a été présentée au MBC Gayo Daejejeon du 31 décembre. Une autre vue officielle du numéro a été publiée le 2 janvier.",
+            "intention": "L’ensemble peut se lire comme une progression entre deux manières de former un collectif. Les reflets multiplient la présence d’un corps ; la ligne finale rend visible une relation entre plusieurs personnes. La réunion prend une forme simple que le spectateur peut immédiatement comprendre.\n\nC’est une lecture de la composition télévisée et scénique. Les sources consultées ne précisent pas l’intention du concepteur ni le mode de fabrication de l’ouverture aux miroirs.",
+            "da": "Les surfaces réfléchissantes produisent plusieurs directions et plusieurs fragments autour d’une même figure. Les limites entre personne, reflet et danseurs demandent un temps de lecture. Le regard cherche à recomposer l’espace autant qu’à identifier celle qui l’occupe.\n\n^^Multiplier une silhouette et relier des corps ne produisent pas la même idée du groupe.^^ Sur le plateau ouvert, la ligne des six membres offre une autre organisation : chaque personne possède une place distincte et les mains jointes rendent leurs liens visibles. Le geste fournit une structure commune à l’échelle humaine.\n\nLes écrans montrent des cadeaux, des cœurs et des feux d’artifice, dans un environnement violet et rose. Cette abondance donne un cadre festif, tandis que la ligne finale reste très facile à lire. La vue depuis la salle confirme la disposition des interprètes sur le plateau. Elle ne montre pas l’espace de miroirs initial : cet effet appartient à la version télévisée observée, sans permettre de le situer physiquement dans la même scène.",
+            "lesson": "^^La relation entre les corps peut devenir la forme la plus claire d’un collectif.^^ Les reflets construisent une image démultipliée ; les mains jointes construisent une relation lisible. Le contraste entre ces deux états donne du poids à un geste final très simple.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=Li1MW44YxfQ&t=4s",
+                "locator": "4–20s,planches0–1 :jambes/refletsetmultiplicationsdansespacemiroirs,tenueargentée ;pasmodefabricationinféré."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=Li1MW44YxfQ&t=216s",
+                "locator": "216–224s,planches12 :sixmembresenligne,mainsjointes,feuxd’artificesurlesécrans."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=LNo3F0tQyZ8&t=224s",
+                "locator": "224–234s,FullCamplanches12–13 :organisationensalleetlignecollectiveaufinal,présencesdistinctesetgestesdelien. DébutFullCamneprouvepasdécormiroirphysiquedanssalle."
+              }
+            ],
+            "extraSources": [
+              {
+                "url": "https://www.youtube.com/watch?v=LNo3F0tQyZ8",
+                "locator": "Autrepublicationofficielle2janvier14h25:24UTC,258s,15planches130images toutesexaminées. Mêmeprojet31décembre,dédoublonnédela1recaptation."
+              }
+            ],
+            "reread": "Block :deuxorganisationsdeforme ;Howard :imagepourlatélévisionetpointdevuedelasalle distincts.29planches255images de2captationsofficiellesréellementvues,pasécoute. L’angleporterefléts/liensmatérialisésparlesmains,distinctaespa4territoires/vestesblanchespublié16h. Ne pasattribuerespacemiroirauplateauphysique :pasvisibleFullCam. Pasdeprécaptationcertifiée niimpressiondepublicinventée. Dateprogramme31décembremaintenuemalgréFullCam2janvier. Quatrecouverturesvues,hq3portraitenblancmodeste480retenu,maxres1280hautplusdécolletéécarté. Score17surdeuxétatsrecoupés,aucuntexte deparoles.",
+            "url": "https://www.youtube.com/watch?v=Li1MW44YxfQ",
+            "image": "https://i.ytimg.com/vi/Li1MW44YxfQ/hq3.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=Li1MW44YxfQ",
+            "credit": "MBCkpop / NMIXX — image officielle de cette vidéo ; droits réservés.",
+            "cover_sha256": "fb82c7a5d659b825c6110133cea7ed06fa1f6b8c32a0dd43d3c08e65982d40ef",
+            "total": 17,
+            "decision": "approved_pending_publication"
+          },
+          {
+            "id": "tyra-jutai-ultimate-fighting-championship-roles-ring-2026",
+            "title": "Tyra Jutai : changer de rôle dans le même ring",
+            "video": "cgTZ2Jxa5yA",
+            "date": "2026-12-30T21:07:03Z",
+            "source": "Tyra Jutai",
+            "publisher": "https://femmusic.com/2026/12/31/tyra-jutai-ultimate-fighting-championship/",
+            "publisherLocator": "ArticleFEMMUSIC31décembre ouvertHTTP200 etlu :sortievidéoUltimateFightingChampionship,morceaude thewesternpreoccupation. Datefilm primaire30décembre21h07UTCconservée,article31décembrene laremplacepas. Aucunréalisateurindiquédansdescriptionofficielle,aucuninventé.",
+            "primaryLocator": "Filmofficiel201s,publié30décembre21h07:03UTC surTyraJutai. Douzeplanches102images à2secondes toutesvues. Costume/poingsbandés,gantsroses,pancartesROUND,ring/camionnette/champ vérifiés. Quatrecouverturesvues,hq2vestejaunecouverteetfondchamp retenue ;vignettemaxresvisageàpansementsécartée. Pasécoute nividéotéléchargée.",
+            "variant": "hq2",
+            "alt": "Tyra Jutai en veste jaune devant un champ, avec un petit objet dans la main ; image officielle du clip Ultimate Fighting Championship.",
+            "summary": "Dans le même ring, Tyra Jutai porte des gants de boxe, présente des pancartes de round et apparaît au bord des cordes. Les accessoires modifient sa fonction dans la scène. Un lieu unique peut ainsi mettre en jeu plusieurs places habituellement séparées.",
+            "essential": "Le ring est reconnaissable à son sol bleu, ses cordes et ses rideaux en fond. Tyra Jutai y apparaît les mains bandées, avec des gants roses, puis avec les panneaux qui annoncent les rounds. D’autres images la situent dans une camionnette et devant un champ.\n\nLe clip d’Ultimate Fighting Championship est paru le 30 décembre. Le titre appartient à the western preoccupation ; la nouveauté analysée concerne ici la vidéo.",
+            "intention": "L’ensemble peut se lire comme un jeu sur les places qu’une même personne peut occuper dans un spectacle de combat. Les poings protégés suggèrent l’engagement ; les panneaux numérotés inscrivent le corps dans la présentation du numéro.\n\nCette lecture porte sur les rôles rendus visibles par les objets. Elle ne prétend pas établir le récit exact d’un affrontement, ni attribuer à l’artiste une déclaration sur la féminité absente des sources consultées.",
+            "da": "Le décor garde une structure simple et stable. Les cordes définissent un espace à franchir et une limite contre laquelle le corps peut s’appuyer. Cette permanence rend particulièrement visibles les changements d’accessoires et de posture : le lieu reste reconnaissable pendant que la fonction du personnage varie.\n\n^^Un accessoire peut modifier le statut d’un corps sans changer toute la scène.^^ Les gants roses placent les mains dans une situation de combat ; la pancarte levée transforme la même présence en signal de passage d’un round au suivant. Les objets rendent ces deux usages distincts, à l’intérieur d’un environnement commun.\n\nLe contraste se prolonge hors du ring. La veste jaune et le sac à main installent une silhouette quotidienne devant le champ ; la camionnette porte le titre peint sur sa carrosserie. Le spectacle semble alors avoir ses lieux de passage et ses éléments transportables. Les images rapprochent plusieurs registres de représentation, sans exiger la reconstruction complète d’un grand événement sportif.",
+            "lesson": "^^Le rôle d’un personnage se construit aussi par ce que ses objets l’amènent à faire.^^ Quand le lieu reste stable, un changement d’accessoire devient plus perceptible. Ici, gants, cordes et panneaux organisent différentes relations entre un même corps et le spectacle de combat.",
+            "scores": {
+              "choice": 4,
+              "effect": 4,
+              "lesson": 4,
+              "evidence": 3,
+              "freshness": 2
+            },
+            "evidence": [
+              {
+                "url": "https://www.youtube.com/watch?v=cgTZ2Jxa5yA&t=50s",
+                "locator": "50–78s,planches2–4 :mainsbandées,cordes,gantsroses etapparitionpanneaudeROUND ;mêmeringbleu/rideaux."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=cgTZ2Jxa5yA&t=108s",
+                "locator": "108–122s,planches6 :panneaudeROUND,plansdusolbleu,puisvestejauneetsacdevantchamp. Deuxregistresdevêtements/positions."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=cgTZ2Jxa5yA&t=144s",
+                "locator": "144–162s,planches8–9 :panneauxROUND1/2/3,posturesdansring,gantsaupremierplan,camionnette. Pasordrechronologiqued’unmatchaffirmé."
+              }
+            ],
+            "reread": "Landis :costume/objet/statut ;Barnwell :décorstableetfonctions ;Howard :corpsdansspectaclecodifié. Douzeplanches102images réellementvues. Pascombatintégralouadversaireidentifiés ;onobserveplusieursfonctionsdupersonnage,pasunedémonstrationdeperformance sportiveréelle. Pasdeparolesreprises,nid’intentionféministeattribuéecommefait. Datefilm30décembre21h07UTC,l’article31décembredecouvertedistinctdela sortie. Quatrecouverturesvues :maxrespansements,hq1plusdécolletéécartés ;hq2portraitvestejaune couvert,mêmefilm,authentique480retenu. Pasimagedesubstitution,score17suraccessoireschangeantstatutdansmêmering.",
+            "url": "https://www.youtube.com/watch?v=cgTZ2Jxa5yA",
+            "image": "https://i.ytimg.com/vi/cgTZ2Jxa5yA/hq2.jpg",
+            "imageSource": "https://www.youtube.com/watch?v=cgTZ2Jxa5yA",
+            "credit": "Tyra Jutai — image officielle de cette vidéo ; droits réservés.",
+            "cover_sha256": "83676e67627607a30784da295adb96beb586ad8633e976b12213ab8fe8e12a76",
+            "total": 17,
+            "decision": "approved_pending_publication"
+          }
+        ],
+        "additional_candidates": [
+          {
+            "project": "MeyhemLauren LEMARCUS",
+            "url": "https://www.youtube.com/watch?v=KsMHIVGyiPY",
+            "date": "2027-01-01T05:00:16Z",
+            "score": 13,
+            "decision": "hold_stronger_project_specific_da",
+            "reason": "11/11planches99images à1seconde vues :voiture,restaurant rouge,vins etrepas,grosplansbijoux. Déco/nourrituresurtoutportraitplaisir/luxe,angleDAinterchangeable. Date primaireJan1UTCpréservée,métadonnéeslocalesDec31nefontpasanciennevidéo."
+          },
+          {
+            "project": "LilSlipz DontGetMeGassed",
+            "url": "https://www.youtube.com/watch?v=3hEt3spVtds",
+            "date": "2027-01-01T18:00:06Z",
+            "score": 13,
+            "decision": "hold_stronger_project_specific_da",
+            "reason": "8/8planches70images à2secondes vues ;groupecompact,palettebleue/écharpe,grandangleintérieur. Énergievisuelleordinaire,aucunprincipepropreassezfort. Titretraduit automatiquement dansrecherche recoupé parpublicationofficielleanglais."
+          },
+          {
+            "project": "Tezzus OWAY",
+            "url": "https://www.youtube.com/watch?v=XOCLUd4IS6c",
+            "date": "2027-01-01T20:01:48Z",
+            "score": 13,
+            "decision": "hold_stronger_project_specific_da",
+            "reason": "9/9planches81images à2secondes vues. VoyageJapon,famille,hôtel,restaurant ettypographies ;pasparolesreproduites. Écartpublic/privé repérablemaisdirectiongraphique insuffisammentspécifique pourapprouver."
+          },
+          {
+            "project": "YoungLyric JustSayin",
+            "url": "https://www.youtube.com/watch?v=GOK_SkzPkrQ",
+            "date": "2027-01-01T06:06:05Z",
+            "score": 13,
+            "decision": "hold_stronger_project_specific_da",
+            "reason": "12/12planches104images à2secondes vues :trône,or,canapé,décorsfantastiquesetdragon. ArticlesHipHopNinja/BIA808 lus,créditsprimairesvérifiés. Ornementationroyale resteprincipalementcodeprestige,pasnotemontéepourquota ;aucunprocédéIAcertifié."
+          },
+          {
+            "project": "MagdaleneRose TheTerrifyingRealityOfItAll",
+            "url": "https://www.youtube.com/watch?v=JYHqSk6IjYg",
+            "date": "2026-12-31T05:17:48Z",
+            "score": 13,
+            "decision": "hold_stronger_project_specific_da",
+            "reason": "11/11planches93images à2secondes vues. Performanceclub,microsvégétalisés,écrans detexte etvuespublic,groupe. Filmrécente différenttitreNov13,maisleçonDA encoretropfaible. Descriptioncontientparoles ;aucuneparolereprise."
+          },
+          {
+            "project": "LaineyWilson NewYearsEveMedley",
+            "url": "https://www.youtube.com/watch?v=w7_NihOaoa8",
+            "date": "2027-01-01T08:00:52Z",
+            "score": 13,
+            "decision": "hold_stronger_project_specific_da",
+            "reason": "Ancienneattented’étude résolue :9/9planches77images à5secondes réellementvues. TimesSquare,miroirsdorés/costumepailleté,country etfête ;paschoixDA assezpropre démontré. Numérolive distinct duclipRideAllNight déjàpublié,maisnonretenu."
+          },
+          {
+            "project": "Salmo CRIMINALE/ECLISSI LebonskiParkLive26",
+            "url": "https://www.youtube.com/watch?v=m0Kb2Zr3mZ8",
+            "date": "2027-01-02T11:00:15Z",
+            "decision": "exclude_recycled_old_show",
+            "reason": "8/8planches68images à5secondes vues,décorurbain puisregardabstrait. CréditsAndreaFolino/DavidePedrotti/ReefStudios primaireslus. RecoupementANSA/Sony/AllMusicItalia :concertjuillet2026,filmavantpremière14décembre. Nouvelextrait2janviernerajeunitpasproduction,aucunepublication récente de spectaclerevendiquée."
+          },
+          {
+            "project": "KiloKish negotiateV2",
+            "url": "https://www.youtube.com/watch?v=wVUVaR0u9As",
+            "date": "2026-12-30T15:33:09Z",
+            "decision": "exclude_outside_72h",
+            "reason": "Primairedate30décembre15h33UTC,plusde75h ;niimagesniécoute,crédisdescriptionlus seulement. DaveLaven portfolioouvertviaweb,nejustifiepasdaterlenouveaufilmau31décembre."
+          },
+          {
+            "project": "PLSN NoahKahan / TransSiberianOrchestraat30",
+            "decision": "hold_full_design_report_required",
+            "latest_retry": {
+              "checked_at": "2027-01-02T19:11:55.108Z",
+              "results": [
+                {
+                  "url": "https://mydigitalpublication.com/publication/?i=875620&p=38&view=issueViewer",
+                  "status": 202,
+                  "bytes": 0
+                },
+                {
+                  "url": "https://mydigitalpublication.com/publication/?i=875620&p=44&view=issueViewer",
+                  "status": 202,
+                  "bytes": 0
+                }
+              ]
+            },
+            "reason": "Deuxreportageshistoriques repris :HTTP202bytes0encorece20h. Aucuncontournement,pasreportagescompletsdéclaréslus."
+          },
+          {
+            "project": "Autresvetos16h",
+            "decision": "prior_quality_or_access_holds_preserved",
+            "reason": "PYRALUMENprovenancephotographiquenonétablie,CHISAprimaireLOGIN_REQUIRED,HyunjinShotaropreuvevisuelleabsente,MEPZ/Fetty/EastOvEden/CHANGE/B2Kqualité13maintenue. NMIXXaunouveaustatut :étudecomplèteetapprobationce20h. Pasnouvellerelecture desanciensfilmsprétendue."
+          },
+          {
+            "project": "36brief/33RSS",
+            "decision": "triage_not_new_publication",
+            "reason": "Listesréellesrelues aprèsrefresh :bilans2026,produits,noticesetinventaires/portfoliosancienssansnouvellesdates restentnonapprouvés. RecherchesexternesétenduesauxclipsUS/canadiensetTV,candidats faiblesévaluésavant sélectionfinale3."
+          }
+        ],
+        "visual_review": {
+          "yung": "10/10planches88images à2secondes vues,jusqu’augénérique. Bulletinmétéopuisforêt/airejeux/couloir,nuagesetpluieàintérieur. Quatrecouverturesvues,maxres1280habilléforestierretenu.",
+          "nmixx": "14/14planches125images captationoriginale et15/15planches130images FullCam,toutesà2secondes vues. Espacemiroirs n’estpasvisibleenFullCam :seulementdocumentéparversionTV,paslocaliséphysiquementparhypothèse. Lignefinalemainsjointesrecoupée. Quatrecouverturesvues,hq3portraitblanc480retenue poursobriété.",
+          "tyra": "12/12planches102images à2secondes vues :ring,gants,pancartes,camionnette/champ,plusieursrôles. Quatrecouverturesvues,hq2vestejaunecouverte480retenue,visagemaxresàpansementsécarté.",
+          "audio_listened": false,
+          "video_or_audio_downloaded": false
+        },
+        "additional_sources_opened": [
+          {
+            "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DkOJh7zFfxUQ&format=json",
+            "note": "Réponse publique oEmbed ouverteHTTP200 etlue :titreofficiel etchaîneYungBansVEVO. Date etcréditHighdeasProductions recoupés dansmétadonnées etdescription de la pageofficielle. L’articleHipHopDrops a renvoyé403,donc n’estpas déclarélu niutilisé comme preuve."
+          },
+          {
+            "url": "https://knote.fan/news/nmixx-birthday-wish-remixx-2026-mbc-gayo-daejejeon-mirrors-fireworks-stage-guide",
+            "note": "Compte-renduKNOTE2janvier07h45KST ouvert etlu :introauxmiroirs,numéroBirthdayWishRemixx etlignefinalemainsjointes. Deuxcaptationsofficiellesrecoupées,pageprogrammeMBCdéjàlue. La chanson estplusancienne :nouveautéconcernenuméro31décembre,pasnouveautitre."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=LNo3F0tQyZ8",
+            "locator": "Autrepublicationofficielle2janvier14h25:24UTC,258s,15planches130images toutesexaminées. Mêmeprojet31décembre,dédoublonnédela1recaptation."
+          },
+          {
+            "url": "https://femmusic.com/2026/12/31/tyra-jutai-ultimate-fighting-championship/",
+            "note": "ArticleFEMMUSIC31décembre ouvertHTTP200 etlu :sortievidéoUltimateFightingChampionship,morceaude thewesternpreoccupation. Datefilm primaire30décembre21h07UTCconservée,article31décembrene laremplacepas. Aucunréalisateurindiquédansdescriptionofficielle,aucuninventé."
+          }
+        ],
+        "novelty": "Troisidentitésnouvelles,deuxclips/unspectaclealternés. YungBansJan1,Tyrafilmdéc30etNMIXXnumérodéc31avecautrepublication2janvier. Datefilmconservée,morceauxplusanciensnonrajeunis. Aucunedes9identitésdejournéerepubliée. Troisretenusaprèsétudevisuellede7autresfilms/spectacles,plusvetoKiloKishetPLSN,niquotaniarrêtaupremierlot.",
+        "collection_scope": "182tentativescollectemécanique,162ouvertures,156inspections ;36brief/33RSStriés. Analysedesimagesfixes,pasécoutemusicale ni3050ouvragesprétendumentlus."
+      },
+      "resume_plan": {
+        "slot": "2027-01-02-20h",
+        "first_step": "publish_three_projects_then_exact_public_render",
+        "selected_project_ids": [
+          "yung-bans-standing-in-the-rain-meteo-interieure-2027",
+          "nmixx-birthday-wish-mbc-miroirs-corps-lies-2026",
+          "tyra-jutai-ultimate-fighting-championship-roles-ring-2026"
+        ]
+      },
+      "notes": "Créneau20héchu19hUTC,déclenché20h04Paris. Troisanalysesreluesprêtes,publicationetpreuvepubliqueexacte encoreàfaire. Journéepascomplèteavantpreuve."
     }
   },
   "next_wave_preparation": {
@@ -55464,7 +55813,7 @@
     "previous_publication_rechecked": true,
     "next_scheduled_slot": "2027-01-02-20h"
   },
-  "updated_at": "2027-01-02T17:35:36.295Z",
+  "updated_at": "2027-01-02T19:13:07.165Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -56455,20 +56804,20 @@
       "notes": "Les quatre créneaux du1janvier sont vérifiés : 6h repris tardivement avec4projets,12h avec3,16h avec3 et20h avec5. Quinze identités uniques. Journée4/4 en publications vérifiées, sans ponctualité parfaite car6h a été repris tard. Les créneaux historiques incomplets restent séparés."
     },
     "2027-01-02": {
-      "checked_at": "2027-01-02T17:34:51.289Z",
+      "checked_at": "2027-01-02T19:13:07.165Z",
       "verified_slots": [
         "2027-01-02-06h",
         "2027-01-02-12h",
         "2027-01-02-16h"
       ],
       "verified_new_projects": 9,
-      "incomplete_slots": [],
-      "upcoming_slots": [
+      "incomplete_slots": [
         "2027-01-02-20h"
       ],
+      "upcoming_slots": [],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": null,
+      "resume_priority": "2027-01-02-20h",
       "last_followup_checked_at": "2027-01-02T17:17:48.268Z",
       "last_followup_slot": "2027-01-02-16h",
       "last_followup_status": "incomplete",
