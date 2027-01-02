@@ -1210,59 +1210,47 @@
     "notes": "Collecte réelle et reprise de collecte vérifiées. Sélection éditoriale de 4 à 6 nouveaux projets et vérification des nouveaux visuels non achevées."
   },
   "latest_scheduled_wave": {
-    "id": "2027-01-01-20h",
-    "slot": "2027-01-01-20h",
-    "publication_commit": "e678ff5e64ba81bdd6565c420609035b6964b05a",
+    "id": "2027-01-02-06h",
     "status": "public_verified",
-    "published_at": "2027-01-01T19:13:55.659Z",
+    "publication_commit": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+    "published_at": "2027-01-02T10:43:48.804Z",
     "projects": [
-      "hali-lee-dont-look-at-me-hublot-regards-2027",
-      "raye-amma-absolutely-joy-ligne-partagee-nye-2027",
-      "jokair-linema-tout-est-ko-spectateur-ecrans-2027",
-      "yujin-woochan-only-one-cercle-solo-mbc-2026",
-      "wienners-raikou-costumes-deux-registres-2027"
+      "hinatazaka46-archive-memoire-objet-lumiere-2027",
+      "paris-infini-2027-corps-projete-echelle-monument",
+      "nikitha-tun-jotha-pavillon-costumes-regards-2027"
     ],
-    "count": 5,
-    "feed_count": 493,
-    "pages_run": 53186193434,
-    "render_run": 53186195225,
-    "verified_at": "2027-01-01T19:14:49.819Z",
-    "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53186193434",
-    "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53186195225",
-    "artifact_id": 18420527041,
-    "artifact_sha256": "222496a7f55269486a0ca9ba983a025c1fa72340bea6a9830a677ec894be2bd0",
-    "proof_head": "e678ff5e64ba81bdd6565c420609035b6964b05a",
-    "proof_base": "fc17bda359d3bcd84923bc7bc0f67e8dd013ed71",
+    "count": 3,
+    "feed_count": 496,
+    "verified_at": "2027-01-02T10:45:08.087Z",
+    "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53286324239",
+    "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53286325128",
+    "artifact_id": 18461276007,
+    "artifact_sha256": "2ab02ed0a0f076625b800b7936eeaeb968067ba1f4a52f44e640ff858b593924",
+    "proof_head": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+    "proof_base": "5c87e3673ff075d69cc991423536410f8ceb12da",
     "verified_new_projects": [
-      "hali-lee-dont-look-at-me-hublot-regards-2027",
-      "raye-amma-absolutely-joy-ligne-partagee-nye-2027",
-      "jokair-linema-tout-est-ko-spectateur-ecrans-2027",
-      "yujin-woochan-only-one-cercle-solo-mbc-2026",
-      "wienners-raikou-costumes-deux-registres-2027"
+      "hinatazaka46-archive-memoire-objet-lumiere-2027",
+      "paris-infini-2027-corps-projete-echelle-monument",
+      "nikitha-tun-jotha-pavillon-costumes-regards-2027"
     ],
     "verified_editorial_interest": [
       {
-        "project_id": "hali-lee-dont-look-at-me-hublot-regards-2027",
-        "text": "Le décor prolonge le sujet lorsqu’il organise lui-même les façons de regarder."
+        "project_id": "hinatazaka46-archive-memoire-objet-lumiere-2027",
+        "text": "Le même objet change de valeur quand il passe du stockage à l’éclairage."
       },
       {
-        "project_id": "raye-amma-absolutely-joy-ligne-partagee-nye-2027",
-        "text": "La proximité des invitées devient visible parce qu’elles partagent la même ligne que l’artiste qui les accueille."
+        "project_id": "paris-infini-2027-corps-projete-echelle-monument",
+        "text": "Une figure humaine transforme l’échelle perçue d’un monument sans en effacer la forme."
       },
       {
-        "project_id": "jokair-linema-tout-est-ko-spectateur-ecrans-2027",
-        "text": "Le film donne une place dans le décor à celui qui reçoit les images."
-      },
-      {
-        "project_id": "yujin-woochan-only-one-cercle-solo-mbc-2026",
-        "text": "La lumière lui donne un territoire propre, au lieu de le définir uniquement par sa place auprès de Yujin."
-      },
-      {
-        "project_id": "wienners-raikou-costumes-deux-registres-2027",
-        "text": "Le costume sert de passage entre le personnage du récit et la présence du groupe."
+        "project_id": "nikitha-tun-jotha-pavillon-costumes-regards-2027",
+        "text": "Un costume peut appartenir à la palette commune tout en changeant la place d’une personne dans le regard."
       }
     ],
-    "trigger": "scheduled_editorial_wave"
+    "slot": "2027-01-02-06h",
+    "pages_run": 53286324239,
+    "render_run": 53286325128,
+    "trigger": "scheduled_editorial_wave_delayed"
   },
   "latest_scheduled_wave_16h": {
     "id": "2027-01-01-16h",
@@ -6210,13 +6198,55 @@
           }
         ],
         "trigger": "scheduled_editorial_wave"
+      },
+      {
+        "id": "2027-01-02-06h",
+        "status": "public_verified",
+        "publication_commit": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+        "published_at": "2027-01-02T10:43:48.804Z",
+        "projects": [
+          "hinatazaka46-archive-memoire-objet-lumiere-2027",
+          "paris-infini-2027-corps-projete-echelle-monument",
+          "nikitha-tun-jotha-pavillon-costumes-regards-2027"
+        ],
+        "count": 3,
+        "feed_count": 496,
+        "verified_at": "2027-01-02T10:45:08.087Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53286324239",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53286325128",
+        "artifact_id": 18461276007,
+        "artifact_sha256": "2ab02ed0a0f076625b800b7936eeaeb968067ba1f4a52f44e640ff858b593924",
+        "proof_head": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+        "proof_base": "5c87e3673ff075d69cc991423536410f8ceb12da",
+        "verified_new_projects": [
+          "hinatazaka46-archive-memoire-objet-lumiere-2027",
+          "paris-infini-2027-corps-projete-echelle-monument",
+          "nikitha-tun-jotha-pavillon-costumes-regards-2027"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "hinatazaka46-archive-memoire-objet-lumiere-2027",
+            "text": "Le même objet change de valeur quand il passe du stockage à l’éclairage."
+          },
+          {
+            "project_id": "paris-infini-2027-corps-projete-echelle-monument",
+            "text": "Une figure humaine transforme l’échelle perçue d’un monument sans en effacer la forme."
+          },
+          {
+            "project_id": "nikitha-tun-jotha-pavillon-costumes-regards-2027",
+            "text": "Un costume peut appartenir à la palette commune tout en changeant la place d’une personne dans le regard."
+          }
+        ]
       }
     ],
     "current_recovery": {
       "slot": "2027-01-02-06h",
-      "status": "editorial_reviewed_pending_publication",
-      "published_count": 0,
-      "public_render_verified": false
+      "status": "public_verified",
+      "publication_commit": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+      "published_count": 3,
+      "public_render_verified": true,
+      "verified_at": "2027-01-02T10:45:08.087Z",
+      "proof": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53286325128"
     }
   },
   "scheduled_wave_recovery": {
@@ -53501,12 +53531,12 @@
       "slot": "2027-01-02-06h",
       "due_at": "2027-01-02T05:00:00Z",
       "followup_triggered_at": "2027-01-02T10:31:11.756Z",
-      "checked_at": "2027-01-02T10:43:48.251Z",
-      "status": "incomplete",
-      "stage": "editorial_reviewed_pending_publication",
-      "published_count": 0,
-      "public_render_verified": false,
-      "resume_required": true,
+      "checked_at": "2027-01-02T10:46:34.706Z",
+      "status": "completed",
+      "stage": "public_verified",
+      "published_count": 3,
+      "public_render_verified": true,
+      "resume_required": false,
       "repository_identity": {
         "full_name": "christopheinalco-crypto/storyboard-radar-da.",
         "id": 1449156184
@@ -53644,20 +53674,26 @@
         "active_collectors": [],
         "user_action_required": false,
         "notification_required": false,
-        "note": "Suivi déclenché11h31Paris : dernier créneau échu6h,12h encore à venir. Aucun registre de vague6h ni projet associé trouvé après récupération distante. Dernière publication réelle1janvier20h encore conforme : preuveZIP relue directement, cinq identités exactes, empreinte GitHub et troisJSON publics concordants ; elle ne compte pas pour2janvier6h. Rapports cohérents mais périmés depuis environ13heures,aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire, sans intervention utilisateur."
+        "note": "Suivi déclenché11h31Paris : dernier créneau échu6h,12h encore à venir. Aucun registre de vague6h ni projet associé trouvé après récupération distante. Dernière publication réelle1janvier20h encore conforme : preuveZIP relue directement, cinq identités exactes, empreinte GitHub et troisJSON publics concordants ; elle ne compte pas pour2janvier6h. Rapports cohérents mais périmés depuis environ13heures,aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire, sans intervention utilisateur.",
+        "resolution": {
+          "status": "resolved_by_later_editorial_wave",
+          "resolved_at": "2027-01-02T10:46:35.630Z",
+          "publication_commit": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+          "verified_at": "2027-01-02T10:45:08.087Z",
+          "render_run": 53286325128,
+          "artifact_id": 18461276007,
+          "count": 3,
+          "original_missing_observation_preserved": true
+        }
       },
       "last_followup_checked_at": "2027-01-02T10:32:24.444Z",
       "last_followup_status": "incomplete",
       "resume_plan": {
         "slot": "2027-01-02-06h",
-        "first_step": "publish_three_projects_then_exact_public_render",
-        "selected_project_ids": [
-          "hinatazaka46-archive-memoire-objet-lumiere-2027",
-          "paris-infini-2027-corps-projete-echelle-monument",
-          "nikitha-tun-jotha-pavillon-costumes-regards-2027"
-        ]
+        "first_step": "completed",
+        "completed_at": "2027-01-02T10:45:08.087Z"
       },
-      "notes": "Rattrapage6h aprèssuivi11h31Paris ayantconstatéabsencedevague. Troisanalysesreluesprêtes ;publicationetpreuvepubliqueexacte encoreàfaire. Observationinitialeetfollowup conservés.12hrestedistinct.",
+      "notes": "Créneau6h repris après observation de vague manquante11h31Paris. Troisidentités inédites publiées11h43Paris,preuveexacte11h45. verification.json réellement lu directement dans ZIP : head804964d etbase5c87e36 exacts, troisprojetsetcartes exacts,empreinteGitHub concordante. Quatrecaptures réellement vues. Deuxclips etunspectacle alternés ;aucunevague12h anticipée. Observationinitiale conservée etrésolutionajoutée.",
       "check_history": [
         {
           "checked_at": "2027-01-02T10:32:24.444Z",
@@ -53725,7 +53761,7 @@
       ],
       "editorial_checkin_at": "2027-01-02T10:34:11.738Z",
       "research_audit": {
-        "status": "editorial_reviewed_pending_publication",
+        "status": "completed_with_exact_public_proof",
         "reviewed_at": "2027-01-02T10:43:48.251Z",
         "reviewed_candidates": [
           {
@@ -53778,7 +53814,7 @@
             "credit": "Hinatazaka46 / IKERU inc. — image officielle de cette vidéo ; droits réservés.",
             "cover_sha256": "3ca7dbde9affc8739e515b2fa2fc9acc934e6cc30b05dc935e90a5398118adb8",
             "total": 19,
-            "decision": "approved_pending_publication"
+            "decision": "published_public_verified"
           },
           {
             "id": "paris-infini-2027-corps-projete-echelle-monument",
@@ -53825,7 +53861,7 @@
             "credit": "Ville de Paris / France Télévisions — image officielle de cette vidéo ; droits réservés.",
             "cover_sha256": "0dbd060f2e2e58c08ecc2c065b730b2abc0aa7b1f5ca5c82d3f7ce783985050f",
             "total": 17,
-            "decision": "approved_pending_publication"
+            "decision": "published_public_verified"
           },
           {
             "id": "nikitha-tun-jotha-pavillon-costumes-regards-2027",
@@ -53871,7 +53907,7 @@
             "credit": "Think Music India / PR Show / The Alpha Unit — image officielle de cette vidéo ; droits réservés.",
             "cover_sha256": "40117e1c456ada4cfc6e322f5ffea8a94dd50f7c6a8d0e0fb884629030716307",
             "total": 17,
-            "decision": "approved_pending_publication"
+            "decision": "published_public_verified"
           }
         ],
         "visual_review": {
@@ -53946,90 +53982,153 @@
         ],
         "novelty": "Troisidentitésinédites :Hinatazaka46Archive,Parisinfini2027,TunJothaNikitha. Deuxclips etunspectacle,ordreclip/spectacle/clip. DédoublonnageURL/vidéo etnoms dansles3JSON. Les3dates sontdans72heures.",
         "collection_scope": "182sources tentées mécaniquement,161ouvertes,158pages inspectées,36pistes et38RSS relus. Cinqfilmscomplets étudiésparimagesfixes ;troisanalysesapprouvées. Paslectureprofonde182sourcesni3050ouvragesrevendiquée."
-      }
+      },
+      "publication": {
+        "id": "2027-01-02-06h",
+        "status": "public_verified",
+        "publication_commit": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+        "published_at": "2027-01-02T10:43:48.804Z",
+        "projects": [
+          "hinatazaka46-archive-memoire-objet-lumiere-2027",
+          "paris-infini-2027-corps-projete-echelle-monument",
+          "nikitha-tun-jotha-pavillon-costumes-regards-2027"
+        ],
+        "count": 3,
+        "feed_count": 496,
+        "verified_at": "2027-01-02T10:45:08.087Z",
+        "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53286324239",
+        "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53286325128",
+        "artifact_id": 18461276007,
+        "artifact_sha256": "2ab02ed0a0f076625b800b7936eeaeb968067ba1f4a52f44e640ff858b593924",
+        "proof_head": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+        "proof_base": "5c87e3673ff075d69cc991423536410f8ceb12da",
+        "verified_new_projects": [
+          "hinatazaka46-archive-memoire-objet-lumiere-2027",
+          "paris-infini-2027-corps-projete-echelle-monument",
+          "nikitha-tun-jotha-pavillon-costumes-regards-2027"
+        ],
+        "verified_editorial_interest": [
+          {
+            "project_id": "hinatazaka46-archive-memoire-objet-lumiere-2027",
+            "text": "Le même objet change de valeur quand il passe du stockage à l’éclairage."
+          },
+          {
+            "project_id": "paris-infini-2027-corps-projete-echelle-monument",
+            "text": "Une figure humaine transforme l’échelle perçue d’un monument sans en effacer la forme."
+          },
+          {
+            "project_id": "nikitha-tun-jotha-pavillon-costumes-regards-2027",
+            "text": "Un costume peut appartenir à la palette commune tout en changeant la place d’une personne dans le regard."
+          }
+        ],
+        "slot": "2027-01-02-06h",
+        "pages_run": 53286324239,
+        "render_run": 53286325128,
+        "trigger": "scheduled_editorial_wave_delayed"
+      },
+      "publication_verification": {
+        "pages": {
+          "run_id": 53286324239,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9"
+        },
+        "chromium": {
+          "run_id": 53286325128,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9"
+        },
+        "artifact_digest_matches_github": true,
+        "commit_exactly_three_editorial_files": true,
+        "verified_new_projects_exact": true,
+        "generic_render_not_counted": true,
+        "public_three_json_equal_editorial_commit": true
+      },
+      "public_visual_review": {
+        "checked_at": "2027-01-02T10:46:34.706Z",
+        "screenshots_viewed": 3,
+        "flux_screenshots_viewed": 1,
+        "run_id": 53286325128,
+        "verification_json_read": true,
+        "verification_json_read_directly_from_zip": true,
+        "artifact_digest_verified": true,
+        "exact_verified_new_projects": [
+          "hinatazaka46-archive-memoire-objet-lumiere-2027",
+          "paris-infini-2027-corps-projete-echelle-monument",
+          "nikitha-tun-jotha-pavillon-costumes-regards-2027"
+        ],
+        "result": "Les trois cartes et le flux ont réellement été examinés : bloc lumineuxArchive, corpsprojeté surArc etportraitTunJotha ennoir chargés, fidèles aux couvertures originalesretenues. Décryptagesouverts, idéesDA spécifiquesetsurlignages visibles. Pas de schéma ni substitution générée ajoutée. Limite toujours observée : bandeaufixe recouvreuneportiondescaptureslongues, notamment L’essentiel ;capturen’estpasunevuesansrecouvrement. Vignettes480avecbandesnoiresagrandies, définitionlimitéeacceptée.",
+        "capture_limit": "Le bandeau fixe recouvre une bande des captures longues, dont L’essentiel ; trois autres sections et surlignages sont lisibles. Vignettes officielles480 agrandies et bandes noires, définition limitée. Cette limite de capture ne prouve pas une perte du texte dans le décryptage."
+      },
+      "on_time": false,
+      "delay_reason_observed": "Aucune publication6h observée au suivi11h31Paris, reprise éditoriale déclenchée11h34. Cause exacte du déclenchement tardif non établie."
     }
   },
   "next_wave_preparation": {
-    "slot": "2027-01-02-06h",
-    "previous_slot": "2027-01-01-20h",
-    "checked_at": "2027-01-01T19:16:49.797Z",
-    "status": "missing_morning_wave_editorial_recovery_required",
-    "already_published_previous_day": [
-      "underscores-innuendo-hotel-accessoires-roles-2026",
-      "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
-      "sza-scorsese-baby-daddy-aerobic-protheses-2026",
-      "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026",
-      "adela-nasty-dirty-gross-cadres-proximite-2026",
-      "londres-nouvel-an-2027-roue-ligne-fleuve",
-      "lainey-wilson-ride-all-night-prairie-boule-disco-2026",
-      "monaki-gloryday-coffre-miroir-amitie-2027",
-      "sydney-nouvel-an-2027-pont-rideau-lumiere",
-      "jj-lin-promise-dawn-glace-coulisses-2027",
-      "hali-lee-dont-look-at-me-hublot-regards-2027",
-      "raye-amma-absolutely-joy-ligne-partagee-nye-2027",
-      "jokair-linema-tout-est-ko-spectateur-ecrans-2027",
-      "yujin-woochan-only-one-cercle-solo-mbc-2026",
-      "wienners-raikou-costumes-deux-registres-2027"
+    "slot": "2027-01-02-12h",
+    "previous_slot": "2027-01-02-06h",
+    "checked_at": "2027-01-02T10:46:35.630Z",
+    "status": "awaiting_scheduled_slot",
+    "already_published_today": [
+      "hinatazaka46-archive-memoire-objet-lumiere-2027",
+      "paris-infini-2027-corps-projete-echelle-monument",
+      "nikitha-tun-jotha-pavillon-costumes-regards-2027"
     ],
     "excluded_existing_primary_ids": [
-      "IpqFRbfoCkM",
-      "fKRtoKhg8Qw",
-      "qkyh-S0oG58",
-      "cQDC8U5HQwU",
-      "pBAsgq4C7y0",
-      "M-HzzLqE8O0",
-      "5TJ66tBa8nU",
-      "duza_VBS01Y",
-      "AqN4OWOlQkA",
-      "SZcACWEpHO8",
-      "o43JJbVFza0",
-      "c30wS05Zm4s",
-      "Hao21HDjGs0",
-      "6xw7inF1GiE",
-      "72z7qM3Cgws"
+      "psnFLHL3tJs",
+      "GOQ4QHV-18Y",
+      "ltvCiW_BGyU"
     ],
     "candidate_handoff": [
       {
-        "project": "La Rvfleuze Poupée",
-        "url": "https://www.youtube.com/watch?v=CURa7CoR6pY",
-        "date": "2027-01-01T16:59:35Z",
-        "decision": "hold_stronger_project_specific_da",
+        "project": "B2K TODAY",
+        "url": "https://www.youtube.com/watch?v=0F2m_SpfR6k",
+        "date": "2027-01-02T01:01:34Z",
         "score": 13,
-        "reason": "Douze planches intégrales vues. SaadMoon réalisé ; contraste neige/feu et signesdeluxe,hélicoptère/motoneige/ski. Décor cohérent, mais enseignement DA encore tropgénéral pourpublier. Teaser30pas confondu avecfilmcomplet sorti18hParis."
+        "decision": "hold_stronger_project_specific_da",
+        "reason": "Parcoursintégralparimagesfixesvu. Apparences etlieu ne démontrentpasencore enseignementassezspécifique."
       },
       {
-        "project": "Hong Kong robots NewYear2027",
-        "url": "https://www.youtube.com/watch?v=MeqndRUbR34",
-        "decision": "hold_actual_robot_visual_evidence",
-        "reason": "23planches intégrales deCRUX/APTV vues. Le titreannonce desrobotsmais lecontenu observé présenteKellyChen,feuxetprésentateurs,avec répétition enfindu fichier. CommuniquésHKTBprévisionnels ne prouventpaslexécutiondu numérorobots. Pasannonce transformée enanalysedeperformancevue."
+        "project": "Babyface Ray BonVoyage",
+        "url": "https://www.youtube.com/watch?v=kxjUPYtdzzA",
+        "date": "2026-12-31T20:05:32Z",
+        "decision": "hold_second_reading_before_new_slot",
+        "reason": "Parcoursintégralvu. Distorsioncirculaire etsilhouetteidentifiable constituentpiste ; mieuxétayerrapportartiste/ville avantpublication. Pasajoutquatrièmeclip rompantalternance."
       },
       {
-        "project": "Hyunjin x Shotaro SmackTalk MBC",
-        "url": "https://www.youtube.com/watch?v=hLPsesOjMGQ",
-        "date": "2027-01-01T10:52:26Z",
+        "project": "FettyPFranklin/TrapDickey RippinandRunnin",
+        "url": "https://www.youtube.com/watch?v=HIE5koojgeI",
+        "date": "2027-01-01T15:00:08Z",
         "decision": "hold_full_visual_review_required",
-        "reason": "Filmofficiel retrouvéparrecherchecoréenne, résout identitémais paslecture : métadonnéesUNPLAYABLE sansstoryboard, maxres seulevue. Pascontournement ; textesdécrivantmouvements ne remplacentpaslectureprimaire."
+        "reason": "Métadonnéesetarticle lus ;planchesdisponiblesmaisnonexaminées. Pascritiqueformelle depuisseultexte."
       },
       {
-        "project": "Wooyoung x Bailey I Need A Girl",
-        "url": "https://www.youtube.com/watch?v=c-ptjM-CkvY",
-        "date": "2026-12-31T13:26:45Z",
-        "decision": "hold_stronger_project_specific_da",
-        "score": 13,
-        "reason": "Neufplanches intégrales vues. Costumesduo etlumière permettentdedécrire formations, mais enseignement spécifique insuffisant ; pasremplissagepouratteindresept."
+        "project": "HyunjinxShotaro SmackTalk",
+        "url": "https://www.youtube.com/watch?v=hLPsesOjMGQ",
+        "decision": "hold_full_visual_review_required",
+        "reason": "Nouvelessaimétadonnéespublic : toujoursaucunstoryboard. Aucuncontournement."
       },
       {
-        "project": "PLSN NoahKahan / TransSiberianOrchestraat30",
-        "decision": "hold_design_report_still_unverified",
-        "reason": "Pistesdéjàconsignées reprises :liensédition875620p38/44 etdernierHTTP202sanslectureintégrale conservés. Pasnouvellelecture ni nouveautéDA annoncée surseule dated’article."
+        "project": "MykeTowersELPADRINO/JaneRemoverPush/AkinaNakamoriFAKE",
+        "decision": "excluded_outside_72h",
+        "reason": "Datesprimaires24/25/24décembre ;bilanhebdomadaire1janvier ne rajeunitpaslesfilms."
+      },
+      {
+        "project": "BoatOatCHANGE",
+        "decision": "hold_future_premiere_at_research",
+        "reason": "Premièreannoncée2janvier11hUTC,encorefutureaucontrôle10h34–10h42. Àrevérifierpour12h,aucuneprépublication."
+      },
+      {
+        "project": "36brief/38RSS",
+        "decision": "triage_not_new_publication",
+        "reason": "Listes etextraits relus. Bilansannuels,produits,annoncesetportfolios sansdatenouvelle ne deviennentpasautomatiquementnouvellesfiches. PLSNNoahKahan/Tso :ancienblocageHTTP202sanslectureintégraleconservé,pasnouvellenouveautéDAétablie."
       }
     ],
-    "first_step": "Rafraîchir les rapports périmés, reprendre la sélection6h puis vérifier toute publication ; préserver le créneau12h distinct.",
-    "historical_recovery_separate": true,
-    "last_followup_checked_at": "2027-01-02T10:32:24.444Z",
-    "next_scheduled_slot": "2027-01-02-12h"
+    "first_step": "À12h traiter unevaguedistincte :recontrôlerfraîcheur,dédoublonner3nouvellesidentités,examinerBabyface/Fettyetnouveauxspectacles ;BoatOat necomptequ’aprèsvraiepremière11hUTC. Lesvetoqualitéetpreuverestentactifs.",
+    "historical_recovery_separate": true
   },
-  "updated_at": "2027-01-02T10:43:48.251Z",
+  "updated_at": "2027-01-02T10:46:35.630Z",
   "automation_timing_guard": {
     "updated_at": "2026-11-29T19:07:02.120Z",
     "automation_id": "radar-da-veille-ditoriale",
@@ -54052,6 +54151,20 @@
       "public_proof_run": 46358116846,
       "verified_at": "2026-11-30T05:13:49.991Z",
       "scope": "Premier déclenchement anticipé observé et abouti pour 6 h ; ne vaut pas garantie des quatre prochaines vagues."
+    },
+    "latest_configuration_check": {
+      "checked_at": "2027-01-02T10:46:35.630Z",
+      "automation_id": "radar-da-veille-ditoriale",
+      "method": "specific_local_automation_toml_read_after_app_view",
+      "status": "ACTIVE",
+      "hours_paris": [
+        6,
+        12,
+        16,
+        20
+      ],
+      "schedule_changed": false,
+      "note": "Configurationlocale active aux4horaires lue. Aucunecausedeabsencedevague6h établie ;nepasconfondreconfigvalide etgarantiededéclenchement. La reprise6h estvérifiée11h45Paris."
     }
   },
   "local_collection_recovery": {
@@ -55006,12 +55119,12 @@
       "notes": "Les quatre créneaux du1janvier sont vérifiés : 6h repris tardivement avec4projets,12h avec3,16h avec3 et20h avec5. Quinze identités uniques. Journée4/4 en publications vérifiées, sans ponctualité parfaite car6h a été repris tard. Les créneaux historiques incomplets restent séparés."
     },
     "2027-01-02": {
-      "checked_at": "2027-01-02T10:32:24.444Z",
-      "verified_slots": [],
-      "verified_new_projects": 0,
-      "incomplete_slots": [
+      "checked_at": "2027-01-02T10:46:34.706Z",
+      "verified_slots": [
         "2027-01-02-06h"
       ],
+      "verified_new_projects": 3,
+      "incomplete_slots": [],
       "upcoming_slots": [
         "2027-01-02-12h",
         "2027-01-02-16h",
@@ -55019,11 +55132,21 @@
       ],
       "all_four_daily_slots_complete": false,
       "all_four_daily_slots_on_time": false,
-      "resume_priority": "2027-01-02-06h",
+      "resume_priority": null,
       "last_followup_checked_at": "2027-01-02T10:32:24.444Z",
       "last_followup_slot": "2027-01-02-06h",
-      "last_followup_status": "incomplete",
-      "notes": "Créneau6h échu sans publication observée au suivi11h31Paris. Aucune fiche du1janvier reportée au2janvier.12h/16h/20h restent à venir ; rattrapage6h séparé."
+      "last_followup_status": "incomplete_observation_later_resolved",
+      "notes": "Unevague vérifiéepour2janvier :6hrepristardivement,3identitésuniques.12h/16h/20h restentdistinctsetàvenir. Journéepasencorecomplète,ponctualitéparfaiteimpossiblepour6h. Lesrattrapageshistoriques restentouverts séparément.",
+      "last_followup_resolution": {
+        "status": "resolved_by_later_editorial_wave",
+        "resolved_at": "2027-01-02T10:46:35.630Z",
+        "publication_commit": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+        "verified_at": "2027-01-02T10:45:08.087Z",
+        "render_run": 53286325128,
+        "artifact_id": 18461276007,
+        "count": 3,
+        "original_missing_observation_preserved": true
+      }
     }
   },
   "public_render_format_recovery": {
@@ -55371,7 +55494,7 @@
   "followup_recovery": {
     "checked_at": "2027-01-02T10:32:24.444Z",
     "slot": "2027-01-02-06h",
-    "priority": "2027-01-02-06h",
+    "priority": null,
     "other_incomplete_slots": [
       "2026-11-18-06h",
       "2026-11-18-12h",
@@ -55421,13 +55544,13 @@
       "2026-12-30-16h",
       "2026-12-31-12h"
     ],
-    "next_action": "Reprendre6h avec rafraîchissement des sources/RSS puis sélection et publication contrôlée ; traiter12h séparément dès son échéance. Aucune fiche publiée par cette alerte.",
+    "next_action": "Traiter12h séparément àsonéchéance ;historique descréneauxnonrésolus conservé.",
     "publications_during_alert": 0,
     "notification_required": false,
-    "status": "morning_followup_missing_editorial_wave",
+    "status": "morning_followup_recovered_by_later_editorial_wave",
     "last_verified_publication_commit": "e678ff5e64ba81bdd6565c420609035b6964b05a",
     "last_verified_publication_count": 5,
-    "collection_refresh_required": true,
+    "collection_refresh_required": false,
     "user_action_required": false,
     "note": "Suivi déclenché11h31Paris : dernier créneau échu6h,12h encore à venir. Aucun registre de vague6h ni projet associé trouvé après récupération distante. Dernière publication réelle1janvier20h encore conforme : preuveZIP relue directement, cinq identités exactes, empreinte GitHub et troisJSON publics concordants ; elle ne compte pas pour2janvier6h. Rapports cohérents mais périmés depuis environ13heures,aucun collecteur actif. Cette alerte ne publie aucune fiche et ne déclare pas de vague terminée à zéro. Reprise éditoriale nécessaire, sans intervention utilisateur.",
     "resolution": {
@@ -55442,17 +55565,15 @@
       "original_followup_preserved": true
     },
     "latest_editorial_verified": {
-      "slot": "2027-01-01-20h",
-      "publication_commit": "e678ff5e64ba81bdd6565c420609035b6964b05a",
+      "slot": "2027-01-02-06h",
+      "publication_commit": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
       "projects": [
-        "hali-lee-dont-look-at-me-hublot-regards-2027",
-        "raye-amma-absolutely-joy-ligne-partagee-nye-2027",
-        "jokair-linema-tout-est-ko-spectateur-ecrans-2027",
-        "yujin-woochan-only-one-cercle-solo-mbc-2026",
-        "wienners-raikou-costumes-deux-registres-2027"
+        "hinatazaka46-archive-memoire-objet-lumiere-2027",
+        "paris-infini-2027-corps-projete-echelle-monument",
+        "nikitha-tun-jotha-pavillon-costumes-regards-2027"
       ],
-      "verified_at": "2027-01-01T19:14:49.819Z",
-      "artifact_id": 18420527041
+      "verified_at": "2027-01-02T10:45:08.087Z",
+      "artifact_id": 18461276007
     },
     "historical_priority": "2026-12-10-12h",
     "resolution_history": [
@@ -55603,6 +55724,25 @@
         "render_run": 53117075707,
         "artifact_id": 18392711373,
         "preserves_original_missing_observation": true,
+        "user_action_required": false
+      },
+      {
+        "slot": "2027-01-02-06h",
+        "original_followup_checked_at": "2027-01-02T10:32:24.444Z",
+        "original_status": "incomplete",
+        "status": "resolved_by_later_editorial_wave",
+        "resolved_at": "2027-01-02T10:46:35.630Z",
+        "publication_commit": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+        "verified_at": "2027-01-02T10:45:08.087Z",
+        "render_run": 53286325128,
+        "artifact_id": 18461276007,
+        "count": 3,
+        "original_missing_observation_preserved": true,
+        "projects": [
+          "hinatazaka46-archive-memoire-objet-lumiere-2027",
+          "paris-infini-2027-corps-projete-echelle-monument",
+          "nikitha-tun-jotha-pavillon-costumes-regards-2027"
+        ],
         "user_action_required": false
       }
     ],
@@ -61967,7 +62107,17 @@
     "historical_resume_priority": "2026-12-31-12h",
     "current_slot_published_count": 0,
     "last_verified_publication_slot": "2027-01-01-20h",
-    "next_scheduled_slot": "2027-01-02-12h"
+    "next_scheduled_slot": "2027-01-02-12h",
+    "current_slot_resolution": {
+      "status": "resolved_by_later_editorial_wave",
+      "resolved_at": "2027-01-02T10:46:35.630Z",
+      "publication_commit": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+      "verified_at": "2027-01-02T10:45:08.087Z",
+      "render_run": 53286325128,
+      "artifact_id": 18461276007,
+      "count": 3,
+      "original_missing_observation_preserved": true
+    }
   },
   "next_wave_preparation_history": [
     {
@@ -67594,56 +67744,130 @@
       ],
       "first_step": "À20hParis vérifier fraîcheur et rechercher de nouvelles identités ; conserver veto qualité des pistes faibles et poursuivre recherche des scènes récentes. JJLin et Sydney ont déjà été publiés, ne pas recycler.",
       "historical_recovery_separate": true
+    },
+    {
+      "slot": "2027-01-02-06h",
+      "previous_slot": "2027-01-01-20h",
+      "checked_at": "2027-01-01T19:16:49.797Z",
+      "status": "missing_morning_wave_editorial_recovery_required",
+      "already_published_previous_day": [
+        "underscores-innuendo-hotel-accessoires-roles-2026",
+        "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
+        "sza-scorsese-baby-daddy-aerobic-protheses-2026",
+        "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026",
+        "adela-nasty-dirty-gross-cadres-proximite-2026",
+        "londres-nouvel-an-2027-roue-ligne-fleuve",
+        "lainey-wilson-ride-all-night-prairie-boule-disco-2026",
+        "monaki-gloryday-coffre-miroir-amitie-2027",
+        "sydney-nouvel-an-2027-pont-rideau-lumiere",
+        "jj-lin-promise-dawn-glace-coulisses-2027",
+        "hali-lee-dont-look-at-me-hublot-regards-2027",
+        "raye-amma-absolutely-joy-ligne-partagee-nye-2027",
+        "jokair-linema-tout-est-ko-spectateur-ecrans-2027",
+        "yujin-woochan-only-one-cercle-solo-mbc-2026",
+        "wienners-raikou-costumes-deux-registres-2027"
+      ],
+      "excluded_existing_primary_ids": [
+        "IpqFRbfoCkM",
+        "fKRtoKhg8Qw",
+        "qkyh-S0oG58",
+        "cQDC8U5HQwU",
+        "pBAsgq4C7y0",
+        "M-HzzLqE8O0",
+        "5TJ66tBa8nU",
+        "duza_VBS01Y",
+        "AqN4OWOlQkA",
+        "SZcACWEpHO8",
+        "o43JJbVFza0",
+        "c30wS05Zm4s",
+        "Hao21HDjGs0",
+        "6xw7inF1GiE",
+        "72z7qM3Cgws"
+      ],
+      "candidate_handoff": [
+        {
+          "project": "La Rvfleuze Poupée",
+          "url": "https://www.youtube.com/watch?v=CURa7CoR6pY",
+          "date": "2027-01-01T16:59:35Z",
+          "decision": "hold_stronger_project_specific_da",
+          "score": 13,
+          "reason": "Douze planches intégrales vues. SaadMoon réalisé ; contraste neige/feu et signesdeluxe,hélicoptère/motoneige/ski. Décor cohérent, mais enseignement DA encore tropgénéral pourpublier. Teaser30pas confondu avecfilmcomplet sorti18hParis."
+        },
+        {
+          "project": "Hong Kong robots NewYear2027",
+          "url": "https://www.youtube.com/watch?v=MeqndRUbR34",
+          "decision": "hold_actual_robot_visual_evidence",
+          "reason": "23planches intégrales deCRUX/APTV vues. Le titreannonce desrobotsmais lecontenu observé présenteKellyChen,feuxetprésentateurs,avec répétition enfindu fichier. CommuniquésHKTBprévisionnels ne prouventpaslexécutiondu numérorobots. Pasannonce transformée enanalysedeperformancevue."
+        },
+        {
+          "project": "Hyunjin x Shotaro SmackTalk MBC",
+          "url": "https://www.youtube.com/watch?v=hLPsesOjMGQ",
+          "date": "2027-01-01T10:52:26Z",
+          "decision": "hold_full_visual_review_required",
+          "reason": "Filmofficiel retrouvéparrecherchecoréenne, résout identitémais paslecture : métadonnéesUNPLAYABLE sansstoryboard, maxres seulevue. Pascontournement ; textesdécrivantmouvements ne remplacentpaslectureprimaire."
+        },
+        {
+          "project": "Wooyoung x Bailey I Need A Girl",
+          "url": "https://www.youtube.com/watch?v=c-ptjM-CkvY",
+          "date": "2026-12-31T13:26:45Z",
+          "decision": "hold_stronger_project_specific_da",
+          "score": 13,
+          "reason": "Neufplanches intégrales vues. Costumesduo etlumière permettentdedécrire formations, mais enseignement spécifique insuffisant ; pasremplissagepouratteindresept."
+        },
+        {
+          "project": "PLSN NoahKahan / TransSiberianOrchestraat30",
+          "decision": "hold_design_report_still_unverified",
+          "reason": "Pistesdéjàconsignées reprises :liensédition875620p38/44 etdernierHTTP202sanslectureintégrale conservés. Pasnouvellelecture ni nouveautéDA annoncée surseule dated’article."
+        }
+      ],
+      "first_step": "Rafraîchir les rapports périmés, reprendre la sélection6h puis vérifier toute publication ; préserver le créneau12h distinct.",
+      "historical_recovery_separate": true,
+      "last_followup_checked_at": "2027-01-02T10:32:24.444Z",
+      "next_scheduled_slot": "2027-01-02-12h"
     }
   ],
   "latest_scheduled_wave_06h": {
-    "id": "2027-01-01-06h",
-    "slot": "2027-01-01-06h",
+    "id": "2027-01-02-06h",
     "status": "public_verified",
+    "publication_commit": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+    "published_at": "2027-01-02T10:43:48.804Z",
     "projects": [
-      "underscores-innuendo-hotel-accessoires-roles-2026",
-      "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
-      "sza-scorsese-baby-daddy-aerobic-protheses-2026",
-      "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026"
+      "hinatazaka46-archive-memoire-objet-lumiere-2027",
+      "paris-infini-2027-corps-projete-echelle-monument",
+      "nikitha-tun-jotha-pavillon-costumes-regards-2027"
     ],
-    "count": 4,
-    "publication_commit": "c9f319b34e83a0bc2bd1f15d8a9d58998b9609f1",
-    "trigger": "scheduled_editorial_wave",
-    "feed_count": 482,
-    "published_at": "2027-01-01T09:06:31.007Z",
-    "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53117074235",
-    "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53117075707",
-    "verified_at": "2027-01-01T09:07:44.775Z",
-    "artifact_id": 18392711373,
-    "artifact_sha256": "fd1136e34a746b63ca9af399cfb3663c845c6ac28f828bbf2fbf0bdd97ba7e0f",
-    "proof_head": "c9f319b34e83a0bc2bd1f15d8a9d58998b9609f1",
-    "proof_base": "46d840b3eb7f3b4bff28501eae637547f1eb08a6",
+    "count": 3,
+    "feed_count": 496,
+    "verified_at": "2027-01-02T10:45:08.087Z",
+    "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53286324239",
+    "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53286325128",
+    "artifact_id": 18461276007,
+    "artifact_sha256": "2ab02ed0a0f076625b800b7936eeaeb968067ba1f4a52f44e640ff858b593924",
+    "proof_head": "804964d6c681ef3d0b2bab0d27fb5c38819eb8d9",
+    "proof_base": "5c87e3673ff075d69cc991423536410f8ceb12da",
     "verified_new_projects": [
-      "underscores-innuendo-hotel-accessoires-roles-2026",
-      "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
-      "sza-scorsese-baby-daddy-aerobic-protheses-2026",
-      "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026"
+      "hinatazaka46-archive-memoire-objet-lumiere-2027",
+      "paris-infini-2027-corps-projete-echelle-monument",
+      "nikitha-tun-jotha-pavillon-costumes-regards-2027"
     ],
     "verified_editorial_interest": [
       {
-        "project_id": "underscores-innuendo-hotel-accessoires-roles-2026",
-        "text": "Le décor fournit des règles de jeu aux corps, au lieu de rester derrière eux."
+        "project_id": "hinatazaka46-archive-memoire-objet-lumiere-2027",
+        "text": "Le même objet change de valeur quand il passe du stockage à l’éclairage."
       },
       {
-        "project_id": "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
-        "text": "La relation évolue parce que le décor entre les personnes devient plus présent."
+        "project_id": "paris-infini-2027-corps-projete-echelle-monument",
+        "text": "Une figure humaine transforme l’échelle perçue d’un monument sans en effacer la forme."
       },
       {
-        "project_id": "sza-scorsese-baby-daddy-aerobic-protheses-2026",
-        "text": "L’étrangeté devient cohérente parce qu’elle appartient à tout le groupe."
-      },
-      {
-        "project_id": "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026",
-        "text": "Le changement de décor devient un trajet parce que les costumes gardent la trace du point de départ."
+        "project_id": "nikitha-tun-jotha-pavillon-costumes-regards-2027",
+        "text": "Un costume peut appartenir à la palette commune tout en changeant la place d’une personne dans le regard."
       }
     ],
-    "published_count": 4,
-    "public_render_verified": true
+    "slot": "2027-01-02-06h",
+    "pages_run": 53286324239,
+    "render_run": 53286325128,
+    "trigger": "scheduled_editorial_wave_delayed"
   },
   "latest_scheduled_wave_12h": {
     "id": "2027-01-01-12h",
@@ -67767,6 +67991,57 @@
         }
       ],
       "published_count": 3,
+      "public_render_verified": true
+    }
+  ],
+  "latest_scheduled_wave_06h_history": [
+    {
+      "id": "2027-01-01-06h",
+      "slot": "2027-01-01-06h",
+      "status": "public_verified",
+      "projects": [
+        "underscores-innuendo-hotel-accessoires-roles-2026",
+        "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
+        "sza-scorsese-baby-daddy-aerobic-protheses-2026",
+        "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026"
+      ],
+      "count": 4,
+      "publication_commit": "c9f319b34e83a0bc2bd1f15d8a9d58998b9609f1",
+      "trigger": "scheduled_editorial_wave",
+      "feed_count": 482,
+      "published_at": "2027-01-01T09:06:31.007Z",
+      "PagesURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53117074235",
+      "public_render_checkURL": "https://github.com/christopheinalco-crypto/storyboard-radar-da./actions/runs/53117075707",
+      "verified_at": "2027-01-01T09:07:44.775Z",
+      "artifact_id": 18392711373,
+      "artifact_sha256": "fd1136e34a746b63ca9af399cfb3663c845c6ac28f828bbf2fbf0bdd97ba7e0f",
+      "proof_head": "c9f319b34e83a0bc2bd1f15d8a9d58998b9609f1",
+      "proof_base": "46d840b3eb7f3b4bff28501eae637547f1eb08a6",
+      "verified_new_projects": [
+        "underscores-innuendo-hotel-accessoires-roles-2026",
+        "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
+        "sza-scorsese-baby-daddy-aerobic-protheses-2026",
+        "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026"
+      ],
+      "verified_editorial_interest": [
+        {
+          "project_id": "underscores-innuendo-hotel-accessoires-roles-2026",
+          "text": "Le décor fournit des règles de jeu aux corps, au lieu de rester derrière eux."
+        },
+        {
+          "project_id": "soobin-choi-yuree-mbc-cercles-paysage-partage-2026",
+          "text": "La relation évolue parce que le décor entre les personnes devient plus présent."
+        },
+        {
+          "project_id": "sza-scorsese-baby-daddy-aerobic-protheses-2026",
+          "text": "L’étrangeté devient cohérente parce qu’elle appartient à tout le groupe."
+        },
+        {
+          "project_id": "soyeon-lee-sangmi-mbc-bureau-sortie-paysage-2026",
+          "text": "Le changement de décor devient un trajet parce que les costumes gardent la trace du point de départ."
+        }
+      ],
+      "published_count": 4,
       "public_render_verified": true
     }
   ]
